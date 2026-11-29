@@ -1,0 +1,1236 @@
+[
+ {
+  "id": 1,
+  "scene": "你刚搬进这栋楼不久，隔壁单元新搬来的年轻邻居几乎每天晚上十一点后都会弹钢琴练琴，琴声隔着薄墙清晰地传进你的卧室，你连续两周睡不好、白天工作精神不济。物业目前没有针对安静时段的规定，邻居似乎也没意识到影响了别人。一边是你对安静休息的基本需求，一边是他人在家自由练琴的习惯，这中间横着邻里相处与私人空间的张力。",
+  "scene_en": "Not long after you moved into the building, the new young neighbors in the next unit practiced the piano almost every night after 11 o'clock, and the sound of the piano clearly passed through the thin wall into your bedroom, and you did not sleep well for two weeks and worked poorly during the day. The property currently has no rules for quiet hours, and neighbors don't seem to be aware of the impact on others. On the one hand is your basic need for quiet rest, and on the other is the habit of others to practice the piano freely at home, which transverses the tension of the neighborhood and private space.",
+  "options": [
+   {
+    "t": "我会选个白天敲开邻居的门，客气地说明自己夜班后需要休息，请他尽量把练琴挪到傍晚前——邻里之间抬头不见低头见，好好说话比闹僵更解决问题。",
+    "t_en": "I will choose to knock on the neighbor's door during the day, politely explain that I need to rest after the night shift, and ask him to try to move the piano practice to before evening - the neighbors will not look up and down, and talking well will solve the problem more than being stiff."
+   },
+   {
+    "t": "我懒得私下交涉，直接把情况反映给物业，要求他们依据已有的社区公约对深夜噪声进行劝阻甚至处罚，规则摆在那里就该照章执行。",
+    "t_en": "I was too lazy to negotiate privately, directly reflecting the situation to the property, asking them to dissuade or even punish late-night noise according to existing community conventions, and the rules should be implemented according to the regulations there."
+   },
+   {
+    "t": "我算了算，买副好点的隔音耳塞戴上凑合睡，不想为了这点事去跟邻居掰扯、把关系闹僵，忍一忍就过去了。",
+    "t_en": "At my discretion, I bought a pair of better soundproof earplugs and put them on to sleep. I didn't want to break up with my neighbors and stiffen my relationship for this, so I just put up with it and passed."
+   },
+   {
+    "t": "我在业主群里发帖提议大家聊聊这件事，并推动草拟一份「晚间安静时段」的规约，让所有住户共同约定几点后不做扰民的事，用集体约定代替各说各话。",
+    "t_en": "In my post in the owner group, I suggested that everyone talk about this matter and promote the drafting of a \"quiet time in the evening\" protocol, so that all residents can agree to not do things that disturb people after a few hours, and replace each other with a collective agreement."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "scene": "楼下的公共花坛原本是大家共有的绿化带，最近几户一楼住户在没打招呼的情况下翻土种上了小葱、番茄和生菜，原本整齐的花草被菜垄取代。其他业主觉得公共空间被私人占用、观感也乱了，种菜的邻居则认为反正空着也是空着、还能吃上新鲜菜。这背后是「公共用地谁说了算」与「实用和美观谁优先」的张力。",
+  "scene_en": "The public flower bed downstairs was originally a green belt shared by everyone. Recently, several households on the first floor turned over the soil and planted shallots, tomatoes and lettuce without saying hello. The original neat flowers and plants were replaced by vegetable ridge. Other owners feel that the public space is occupied by private people and the appearance is confusing, while the neighbors who grow vegetables think that it is empty and they can eat fresh vegetables anyway. Behind this is the tension of \"public land who decides\" and \"practical and beautiful who takes priority\".",
+  "options": [
+   {
+    "t": "我觉得公共空间怎么用得大伙一起商量，我会提议召开一次业主大会，让种菜的和不种菜的一起把花坛用途定下来，而不是少数人私自决定。",
+    "t_en": "I think that how the public space is used should be discussed by everyone, and I will propose to hold a landlord meeting to let the use of flower beds be determined together with planting vegetables and non-planting vegetables, rather than being decided by a few people."
+   },
+   {
+    "t": "我主张物业直接介入，按管理规定把菜清掉、恢复成公共绿化——公共地块不该被任何一户长期占为己用，规则得有人执行。",
+    "t_en": "I advocate that the property directly intervene and clean up and restore the vegetables to public greening according to the management regulations - the public land should not be occupied by any household for a long time, and the rules must be implemented by someone."
+   },
+   {
+    "t": "我倒觉得种点菜挺好，既绿化了还实惠，只要不影响通行就没必要上纲上线去管，邻里小事别太较真。",
+    "t_en": "I think that it is very good to order dishes, both green and affordable, as long as it does not affect the passage, there is no need to go online, and the small things in the neighborhood should not be too real."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "scene": "小区近两个月连发两起电动车电瓶被盗，物业提议由住户自发组建一支志愿者夜间巡逻队来补人防漏洞。有人觉得邻里互相看顾更安心，也有人担心业余巡逻既不专业又可能盘问、惊扰到访的陌生亲友。这牵涉「安全靠谁保障」与「自由受不受打扰」的平衡。",
+  "scene_en": "In the past two months, two electric vehicle batteries have been stolen in the neighborhood. The property proposes that residents voluntarily form a volunteer night patrol to fill in the loopholes. Some people feel that neighbors are more comfortable looking out for each other, while others worry that amateur patrols are both unprofessional and may interrogate and disturb visiting strangers. This involves a balance between “who is safe” and “freedom is not disturbed.”",
+  "options": [
+   {
+    "t": "我愿意报名加入巡逻队，晚饭后在楼间转两圈，邻里之间搭把手总比光等着被盗强，自己参与也能更放心。",
+    "t_en": "I am willing to sign up for the patrol. After dinner, I turn around the building twice. The handles between the neighbors are always more reliable than the light waiting to be robbed, and I can be more assured of my own participation."
+   },
+   {
+    "t": "治安该交给专业保安和警方，志愿者既没执法权又容易出岔子，真要防盗不如请正规保安或加巡逻岗。",
+    "t_en": "Security should be handed over to professional security guards and the police. Volunteers have no law enforcement authority and are prone to trouble. If you really want to prevent theft, it is better to ask regular security guards or add patrol posts."
+   },
+   {
+    "t": "与其靠人走来走去，我更相信在出入口和楼道装监控摄像头，既全天候又不会骚扰任何住户，效率高还省人力。",
+    "t_en": "Rather than relying on people to walk around, I believe that installing surveillance cameras at entrances and corridors will not harass any residents 24/7, which is efficient and saves manpower."
+   },
+   {
+    "t": "我反对搞巡逻队，怕一旦有人穿着红袖章就爱盘问外来访客、把正常串门的陌生人当贼防，反而让社区气氛紧张。",
+    "t_en": "I am opposed to patrols. I am afraid that once someone wears a red armband, they will interrogate outsiders and treat strangers who normally cross doors as thieves, which will make the atmosphere in the community tense."
+   },
+   {
+    "t": "我出一笔钱赞助请正规保安巡夜，但自己不掺和巡逻，花钱买专业服务比亲自上阵更适合我。",
+    "t_en": "I paid a sum of money to sponsor a regular security patrol night, but I did not participate in the patrol, and it was more suitable for me to spend money on professional services than to join the battle in person."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "scene": "隔壁户型开始大装修，电钻和敲墙声从早响到晚，断断续续拖了一个多月还没完，你在家开会、休息都被严重打断。对方是按正常流程报了装修许可的，但工期比预期长，你也拿不准是该忍还是该管。一边是「谁家都可能装修」的体谅，一边是「我的安静权也有边界」的计较。",
+  "scene_en": "The house next door began a major renovation. The electric drill and knocking on the wall sounded from morning to night, intermittently dragging on for more than a month. Your meetings and breaks at home were severely interrupted. The other party reported the decoration permit according to the normal process, but the construction period was longer than expected, and you are not sure whether you should tolerate it or not. On the one hand is the consideration of \"anyone can decorate\", and on the other hand is the consideration of \"my right to quiet also has borders\".",
+  "options": [
+   {
+    "t": "我尽量忍着，毕竟迟早要装完，谁家买房后不搞装修呢，将心比心、不为此伤了邻里和气。",
+    "t_en": "I tried my best to persevere. After all, sooner or later, I had to finish the installation. After buying a house, who wouldn't do the renovation? I was concerned and didn't hurt the neighborhood."
+   },
+   {
+    "t": "我要求他严格按规只在工作日白天的许可时段施工，超出时段就找物业或投诉——装修可以，但不能无底线地影响别人正常生活。",
+    "t_en": "I asked him to work strictly in accordance with the regulations only during the permitted hours during the day on weekdays, and to look for properties or complaints beyond the time period - decoration can be done, but it can not affect the normal life of others without bottom line."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "scene": "小区业委会拿出一份方案，打算把每月物业费上调两成，用来聘请更专业的保洁团队并增加清扫频次，下周要投票表决。支持者说环境好了人人受益，反对者则觉得钱该先花在保安和设施修缮上。这是一笔「多花点钱换更好公共环境」和「每一分钱都得花在刀刃上」之间的权衡。",
+  "scene_en": "The district industry committee came up with a plan to increase the monthly property fee by 20% to hire a more professional cleaning team and increase the frequency of cleaning, and vote next week. Supporters say the environment is better for everyone, while opponents feel the money should be spent on security and amenities first. This is a trade-off between “spending more money for a better public environment” and “spending every penny on the blade.”",
+  "options": [
+   {
+    "t": "我投赞成票，楼道干净、垃圾及时清运，住着舒服，环境好是全体住户都享得到的实惠。",
+    "t_en": "I voted for it. The corridors are clean, the garbage is cleared in time, and I live comfortably. The environment is good and affordable for all residents."
+   },
+   {
+    "t": "我反对涨价，认为这笔钱更该投到门禁和夜间安保上，保洁现状勉强够用，优先级得排一排。",
+    "t_en": "I oppose the price increase, and think that this money should be put into access control and night security. The current cleaning status is barely enough, and the priority must be ranked first."
+   },
+   {
+    "t": "我先把账看明白再投票——要求物业把近年收支账本公开，钱花得值不值、有没有虚高，得先说清楚。",
+    "t_en": "I first read the accounts clearly before voting - requiring the property to disclose the income and expenditure accounts of recent years. The money is not worth the money, whether it is expensive or not, we must first clarify."
+   },
+   {
+    "t": "我建议别涨那么多，改成降低保洁频次或缩减范围来省钱，既保基本卫生又不给住户添太多负担。",
+    "t_en": "I suggest not going up so much, but saving money by reducing the frequency or scope of cleaning to ensure basic hygiene without putting too much burden on residents."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "scene": "社区那间多功能活动室每天傍晚都挤满了人——广场舞队要排练、棋牌组要打牌、亲子读书会也要用，三拨人常为时段争得面红耳赤。场地就一间，谁都想多用，居委会还没拿出稳定的分配办法。这考验的是「先到先得」的效率和「轮流共享」的公平之间怎么选。",
+  "scene_en": "The multi-purpose activity room in the community is full of people every evening - the square dance team needs to rehearse, the chess team needs to play cards, and the parent-child reading meeting needs to be used. The three groups often compete for time and ears. The venue is just one room, everyone wants to use more, and the neighborhood committee has not yet come up with a stable allocation method. This tests the choice between first-come, first-served efficiency and fairness in sharing by turns.",
+  "options": [
+   {
+    "t": "我主张谁先来订就用谁先用，按报名时间排，简单透明、不偏袒，省得有人为排班吵。",
+    "t_en": "I advocate whoever books first, who uses first, according to the registration time, simple and transparent, unbiased, so that no one can make noise for the schedule."
+   },
+   {
+    "t": "我倾向由居委会统一排班、各团体固定轮换时段，这样每家都能轮上、不会因为「会抢」就一直占着。",
+    "t_en": "I prefer to have a unified schedule by the neighborhood committee and fixed rotation time for each group, so that each family can take their turn and will not occupy it all the time because of \"robbing\"."
+   },
+   {
+    "t": "不如每月抽签决定这间屋的使用权归哪拨人，碰运气最没话说，谁也说不上不公。",
+    "t_en": "It would be better to draw a lottery every month to decide which people have the right to use this room. When you are lucky, you have the least to say, and no one can say unfairly."
+   },
+   {
+    "t": "我建议按付费高低分配，愿意多出维护费的团体优先用，收来的钱正好补贴活动室开销。",
+    "t_en": "I recommend distributing according to the level of payment, groups that are willing to pay more maintenance fees are preferred, and the money received is just enough to subsidize the expenses of the activity room."
+   },
+   {
+    "t": "各团体轮流使用，真撞期了就现场投票少数服从多数，让使用的人自己协商解决。",
+    "t_en": "Each group took turns to use it. During the real collision period, the minority voting on the site was obeyed by the majority, and the users were allowed to negotiate and solve it themselves."
+   },
+   {
+    "t": "改成线上预约制，超额申请的部分摇号决定，谁都能约、碰上了靠运气，规则清楚不用人管。",
+    "t_en": "Changing to the online reservation system, the excessive application part of the decision, anyone can make an appointment, met the luck, the rules are clear without people."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "scene": "小区里几只流浪猫接连生了崽，数量越来越多，爱猫的住户天天在固定角落投喂，怕猫的住户则抱怨异味、叫声和翻垃圾。要不要干预、怎么干预，大家在业主群里吵了很久没结论。这关乎动物的生存处境，也关乎人居环境的舒适与不同住户的意愿。",
+  "scene_en": "Several stray cats in the community have babies in succession, and the number is increasing. Householders who love cats are feeding in fixed corners every day. Householders who are afraid of cats complain about odors, cries, and garbage. Whether to intervene or not, how to intervene, everyone has been arguing in the owner group for a long time without a conclusion. This is related to the survival situation of the animals, as well as the comfort of the living environment and the willingness of different residents.",
+  "options": [
+   {
+    "t": "我加入 TNR 行动，联系志愿者把猫抓去绝育再放回来，并在群里发起募捐分担费用，既控制数量也不伤害它们。",
+    "t_en": "I joined the TNR operation, contacted volunteers to catch the cats and sterilize them before releasing them back, and launched a fundraiser in the group to share the cost, neither controlling the number nor hurting them."
+   },
+   {
+    "t": "我认为该请专业机构把猫群整体捕捉、安置或送养，零散投喂治标不治本，得有统一管理才稳妥。",
+    "t_en": "I think that it is necessary to ask professional institutions to capture, place or send cats to adoption as a whole, and give them scattered feeding to treat the symptoms without curing the root cause, and it must have unified management before it is safe."
+   },
+   {
+    "t": "我选择不插手，猫有猫的活法，生态自会调节，人为干预反而打破平衡，随它去吧。",
+    "t_en": "I choose not to interfere. Cats have their own way of living, and the ecology will adjust itself. Human intervention will break the balance. Let it go."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "scene": "楼上住户水管老化爆裂，水渗下来把你家客厅天花板泡了一大片，墙皮脱落、灯具也进了水，对方态度还不错但反复说「谁家没点意外」。修要花钱，责任界线和分摊比例却说不清。这是典型的邻里财产纠纷——是各退一步，还是按责索赔。",
+  "scene_en": "The water pipes of the residents upstairs were aging and burst. The water seeped down and soaked a large area of the ceiling of your living room. The wall skin fell off and the lamps and lanterns also entered the water. The other party had a good attitude, but repeatedly said, \"Who's home is not an accident?\" It cost money to repair, but the boundaries of responsibility and the proportion of apportionment were unclear. This is a typical neighborhood property dispute - a step back or a liability claim.",
+  "options": [
+   {
+    "t": "我自认倒霉，找人把天花板补了、灯修好，懒得为这点钱跟邻居翻脸，远亲不如近邻。",
+    "t_en": "I considered myself unlucky. I found someone to repair the ceiling and repair the lights. I was too lazy to turn my face with the neighbors for a little money. Far relatives are not as good as neighbors."
+   },
+   {
+    "t": "我要求楼上承担全部维修和材料费，是他家管道的问题淹了我家的房，该赔就得赔。",
+    "t_en": "I asked the upstairs to bear the full cost of maintenance and materials. It was the problem of his plumbing that flooded my house, and the compensation would have to be paid."
+   },
+   {
+    "t": "我提议两家各出一半维修费，邻里嘛和为贵，闹太僵以后抬头不见低头见都尴尬。",
+    "t_en": "I propose that each of the two families pay half of the maintenance fee. The neighborhood is very expensive. It is embarrassing to look up without looking down after it is too stiff."
+   },
+   {
+    "t": "我不跟邻居私下扯皮，直接请物业来查原因、定责任比例，按第三方说法办，避免人情绑架。",
+    "t_en": "I do not talk to my neighbors privately. I directly ask the property to find out the cause and determine the proportion of responsibility. I will follow the third party's instructions to avoid humane kidnapping."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "scene": "社区里不少独居老人做饭困难、吃饭凑合，热心居民想在小区空置用房办一个平价邻里食堂，专门照顾老人用餐。有人愿意出钱出力，也有人担心食品安全责任和油烟扰民。这涉及互助温情与「办在自家楼下」带来的实际顾虑。",
+  "scene_en": "Many elderly people living alone in the community have difficulty cooking and eating together. Enthusiastic residents want to run an affordable neighborhood cafeteria in an empty house in the community to specialize in taking care of the elderly. Some are willing to pay for it, while others worry about food safety responsibilities and fumes. This involves the warmth of mutual help and the practical concerns brought about by \"doing it downstairs in your own home\".",
+  "options": [
+   {
+    "t": "我捐一笔钱并报名当义工，帮老人打饭、收拾，邻里互相照应本来就是社区该有的样子。",
+    "t_en": "I donated a sum of money and signed up as a volunteer to help the elderly eat and clean up, and the neighborhood took care of each other as it should have been in the community."
+   },
+   {
+    "t": "这种民生好事该由街道或物业出钱办、统一管护，靠居民零散凑钱难长久，也该有公家兜底。",
+    "t_en": "Such people's livelihood good deeds should be financed and unifiedly managed by streets or properties. It is difficult to rely on residents to scrape together money for a long time, and there should be public support."
+   },
+   {
+    "t": "我倾向市场化运作，愿意吃的自费购买，由专业餐饮来做，不靠补贴也能转起来。",
+    "t_en": "I prefer to operate in a market-oriented manner. I am willing to buy food at my own expense. It is made by professional catering, and I can turn it around without subsidies."
+   },
+   {
+    "t": "我担心设在小区里万一出食物中毒谁负责、油烟噪音也烦，反对在住宅楼里办食堂。",
+    "t_en": "I am worried about who is responsible for food poisoning in the community, and I am also annoyed by the smoke and noise, and I am opposed to running a canteen in a residential building."
+   },
+   {
+    "t": "我顾好自己家就行，既不捐钱也不反对，别人爱办办、我不掺和。",
+    "t_en": "I just take care of my own family, I don't donate money or object, others love to do it, I don't get involved."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "scene": "隔壁邻居把旧纸箱、童车和几袋杂物长期堆在楼道里，原本就不宽的通道更挤了，你推婴儿车出门总得侧身绕。对方说「放自己门口又不碍谁」，你却觉得这是消防和通行的公共区域。这关乎私人便利和公共通道安全的拉扯。",
+  "scene_en": "The neighbors next door have piled up old cartons, strollers, and bags of debris in the corridor for a long time. The passage that was originally not wide is more crowded, and you have to walk around the stroller. The other person says, \"It's okay to leave it at your doorstep,\" but you feel that this is a common area for firefighting and traffic. It's about the tug of war between private convenience and the safety of public access.",
+  "options": [
+   {
+    "t": "我当面跟他说清楚，楼道堆物挡了路也堵了消防，请他把东西收回屋里，邻里直说比背后投诉强。",
+    "t_en": "I made it clear to him in person that the pile of corridors blocked the road and blocked the firefighting. I asked him to return the things to the house. The neighborhood was better than the complaints behind it."
+   },
+   {
+    "t": "我懒得跟他起正面冲突，直接找物业来处理、让物业去清，省得伤了面子以后见面尴尬。",
+    "t_en": "I was too lazy to start a face-to-face conflict with him. I directly found the property to deal with and let the property go to clean up, so that I could not be embarrassed to meet after I had hurt my face."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 301,
+  "scene": "小区楼下有一块长期空置的公共用地，居委会征集居民意见决定用途。这块地不大，不同家庭对它的期待差别很大，也牵动公共空间该为谁服务的争论。",
+  "scene_en": "There is a piece of public land that has been vacant for a long time downstairs in the community, and the neighborhood committee solicited opinions from residents to determine the use. This land is small, the expectations of different families for it vary greatly, and it also affects the debate about who should be served by public spaces.",
+  "options": [
+   {
+    "t": "我提议建成共享花园，让住户轮流认领菜畦，增进邻里交往。",
+    "t_en": "I propose to build a shared garden so that residents can take turns claiming vegetable beds and improving neighborhood exchanges."
+   },
+   {
+    "t": "我主张建儿童游乐设施，优先服务有娃家庭的实际需要。",
+    "t_en": "I advocate the construction of children's play facilities, giving priority to serving the actual needs of families with children."
+   },
+   {
+    "t": "我希望保留空地作临时停车场，方便我自己停车。",
+    "t_en": "I would like to reserve the vacant lot for temporary parking for my own convenience."
+   },
+   {
+    "t": "我要求建健身区并加装摄像头防设施被破坏。",
+    "t_en": "I asked to build a fitness area and install cameras to prevent damage."
+   },
+   {
+    "t": "我认为应全体投票决定，少数服从多数。",
+    "t_en": "I think it should be decided by a vote of the whole, with the minority obeying the majority."
+   },
+   {
+    "t": "我觉得这是物业的职责，自己懒得参与。",
+    "t_en": "I feel that this is the responsibility of the property and I am too lazy to participate."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 302,
+  "scene": "楼上邻居几乎每晚都传来电视和走动声，你已经连续几周睡不好。你知道对方是普通上班族，并非故意扰民，但噪音确实影响生活。",
+  "scene_en": "Almost every night upstairs neighbors come in with TV and walking sounds, and you've been having trouble sleeping for weeks at a time. You know that the other person is an ordinary worker and does not intend to disturb the public, but the noise does affect life.",
+  "options": [
+   {
+    "t": "我直接上门礼貌沟通，请他在夜里调小音量。",
+    "t_en": "I went straight to the door to communicate politely and asked him to turn down the volume at night."
+   },
+   {
+    "t": "我找物业投诉，要求按规约介入处理。",
+    "t_en": "I looked for a property complaint and asked to intervene in accordance with the regulations."
+   },
+   {
+    "t": "我自己戴耳机忍着，不想为这点事伤和气。",
+    "t_en": "I put on my own headphones and didn't want to be hurt by this."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 303,
+  "scene": "小区里有几只流浪猫常在垃圾桶翻找食物，有人觉得可爱，有人嫌脏乱。关于要不要喂养、怎么管理，住户之间出现了分歧。",
+  "scene_en": "There are a few stray cats in the neighborhood who often rummage through the trash for food. Some people think they are cute, and some people are unwanted and dirty. Disagreements arose between households about whether to feed and how to manage them.",
+  "options": [
+   {
+    "t": "我每天投喂并联系机构做绝育，心疼这些生命。",
+    "t_en": "I feed and contact the agency every day for sterilization, and I am heartbroken for these lives."
+   },
+   {
+    "t": "我向物业反映猫叫扰民，要求清理这些猫。",
+    "t_en": "I told the property that the cats were bothering people and asked to clean up the cats."
+   },
+   {
+    "t": "我加入邻里志愿小组，轮流照看它们。",
+    "t_en": "I join neighborhood volunteer groups and take turns looking after them."
+   },
+   {
+    "t": "我觉得喂不喂是个人自由，旁人不该干涉。",
+    "t_en": "I think that not feeding is personal freedom, and others should not interfere."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 304,
+  "scene": "对门独居的老太太最近很少出门，你不确定她是否身体不舒服。你和她只是点头之交，不确定该不该主动过问。",
+  "scene_en": "The old lady who lives alone at the opposite door rarely goes out recently, and you are not sure if she is unwell. You and her just nodded and weren't sure if you should take the initiative to ask.",
+  "options": [
+   {
+    "t": "我常敲门问候并顺手帮她买菜，邻里就该互助。",
+    "t_en": "I often knock on the door to greet and help her buy food, and the neighbors should help each other."
+   },
+   {
+    "t": "我尊重她的隐私，不打扰，真有事她会讲。",
+    "t_en": "I respect her privacy and don't bother. She talks about things."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 401,
+  "scene": "住在楼上的邻居每晚十点后练习打击乐器，楼下住着一位准备升学考试的高中生。家长在业主群里抱怨了两次，楼上回应说自己白天上班只能晚上练。双方都觉得对方不体谅。",
+  "scene_en": "The neighbor who lives upstairs practices percussion after ten o'clock every night, and downstairs lives a high school student who is preparing for his entrance exams. Parents complained twice in the owner group, and the upstairs responded that they could only practice at night during the day. Both parties felt that the other was uncomfortable.",
+  "options": [
+   {
+    "t": "我会直接上门找他谈，约一个双方都能接受的练习时段，邻里的事先自己解决。",
+    "t_en": "I will go directly to him and talk to him about a practice period that is acceptable to both parties, and the neighborhood will solve it by itself in advance."
+   },
+   {
+    "t": "我会把情况反映给物业，让管理方出面制定统一的作息规定并执行。",
+    "t_en": "I will reflect the situation to the property and let the management come forward to formulate uniform working and rest regulations and implement them."
+   },
+   {
+    "t": "我会自己买隔音耳塞和窗帘，别人在自己家里做什么本来就是他的自由。",
+    "t_en": "I buy my own soundproof earplugs and curtains, and what others do in their own homes is his freedom."
+   },
+   {
+    "t": "我会在自家墙边放一台分贝记录仪连续取证，超标就走正式投诉流程。",
+    "t_en": "I will put a decibel recorder next to my wall to continuously collect evidence, and if it exceeds the standard, I will go through the formal complaint process."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 402,
+  "scene": "小区门口有一块闲置空地。一部分居民想把它改成共享菜园，轮流种菜轮流照看；另一部分居民想改成收费停车位，收入归业主大会。两种方案都需要动用同一笔公共维修金。",
+  "scene_en": "There is a vacant lot at the entrance of the community. Some residents want to change it to a shared vegetable garden, taking turns to take care of the vegetables; others want to change it to a paid parking space, and the income will go to the owners' meeting. Both options require access to the same public maintenance fund.",
+  "options": [
+   {
+    "t": "我支持做共享菜园，大家排班维护，公共空地应该先服务共同生活而不是先赚钱。",
+    "t_en": "I support sharing vegetable gardens, everyone schedules and maintains, and the public open space should serve co-living first rather than earning money first."
+   },
+   {
+    "t": "我支持改成收费停车位，停车的人付费、不停车的人不掏钱，谁受益谁承担最清楚。",
+    "t_en": "I support switching to paid parking spaces. Those who park pay, those who don't park don't pay, and those who benefit are the clearest."
+   },
+   {
+    "t": "我会提议全体业主投票表决，无论哪个方案都要公开账目和后续维护责任人。",
+    "t_en": "I will propose that all owners vote, no matter which option, to open the accounts and the person responsible for follow-up maintenance."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 403,
+  "scene": "同楼有位独居老人已经好几天没露面。社区想建立定期敲门探访制度，需要登记独居住户的门牌、联系方式和大致作息。有人觉得这是保命的措施，也有人觉得这是被建档。",
+  "scene_en": "An elderly man who lived alone in the same building hadn't been seen for days. If the community wants to establish a regular knocking visit system, they need to register the door number, contact information, and general information of the solitary resident. Some people think that this is a life-saving measure, and some people think that this is archived.",
+  "options": [
+   {
+    "t": "我会报名做探访志愿者，邻居之间本来就该互相照应，不能等出事才想起来。",
+    "t_en": "I would sign up as a visiting volunteer, the neighbors should have taken care of each other, and I couldn't wait for something to happen before I remembered."
+   },
+   {
+    "t": "我认为应由社区统一建立台账并定期核查，靠自愿排班迟早会断档。",
+    "t_en": "I think that the community should establish a unified account and check it regularly, and the voluntary scheduling will be disconnected sooner or later."
+   },
+   {
+    "t": "我觉得必须先征得老人本人书面同意，不愿意被登记的就不该被登记。",
+    "t_en": "I feel that it is necessary to obtain the written consent of the elderly first, and those who do not want to be registered should not be registered."
+   },
+   {
+    "t": "我会建议引入收费的专业上门服务，责任和质量都比志愿者更稳定。",
+    "t_en": "I would recommend the introduction of paid professional onsite service, with more consistent responsibilities and quality than volunteers."
+   },
+   {
+    "t": "我会请社区里的信仰互助小组承担探访，他们有组织也更有耐心。",
+    "t_en": "I ask for visits from faith-based support groups in my community, who are more organized and patient."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 404,
+  "scene": "业主群里有人提议给小区所有出入口加装人脸识别门禁，理由是近期有陌生人尾随进楼。费用从公共收益里出，需要采集全体住户的面部信息。",
+  "scene_en": "There is a proposal in the owner group to install facial recognition access gates to all entrances and exits of the community, on the grounds that strangers have recently followed them into the building. Expenses come from public revenue, which requires collecting facial information from all residents.",
+  "options": [
+   {
+    "t": "我会投赞成票，识别快、外来人员进不来，安全排在便利和顾虑前面。",
+    "t_en": "I will vote yes to identify fast, outsiders can't get in, and safety is ahead of convenience and concerns."
+   },
+   {
+    "t": "我会投反对票，刷卡加访客登记已经够用，面部数据一旦流出就永远收不回来。",
+    "t_en": "I will vote no. Swiping the card and registering visitors is enough. Once the facial data flows out, it will never be collected again."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 541,
+  "scene": "你住的老旧小区最近准备加装电梯，但一楼的住户坚决反对，认为电梯会遮挡采光、增加噪音，还可能让自家房产贬值。高层住户则说老人上下楼太困难，这是多数人的需求。居委会组织了几次协商都没达成一致，现在准备投票决定是否推进。你是住在三楼的中年业主，家里没有老人，但楼上有几位八十多岁的邻居每天爬楼梯气喘吁吁。",
+  "scene_en": "Your old block is preparing to install a lift, and the ground-floor household is firmly against it: the lift would block their light, add noise and might cut the value of their flat. Upper-floor residents say the elderly can barely manage the stairs and that this is what most people need. The residents' committee has held several rounds of talks without agreement and is now preparing a vote. You are a middle-aged owner on the third floor with no elderly relatives at home, but several neighbours upstairs are over eighty and arrive breathless at every landing.",
+  "options": [
+   {
+    "t": "我支持投票少数服从多数，电梯装了对整栋楼都好，一楼个别住户的反对不能阻挡大家改善生活的权利，补偿可以后续再谈。",
+    "t_en": "I support a vote and majority rule. The lift benefits the whole building, and the objection of a few ground-floor households cannot block everyone else's right to a better life; compensation can be discussed afterwards."
+   },
+   {
+    "t": "我反对强行推进，一楼的采光和权益是真实的损失，不能为了多数人的方便就牺牲少数人的利益，除非达成让所有楼层都满意的补偿方案。",
+    "t_en": "I oppose forcing it through. The ground floor's light and interests are real losses, and the convenience of the majority should not come at the cost of the minority unless a compensation plan satisfies every floor."
+   },
+   {
+    "t": "我倾向于装电梯，但建议先由物业或政府出一笔专项补贴补偿一楼住户，用经济补偿平衡利益冲突，而不是单纯靠投票压过去。",
+    "t_en": "I lean towards installing the lift, but I suggest the property management or the government first provide a special subsidy to compensate the ground-floor household, balancing the conflict through money rather than simply outvoting them."
+   },
+   {
+    "t": "我觉得这件事不该政府或居委会包办，业主们应该自己协商出一个市场化的方案，比如由高层住户集资给一楼合理补偿，自由交易比投票更公平。",
+    "t_en": "I think this should not be run by the government or the residents' committee. Owners should negotiate a market-based solution among themselves, for example upper-floor households pooling money to compensate the ground floor properly. Free exchange is fairer than a vote."
+   },
+   {
+    "t": "我无所谓装不装，反正我住三楼影响不大，不想卷入邻居们的纷争，谁赢了我都接受。",
+    "t_en": "I do not mind either way. I live on the third floor and it barely affects me, and I do not want to be drawn into the neighbours' dispute. I will accept whoever wins."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 571,
+  "scene": "建于上世纪八十年代的锦华里小区没有电梯，六楼七十多岁的周老先生每周下楼的次数越来越少。楼内十二户中有八户同意加装电梯并平摊费用，一楼两户坚决反对：施工将遮挡采光、产生噪音，且认为电梯主要让高层受益、拉低一层房价。调解会开了三次无果，高层住户开始讨论动用业主大会多数表决强行推进，一楼住户则威胁诉诸法院。作为业委会成员之一，你需要在这场邻里僵局中表明立场。",
+  "scene_en": "Jinhuali, a residential compound built in the 1980s, has no elevators, and Mr. Zhou, who is over seventy and lives on the sixth floor, goes downstairs less and less often. Eight of the twelve households in the building agree to install an elevator and split the cost. The two households on the ground floor are firmly opposed: the construction will block their light and create noise, and they argue the elevator mainly benefits the upper floors while lowering the value of the first floor. Three mediation meetings have ended without agreement. The upper-floor households are now discussing forcing it through by majority vote at the owners' assembly, and the ground-floor households are threatening to go to court. As a member of the owners' committee, you have to take a position in this neighborhood deadlock.",
+  "options": [
+   {
+    "t": "我会支持以三分之二多数表决推进：这是共有楼体的公共改善，不能让两户否决八户的迫切需求。程序合法、补偿合理即可动工，长期拖延对高龄住户是实实在在的伤害。",
+    "t_en": "I would support pushing it through by a two-thirds majority. This is a shared improvement to a jointly owned building, and two households should not be able to veto the urgent needs of eight. With a lawful procedure and reasonable compensation, work can start; dragging it out is doing real harm to the elderly residents."
+   },
+   {
+    "t": "我会反对多数强制：加装电梯不是维修而是改建，实质改变了各户的产权利益格局。除非一楼住户自愿同意并获得充分补偿，否则任何表决都只是被合法化的多数压力。",
+    "t_en": "I would oppose forcing it through by majority. Installing an elevator is not maintenance but reconstruction, and it materially changes the property interests of each household. Unless the ground-floor households agree voluntarily and are fully compensated, any vote is just majority pressure with a legal stamp on it."
+   },
+   {
+    "t": "我会推动一个精细的分摊方案：按楼层递增分摊费用，高层多出、低层少出甚至获得现金补偿，并由公共适老化改造基金补贴一部分，把一楼的实际损失压到最低再谈表决。",
+    "t_en": "I would push for a finely calibrated cost-sharing plan: costs rising by floor, with upper floors paying more and lower floors paying less or even receiving cash compensation, part of it covered by a public fund for age-friendly renovation. Get the ground floor's actual loss down to the minimum first, then talk about a vote."
+   },
+   {
+    "t": "我会建议先请街道牵头做独立评估和听证，把采光、噪音、房价影响的客观数据摆出来，再组织一次正式投票——让决定建立在事实而非情绪对抗上，落败的一方也更容易接受结果。",
+    "t_en": "I would suggest asking the subdistrict office to lead an independent assessment and hearing first, laying out objective data on light, noise and property values, and then hold a formal vote. Let the decision rest on facts rather than emotional confrontation, and the losing side will find the result easier to accept."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 572,
+  "scene": "河畔社区的绿化带里聚集了四十多只流浪猫，源于多年来的无序繁殖。退休教师林阿姨每天定点投喂，爱猫的居民自发凑钱做了部分绝育；但投诉也在增多：车棚里的抓痕、翻倒的垃圾桶、清晨的叫声，还有观鸟的居民拿出照片，指认流浪猫捕食了社区里仅剩的几窝雏鸟。物业贴出通告要求停止投喂并考虑集中收容处理，喂猫派与投诉派在业主群里激烈对峙。你在群里被点名征求意见。",
+  "scene_en": "More than forty stray cats have gathered in the green belt of the riverside neighbourhood, the result of years of unchecked breeding. Retired teacher Auntie Lin feeds them at fixed times each day, and cat lovers have pooled money to neuter some of them. But complaints are mounting: scratches in the bicycle shed, overturned bins, dawn yowling, and birdwatchers have produced photographs identifying the cats as the predators of the last few clutches of fledglings. The property manager has posted a notice demanding that feeding stop and is considering rounding the cats up for shelter. The feeders and the complainers are at open war in the owners' group chat, and you have been named and asked for your view.",
+  "options": [
+   {
+    "t": "我会主张由公共经费支持「捕捉—绝育—放归」：既承认猫已是社区既成的一部分，也终结无序繁殖，配合登记和定点投喂管理。这是同情心与秩序可以兼得的方案，但需要财政和专业机构介入。",
+    "t_en": "I would argue for publicly funded trap-neuter-return. It acknowledges that the cats are already part of the neighbourhood while ending unchecked breeding, paired with registration and managed feeding points. It is a way to have both compassion and order, though it needs public money and professional agencies."
+   },
+   {
+    "t": "我会支持物业的集中收容处理：城市生态系统容不下这个规模的流浪猫，雏鸟和刺猬的消失不是情绪问题而是生态事实。对猫的善意不该以本地野生动物的消亡为代价，收容后限期领养、无人认领的妥善处置才是负责任。",
+    "t_en": "I would support the property manager's round-up. An urban ecosystem cannot carry stray cats at this scale, and the loss of fledglings and hedgehogs is an ecological fact, not a matter of sentiment. Kindness to cats should not be paid for with the extinction of local wildlife; responsibility means rehoming within a deadline and humane handling of the unclaimed."
+   },
+   {
+    "t": "我会认为这是居民自治的范围，公共资金不应介入：爱猫者自己出钱绝育投喂，厌猫者自行驱赶防护，物业只管公共卫生底线。谁也不必用道德绑架谁，社区问题社区自己消化。",
+    "t_en": "I would treat this as a matter for residents' self-governance, with no public money involved. Cat lovers pay for neutering and feeding themselves, those who dislike cats protect their own property, and the property manager enforces only the public health baseline. No one should morally blackmail anyone else; the community should absorb its own problems."
+   },
+   {
+    "t": "我会提议把它变成社区共建项目：把固定喂食点改造成管理规范的「猫屋」，由志愿者轮值、费用众筹、绝育进度公示，同时给车棚装防护条。让治理顺着已有的热情长出来，而不是靠一纸通告扑灭它。",
+    "t_en": "I would propose turning it into a community co-building project: convert the fixed feeding points into properly managed cat shelters with volunteers on rotation, crowdfunded costs, published neutering progress, and protective strips fitted in the bicycle shed. Let the governance grow out of the enthusiasm that already exists instead of being stamped out by a notice."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 631,
+  "scene": "入夏以来，你们小区地下车库的通风井拐角成了七八只流浪猫的窝。三楼的退休教师每天傍晚定点投喂，还用旧棉衣给它们做了窝，眼下母猫刚生完一窝小猫；底楼两户连着递了四份书面投诉，说跳蚤爬进了屋里、半夜叫春吵得婴儿睡不安稳。物业经理打算请第三方上门捕捉后统一处理，并贴出全小区禁喂的通知。你是业委会里唯一养宠的一票，你的意见会被直接写进决议。",
+  "scene_en": "Since the start of summer, the corner by the ventilation shaft in your compound's underground garage has become home to seven or eight stray cats. A retired teacher on the third floor feeds them at the same time every evening and has made them beds out of old padded coats. A mother cat has just had a litter. Two households on the ground floor have filed four written complaints in a row: fleas have got into their homes, and the mating cries at night keep the baby awake. The property manager plans to bring in a third party to catch them and deal with them, and to post a notice banning feeding throughout the compound. You hold the only pet-owner vote on the owners' committee, and your opinion will go straight into the resolution.",
+  "options": [
+   {
+    "t": "我会把「抓走」这一条从方案里划掉，改推 TNR：由愿意投喂的住户出钱出力，统一捕捉、绝育、耳标后再回置，并在远离底楼的位置做固定猫屋。邻里的问题最好由邻里自己消化，而不是把活物交给一个我们看不见的过程。",
+    "t_en": "I would strike the catching and removal clause from the plan and push for trap-neuter-return instead: residents willing to feed pay and do the work, the cats are caught, neutered, ear-tipped and returned, with fixed shelters placed away from the ground floor. Neighbors should sort out their own problems rather than handing living creatures over to a process we cannot see."
+   },
+   {
+    "t": "我会支持物业清走并限期让愿意收养的住户办手续，逾期由专业机构带走。人的居住卫生和婴儿睡眠优先，这不是残忍，是秩序。让两百户人家为一个微小的善意长期让渡生活品质，这份善意就太贵了。",
+    "t_en": "I would support the property manager clearing them out, with a deadline for residents who want to adopt to complete the paperwork, after which a professional organization takes them away. People's hygiene and a baby's sleep come first. This is not cruelty, it is order. Asking two hundred households to give up their quality of life indefinitely for a small kindness makes that kindness far too expensive."
+   },
+   {
+    "t": "我会先要求物业把力气花在投诉本身上：给底楼加装纱窗做除虫、费用由公共维修支出，噪音投诉逐条记录核实。至于猫，它们在的时候老鼠少了一半；真要解决人不舒服，动猫未必是最短的那条路。",
+    "t_en": "I would first demand that the property manager put the effort into the complaints themselves: fit screens and do pest control for the ground floor out of the common maintenance budget, and record and verify each noise complaint one by one. As for the cats, while they are here the rats are down by half. If the real goal is that people stop being uncomfortable, moving the cats may not be the shortest route."
+   },
+   {
+    "t": "我会提议召开全体业主表决，并把三个方案的预算、后续责任和谁喂养写清楚再投。小区公共事务的正当性来自程序，而不是谁声音大、谁更心软，或者谁恰好坐在物业办公室里。",
+    "t_en": "I would propose a vote of all owners, with the budget, the follow-up responsibility and who does the feeding for all three options written out before the vote. The legitimacy of a compound's common affairs comes from procedure, not from who is loudest, who is softest-hearted, or who happens to sit in the property office."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 651,
+  "scene": "小区电动车充电桩只有六个车位，晚高峰常常排起长队，物业打算把中央那块闲置绿地改建为带顶棚的充电车棚来解决排队难题。支持者说刚需优先，反对者担心绿化减少、楼间距更挤，这背后是「实用便利」与「公共环境」谁先让步的真实张力，居民意见明显分裂。",
+  "scene_en": "The compound has only six parking bays with charging points for electric scooters, and at the evening peak the queue runs long. The property manager wants to turn the unused green space in the middle of the compound into a covered charging shelter to clear the backlog. Supporters say a basic need comes first; opponents worry about losing the greenery and about the blocks being squeezed even closer together. Behind it is a real question of whether practical convenience or shared open space gives way first, and residents are clearly split.",
+  "options": [
+   {
+    "t": "我支持改建，充电是每天的实际刚需，绿地可以改到边角补种几排灌木，总比大家天天抢桩强，先把问题解决了最重要。",
+    "t_en": "I support the conversion — charging is a daily necessity, and we can replant shrubs in the corners. Solving the queue problem matters more than preserving that one patch of green."
+   },
+   {
+    "t": "我反对占绿地，小区绿化率本来就低，应该保留这片地，让车主去周边商场或错峰充电，不该为图方便牺牲大家的环境。",
+    "t_en": "I oppose taking the green space; our greenery ratio is already low. Owners should charge off-peak or at malls rather than sacrificing the environment for convenience."
+   },
+   {
+    "t": "公共空间怎么用得大伙投票定，我会提议开业主大会表决，少数服从多数，不能让物业自己拍板就直接动工。",
+    "t_en": "How public space is used should be decided by a vote. I'd call an owners' meeting and let the majority decide, not the property manager alone."
+   },
+   {
+    "t": "这种小事该交给街道规划部门统一调配，居民各执一词没结论，专业规划才能兼顾绿地不被砍与充电不难两不误。",
+    "t_en": "This should be left to the district planning office. Residents won't agree, and professional planning can balance greenery and charging."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 652,
+  "scene": "楼上住户总把湿拖把晾在阳台栏杆外，水珠日夜滴到楼下窗台和晾衣杆上，楼下多次上门沟通对方都笑笑说下次注意却照旧。物业说没有明文禁止，双方陷入「我的晾晒自由」与「你的不受打扰」的拉锯，邻里关系越来越僵。，支持和反对的声音都不少，社区内部一时难以形成共识。",
+  "scene_en": "The upstairs neighbor always hangs wet mops outside the balcony railing, and water drips day and night onto the windowsill and drying rack below. The downstairs household has gone up to talk several times; the neighbor smiles and says he will be careful next time, then does exactly the same thing. The property manager says there is no explicit rule against it. The two sides are stuck in a tug of war between my freedom to dry things and your right not to be disturbed, and relations between the neighbors are getting worse and worse. There are plenty of voices on both sides, and the community cannot form a consensus for now.",
+  "options": [
+   {
+    "t": "我自己花点钱装个外伸遮雨棚自保，不跟人红脸起冲突，滴水淋不着我就行，邻里关系能不闹僵就不闹僵。",
+    "t_en": "I'll spend a little on an extending awning to protect myself. As long as the drips don't hit me, I won't argue and strain the relationship."
+   },
+   {
+    "t": "我找物业按管理规约处罚，既然有公约就该执行，不能总让守规矩的人吃亏、晾拖把的钻空子当没看见。",
+    "t_en": "I'll ask the property to penalize per the rules. The covenant should be enforced so rule-followers aren't the ones who suffer."
+   },
+   {
+    "t": "我在业主群里公开@对方，把照片发出来靠邻里舆论施压，让大家评评理，这比私下磨嘴皮子要有用得多。",
+    "t_en": "I'll post the photos in the owners' group and let public opinion pressure them. Peer pressure works better than private nagging."
+   },
+   {
+    "t": "我还是上门好言商量，顺手送对方两个拖把架，邻里情面最要紧，未必非要闹到物业或群里才把事解决。",
+    "t_en": "I'd visit and talk it over kindly, even gifting a mop hanger. Neighborly goodwill matters most; it needn't escalate to the property or group."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 653,
+  "scene": "老旧小区准备升级门禁，物业推荐装人脸识别闸机，说能拦住外来推销和可疑人员。年轻租户担心人脸数据被留存泄露，老年住户却觉得刷脸省得带卡。这是「出入安全」与「生物隐私」之间的现实权衡，居民态度两极。，各方都拿得出道理，真要落定却谁也说服不了谁。",
+  "scene_en": "An old residential compound is upgrading its entrance security, and the property manager recommends facial recognition gates, saying they would keep out cold-callers and suspicious strangers. Younger tenants worry that face data will be retained and leaked; older residents think scanning a face is easier than carrying a card. This is the practical trade-off between secure entry and biometric privacy, and residents are split down the middle. Everyone can make a case, yet once it comes to actually deciding, no one can convince anyone else.",
+  "options": [
+   {
+    "t": "我支持装，小区安全优先，刷脸后陌生人进不来，老年人也不用记卡，住着比现在踏实多了。",
+    "t_en": "I support it — security first. Face recognition keeps strangers out and spares the elderly from carrying cards. Much safer."
+   },
+   {
+    "t": "我反对，人脸是敏感生物信息，门禁用钥匙或密码就够了，不该为了方便让所有人都被采集肖像留底。",
+    "t_en": "I oppose it. Faces are sensitive biometrics; keys or codes suffice. We shouldn't be scanned just for convenience."
+   },
+   {
+    "t": "可以装，但必须经业主大会表决，且数据只存在本地机器、绝不传云端，整个过程要透明可查才行。",
+    "t_en": "It's fine if owners vote for it, the data stays on local devices, never the cloud, and the process is transparent."
+   },
+   {
+    "t": "我建议改用非人脸的智能门禁卡，既能记录谁进出防尾随，又不收集面孔，兼顾安全与隐私两方。",
+    "t_en": "I'd use non-facial smart cards — they log entries to prevent tailgating yet collect no faces, balancing safety and privacy."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 654,
+  "scene": "小区宠物狗越来越多，部分狗主遛狗不清理粪便，草坪和步道常有遗留，带孩子玩耍的家长意见很大。物业想管又怕得罪人，居民对「怎么管、谁出钱」分歧明显，这折射出养宠自由与公共洁净之间的持续冲突。，利弊明摆在面前，怎样取舍成了绕不开的现实难题。",
+  "scene_en": "There are more and more dogs in the compound, and some owners do not clean up after them, so droppings are often left on the lawns and the paths, and parents out with small children are angry about it. The property manager wants to act but is afraid of offending people, and residents disagree openly about how to regulate it and who should pay. It reflects the running conflict between the freedom to keep a pet and a shared standard of cleanliness.",
+  "options": [
+   {
+    "t": "我主张物业设巡查和罚款，屡教不改就公示名单，公共环境得有人管，不能全靠住户自觉。",
+    "t_en": "I want the property to patrol and fine repeat offenders, even publishing names. Public hygiene needs enforcement, not just good will."
+   },
+   {
+    "t": "我觉得邻里互相提醒最管用，在单元口放免费拾便袋，靠人情和习惯慢慢改，比罚款要温和得多。",
+    "t_en": "I think neighbors reminding each other works best — free poop bags at the entrance. Habit and goodwill beat fines."
+   },
+   {
+    "t": "我建议装监控抓拍不清理的行为并单元屏公示，技术手段最公正，也不用人盯人、伤了邻里和气。",
+    "t_en": "I'd install cameras to catch offenders and display them on the lobby screen — tech is fair and avoids personal friction."
+   },
+   {
+    "t": "我倾向于划一片专用遛狗区并隔离，爱狗的和怕脏的各行其道，自由与整洁可以两全其美。",
+    "t_en": "I'd designate a fenced dog area. Dog lovers and the cleanliness-minded keep to their lanes — freedom and tidiness both win."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 655,
+  "scene": "六层老楼住户倡议加装电梯，高层老人上下楼困难、意愿强烈，低层住户却担心采光变差、噪音增加且要摊一笔钱，不愿签字。单元内为此分成两派，牵扯「多数人便利」与「少数人权益」之间的现实博弈。，争论持续发酵，大家都在等一个能服众的收场。",
+  "scene_en": "Residents of an old six-floor building have proposed installing an elevator. The elderly on the upper floors find the stairs hard and want it strongly. The households on the lower floors worry about worse light, more noise and having to put money in, and will not sign. The stairwell has split into two camps, caught in the real contest between convenience for the majority and the rights of a minority. The argument keeps going, and everyone is waiting for an ending that people can accept.",
+  "options": [
+   {
+    "t": "我支持政府补贴推动统一加装，这是惠民工程，低层受点影响但整体受益，该顾全小区的大局。",
+    "t_en": "I back government-subsidized unified installation. It's a public good; lower floors bear minor impact but the community gains."
+   },
+   {
+    "t": "我主张高低层私下协商、按楼层阶梯分摊费用，愿装愿摊的自己谈，别搞强制的一刀切。，我觉得这样最说得通。",
+    "t_en": "I'd have high and low floors privately negotiate staggered costs. Those who want it pay — no blanket mandate."
+   },
+   {
+    "t": "我反对用多数票强制低层，采光噪音是实打实的损失，少数人的财产权不能被多数人绑架。",
+    "t_en": "I oppose forcing lower floors by majority vote. Lost light and noise are real; minorities' property rights shouldn't be overridden."
+   },
+   {
+    "t": "我建议用住宅维修基金加居民自筹，由业委会牵头自治，政府少插手、社区自己把事解决。",
+    "t_en": "I'd use the maintenance fund plus self-raised money, with the owners' committee leading. Less government, more local autonomy."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 815,
+  "scene": "你家附近一块空地多年来被非正式用作社区花园，居民们一起种植蔬菜、香草和花卉。土地所有者继承了这块地，现在想把它卖给计划建小型公寓楼的开发商。长期园丁们争辩说绿地改善心理健康、减少热岛效应、增进社会凝聚力，并发起请愿要求市政府购买这块地作为永久公共用地。土地所有者反驳说这是私有财产，住房短缺比保留一个非正式花园更紧迫。邻居们分成了两派：那些在那里种番茄的人，和那些需要可负担住房的人。",
+  "scene_en": "A vacant lot in your neighborhood has been used informally for years as a community garden where residents grow vegetables, herbs, and flowers together. The landowner, who inherited the property, now wants to sell it to a developer planning a small apartment complex. Long-time gardeners argue that the green space improves mental health, reduces heat, and builds social cohesion, and they have launched a petition to have the city purchase the lot as permanent public land. The landowner counters that it is private property and that housing scarcity is a more urgent problem than preserving an informal garden. Neighbors are splitting between those who tend tomatoes there and those who need affordable places to live.",
+  "options": [
+   {
+    "t": "我会支持市政府购买这块地作为永久社区花园；绿色社交空间是私人开发无法替代的公共物品，社区的特色很重要。",
+    "t_en": "I would support the city buying the lot for a permanent community garden; green social spaces are public goods that private development cannot replace, and the neighborhood's character matters."
+   },
+   {
+    "t": "我会站在土地所有者一边；住房短缺影响的人比花园使用多，用征用权或公共资金阻止合法交易会树立令人担忧的产权先例。",
+    "t_en": "I would side with the landowner; housing scarcity affects more people than garden access, and using eminent domain or public funds to block a legal sale sets a troubling property-rights precedent."
+   },
+   {
+    "t": "我会推动混合用途妥协：底层社区花园加楼上公寓，要求开发商将土地永久留作花园作为获得建筑许可的条件。",
+    "t_en": "I would push for a mixed-use compromise: ground-floor community garden with apartments above, requiring the developer to set aside the land in perpetuity as a condition of building permits."
+   },
+   {
+    "t": "我会为园艺团体组织众筹让他们自己购买这块地；如果社区真的重视它，他们应该把真金白银放在请愿书后面。",
+    "t_en": "I would organize a crowdfunding effort for the gardening group to buy the lot themselves; if the community truly values it, they should put their own money where their petitions are."
+   },
+   {
+    "t": "我不住在那块地附近，所以感觉不够强烈，不会选边站。",
+    "t_en": "I don't live near that lot, so I don't feel strongly enough to pick a side."
+   }
+  ]
+ },
+ {
+  "id": 841,
+  "scene": "一个有 2000 户的街区只有一条夜间公交线路，主要使用者是下班的餐饮从业者与一条酒吧街的顾客。临街楼上的住户反映长期失眠，而从业者说这班车是他们回家的唯一方式。议会面前有四个选项：线路外移两个街区并砍掉最后三班；保留线路并出资组建夜间噪音小组；保留线路但要求场所向住户补偿基金缴费；或者由住户自己出钱处理。",
+  "scene_en": "A neighbourhood of 2,000 households has one late-night bus route, used mainly by hospitality workers going home and by patrons of a bar street. Residents on the street above report sleepless nights; the workers say the bus is how they get home. Four options are before the council: move the route two blocks and cut the last three services; keep the route and fund a night-time noise team; keep the route and require venues to pay into a resident compensation fund; or leave it to households to handle with their own money.",
+  "options": [
+   {
+    "t": "我会让线路外移并砍掉最后三班：临街住户每晚都要在那里睡觉，而深夜班次只载着为数不多的几个人。",
+    "t_en": "I would move the route and cut the last three services; the households above the street have to sleep there every night, and the late services carry a handful of passengers."
+   },
+   {
+    "t": "我会保留线路并用市级预算组建夜间噪音小组：这班车服务的是无法选择班次时间、也负担不起其他方案的人。",
+    "t_en": "I would keep the route and fund a night-time noise team from the city budget; the bus serves people who did not choose their shift times and cannot afford the alternative."
+   },
+   {
+    "t": "我会保留线路并要求场所向住户补偿基金缴费：制造夜间流量的商家，其成本就计入它们自己的账上。",
+    "t_en": "I would keep the route and require venues to pay into a resident compensation fund; the businesses generating the late-night traffic then carry its cost in their own accounts."
+   },
+   {
+    "t": "我会由住户自行加装隔音设施：公共预算就不必去裁决同一条街上两组邻里之间的争执。",
+    "t_en": "I would leave it to households to fit their own soundproofing; the public budget then does not settle a dispute between two groups of neighbours over one street."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 891,
+  "scene": "你住的老小区一二楼住户习惯在单元门口公共区域拉绳晾被，三楼以上住户嫌挡路且不雅观，物业没有相关规定。你家阳台小，梅雨季被子很难彻底晾干。",
+  "scene_en": "Residents on the lower floors of your old apartment block habitually string clotheslines in the common area by the entrance to dry quilts, while upper-floor residents find it obstructive and unsightly, and the property manager has no rule about it. Your balcony is small and quilts never fully dry in the rainy season.",
+  "options": [
+   {
+    "t": "我会在业主群里提议大家商量一个时段和位置，既照顾低层晾晒的需要，也减少挡路，靠邻里协商定个默契。",
+    "t_en": "I would raise it in the owners' group and suggest we agree on a time slot and spot — meeting the lower floors' need to dry things while reducing the blockage, settling it through neighborly negotiation."
+   },
+   {
+    "t": "我直接找物业要求立规矩，明确公共区域禁止私拉晾绳，违反就清理，规则清楚最省口舌。",
+    "t_en": "I would go straight to the property manager and ask for a rule forbidding private lines in common areas, cleared if violated — a clear rule saves the most arguing."
+   },
+   {
+    "t": "我自己买个折叠烘干架放阳台凑合用，不跟人争这点地方，免得邻里红了脸。",
+    "t_en": "I would just buy a folding dryer rack for the balcony and make do, rather than argue over the space and risk a fight with neighbors."
+   },
+   {
+    "t": "我联名几户向社区居委会反映，请他们协调划出专门的晾晒区，用公共资源解决公共麻烦。",
+    "t_en": "I would gather a few households to ask the neighborhood committee to set aside a designated drying area, using public resources for a shared nuisance."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 892,
+  "scene": "邻居养的中型犬进电梯时常不牵绳，你牵着小孩有点紧张，也担心电梯里的卫生。对方觉得自家狗温顺、不会咬人。",
+  "scene_en": "The neighbor's medium-sized dog often rides the elevator off-leash; you hold your child and feel uneasy, also worrying about hygiene. The owner thinks the dog is gentle and would never bite.",
+  "options": [
+   {
+    "t": "我会在电梯里平和地请邻居把狗牵好，说孩子怕、也怕惊到狗，请他体谅，不指责。",
+    "t_en": "I would calmly ask the neighbor to leash the dog in the elevator, saying my child is frightened and I worry about startling it, without blaming."
+   },
+   {
+    "t": "我向物业投诉，要求强制执行电梯牵绳规定，不牵就禁入，靠制度保护住户安全。",
+    "t_en": "I would complain to the property manager and demand enforcement of a leash rule in elevators, banning entry otherwise, to protect residents by regulation."
+   },
+   {
+    "t": "我避开乘梯高峰、抱紧孩子快速进出，尽量不正面冲突，自己多留神。",
+    "t_en": "I would avoid peak elevator times and hold my child close in and out, steering clear of confrontation and staying alert myself."
+   },
+   {
+    "t": "我在业主群发起文明养宠倡议，推动大家签约定电梯牵绳、及时清理，用公约自律。",
+    "t_en": "I would start a civil pet-keeping initiative in the group, pushing everyone to agree on leashing and prompt cleanup, self-regulating through a pact."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 951,
+  "scene": "楼下新开的深夜厨房常营业到凌晨三点，油烟机和客人说话声穿过窗户，几户邻居在群里吵成两派，物业约大家当面谈一次。",
+  "scene_en": "A late-night kitchen downstairs stays open until 3 a.m.; exhaust noise and customer chatter drift through windows. Neighbors are feuding in the group chat, and property management has called everyone for a face-to-face talk.",
+  "options": [
+   {
+    "t": "我提请物业和市场监管设噪音与营业时间上限，公共楼栋里的作息冲突得有明确规矩兜底。",
+    "t_en": "I'd ask management and market regulators to set noise and operating-hour limits; routine conflicts in shared buildings need clear rules as a backstop."
+   },
+   {
+    "t": "我先登门跟店主商量错峰排风和加装隔音棉，多数矛盾在撕破脸之前都谈得拢。",
+    "t_en": "I'd first knock on the owner's door to work out staggered ventilation and soundproofing; most disputes can be settled before they turn ugly."
+   },
+   {
+    "t": "我反对一刀切限制营业时间，做小生意的不容易，受不了的住户可以自己加装隔音窗。",
+    "t_en": "I oppose blanket limits on operating hours — small businesses struggle enough; residents bothered by noise can install soundproof windows themselves."
+   },
+   {
+    "t": "我建议由业主和商户共同出资建公共隔音改造基金，成本和受益放在一起摊。",
+    "t_en": "I'd propose a shared soundproofing fund co-financed by residents and the shop, splitting costs where the benefits land."
+   },
+   {
+    "t": "我睡得沉不太受影响，两边吵架我懒得掺和，谁也别拿我当票数。",
+    "t_en": "I sleep through it and barely notice; I can't be bothered to pick a side, and neither camp should count me as a vote."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 973,
+  "scene": "你住的六层老楼没有电梯，六楼住着两位八十多岁的老人，已经半年没下过楼。一楼住户牵头申请加装，二楼以上多数同意。但一楼提出井道会挡住客厅采光、机器噪音影响睡眠，开口要八万补偿；楼上几户觉得这是坐地起价，业委会下周投票，每家一票。",
+  "scene_en": "Your six-storey walk-up has no lift, and two residents in their eighties on the top floor haven't left the building in six months. The ground-floor household leads the application, and most residents from the second floor up agree. But the ground floor says the shaft will block their living-room light and the motor will disturb sleep, and asks for 80,000 yuan in compensation. Upstairs neighbors call the figure inflated. The owners' committee votes next week, one vote per household.",
+  "options": [
+   {
+    "t": "我赞成给一楼补偿，但金额要按第三方机构出的采光与噪音评估报告来定，不由谁喊价。评估报告由谁来出、费用谁付，这些先写进议事规则，免得又吵一轮。",
+    "t_en": "I favor compensating the ground floor, but the amount should follow an independent assessor's report on light and noise rather than whoever shouts loudest. Who commissions the report and who pays should be written into the rules first, so we don't argue again."
+   },
+   {
+    "t": "我主张按楼层系数分摊费用，一楼不出钱、六楼出最多，补偿另议一笔。六楼那两位老人半年没下楼，一次救护车抬人都要四个人。",
+    "t_en": "I'd split costs by a floor coefficient — the ground floor pays nothing and the top floor the most — with compensation negotiated separately. Two elderly residents on the top floor haven't gone out in six months; even a stretcher takes four people."
+   },
+   {
+    "t": "我倾向让不同意的一楼保有否决权，加装电梯的事就先搁置，等他自己想通。现在硬推，一楼天天去街道反映，最后谁也装不成。",
+    "t_en": "I'd let the dissenting ground-floor household hold a veto and shelve the lift until they come around. Pushing now means the ground floor complains downtown daily, and nobody gets a lift."
+   },
+   {
+    "t": "我想提议改成错层停靠、缩小井道截面，看看能不能把一楼的采光损失压到最低。错层停靠能让井道缩到一米八宽，正好避开一楼客厅的主窗。",
+    "t_en": "I'd propose split-level stops and a narrower shaft to see whether the ground floor's light loss can be minimized. Split-level stops narrow the shaft to 1.8 meters, clear of the ground floor's main window."
+   },
+   {
+    "t": "我家在三楼，加不加都行，你们谈成了我就照着分摊表交钱，别来回找我签字。我母亲膝盖不好，真要装我出钱行，但别让我去挨家解释。",
+    "t_en": "I'm on the third floor and could go either way; if you reach a deal I'll pay my share of the schedule — just don't keep coming back for signatures. My mother's knees are bad and I'll pay if it goes ahead, but I won't knock on every door to explain."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 993,
+  "scene": "你们小区的业主群最近为宠物狗吵得不可开交。有人说每天有人在儿童游乐区遛狗不牵绳，也有人投诉楼道里的狗叫到深夜、电梯里狗毛满地。物业提出三条措施：划定专用遛狗区、公共区域强制牵绳、对违规者罚款五十元，但罚款没有执法依据，只能从物业费里扣。",
+  "scene_en": "Your building's owners' chat has been consumed by disputes over dogs: some say people walk them off-leash in the children's play area, others complain about barking late into the night and dog hair across the elevator floor. Property management proposes three measures — a designated dog area, mandatory leashes in shared spaces, and a fifty-yuan fine for violations — though the fine has no legal basis and would only be deducted from service fees.",
+  "options": [
+   {
+    "t": "我支持三条一起上，先把规矩立起来，执行细节边跑边改，总比一直吵下去强。先有明文，后面谁违规都好说话，不然每次都得重新吵一遍。",
+    "t_en": "I'd adopt all three — set the rules first and refine enforcement as we go; better than arguing indefinitely. Written rules first make later disputes easier; otherwise every incident reopens the argument."
+   },
+   {
+    "t": "我反对物业罚款，没有执法权就扣钱，这规矩站不住，只会引来更多纠纷。物业费里扣钱，凭什么？我一户一户问过去，没听说谁同意过。",
+    "t_en": "I oppose property-manager fines — deducting money without legal authority makes the rule unenforceable and invites more disputes. Deducting from service fees — on what authority? I asked every household and no one agreed to it."
+   },
+   {
+    "t": "我主张先做遛狗区加牵绳公约，靠邻里互相提醒，罚款的事留给业主大会决定。楼里养狗的其实就八户，平时见面都点头，坐下来聊得通。",
+    "t_en": "I'd start with a dog area and a leash covenant, relying on neighbors reminding one another, and leave fines to the owners' assembly. Only eight households keep dogs, and we nod to each other daily; sitting down together works."
+   },
+   {
+    "t": "我想推动业主大会把养犬条款写进管理规约，罚款依据由投票产生，写清楚怎么申诉。规约要三分之二业主同意，写清楚了谁也赖不掉，也给了申诉的路子。",
+    "t_en": "I'd push the owners' assembly to write pet rules into the building covenant, with fines grounded in a vote and an appeal process spelled out. A covenant needs two-thirds approval; once written no one can dodge it, and there's an appeal route."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1021,
+  "scene": "你住的六层老楼启动加装电梯表决。一楼两户反对，理由是遮挡采光和运行噪音；五、六楼住着两位每天扶栏爬楼的八十岁老人。业委会拿不出让所有人点头的分摊方案，表决一再延期。",
+  "scene_en": "Your six-story walk-up has started a ballot on installing an elevator. The two households on the first floor object, citing blocked light and motor noise; on the fifth and sixth floors live two eighty-year-olds who climb the stairs holding the rail every day. The residents' committee has no cost-sharing plan that satisfies everyone, and the vote keeps being postponed.",
+  "options": [
+   {
+    "t": "我会按受益层数分摊：楼层越高出得越多，并给一楼一笔一次性补偿。让每天用电梯的人承担大头，同时让每天忍受它的人得到折算。",
+    "t_en": "I would share costs by floor benefit: the higher you live, the more you pay, with a one-time payment to the first floor. Those who use the elevator daily carry the bulk, and those who endure it daily get it converted into compensation."
+   },
+   {
+    "t": "我会动用维修基金加上政府的适老化补贴，不再向住户额外收钱。电梯不是某一户的私人物件，用公共的钱办公共的事，表决才推得动。",
+    "t_en": "I would use the maintenance fund plus the government subsidy for aging-friendly retrofits, and not collect extra from households. The elevator is not any one household’s private asset; paying for public things from public money is what gets the ballot moving."
+   },
+   {
+    "t": "我会坚持谁受益谁付费：高楼层住户自筹，一楼不出一分钱，也不被要求接受补偿。用不上的人没有义务为用得上的项目买单，哪怕出于好意。",
+    "t_en": "I would insist that beneficiaries pay: the upper floors fund it themselves, the first floor pays nothing and is not asked to accept compensation. People who cannot use a project owe nothing toward it, however well-intentioned."
+   },
+   {
+    "t": "我会先做采光模拟和无声电梯试点，把数据贴在楼道里再表决。现在双方争的是想象中的电梯，等参数落地，反对的理由可能自己消失。",
+    "t_en": "I would first run a light-shadow simulation and a silent-elevator pilot, post the data in the stairwell, and only then hold the vote. Right now both sides are arguing over an imagined elevator; once the specs are on paper, the objections may dissolve on their own."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1051,
+  "scene": "小区有一块两百平米的闲置绿地，业主群为此吵了三个月：有车业主联名要求改划十二个停车位，另一批住户提交了社区花园方案，物业测算两种方案维护成本相近。",
+  "scene_en": "Your residential compound has an idle 200-square-meter green patch, and the owners' group has argued for three months: car owners have petitioned for twelve parking spaces, while other households submitted a community-garden plan; property management estimates the upkeep costs are similar.",
+  "options": [
+   {
+    "t": "我会改停车位。小区夜间违停堵消防通道是每周都在发生的事，花园种得再好看，挡不住救护车进不来。",
+    "t_en": "I would pave the parking. Nightly illegal parking blocking fire lanes is a weekly fact here; no garden, however pretty, keeps an ambulance from getting through."
+   },
+   {
+    "t": "我会建社区花园。这块地是全小区孩子的活动半径，十二个车位服务十二户，花园服务一百户，而且没有第二个两百平米了。",
+    "t_en": "I would build the garden. This patch is within every child’s range in the compound; twelve spots serve twelve households, the garden serves a hundred, and there is no second 200 square meters."
+   },
+   {
+    "t": "我会一半一半：临侧划六个车位，其余做花园，一年后按实际使用率调整。吵了三个月的两派都没错，只是都没被测量过。",
+    "t_en": "I would split it: six parking spots along one side, garden on the rest, adjusted after a year by actual usage. After three months of arguing, neither side is wrong — just unmeasured."
+   },
+   {
+    "t": "我会只让紧邻那栋楼的住户投票。花园的蚊子、车位的尾气，受影响的都是贴着这块地的人，远处的业主不该替他们做决定。",
+    "t_en": "I would put it to a vote of the adjacent building only. The garden’s mosquitoes and the parking’s exhaust fall on the households touching this plot; owners elsewhere should not decide for them."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1081,
+  "scene": "一个街区协会想把公共庭院改造成收费社区花园，用年费支付维护费用和一名兼职园丁。长期租户说这笔年费会无声地把他们挡在一个每天都要穿行的空间之外；出资修缮的业主则说免费开放意味着没人爱惜花坛，过去三年的志愿维护最终以花坛被踩踏、垃圾成堆告终。市议会收到请愿，需要决定是为低收入居民补贴年费，还是彻底否决收费模式。",
+  "scene_en": "A city block association wants to renovate a shared courtyard into a paid community garden with an annual membership fee, to cover upkeep and a part-time gardener. Longtime renters say the fee quietly excludes them from a space they already cross every day; the homeowners funding the repairs say free access means nobody respects the planters, as three years of volunteer upkeep ended in trampled beds and dumped trash. The city council has been asked to decide whether to subsidize the fee for low-income residents or reject the fee model entirely.",
+  "options": [
+   {
+    "t": "我会支持收费，但由市议会为收入低于当地中位数的居民买单。公共空间能维持下去靠的是有人明确负责，付费园丁就是把这份责任落到实处；补贴既保留了边界，又不会把人关在门外。",
+    "t_en": "I would back the fee but have the council cover it for anyone below the local median income. Shared spaces survive when someone is clearly responsible for them, and a paid gardener is that responsibility made concrete; a subsidy keeps the boundary without fencing people out."
+   },
+   {
+    "t": "我会彻底否决收费。每天有人穿行的庭院本来就属于这条街的生活节奏，对它收费等于把邻居变成顾客；志愿维护失灵，该做的是招募更多志愿者、增设垃圾桶，而不是给公共地面设付费门槛。",
+    "t_en": "I would reject the fee entirely. A courtyard people cross daily already belongs to the street's rhythm, and charging for it turns neighbors into customers; if upkeep failed under volunteering, the fix is recruiting more volunteers and better bins, not a paywall on shared ground."
+   },
+   {
+    "t": "我会把庭院分成两块：一块是有围栏、配园丁的会员区，另一块对任何路过的人开放。哪一边都拿不到全部理由，但都保住了实际的东西，两个种植季之后再回头评估这个分法。",
+    "t_en": "I would split the courtyard: a fenced members' section with the gardener, and an open section for anyone passing through. Neither side gets the whole argument, but both keep something real, and we can review the split after two growing seasons."
+   },
+   {
+    "t": "我会把它交给全街区居民，包括租户，进行有约束力的投票，年费方案先公开征求意见。庭院的使用者才应该定规则，而由周二晚会上嗓门最大的十二户做出的决定，会让矛盾发酵好几年。",
+    "t_en": "I would put it to a binding vote of everyone on the block, renters included, with the fee schedule drafted openly first. Whoever uses the courtyard should set its rules, and a decision made by the loudest twelve households at a Tuesday meeting will fester for years."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1121,
+  "scene": "阿尔德街尽头有一座废弃加油站，场地在十年前清理过土壤后一直围栏空置。邻里协会已征集到签名，推动一个由居民自营的方案：高架菜畦、工具借用库和一片小游乐场，由会员家庭轮班维护，靠少量年费和周末义务劳动维持。市属房产部门另有一份承租报价——一家连锁便利店愿按市场价租下这块地，租金进入区级一般预算，并承诺安装照明、开设夜间柜台、提供十一个本地岗位。两份方案下月要在同一场议会表决中二选一，只能落地一个。",
+  "scene_en": "At the end of Alder Street sits a disused filling station, fenced off since the soil was cleared a decade ago. The neighbourhood association has collected signatures for a resident-run scheme: raised vegetable beds, a tool library, a small playground, maintained by member households on a rota, funded by a modest annual fee and weekend work days. The city's property office has a competing offer — a convenience chain will lease the plot at market rate, with the rent going into the district's general budget, and promises lighting, a night counter and eleven local jobs. Both proposals need the same council vote next month, and only one can go ahead.",
+  "options": [
+   {
+    "t": "我会支持居民合作社的方案。一块由邻居自己建、自己维护的地，钱和决定都留在街上；轮班维护也意味着日常开销不挂在一条遇到坏年份就会被砍掉的预算科目上。",
+    "t_en": "I will back the resident scheme. A plot that neighbours build and maintain themselves keeps the money and the decisions on the street, and a rota means the upkeep does not depend on a budget line that can be cut in a bad year."
+   },
+   {
+    "t": "我会选择出租。按市场价收的租金是区里可以花在最要紧处的收入，十一个带薪岗位和夜间照明是看得见的收益；而会员制菜园只服务那些交得起年费、周末还能来干活的家庭。",
+    "t_en": "I would take the lease. Rent at market rate is revenue the district can spend on whatever it needs most, and eleven wage jobs plus lighting at night are concrete gains, while a members' garden serves only the households that can pay the fee and show up on work days."
+   },
+   {
+    "t": "我会把这块地分成两半：一半租给连锁店，一半留给菜园，租金用来支付菜园的灌溉和围栏费用，两边的开支各自有着落，不必互相挤占。",
+    "t_en": "I would split the plot: half leased to the chain, half kept for the garden, with the lease money paying for the garden's water and fencing."
+   },
+   {
+    "t": "这事不该由议会或协会在一次闭门表决里定下来。我会把两份报价放上街区投票，附上租金数额和维护成本，让住在两个街区以内的居民自己选。",
+    "t_en": "Neither the council nor the association should settle this in a closed vote; I would put both offers on a street ballot with the rent figures and the maintenance costs printed, and let the residents within two blocks decide."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I would rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1141,
+  "scene": "老城区一条街有二百四十户，路边车位一百一十个，其中四十个装了地锁，锁的主人多数在这里住了二十年以上。市交通局提出两种改法：一是保留地锁但改为每年申请、按车牌登记、一户一位，多余的车位按小时收费；二是全部取消私人占用，整条街改为按时计费，居民可购月票，价格高于现有地锁年费的四倍。调查显示，街内登记车辆一百六十台，工作日白天的空位主要被附近写字楼的通勤者占掉。商户担心计时收费会赶走客人，新住户则抱怨一个地锁就意味着一份永久的特权。",
+  "scene_en": "An old-district street has two hundred and forty households and a hundred and ten kerbside spaces, forty of them with private locks held mostly by people who have lived here for twenty years or more. The transport office proposes two fixes: keep the locks but move to an annual permit, registered by plate, one per household, with leftover spaces charged hourly; or abolish private occupation entirely, meter the whole street, and sell residents a monthly pass at four times the current annual lock fee. Surveys show a hundred and sixty registered cars on the street, and daytime vacancies on weekdays mostly taken by commuters from nearby offices. Shopkeepers fear metering drives customers away; newer residents say a lock amounts to a permanent privilege.",
+  "options": [
+   {
+    "t": "我会改成每年申请的许可制。车位是公共资源，一年一审、一户一位，能让长期占位变成可撤回的使用权；多出来的按时收费，也给来访和临时停车留了余地。",
+    "t_en": "I would move to annual permits. Kerbside space is public, and a yearly review with one space per household turns a permanent claim into a revocable right; metering the surplus also leaves room for visitors and short stays."
+   },
+   {
+    "t": "我会整体取消私人占用。地锁把公共路面变成了永久私产，后搬来的人连排队的机会都没有；统一按时计费，至少规则对所有人一样。",
+    "t_en": "I would scrap private occupation entirely. Locks turn public roadway into permanent private property, and anyone who moved in later never even gets to queue; uniform metering at least applies the same rule to everyone."
+   },
+   {
+    "t": "我会保留地锁但限制范围：只承认符合特定条件的老住户（在此居住超过十五年、无院内车位），其余全部计时收费，并设上限防止转让炒作。",
+    "t_en": "I would keep the locks but narrow them: recognise only long-standing residents who meet set conditions — fifteen years here, no off-street space — meter everything else, and cap transfers so permits cannot be traded for profit."
+   },
+   {
+    "t": "我会先扩容再分配：清查街内夜间实际占用率、协调写字楼错时共享车位，把总量做上去之后再谈谁该有优先权，否则怎么分都是零和。",
+    "t_en": "I would add capacity before dividing it: audit actual overnight occupancy, broker shared use with the office car parks on a time-shift basis, and only then argue about priority — otherwise every split is zero-sum."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1181,
+  "scene": "一栋六层公寓楼里有四十二户，其中九户在过去两年把房子挂上了短租平台。楼里没有门卫，钥匙靠密码盒交接，周末夜里常有行李箱轮子在楼道响。有住户统计过，去年一年楼里换过一百三十多批陌生人。业主委员会开会，议题是是否向市政申请把本楼列为“禁止短租”，而这需要三分之二业主同意；九户短租业主中已有五户表示会投反对票。",
+  "scene_en": "A six-storey apartment building holds forty-two households, nine of which have listed their flats on short-let platforms in the past two years. There is no concierge; keys change hands through lockboxes, and suitcase wheels rattle in the stairwell on weekend nights. One resident counted more than a hundred and thirty different sets of strangers in the building last year. The owners' committee meets to decide whether to petition the city to designate the building short-let free, which needs two-thirds support; five of the nine hosts have already said they will vote against.",
+  "options": [
+   {
+    "t": "我会投赞成禁止。住在一栋楼里意味着你知道隔壁是谁、晚上听到动静会去敲门问一句，而当一层有三户是轮换的陌生人时，这种关系就断了；房子作为资产可以出租，但楼道是四十二户共用的。",
+    "t_en": "I'd vote to ban it. Living in a building means knowing who is next door and knocking to ask when something sounds wrong, and that breaks when three flats on a floor rotate strangers; a flat may be an asset to rent out, but the stairwell belongs to all forty-two households."
+   },
+   {
+    "t": "我会反对全面禁止，改成登记加限夜：每户短租每年不超过九十晚，须向市政登记、投保并公布紧急联系人，违规三次取消资格。楼里的人要的是安静和可追责，而不是让九户人家失去一笔还贷的钱。",
+    "t_en": "I'd oppose an outright ban and ask for registration plus a night cap: no more than ninety nights a year per flat, registered with the city, insured, with an emergency contact on file, and loss of eligibility after three breaches. What people here want is quiet and someone accountable, not to strip nine households of money they use to pay the mortgage."
+   },
+   {
+    "t": "我会主张由本楼自己投票决定，而不是由市政一刀切：每年开一次业主会，按当年实际投诉与换租次数表决是否继续允许短租。让规则跟着这栋楼的具体情况调整，比让全市适用同一条款更贴合实际。",
+    "t_en": "I'd argue the building should decide for itself rather than the city applying one rule everywhere: an annual owners' meeting voting on whether to keep allowing short lets, based on that year's complaints and turnover. A rule that tracks the building's actual situation fits better than one clause applied citywide."
+   },
+   {
+    "t": "我会提议把整栋楼的三层以上划为长租专用，一二层允许短租但须设独立入口与门禁。把两种使用方式在物理上分开，冲突就少了一半，剩下的一半靠登记与罚则处理。",
+    "t_en": "I'd propose zoning the building vertically: upper floors long-let only, ground and first floors allowed short lets with a separate entrance and access control. Separating the two uses physically removes half the friction, and registration plus penalties handles the rest."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1201,
+  "scene": "一栋九十年代的六层步梯楼共 84 户，正在表决加装电梯。市补贴覆盖造价的六成，剩余部分按楼层分摊、高层多出。一二层的十二户业主多为多年前购入小户型的退休者，拒绝签字：他们说电梯井会贴着卧室墙运行、遮挡厨房采光，还可能拉低低层房源的转手价。高层住户里有几户家有中风后拄拐的老人，其中一户两年来一直背着八十岁的老人爬四层楼去做透析。楼委会必须在补贴窗口关闭前——还有十四个月——交齐签署的协议。",
+  "scene_en": "A 1990s six-storey walk-up with 84 households is voting on installing lifts under a city subsidy programme that covers 60% of the cost. The remaining 40% is split by floor, with higher floors paying more. First- and second-floor owners, twelve households, mostly retirees who bought small units decades ago, refuse to sign: they say the shaft would run against their bedroom walls, cut light to their kitchens, and likely lower the resale value of low-floor units. The upper-floor households include several families with members on crutches after strokes; one has carried an eighty-year-old up four flights for two years of dialysis visits. The building committee has fourteen months, until the subsidy window closes, to file a signed agreement.",
+  "options": [
+   {
+    "t": "我会按方案允许的三分之二同意即推进，并把井道改到楼梯间一侧，让一二层的厨房保住采光。补贴窗口不会重开，等一致同意，意味着拄拐的那几家人继续爬楼。",
+    "t_en": "I'd let the project proceed once two-thirds sign, as the scheme allows, and route the shaft to the stairwell side so first- and second-floor kitchens keep their light. The subsidy window will not reopen; waiting for unanimous consent means the families on crutches keep climbing."
+   },
+   {
+    "t": "我会维持现行的同意规则，用这十四个月去谈对低层的补偿，资金从高层住户省下的份额里出。顶着十二户反对建起来的电梯，接下来就是诉讼、延期和多年的积怨。",
+    "t_en": "I'd keep the consent rule as it is and spend the fourteen months negotiating compensation for the low floors, funded by a share of what the upper floors save. A lift built over twelve households' objection will be litigated, delayed, and resented for years."
+   },
+   {
+    "t": "我会争取市里提高补贴比例，让低层住户分文不出——无障碍是整个社区都受益的事。如果让两层楼单独吞下永久性损失来换取八十四户的便利，这笔交易就不再是自愿的。",
+    "t_en": "I'd ask the city to raise the subsidy so the low-floor owners pay nothing, on the ground that accessibility benefits the whole neighbourhood. If two floors are asked to absorb a permanent loss so eighty-four households gain, the deal stops being voluntary."
+   },
+   {
+    "t": "我会否决目前形式的方案。低层业主几十年前买房时的条款里没有「墙外贴井道」这一项；用多数票改写这些条款，等于立一个换我住在一二层也不会接受的先例。",
+    "t_en": "I'd vote against the lift in this form. The low-floor owners bought decades ago on terms that never mentioned a shaft against their walls; rewriting those terms by majority vote sets a precedent I wouldn't accept if I lived on the ground floor."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me; I'd rather skip this one."
+   }
+  ]
+ },
+ {
+  "id": 1231,
+  "scene": "一个九百户的住宅小区有一处三百平方米的底层空间，已空置三年。业主委员会提议办一个由家长共同管理的托育合作社，提供二十四个托位，收费按成本核定。一家连锁便利店提出承租，租金正好能填平小区全部维修赤字——这笔赤字目前靠每户每年约两百元的专项分摊来付。业主下月投票，而租户占全部住户的四成，没有投票权。",
+  "scene_en": "A 900-unit housing estate owns a 300-square-metre ground-floor space that has stood empty for three years. The residents' committee proposes a parent-run childcare cooperative with 24 places, fees set at cost. A convenience chain has offered a lease at a rent that would cover the estate's whole maintenance deficit, currently paid through a special levy of about 200 per household per year. Owners vote next month; renters, who are 40% of households, have no vote.",
+  "options": [
+   {
+    "t": "我会把空间给合作社，分摊继续收。二十四个按成本收费的托位，正是双职工家庭在托育排队十一个月时真正需要的东西；而维修赤字可以靠一笔写在账单上、人人看得见的分摊来解决。",
+    "t_en": "I'd give the space to the cooperative and keep the levy. Twenty-four places at cost is what a family with two incomes and a nursery waiting list of eleven months actually needs, and a maintenance deficit can be met by a levy that everyone can see on a statement."
+   },
+   {
+    "t": "我会签下租约，取消分摊。每年向每户收两百元，去补贴只有二十四户使用的服务，等于多数人贴少数人；而底层开一家店，也是小区里的老人周二能遇见人的地方。",
+    "t_en": "I'd sign the lease and end the levy. Two hundred a year from every household to subsidise a service used by twenty-four of them is a transfer from the many to the few, and a shop on the ground floor is also where the estate's older residents will meet someone on a Tuesday."
+   },
+   {
+    "t": "我会带条件招标：承租方必须在开店的同时运营二十个限价托位，租金按比例拆算。二选一的投票，逼人在一项服务和一条预算之间选一个；而这两样小区其实可以同时拿住。",
+    "t_en": "I'd tender the space with a covenant: the operator must run 20 childcare places at capped fees alongside the shop, and the rent splits accordingly. A single-use vote forces a choice between a service and a budget line that the estate can actually hold at the same time."
+   },
+   {
+    "t": "我会把两个方案交给全体住户投票，租户也算，并把各自的十年成本公开。住在这里的人既交分摊也用空间；产权证决定谁在还房贷，不决定谁要承担这个结果。",
+    "t_en": "I'd put both offers to a ballot of all residents, renters included, with the ten-year cost of each published. Whoever lives here pays the levy and uses the space; the ownership document decides who pays the mortgage, not who has to live with the answer."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1261,
+  "scene": "某区有居民一万二千人，一条夜市街上有 46 个持证摊位，另有约六十个不办证就摆的摊。街后四个街区的居民一年里提交了 210 起噪音投诉，多数关于收摊时间——名义上是午夜，实际常到凌晨两点。这些摊位雇了约三百人，不少是兼职学生和新到该区的人。区议会提议划设「夜间经济专区」：凌晨一点收摊、在建筑外立面测 55 分贝上限，并加收一笔牌照附加费，用来雇两名夜间巡查员。",
+  "scene_en": "A district of 12,000 people has a night-market street with 46 licensed stalls and perhaps 60 more that set up without permits. Residents in the four blocks behind it have filed 210 noise complaints in a year, most about closing time, which is nominally midnight and in practice closer to two. The stalls employ around 300 people, many part-time students and recent arrivals. The council proposes a designated night-economy zone: closing at 01:00, a 55-decibel limit measured at the facade, and a licence surcharge that pays for two night inspectors.",
+  "options": [
+   {
+    "t": "我会照草案通过专区。两名巡查员加一个可测量的上限，能把一起投诉变成一份有人能据此处理的读数；而那三百个岗位，是由一群没有余力承受停业的人在做。",
+    "t_en": "I'd pass the zone as drafted. Two inspectors and a measured limit turn a complaint into a reading someone can act on, and the 300 jobs are held by people who are not in a position to absorb a closure."
+   },
+   {
+    "t": "我会否掉专区，让两边通过调解自行了结，调解费用由区里出。给本来就在体系外经营的六十个摊位再加一层许可，主要产出是一项新的、需要人去查的违法行为。",
+    "t_en": "I'd reject the zone and let the two sides settle it through mediation, with the council paying for the mediator. Adding a permit layer to 60 stalls that already operate outside the system mostly creates a new offence to enforce."
+   },
+   {
+    "t": "我会把收摊时间延到凌晨三点，同时要求商会出资给临街住户做隔音，并以实测验收。让这门生意为自己造成的干扰付钱，而不是由议会来裁定多少干扰算可以接受。",
+    "t_en": "I'd extend closing to 03:00 and require the street association to fund sound insulation on the facing flats, verified by measurement. The trade pays for the disturbance it creates instead of the council deciding how much disturbance is acceptable."
+   },
+   {
+    "t": "我会把摊位迁到两公里外一处临公交的专用场地，租金三年内维持现有水平。只要灶台上面不再有人睡觉，收摊时间这件事就不成其为问题。",
+    "t_en": "I'd move the stalls to a purpose-built site two kilometres away on a bus route, with rent held at current levels for three years. Closing time stops being an issue once there is nobody asleep above the grills."
+   },
+   {
+    "t": "这事我确实不好站队，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1262,
+  "scene": "某住宅小区共有八十块社区菜地，排队等地的家庭已经到四百户，平均等待时间如今是九年。现有持有人中有一半年过七十，另有三分之一的菜地一眼就能看出没有在种。居民协会必须重新定一套分配规则，而预算只够请一名兼职协调员，或者再加一个取水点，这两样只能选一样。",
+  "scene_en": "A housing estate has 80 allotment plots and 400 households on the waiting list; the average wait is now nine years. Half the current holders are over 70 and a third of the plots are visibly unworked. The residents' association has to pick a new allocation rule and can fund either a part-time coordinator or a second water point, not both.",
+  "options": [
+   {
+    "t": "我会按抽签分配，优先给完全没有户外空间的住户，每三年重抽一次。九年的队伍说明先来后到已经把入口堵死了；抽签至少让每一户在某一轮里有同样的机会。",
+    "t_en": "I'd allocate by lottery with priority for households that have no outdoor space at all, redrawn every three years. A nine-year queue means first-come-first-served has closed the entrance; a draw at least gives every household the same chance in some round."
+   },
+   {
+    "t": "我会按对公共区域的义务工计时数分配，每年复核一次。菜地是邻里一起维护出来的地；谁在扫楼道、修围栏，谁就先拿到钥匙，这比排队更能说明一个人会不会真去种。",
+    "t_en": "I'd allocate by hours contributed to common upkeep, reviewed each year. The plots are ground that the neighbours maintain together; whoever sweeps the stairwells and fixes the fence should get the keys first, and that says more about intended use than a queue does."
+   },
+   {
+    "t": "我会把菜地公开竞租，收入进小区维修基金。愿意为一块地付钱的人，通常也是真会去翻土的人；而这笔钱能在今年冬天修掉漏水的屋顶，不必等到某个以后的预算年度。",
+    "t_en": "I'd auction the plots and put the proceeds into the estate's repair fund. Someone willing to pay for a plot is usually someone who will actually dig it, and the money fixes the leaking roof this winter rather than in some later budget year."
+   },
+   {
+    "t": "我会按在本小区的居住年限排序。这些菜地多半靠邻里之间不成文的默契在维持；优先给住得够久、知道这些默契的人，这套安排才继续运转得下去。",
+    "t_en": "I'd rank by years lived in the estate. These plots survive mostly on unwritten understandings between neighbours, and giving priority to people who have been here long enough to know those understandings keeps the arrangement working."
+   },
+   {
+    "t": "这取决于情景里没给出的细节，我没法认下任何一个。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1325,
+  "scene": "某老旧片区有8栋楼、1200户，登记车位只有300个，缺口约500个。物业提案把中央600平方米绿地改成两层立体车库，能新增200个车位并配充电桩，出入口设在侧巷、雨季需另设排水泵，但绿地和儿童活动场地会消失。另一方案是保留绿地，按年摇号分配现有车位并推行夜间错峰共享，时段限定晚8点至早7点，由物业登记车牌，违规三次取消资格，每户每年交800元管理费，租金用于电梯年检。你支持哪一种？",
+  "scene_en": "An old neighborhood has 8 apartment buildings and 1,200 households but only 300 registered parking spaces, a gap of about 500. The property office proposes turning the central 600-square-meter green area into a two-level garage, adding 200 spaces with charging points, an entrance on a side lane and extra drainage pumps for the rainy season, at the cost of the green space and children's play area. The alternative keeps the green area, allocates the existing spaces by annual lottery and introduces nighttime shared use from 8 p.m. to 7 a.m., with plate registration by the office, three violations losing eligibility, and an 800-yuan annual management fee per household that funds elevator inspections. Which do you support?",
+  "options": [
+   {
+    "t": "我会支持改车库，因为新增200个车位能减少消防通道被占，出入口在侧巷也便于管理，600平方米绿地虽可惜，但安全通行更急。",
+    "t_en": "I would support the garage, because 200 new spaces reduce blocked fire lanes and a side-lane entrance is easier to manage; the 600 square meters of green space is a loss, but safe access is more urgent."
+   },
+   {
+    "t": "我会保留绿地，用摇号和错峰消化300个车位，800元管理费足够维护电梯和照明，600平方米是老人孩子唯一的开放空间。",
+    "t_en": "I would keep the green space and absorb the 300 spaces through a lottery and off-peak sharing; the 800-yuan fee covers elevator and lighting upkeep, and 600 square meters is the only open space for elders and children."
+   },
+   {
+    "t": "我会把车位交给市场转租，不摇号也不新建，让愿意付钱的人用车位、不愿的省钱，800元管理费按实际使用量收更清楚。",
+    "t_en": "I would leave spaces to market subletting, with no lottery and no new construction; those willing to pay use the spaces and others save money, and an 800-yuan fee charged by actual use is clearer."
+   },
+   {
+    "t": "我会由街道统一测绘后按楼栋固定分配，并装地锁和摄像头，因为每年重排会让邻里反复争执，固定到户反而减少摩擦。",
+    "t_en": "I would have the neighborhood office map the spaces and assign them by building with locks and cameras, because reassigning every year causes repeated disputes while fixed allocation to households reduces friction."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1355,
+  "scene": "一个六层老旧小区想给单元加装电梯，总费用约一百二十万元，楼层越高出得越多，六楼每户约三十万元，一二楼通常不用出。但一楼住户担心采光和噪音，按现行规则需本单元三分之二同意且一楼不反对才能动工，因此长期卡住。新提案改为只要三分之二同意即可开工，给一楼每户十万元补偿并加装隔音窗，电梯维护费由六楼以上按楼层递增分摊。你会支持改规则吗？",
+  "scene_en": "An old six-story neighborhood wants to add an elevator to a building unit, at a total cost of about 1.2 million, with higher floors paying more, roughly 300,000 per household on the sixth floor, while first- and second-floor homes normally pay nothing. Ground-floor residents worry about light and noise, and under current rules the project needs two-thirds consent plus no objection from the ground floor, so it has stalled. A new proposal requires only two-thirds consent, with 100,000 compensation and soundproof windows for ground-floor households, while maintenance is split among upper floors on a rising scale. Would you change the rule?",
+  "options": [
+   {
+    "t": "我会支持新规则，因为十万元加隔音窗已经补了损失，不能让一户把整栋楼的方便拖住。",
+    "t_en": "I would back the new rule, because 100,000 plus soundproof windows already covers the loss, and one household should not hold up an entire building."
+   },
+   {
+    "t": "我会保留一楼否决权，因为采光和噪音是天天要忍的，多数人不能替少数人做这个决定。",
+    "t_en": "I would keep the ground-floor veto, because lost light and noise are daily burdens, and the majority should not make that call for the few."
+   },
+   {
+    "t": "我会支持新规则但把补偿提到二十万，因为真正的损失不止玻璃钱，得让反对者也觉得划算。",
+    "t_en": "I would back the new rule but raise compensation to 200,000, because the real loss is more than window glass and even opponents should come out ahead."
+   },
+   {
+    "t": "我会让住户自己谈，谈不拢就按市场价买断一楼产权，政府不设门槛，因为价格比投票更能算清谁让了步。",
+    "t_en": "I would let the residents negotiate, and if they cannot agree, buy out the ground-floor unit at market price with no government threshold, because price settles concessions more cleanly than a vote."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ }
+]
