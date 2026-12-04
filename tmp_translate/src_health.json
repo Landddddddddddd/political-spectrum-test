@@ -1,0 +1,1220 @@
+[
+ {
+  "id": 91,
+  "scene": "医疗该不该全免费公费，方案各异——全民免费、市场为主保险补、基本免费特需自费、个人负责为主。这是医疗筹资的根本取向。",
+  "scene_en": "Medical treatment should not be completely free of charge, and the plans are different - free for the whole people, market-oriented insurance subsidies, basic free special expenses, and personal responsibility. This is the fundamental orientation of healthcare financing.",
+  "options": [
+   {
+    "t": "全民免费，看病不该因穷看不起，公共医疗要兜底。",
+    "t_en": "The entire population is free of charge, and seeing a doctor should not be looked down upon because of poverty, and public medical care should be at the bottom of the pocket."
+   },
+   {
+    "t": "市场为主、保险补充，效率更高、选择更多。",
+    "t_en": "Market-oriented, insurance supplement, higher efficiency, more choices."
+   },
+   {
+    "t": "基本医疗免费、特需自费，保底又留选择。",
+    "t_en": "Basic medical care is free, at your own expense, and guaranteed."
+   },
+   {
+    "t": "个人负责为主，自己的健康自己买单，别全赖公共。",
+    "t_en": "Individuals are responsible for the main, their own health to pay for, do not rely on the public."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "scene": "一种疫苗被推广，是否强制接种引发争议——强制护群体、自愿个人选择、还是仅高危强制。这是公共免疫与个人自主的拉锯。",
+  "scene_en": "Whether a vaccine is promoted and mandatory is controversial - mandatory protective population, voluntary individual choice, or only high-risk mandatory. This is a tensor saw for public immunity and individual autonomy.",
+  "options": [
+   {
+    "t": "应强制接种，为群体免疫考虑，个人自由得让位于公共健康。",
+    "t_en": "Vaccination should be compulsory, for the sake of mass immunization, and individual freedom should give way to public health."
+   },
+   {
+    "t": "自愿，打不打是我自己的选择和身体风险，不该被强迫。",
+    "t_en": "Voluntarily, beating or not beating is my own choice and physical risk, and should not be forced."
+   },
+   {
+    "t": "仅对高危人群强制，普通人群自愿，精准些。",
+    "t_en": "Compulsory only for high-risk groups, voluntary and accurate for the general population."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "scene": "关于中医诊疗是否纳入医保报销，有分歧——纳入保传统、只保循证西医。这是医疗包容与传统科学的张力。",
+  "scene_en": "There is disagreement about whether TCM diagnosis and treatment are included in medical insurance reimbursement - including traditional insurance and only guaranteeing evidence-based western medicine. This is the tension between medical inclusion and traditional science.",
+  "options": [
+   {
+    "t": "应纳入医保，中医是本土传统医学，该让普通人看得起。",
+    "t_en": "Medical insurance should be included, and traditional Chinese medicine is local traditional medicine, which should be affordable for ordinary people."
+   },
+   {
+    "t": "只保有循证依据的西医，医保钱该花在证据明确的治疗上。",
+    "t_en": "Only evidence-based Western medicine should be maintained, and medical insurance money should be spent on evidence-based treatment."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "scene": "一个稀缺移植器官只有一个，多个病人在等，怎么分配成难题——排队、紧急度、社会贡献、抽签还是支付能力。这是生命资源分配的根本伦理。",
+  "scene_en": "There is only one scarce transplant organ, and multiple patients are waiting, how to distribute it into difficult problems - queuing, urgency, social contribution, lottery or ability to pay. This is the fundamental ethics of the allocation of life resources.",
+  "options": [
+   {
+    "t": "按排队等待时长来，先来后到最不惹争议。",
+    "t_en": "Wait in line for the longest time, first to the least controversial."
+   },
+   {
+    "t": "按救命紧急程度，谁最濒危先救谁，效率救最多命。",
+    "t_en": "According to the degree of life-saving urgency, whoever is most endangered will be saved first, and the efficiency will save the most lives."
+   },
+   {
+    "t": "按社会贡献大小排，贡献大者优先，体现价值导向。",
+    "t_en": "According to the size of social contributions, the ones with the largest contributions are preferred, reflecting the value orientation."
+   },
+   {
+    "t": "抽签，全看运气，最平等谁也说不上不公。",
+    "t_en": "Drawing, depending on luck, the most equal can not be unfair."
+   },
+   {
+    "t": "按支付能力，出得起钱的先得，市场逻辑。",
+    "t_en": "First-come, first-served, market logic based on ability to pay."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "scene": "一位临终病人表示想拒绝进一步抢救、安静离去，家属和医生态度不一——自主权、尽力抢救、预嘱有效还是家属决定。这是生命终点的自主与照护之争。",
+  "scene_en": "A terminally ill patient said she wanted to refuse further rescue and leave quietly, and her family and doctors had different attitudes - autonomy, best efforts to rescue, valid orders, or family decisions. This is a struggle between autonomy and care at the end of life.",
+  "options": [
+   {
+    "t": "由病人自己定，身体是他自己的，拒绝治疗的权利该被尊重。",
+    "t_en": "The patient decides for himself, the body is his own, and the right to refuse treatment should be respected."
+   },
+   {
+    "t": "应尽力抢救，只要有一线希望就不该放弃，生命至上。",
+    "t_en": "We should do our best to rescue, as long as there is a glimmer of hope, we should not give up, and life is supreme."
+   },
+   {
+    "t": "生前的预嘱应当有效，提前写好的意愿得被照办。",
+    "t_en": "The precepts before death should be valid, and the will to write in advance must be fulfilled."
+   },
+   {
+    "t": "由家属来决定，家人最了解、也最扛得起这个责任。",
+    "t_en": "It is up to the family, who understands and can best shoulder this responsibility."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "scene": "心理健康问题增多，是否把心理咨询治疗纳入医保成议题——同等覆盖、自费、还是部分覆盖。这是精神健康与资源分配的权衡。",
+  "scene_en": "Mental health problems have increased, and whether to include psychosocial treatment as a topic of health care - equal coverage, self-funding, or partial coverage. This is a trade-off between mental health and resource allocation.",
+  "options": [
+   {
+    "t": "应同等纳入医保，心理和生理健康一样重要，不该区别对待。",
+    "t_en": "It should be equally included in medical insurance, as important as mental and physical health, and should not be treated differently."
+   },
+   {
+    "t": "自费即可，心理问题自己负责，别挤占医保大盘。",
+    "t_en": "At your own expense, you are responsible for your own psychological problems, don't squeeze the medical insurance market."
+   },
+   {
+    "t": "部分覆盖，把基础的、必要的心理治疗保住，高端的自费。",
+    "t_en": "Partially covered, the basic and necessary psychological treatment is preserved, and the high-end self-funded."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "scene": "某款救命药价格高企、患者吃不起，降价路径各异——政府谈判、放开竞争、强制仿制许可、专利保护、医保集采还是个人自付。这是药价与创新的永恒张力。",
+  "scene_en": "The price of a certain life-saving drug is high, patients cannot afford it, and the path of price reduction is different - government negotiation, liberalization of competition, compulsory imitation licensing, patent protection, medical insurance collection and collection, or personal self-support. This is the eternal tension between drug prices and innovation.",
+  "options": [
+   {
+    "t": "政府出面谈判压价，用采购量换低价，让患者吃得起。",
+    "t_en": "The government came forward to negotiate the price reduction, exchanging the purchase amount for the low price, so that patients can afford it."
+   },
+   {
+    "t": "放开竞争降价，让更多厂家进来、价格自然下来。",
+    "t_en": "Release competition and reduce prices, so that more manufacturers come in and prices come down naturally."
+   },
+   {
+    "t": "强制仿制许可，允许仿制药生产，把价格打下来救急。",
+    "t_en": "Compulsory generic licensing, allowing generic drug production, and setting the price down for emergencies."
+   },
+   {
+    "t": "保护专利、鼓励创新，高药价是对研发的回报，长远才有新药。",
+    "t_en": "Protecting patents and encouraging innovation, high drug prices are a reward for research and development, and new drugs will be available in the long run."
+   },
+   {
+    "t": "医保集中带量采购，以量换价、统一压价。",
+    "t_en": "Medical insurance purchases with volume centrally, with volume exchange and unified price reduction."
+   },
+   {
+    "t": "个人自付，自己的病自己承担药费。",
+    "t_en": "Individuals pay for themselves, and their own medical expenses are borne by themselves."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "scene": "基因编辑用于人类胚胎的研究引发震动，关于是否开放临床应用——严管禁临床、还是审慎开放研究。这是科技伦理的前沿拉锯。",
+  "scene_en": "The use of gene editing for human embryo research has triggered tremors about whether to open up clinical applications - strictly prohibiting clinical research, or cautiously opening up research. This is a cutting-edge tug saw for the ethics of technology.",
+  "options": [
+   {
+    "t": "严管、禁止临床应用，人类生殖细胞编辑风险太大、伦理底线不能破。",
+    "t_en": "Strictly control and prohibit clinical application, human germ cell editing is too risky, and the ethical bottom line cannot be broken."
+   },
+   {
+    "t": "审慎开放研究，在严格监管下探索，不能完全关上科学的大门。",
+    "t_en": "Carefully open research and exploration under strict supervision cannot completely close the door to science."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "scene": "关于该不该用公共资金支持居民健身，有分歧——补贴促健康、个人自理、企业税优还是社区免费设施。这是健康促进的责任归属。",
+  "scene_en": "There are disagreements about whether public funds should be used to support residents' fitness - subsidies to promote health, personal self-care, corporate tax advantages, or community free facilities. This is the responsibility of health promotion.",
+  "options": [
+   {
+    "t": "应补贴健身，把人健康水平提上去、长远省医疗钱，是划算的公共投入。",
+    "t_en": "It is a cost-effective public investment to subsidize fitness, raise people's health level, and save medical money in the long run."
+   },
+   {
+    "t": "个人自理，锻不锻炼是自己的事，公共钱别乱花。",
+    "t_en": "Take care of yourself. Whether you exercise or not is your own business. Don't spend public money."
+   },
+   {
+    "t": "给企业税优、鼓励它们办员工健身，市场化的激励。",
+    "t_en": "Give corporate tax advantages, encourage them to do employee fitness, and market-oriented incentives."
+   },
+   {
+    "t": "建社区免费健身设施，把场地器材供给好，人人用得上。",
+    "t_en": "Build free fitness facilities in the community, and provide good equipment for the venue, so that everyone can use it."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "scene": "你的医疗记录被提议用于医学研究以推动新药和疗法，关于怎么用——脱敏共享、需本人同意、还是反对商用，各方有立场。这是数据价值与个人控制权的张力。",
+  "scene_en": "Your medical records are proposed for use in medical research to promote new drugs and therapies, and there are positions on how to use them - desensitization sharing, consent required, or opposition to commercial use. This is the tension between the value of data and individual control.",
+  "options": [
+   {
+    "t": "脱敏后共享，去掉个人信息就能既助研究又护隐私，两全。",
+    "t_en": "After desensitization, sharing, removing personal information can help research and protect privacy, both."
+   },
+   {
+    "t": "需本人明确同意，我的健康数据归我，用不用得我说了算。",
+    "t_en": "I need to expressly agree that my health data belongs to me, and I don't have to say it."
+   },
+   {
+    "t": "反对用于商业用途，科研公益可以，拿去赚钱不行。",
+    "t_en": "Opposed to being used for commercial purposes, scientific research and public welfare can be used, and it is not possible to make money from it."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 335,
+  "scene": "单位组织一项可预防风险的常规接种，人事说鼓励但非强制。几位同事以个人理由拒绝，群里开始议论。",
+  "scene_en": "The unit organizes a routine vaccination against preventable risks, and personnel say it is encouraged but not mandatory. Several colleagues refused for personal reasons, and the group began to discuss.",
+  "options": [
+   {
+    "t": "我支持单位倡导，集体健康靠参与。",
+    "t_en": "I support the advocacy of the unit, and the collective health depends on participation."
+   },
+   {
+    "t": "我反对强制，身体决定该在自己手里。",
+    "t_en": "I oppose coercion, and the body decides that it should be in its own hands."
+   },
+   {
+    "t": "我自愿去，但不勉强别人。",
+    "t_en": "I volunteer to go, but I don't force others."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 336,
+  "scene": "一家社区医院床位紧张，两位患者都急需：一位缴了高价特需，一位排了很久的普通队。院长问你优先给谁。",
+  "scene_en": "A community hospital has tight beds, and both patients are in urgent need: one has paid a high price for special needs, and one has been in the regular team for a long time. The dean asks who you give priority to.",
+  "options": [
+   {
+    "t": "我主张按紧急程度分，谁危急救谁。",
+    "t_en": "I advocate that according to the degree of urgency, who needs to be rescued and who needs to be rescued."
+   },
+   {
+    "t": "我认为按缴费优先，资源也讲成本。",
+    "t_en": "I think that by payment priority, resources also talk about cost."
+   },
+   {
+    "t": "我建议抽签加急需双轨，避免人情。",
+    "t_en": "I recommend drawing lots and urgently needing two tracks to avoid human feelings."
+   },
+   {
+    "t": "我支持扩大公共床位，从源头缓解。",
+    "t_en": "I support the expansion of common beds to provide relief from the source."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 337,
+  "scene": "医保目录调整讨论是否纳入一些民间常用的传统疗法。支持者说百姓认，反对者说缺证据、怕浪费钱。",
+  "scene_en": "The Medicare Catalogue Adjustment discusses whether to include some of the traditional therapies commonly used by folk. Supporters say the people admit it, while opponents say they lack evidence and are afraid of wasting money.",
+  "options": [
+   {
+    "t": "我支持纳入，老百姓信的就该报销。",
+    "t_en": "I support inclusion, the people's letter should be reimbursed."
+   },
+   {
+    "t": "我反对，医保钱要花在有证据的项目。",
+    "t_en": "I object that Medicare money be spent on items for which there is evidence."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 435,
+  "scene": "一种新疗法对某类罕见病效果显著，但单个疗程费用极高。公共医保基金总额固定，纳入它意味着另外几个受益人数更多的项目要削减额度。",
+  "scene_en": "A new therapy works remarkably well for one rare disease, but a single course costs an enormous amount. The public health insurance fund has a fixed total: covering it would mean trimming several other programmes that reach far more people.",
+  "options": [
+   {
+    "t": "我支持全额纳入，一个人的命不该因为得的病太罕见就被算不划算。",
+    "t_en": "I support covering it in full. A person's life should not be written off as a poor buy because the disease is too rare."
+   },
+   {
+    "t": "我反对纳入，公共资金有限，应该优先覆盖受益人数最多的项目。",
+    "t_en": "I oppose covering it. Public money is limited and should go first to the programmes that reach the most people."
+   },
+   {
+    "t": "我支持纳入但按家庭收入分档自付，越富的家庭自付比例越高。",
+    "t_en": "I support covering it, but with co-payments scaled to household income, so that richer families pay a larger share."
+   },
+   {
+    "t": "我支持由患者互助基金加商业保险来兜这一块，公共医保只保基础。",
+    "t_en": "I support funding this through patient mutual-aid funds and private insurance, with public insurance covering only the basics."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 436,
+  "scene": "一座虚构城市进入呼吸道疾病高发季，医院走廊排满了人。管理方在讨论是否在室内公共场所强制佩戴口罩，违者罚款。",
+  "scene_en": "A fictional city has entered its high season for respiratory illness, and the corridors of its hospitals are packed. The authorities are debating whether to require masks in indoor public spaces, with a fine for anyone who does not comply. Supporters point out that in a crowded room one person's choice lands directly on the people standing next to them. Critics say adults can weigh the risk themselves, provided the information is clear and the rules are stated plainly.",
+  "options": [
+   {
+    "t": "我支持强制并配套处罚，人挤人的空间里，个人选择会直接落到别人身上。",
+    "t_en": "I support a mandate with penalties attached. In a packed room, a personal choice lands directly on other people."
+   },
+   {
+    "t": "我反对强制，把风险和信息讲清楚，戴不戴由成年人自己判断。",
+    "t_en": "I oppose a mandate. Set out the risk and the information clearly, and let adults decide for themselves whether to wear one."
+   },
+   {
+    "t": "我支持只在医院和养老机构强制，其余场所自愿。",
+    "t_en": "I support requiring masks only in hospitals and care homes, and leaving every other setting voluntary."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 437,
+  "scene": "一家研究机构希望汇集大量匿名化的就诊记录训练疾病预测模型。参与者可以获得少量补贴，但数据一旦汇入就难以单独撤回。",
+  "scene_en": "A research institute wants to pool a large number of anonymized medical records to train a disease prediction model. Participants get a small payment, but once the data has been merged it is hard to withdraw any single record. The institute says the anonymization is thorough and that the model could catch diseases earlier for everyone. Some patients have started asking what happens if they change their mind a year from now, and nobody has given them a clear answer.",
+  "options": [
+   {
+    "t": "我愿意匿名捐出自己的记录，研究成果最终会回到每个人身上。",
+    "t_en": "I'd be willing to donate my records anonymously. The results of the research eventually come back to everyone."
+   },
+   {
+    "t": "我不愿意，健康记录是最私密的东西，匿名化也未必真的匿不掉。",
+    "t_en": "I wouldn't. Health records are the most private thing there is, and anonymization may not really make them anonymous."
+   },
+   {
+    "t": "我愿意，但要求每一次调用都单独征求我的授权并可随时终止。",
+    "t_en": "I would, but I'd want to be asked for consent separately each time the data is used, and to be able to stop it at any point."
+   },
+   {
+    "t": "我认为这类数据应由公共机构统一托管，并彻底禁止转售给商业公司。",
+    "t_en": "I think this kind of data should be held by a public body, with resale to commercial companies banned outright."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 438,
+  "scene": "城市讨论对高糖饮料按含糖量征税，税收专项用于补贴学校和社区的健康餐。饮料店主认为这是在替消费者做决定。",
+  "scene_en": "The city is debating a tax on sugary drinks scaled to sugar content, with the revenue earmarked to subsidise healthy meals in schools and community kitchens. Shop owners who sell the drinks say this is deciding on consumers' behalf.",
+  "options": [
+   {
+    "t": "我支持征税并把钱投回健康餐，价格信号比劝说管用得多。",
+    "t_en": "I support the tax and putting the money back into healthy meals. Prices change behaviour far better than advice."
+   },
+   {
+    "t": "我反对，成年人喝什么是自己的事，不该被价格惩罚。",
+    "t_en": "I oppose it. What an adult drinks is their own business and should not be punished through price."
+   },
+   {
+    "t": "我支持改为强制在包装正面标注含糖量，让人看得见再自己选。",
+    "t_en": "I support mandatory sugar labelling on the front of the pack instead, so people can see it and then choose."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 520,
+  "scene": "你所在的国家正在讨论是否允许「直接面向消费者的基因检测」自由售卖，人们可以自行检测患病风险、药物反应和体质特征。支持者认为这是个人健康自主和信息自由的体现；反对者担心隐私泄露、误读结果引发焦虑，以及保险公司可能据此歧视性地定价或拒保。你受邀参加一场公共听证，需要表达立场。",
+  "scene_en": "Your country is debating whether to allow 'direct-to-consumer genetic testing' to be sold freely, letting people test their own disease risk, drug response, and physical traits. Supporters see it as personal health autonomy and information freedom; opponents worry about privacy leaks, anxiety from misreading results, and insurers using the data for discriminatory pricing or denial of coverage. You are invited to a public hearing and must state your position.",
+  "options": [
+   {
+    "t": "我会支持自由售卖：自己的基因信息属于自己，成年人有权了解并自主决策，限制它才是对个人健康自主权的剥夺。",
+    "t_en": "I will support free sale: one's genetic information belongs to oneself, adults have the right to know and decide autonomously, and restricting it would strip personal health autonomy."
+   },
+   {
+    "t": "我会反对自由售卖：基因数据是高度敏感、不可更改的隐私，一旦泄露或被保险公司利用，代价无法挽回，应当严格监管甚至禁止。",
+    "t_en": "I will oppose free sale: genetic data is highly sensitive, immutable privacy; once leaked or exploited by insurers, the cost is irreversible. It should be strictly regulated or even prohibited."
+   },
+   {
+    "t": "我会建议有条件开放：要求提供遗传咨询、禁止保险公司使用检测结果定价或拒保，并立法保护基因隐私，在自主与安全间设好边界。",
+    "t_en": "I will suggest conditional access: require genetic counseling, prohibit insurers from using results for pricing or denial, and legislate genetic privacy—drawing a boundary between autonomy and safety."
+   },
+   {
+    "t": "我会推动由公共医疗机构提供可负担、带专业解读的检测，而不是放任商业公司逐利销售，让技术进步服务于健康而非焦虑。",
+    "t_en": "I will push for affordable testing with professional interpretation through public medical institutions, rather than leaving sales to profit-driven companies, so the technology serves health rather than anxiety."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 550,
+  "scene": "你是一位有罕见病孩子的家长，这种病只有一种特效药，由一家跨国药企垄断生产，年治疗费用高达两百万元，不在医保报销范围内。你们家庭已经卖房举债坚持治疗了两年，现在债台高筑。最近你看到新闻，有国家通过强制许可让本土药企仿制该药，把价格压到原来的十分之一，但原研药企威胁要退出该国市场并停止新药研发投入。你正在考虑是否加入患者群体向政府施压的请愿行动。",
+  "scene_en": "You are the parent of a child with a rare disease. There is only one effective drug, produced under monopoly by a multinational company, costing two million a year and outside insurance coverage. Your family has already sold a flat and borrowed heavily to keep the treatment going for two years, and is now deeply in debt. You have just read that another country issued a compulsory licence allowing local firms to make a generic version at a tenth of the price, and that the originator has threatened to leave that market and stop investing in new drugs. You are deciding whether to join a patients' petition pressing the government.",
+  "options": [
+   {
+    "t": "我会坚决加入请愿，要求政府启动强制许可，人命关天，药企的利润不能凌驾于患者的生存权之上，知识产权保护应该让位于基本人权。",
+    "t_en": "I would join the petition firmly and demand that the government issue a compulsory licence. Lives are at stake; company profits cannot outrank patients' right to survive, and intellectual property protection should give way to basic human rights."
+   },
+   {
+    "t": "我理解患者的困境，但强制许可会打击药企研发积极性，长远来看更少人愿意投资罕见病药物，最终伤害的是未来的患者，应该通过慈善和医保谈判解决。",
+    "t_en": "I understand the patients' plight, but compulsory licensing would discourage pharmaceutical research, and in the long run fewer people would invest in rare disease drugs, hurting future patients. It should be solved through charity and insurance negotiation."
+   },
+   {
+    "t": "我会支持请愿，但主张的诉求不是强制许可而是把该药纳入医保并提高报销比例，由政府医保基金和药企谈判定价，在保护创新和保障可及性之间找平衡。",
+    "t_en": "I would support the petition, but the demand should not be a compulsory licence. It should be including the drug in insurance at a higher reimbursement rate, with the public insurer negotiating the price with the company, balancing protection of innovation against access."
+   },
+   {
+    "t": "我认为应该允许个人通过正规渠道从已经实施强制许可的国家合法进口仿制药，政府睁一只眼闭一只眼，让患者有钱的活路、药企也有名义上的专利保护。",
+    "t_en": "I think individuals should be allowed to legally import generics through proper channels from countries that have already issued compulsory licences, with the government turning a blind eye, leaving patients a way to live and companies a nominal patent."
+   },
+   {
+    "t": "我会发起众筹并呼吁社会捐赠，同时推动罕见病专项基金的建立，用社会力量补充医保不足，而不是直接否定知识产权制度。",
+    "t_en": "I would launch a crowdfunding campaign and call for public donations, while pushing for a dedicated rare disease fund, using social resources to fill the gaps in insurance rather than rejecting the intellectual property system outright."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 589,
+  "scene": "新型呼吸道传染病流行期间，卫生部门每天公布新增确诊者发病前四十八小时的到访场所：「某商场三层餐饮区」「某号线某车厢」。支持者称精准轨迹让市民能自查风险、自愿检测，是低成本高效率的流控手段；反对者指出，已有确诊者被人肉认出住址、遭受电话骚扰——去标识化的轨迹和真实身份之间，往往只隔着一栋楼、一个班次。防疫政策例会上要定下一步规则。",
+  "scene_en": "During an outbreak of a new respiratory disease, the health department publishes every day the places each newly confirmed patient visited in the forty-eight hours before symptoms appeared: a food court on the third floor of a shopping mall, a carriage on a certain subway line. Supporters say precise trajectories let people check their own risk and get tested voluntarily, a low-cost and efficient way to control spread. Opponents point out that confirmed patients have already been identified online, had their addresses exposed and their phones harassed. Between a de-identified trajectory and a real identity there is often only one building and one train's distance. The epidemic policy meeting has to set the next rule.",
+  "options": [
+   {
+    "t": "我会支持继续公布完整轨迹：在传播速度面前，公民自觉是最后的防线，信息越透明，每个人的自我保护就越精准。骚扰确诊者是治安问题，该用治安手段处理，不能因噎废食地砍掉最有效的公众知情工具。",
+    "t_en": "I would support continuing to publish full trajectories. Against the speed of transmission, public awareness is the last line of defense, and the more transparent the information the more precisely each person can protect themselves. Harassing confirmed patients is a public order offense and should be handled as one. You do not cut off the most effective tool for public awareness out of fear."
+   },
+   {
+    "t": "我会主张改为定向通知：轨迹不再向社会公布，由流调员精确通知同场所、同时段的密接者，配合场所级的消毒公告。公众需要的是「我有没有风险」，不是「谁病了」——精准投递信息，同样能阻断传播，却不必展览患者。",
+    "t_en": "I would switch to targeted notification. Trajectories would no longer be published publicly; instead, investigators would notify precisely the close contacts at the same place and time, alongside venue-level disinfection notices. What the public needs is to know whether I am at risk, not who is sick. Targeted delivery of information can also interrupt transmission without putting patients on display."
+   },
+   {
+    "t": "我会支持公布，但重构粒度：只公布场所与时段，删除一切可拼图细节，模糊化楼层与车厢号，并立法惩处人肉与骚扰行为，确诊者身份信息单独立法保护。透明和隐私各有其界，两条线都该由法律画清楚。",
+    "t_en": "I would support publishing, but redesign the granularity: only the venue and the time window, with every detail that could be pieced together removed, floors and carriage numbers blurred, and legislation to punish doxxing and harassment, with separate legal protection for the identity of confirmed patients. Transparency and privacy each have their limits, and both lines should be drawn by law."
+   },
+   {
+    "t": "我会主张最小化原则并引入日落条款：流调数据只用于防疫，存储加密、疫情解除后三十天内销毁，并由独立的数据保护专员按月审计公布。紧急状态下的每一点让步，都必须带着自动归还的期限，否则临时会变成永远。",
+    "t_en": "I would argue for a minimization principle plus a sunset clause: epidemiological data used only for disease control, stored encrypted, destroyed within thirty days of the outbreak ending, and audited monthly by an independent data protection commissioner whose findings are published. Every concession made in an emergency must come with an automatic expiry, otherwise temporary becomes permanent."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 590,
+  "scene": "立法机关就「医疗协助死亡」法案举行最后一轮听证。法案规定：仅限预期生存期不足六个月的绝症患者，须两名医生评估加十四天冷静期，本人须具备完全决策能力。一位渐冻症患者坐着轮椅到现场，说她的未来是「眼睁睁看着自己的身体一件一件报废」；一位残障组织代表则担忧，社会支持不足时，「可选择死亡」对脆弱者会变成「被期待死亡」。你是听证的委员之一。",
+  "scene_en": "The legislature is holding its final hearing on a medical assistance in dying bill. It would apply only to terminally ill patients with less than six months to live, require assessment by two doctors plus a fourteen-day cooling-off period, and require the person to have full decision-making capacity. A woman with ALS came in a wheelchair and said her future was watching her body be written off, piece by piece. A disability rights representative worried that where social support is thin, the option of dying becomes the expectation of dying for the vulnerable. You are one of the committee members at the hearing.",
+  "options": [
+   {
+    "t": "我会投票支持法案：当医学已经无法提供治愈，把最后的选择权交还给本人，是对其人格最根本的尊重。严格的程序、双重评估和冷静期已经把风险压到最低——我们是把死亡交还给人，不是把人交给死亡。",
+    "t_en": "I would vote for the bill. When medicine can no longer offer a cure, giving the final choice back to the person is the most fundamental respect for their dignity. The strict procedure, double assessment and cooling-off period already press the risk to a minimum; we are handing death back to the person, not handing the person over to death."
+   },
+   {
+    "t": "我会投票反对：这个社会对脆弱者的支持系统远远配不上「自由选择」这个词。当居家护理、疼痛管理、经济保障都不足时，选择死亡的人有多少是自愿，有多少是「不想成为负担」？先把活路铺够，再谈死权。",
+    "t_en": "I would vote against. This society's support for the vulnerable falls far short of the words free choice. When home care, pain management and financial security are all inadequate, how much of the choice of death is voluntary and how much is I do not want to be a burden? Lay the paths for living first, then talk about the right to die."
+   },
+   {
+    "t": "我会支持法案，但把重心放在程序之外：每个申请者必须先经过姑息治疗评估与心理支持，且法案生效与「居家安宁疗护全覆盖」捆绑推进。让协助死亡成为所有退路都试过之后的最后选项，而不是系统缺位时的捷径。",
+    "t_en": "I would support the bill but put the emphasis outside the procedure: every applicant must first have a palliative care assessment and psychological support, and the bill's commencement should be tied to full coverage of home hospice care. Make assisted dying the last option after every other route has been tried, not a shortcut when the system is absent."
+   },
+   {
+    "t": "我会支持一种更克制的版本：不设「协助自杀」，但保障「拒绝延命治疗」的完整权利——可以提前指示、可以撤除呼吸机、可以只做舒缓。让死亡自然到来而不被强行推迟，已经是法律能安全给出的最大自主。",
+    "t_en": "I would support a more restrained version: no assisted suicide, but a full right to refuse life-prolonging treatment, meaning advance directives, withdrawal of ventilation, comfort care only. Letting death arrive naturally rather than being forcibly postponed is already the greatest autonomy the law can safely grant."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 640,
+  "scene": "你所在的移植伦理委员会今晚必须给答复。一枚匹配的肝脏刚送来，等待名单排第一位的是一位四十九岁的男性——他的医学评分最高，但三个月前他复饮了，这是戒酒后的第二次复发；排第三位的是一位二十四岁的女性，首次急性发病、从未有过酒精依赖、有一个四岁的孩子。分配规则是按医学评分排的，规则里没写咎由自取这一条，也没写他还年轻这四个字。",
+  "scene_en": "Your transplant ethics committee has to give an answer tonight. A matched liver has just arrived. First on the waiting list is a forty-nine-year-old man with the highest medical score, but he started drinking again three months ago, his second relapse since he stopped. Third on the list is a twenty-four-year-old woman with a first acute onset, no history of alcohol dependence, and a four-year-old child. Allocation follows the medical score. The rules say nothing about bringing it on yourself, and nothing about being young either.",
+  "options": [
+   {
+    "t": "我会按规则给第一位。评分体系之所以存在，正是为了把此刻我最想推翻的判断，交给一个不含报复心的计算。一旦开始讨论谁值得，下一个被审判的就是抽烟的、不运动的和穷了一辈子的人。",
+    "t_en": "I would follow the rules and give it to the first patient. The scoring system exists precisely so that the judgment I most want to overturn right now is handed to a calculation with no appetite for revenge. Once we start discussing who deserves it, the next to be judged are smokers, people who do not exercise, and people who have been poor all their lives."
+   },
+   {
+    "t": "我会要求给年轻人。医学评分算的是紧迫性，没算她还有六十年，也没算一个四岁的孩子。规则是人写的，写的时候没想过这个场面；在它没想到的场合里，沉默的规则不该替我们说话。",
+    "t_en": "I would argue for the younger woman. The medical score measures urgency; it does not count the sixty years she may still have, and it does not count a four-year-old child. Rules are written by people who did not imagine this scene. Where the rules did not imagine it, a silent rule should not speak for us."
+   },
+   {
+    "t": "我会要求一个程序：两个医疗组各自不记名提交理由，委员会闭门表决，判决理由入档供日后同类情形援引。这类决定躲不开人的判断，那就让它至少不是某一个人的判断。",
+    "t_en": "I would ask for a procedure: the two medical teams each submit their reasons anonymously, the committee votes behind closed doors, and the reasoning goes on record so that similar cases can cite it later. Decisions like this cannot escape human judgment, so at least let it not be one person's judgment."
+   },
+   {
+    "t": "我会把复发当成医学事实处理：要求第一位签署术后戒酒与随访条款，并在移植前由成瘾科再做一次评估。惩罚复发救不了任何人，把它写进治疗条件才有用。",
+    "t_en": "I would treat the relapse as a medical fact: require the first patient to sign post-transplant abstinence and follow-up terms, and have the addiction department do one more assessment before the transplant. Punishing a relapse saves nobody. Writing it into the treatment conditions is what actually works."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 696,
+  "scene": "你母亲查出早期肺癌，医生建议做基因检测以匹配靶向药，费用约三万元且部分不在医保。siblings 中有人主张砸钱做最全检测，有人认为老办法化疗更稳妥实惠。作为主要陪护子女，你怎么权衡这笔钱和这条命？，在花钱买希望和理性省钱之间，你这个当家人的怎么定？",
+  "scene_en": "Your mother has been diagnosed with early-stage lung cancer, and the doctor recommends genetic testing to match a targeted drug. It costs about thirty thousand, and part of it is not covered. Among the siblings, some want to spend whatever it takes on the most complete panel; others think conventional chemotherapy is steadier and cheaper. As the child doing most of the caring, how do you weigh that sum of money against that one life, and where do you draw the line?",
+  "options": [
+   {
+    "t": "听医生的，用最新基因技术选最精准的方案，钱可以再挣，但精准治疗的机会错过了就没有，母亲的病不能省在该花的地方。",
+    "t_en": "I'll follow the doctor and use the latest genetic tech for the most precise plan; money can be earned again, but the chance for targeted treatment won't return, and mom's illness isn't where to save."
+   },
+   {
+    "t": "我更信成熟稳妥的常规疗法，不盲目追新，把省下的钱留给后续康复和生活质量更实在，新检测未必值得三万块去赌。",
+    "t_en": "I trust the proven, steady standard therapy over blindly chasing novelty, and would rather save the money for recovery and quality of life; a new test isn't worth gambling 30k on."
+   },
+   {
+    "t": "治疗选择不能只由家属拍板，应让主治、医保和社会救助多方协商，把个体负担摊进公共保障网，别让一家人被费用压垮。",
+    "t_en": "Treatment choices shouldn't be decided by family alone; the attending doctor, insurer, and social aid should negotiate together, spreading the individual's burden across the public safety net."
+   },
+   {
+    "t": "谁出钱谁说了算，既然主要花我兄弟姐妹的钱，我尊重出资方的意见，不抢这个决定权，免得日后为钱的事全家反目成仇。",
+    "t_en": "Whoever pays calls the shots; since my siblings are footing most of the bill, I respect the funder's view and won't grab the decision, lest the family turn on each other over money."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 697,
+  "scene": "市里唯一的三甲医院排队半年起，卫健委提出把部分常见病下沉到社区诊所并强制首诊在社区。年轻白领嫌社区设备差，老人却觉得离家近更方便。你作为既要上班又要带父母的夹心层，支持强制首诊分流吗？，夹在排队大半年和被迫去社区之间，你的脚往哪边迈？",
+  "scene_en": "The waiting list at the city's only top-tier hospital starts at six months. The health commission proposes moving some common illnesses down to community clinics and making the first visit mandatory there. Young office workers say the community clinics have poor equipment; older people find them easier because they are close to home. As someone in the sandwich generation, working and caring for aging parents at the same time, do you support mandatory triage to the community level? Between waiting half a year and being pushed to the clinic, which way do your feet move?",
+  "options": [
+   {
+    "t": "支持，政府统筹分级诊疗能盘活资源、让大医院攻重症，这是公共医疗该做的全局调度，总比全家排半年队熬黄了脸强。",
+    "t_en": "I support it; government-coordinated tiered care frees up resources and lets big hospitals focus on severe cases—exactly the systemic scheduling public health should do, better than half a year of queues."
+   },
+   {
+    "t": "反对，看病是个人自由，强制首诊等于替患者做主，设备差的社区耽误病情谁负责？我可不敢拿父母的身体去试水。",
+    "t_en": "I oppose it; seeing a doctor is a personal freedom, and mandatory triage decides for the patient—if an under-equipped clinic delays diagnosis, who's accountable? I won't risk my parents' health."
+   },
+   {
+    "t": "分流可以，但得先砸钱把社区设备和医生水平提上来，否则光下命令不补能力是甩锅，病人最终还是得回流大医院白折腾。",
+    "t_en": "Triage is fine, but first pump money into community equipment and doctor quality; otherwise ordering without building capacity is blame-shifting, and patients just flow back to big hospitals."
+   },
+   {
+    "t": "我无所谓去哪看，谁近谁快我就带父母去哪，别让我反复跑腿填表就谢天谢地了，政策怎么定我配合便是。",
+    "t_en": "I don't care where I go; I'll take my parents wherever is closest and fastest, and I'd be grateful if they'd just stop making me run around and fill forms—I'll comply with policy."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 698,
+  "scene": "一款AI问诊软件宣称准确率超年轻医生，可24小时免费答疑。有患者拿它当首诊，结果漏诊了阑尾炎。舆论分为「鼓励AI降低医疗门槛」和「严禁替代真人」两派。你站哪边，会让自己家人用它吗？，当省事和稳妥撞车，你还敢把自己家人的身体交给屏幕吗？",
+  "scene_en": "An AI consultation app claims accuracy above that of young doctors and offers free answers around the clock. A patient used it for a first consultation and appendicitis was missed. Opinion has split into one camp encouraging AI to lower the threshold to care and another insisting it must never replace a real doctor. Which side are you on, and would you let your own family use it? When convenience collides with safety, would you still hand your family's health to a screen?",
+  "options": [
+   {
+    "t": "鼓励，AI能把基础问诊带给偏远缺医地区，降低门槛利大于弊，漏诊是个别案例要改进而非禁掉，总比那里根本没医生看强。",
+    "t_en": "Encourage it; AI brings basic triage to under-served remote areas, and lowering the barrier does more good than harm. Missed diagnoses are outliers to fix, not reasons to ban—better than no doctor at all."
+   },
+   {
+    "t": "严禁，医疗关系人命，算法黑箱不能替代医师负责制，必须由真人签字担责才算数，拿家人身体赌机器的概率我不敢。",
+    "t_en": "Ban it; medicine concerns lives, and an opaque algorithm can't replace physician accountability—only a real doctor's signed responsibility counts. I won't bet my family's health on a machine's odds."
+   },
+   {
+    "t": "可以辅助但必须标注「仅供参考」，且用户要知情同意其局限，把选择权留给自己而非平台替你定，急症还是直奔急诊最稳。",
+    "t_en": "It may assist, but must be labeled 'for reference only,' with users informed of its limits—keep the choice with the individual, not the platform; for emergencies go straight to ER."
+   },
+   {
+    "t": "我先试试看灵不灵，能解决小毛病就省了挂号排队，真不对劲我再去医院，自己掂量着来，不神话它也不一棍子打死。",
+    "t_en": "I'll try it and see if it works; if it handles minor issues I skip the queue, and if something feels off I'll go to the hospital—I'll judge for myself, idolizing nor banning it."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 699,
+  "scene": "你怀孕的妻子被产检机构强力推销一套八千元的「高端全维筛查」，称能查上百项罕见病。你查文献发现多数项目对低风险孕妇意义有限。面对机构的话术和妻子的焦虑，你怎么办？，在机构的话术和妻子的不安之间，你这个丈夫怎么拍板？",
+  "scene_en": "Your pregnant wife is being hard-sold an eight-thousand-yuan premium full-spectrum screening by the antenatal clinic, which claims it checks for more than a hundred rare conditions. You look at the literature and find that most of the items mean very little for a low-risk pregnancy. Faced with the clinic's sales pitch and your wife's anxiety, what do you do, and who do you have to persuade first?",
+  "options": [
+   {
+    "t": "既然有钱就做最全的，多查一项多份安心，机构提供的选择我愿意为家人买单，宁可错花不能漏查让心里留疙瘩。",
+    "t_en": "Since we can afford it, do the most comprehensive panel; one more check means more peace of mind, and I'll pay for the options the provider offers my family—better overspend than regret a gap."
+   },
+   {
+    "t": "拒绝过度检查，按临床指南做必要项目即可，不被商业化套餐绑架才是理性消费，八千块留着请月嫂比查罕见病实在。",
+    "t_en": "Reject over-testing; do only what clinical guidelines require. Not being hijacked by commercial packages is rational consumption—8k for a maternity helper beats rare-disease screening."
+   },
+   {
+    "t": "应立法规范产检套餐的知情同意和价格透明，让监管挡住机构利用焦虑赚钱的空间，别让每个家庭都自己跟销售斗智斗勇。",
+    "t_en": "Law should mandate informed consent and price transparency for prenatal packages, letting regulation block institutions from profiting off anxiety, instead of each family dueling salespeople."
+   },
+   {
+    "t": "听媳妇的，她焦虑她就做，家人情绪稳定比省那点钱重要，我不替她拿这个主意，免得万一有事怪我心里只有钱。",
+    "t_en": "I'll defer to my wife; if she's anxious, she does it. Her peace of mind matters more than saving money, and I won't make this call for her, lest she blame my penny-pinching if anything goes wrong."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 700,
+  "scene": "你父亲中风后需要长期康复，公立机构排不上、民办康复中心月费过万。兄弟姐妹为「该不该卖房凑护理费」吵成一团，你也陷入两难：钱从哪来、谁来陪、尊严怎么保？你怎么处理这笔家庭账？，钱、孝心与长远照顾这三本账，你准备怎么算才不后悔？",
+  "scene_en": "After his stroke, your father needs long-term rehabilitation. Public facilities have no places available, and private rehabilitation centers cost over ten thousand a month. Your siblings have fallen into a shouting match over whether the house should be sold to cover the cost of care, and you are caught in the middle: where does the money come from, who does the accompanying, and how is his dignity protected? How do you handle this family ledger? With money, filial duty and long-term care all on the table, how do you do the arithmetic so that you do not end up regretting it?",
+  "options": [
+   {
+    "t": "卖房也要把父亲照护好，孝道和责任在家庭之上，钱没了可以再攒，亲人等不起，住什么房子都不如父亲还在身边踏实。",
+    "t_en": "Even selling the home, I'll care for my father well; filial duty and family come first. Money can be earned back, but a parent can't wait—no house beats having dad around."
+   },
+   {
+    "t": "不应由家庭独自扛，应联合其他家庭向政府施压，把长期照护纳入公共社保而非转嫁子女，凭一家之力扛不起这无底洞。",
+    "t_en": "The family shouldn't bear this alone; we should join other families to pressure government to put long-term care into public social insurance rather than offload it onto children—one family can't fund this pit."
+   },
+   {
+    "t": "理性算账，选性价比最高的方案，不迷信贵就是好，把钱花在刀刃上才对得起全家，盲目砸钱反而拖垮兄弟姐妹各自的小家。",
+    "t_en": "Be rational; pick the most cost-effective plan, don't equate expensive with better, and spend where it counts most to be fair to the whole family—blind spending drags down everyone's household."
+   },
+   {
+    "t": "按出资比例分责任，谁能力强多出、能力弱少出，用市场化的AA制摆平兄弟姐妹的争执，亲兄弟明算账反而少积怨。",
+    "t_en": "Split responsibility by contribution—those with more ability pay more, those with less pay less—using a market-style cost-sharing to settle the siblings' dispute; clear accounts among brothers breed less resentment."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 831,
+  "scene": "某地区医院只剩一张重症监护床位，今晚有两位患者需要：一位 34 岁，预期恢复率较高；一位 78 岁，患有多种慢性病。院方正在起草一份长期有效的分诊规则，避免凌晨三点由护士临场决断。部分医护主张用临床评分，部分主张按剩余寿命年数排序，部分主张抽签，也有人主张把患者院外资源的多寡纳入权重。最终只会采纳其中一条。",
+  "scene_en": "A regional hospital has one intensive care bed left and two patients who need it tonight: a 34-year-old with a high expected recovery rate, and a 78-year-old with several chronic conditions. The board is writing a standing triage rule so that nurses are not left to improvise at three in the morning. Some staff want a clinical score, some want to rank by remaining life years, some want a lottery, and some want to weigh who has fewer resources beyond the hospital. One rule will be adopted.",
+  "options": [
+   {
+    "t": "我会按预期治疗效果排序：同一张床位给最可能走出病房的人，比给别处能换来更多的生命。",
+    "t_en": "I would rank by expected treatment outcome; a bed given to the person most likely to walk out of the ward produces more life than the same bed given elsewhere."
+   },
+   {
+    "t": "我会在符合临床指征的患者之间抽签：我不愿意让某个委员会去裁定谁的岁月更值钱。",
+    "t_en": "I would draw lots among patients who meet the clinical criteria; I am not willing to place a committee in the position of deciding whose years count for more."
+   },
+   {
+    "t": "我会由管理层下发一份必须照执行的固定评分表：把决定推给当班的人，不同夜晚会给出不同答案。",
+    "t_en": "I would have the administration issue a fixed scoring table that staff must follow; leaving it to whoever is on shift produces a different answer on a different night."
+   },
+   {
+    "t": "我会把院外资源更少的一方纳入权重：同一种病，没有保险的患者要付出的，远多于有积蓄的人。",
+    "t_en": "I would give weight to who has fewer resources outside the hospital; the same illness costs an uninsured patient far more of what they have than it costs someone with savings."
+   },
+   {
+    "t": "我会让公共床位完全退出排序，由家属自行安排转往私营机构：公立病房不该从事比较人的业务。",
+    "t_en": "I would keep the public bed out of ranking altogether and let families arrange transfer to private facilities themselves; a public ward should not be in the business of comparing people."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 855,
+  "scene": "某地区卫生局的预算固定，面临一项新决策：一种新获批的抗癌药可将中位生存期延长五个月，但每名患者的费用相当于 400 名居民一年的预防保健预算。肿瘤学会出于人道立场敦促纳入报销，公共卫生学院则主张同样资金投向筛查和疫苗能挽救更多生命年。你握有决定性一票。",
+  "scene_en": "A regional health authority has a fixed budget and one new decision: a newly approved cancer drug extends median survival by five months at a cost per patient equal to the yearly preventive-care budget of 400 residents. The oncology society urges coverage on compassionate grounds; the public-health school argues the same money, spent on screening and vaccination, saves far more life-years. You hold the deciding vote.",
+  "options": [
+   {
+    "t": "我会资助该药：一位多活五个月的具体患者不是抽象数字，一个抛弃可见病人的体系会失去正当性。",
+    "t_en": "I would fund the drug: a named patient with five more months is not an abstraction, and a system that abandons the visibly sick loses its legitimacy."
+   },
+   {
+    "t": "我会资助筛查和疫苗项目：单位资金挽救的生命账必须说了算，哪怕这笔交换令人痛苦。",
+    "t_en": "I would fund the screening and vaccination programs: the arithmetic of lives saved per unit of money has to govern, even when the trade is painful."
+   },
+   {
+    "t": "我会通过区域联合采购压低药价，把剩余预算在两者间平分，接受各自推进都变慢的结果。",
+    "t_en": "I would negotiate the drug price down with a regional bulk purchase and split the remaining budget between the two, accepting a slower rollout of each."
+   },
+   {
+    "t": "我会报销该药，但让各医院肿瘤委员会结合本地资源逐案权衡，把决定权留给离患者最近的人。",
+    "t_en": "I would cover the drug but make each hospital's oncology board weigh it case by case against local capacity, keeping the decision close to the patients."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 875,
+  "scene": "卫生部辩论建立集中式疫苗接种登记系统，整合全部居民的免疫记录，并通过药房系统标记漏种常规疫苗的人。 uptake 模型显示漏种率可下降三分之一。反对者认为国家给每位公民挂健康标记会让健康监控常态化；医学会则支持，指出疫情暴发的死亡本就超过登记系统可能造成的代价。你撰写内阁备忘录。",
+  "scene_en": "A ministry debates a centralized vaccination registry that merges every resident's immunization records and flags, via pharmacy systems, anyone overdue for routine vaccines. Uptake modeling shows missed-dose rates falling by a third. Opponents object that the state keeping a health flag on every citizen normalizes health surveillance; the medical association supports it, noting outbreaks already cost more lives than the registry could. You write the cabinet note.",
+  "options": [
+   {
+    "t": "我会推荐该系统：可预防的死亡是具体的，而监控滑坡是推测，被挽救的生命却是每年可数的。",
+    "t_en": "I would recommend the registry: preventable deaths are concrete and the surveillance slippery-slope is a prediction, while the lives saved are annual and countable."
+   },
+   {
+    "t": "我会建议反对：国家给每位公民的身体挂永久标记，越过了只应属于紧急权力的界线，接种率可以用提醒机制来提升。",
+    "t_en": "I would recommend against it: a permanent state flag on every citizen's body crosses a line that emergency powers were supposed to be for, and uptake can be raised by reminders instead."
+   },
+   {
+    "t": "我会推荐该系统，但记录 24 个月后转为匿名汇总，让标记在设计上就是临时的。",
+    "t_en": "I would recommend the registry with records expiring into anonymized aggregates after 24 months, so the flag is temporary by design."
+   },
+   {
+    "t": "我会推荐默认加入、可登记退出的版本：不提交表格即入册，在覆盖率与拒绝权之间取得平衡。",
+    "t_en": "I would recommend an opt-out registry: everyone is included unless they file a form, balancing coverage against the right to refuse."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 909,
+  "scene": "你父亲查出早期慢性病，医生给出两种方案：长期服药控制，或先做创伤更小的生活方式干预观察三个月。",
+  "scene_en": "Your father's early chronic condition offers two paths: long-term medication, or a less invasive lifestyle intervention observed for three months.",
+  "options": [
+   {
+    "t": "我选先调饮食和运动观察，能不用药就不用药，副作用总归是负担。",
+    "t_en": "I'd try diet and exercise first; avoid drugs when possible since side effects are a burden."
+   },
+   {
+    "t": "我听医生的，早用药把指标压住最稳妥，拖着观察万一加重更麻烦。",
+    "t_en": "I'd follow the doctor and medicate early to hold the numbers — waiting risks worsening."
+   },
+   {
+    "t": "我带父亲去第二家医院再评估一次，多一个意见再拍板，不押第一次。",
+    "t_en": "I'd get a second hospital's read before deciding, not betting on the first opinion."
+   },
+   {
+    "t": "我拉上家里人一起查指南、列利弊，全家商量着定，不一个人扛决定。",
+    "t_en": "I'd gather the family to review guidelines and weigh pros and cons together, not deciding alone."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 910,
+  "scene": "社区医院推出「家庭医生签约」，签约后上门随访、优先转诊，但名额有限要排队。你家有老人行动不便。",
+  "scene_en": "The community clinic offers 'family-doctor signing' with home visits and priority referrals, but slots are limited and queued. Your elderly family member has mobility issues.",
+  "options": [
+   {
+    "t": "我立刻去排队签约，老人出门难，有个能上门的医生踏实多了。",
+    "t_en": "I'd queue to sign up at once; the elder struggles to go out and a doctor who visits brings real peace of mind."
+   },
+   {
+    "t": "我支持社区把名额先给失能和高龄家庭，按需要排比按先来后到更公道。",
+    "t_en": "I support giving slots first to disabled and very old households; need-based beats first-come on fairness."
+   },
+   {
+    "t": "我认为该多招家庭医生扩名额，而不是让大家抢有限的饼，根子在供给。",
+    "t_en": "I think they should hire more family doctors to expand slots rather than have everyone scramble — the root is supply."
+   },
+   {
+    "t": "我暂时不签，老人情况还稳，先把公共资源留给更急的人，需要再说。",
+    "t_en": "I won't sign yet; the elder is stable, so leave public resources for the more urgent and revisit later."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 963,
+  "scene": "县医院这个月只分到六支稀缺的靶向药，医保目录只覆盖其中一种适应症。药房同时收到两份申请：一位是本地退休教师，教龄三十年，家属全程陪诊；另一位是从外省转来的年轻工人，独自在这边打工。两人病情分期相近，但年轻工人的基因检测显示更可能从这类药中获益，报告是外院出的，需要复核。",
+  "scene_en": "The county hospital received only six vials of a scarce targeted cancer drug this month, and the insurance list covers just one indication. The pharmacy gets two applications at once: a retired local teacher with thirty years of service whose family accompanies every visit, and a young migrant worker transferred in from another province, living here alone. Their disease staging is similar, but the worker's genetic test — run at an outside lab and still needing verification — suggests a better chance of responding to this drug.",
+  "options": [
+   {
+    "t": "我支持按预期的获益概率分配，把药给更可能见效的那位，理由写在病历里接受复核。报告虽然要复核，但复核只需要三天，病人的治疗窗口等不起更久。",
+    "t_en": "I'd allocate by likelihood of benefit and give the drug to the patient more likely to respond, with the reasoning written into the record for review. The outside report needs checking, but verification takes three days, and the treatment window will not wait longer."
+   },
+   {
+    "t": "我主张按申请先后排队，规则简单透明，不会因为身份、户籍或检测结果产生差别。两个人同时递材料，谁的日期在前就先给谁，公开写在候诊屏上。",
+    "t_en": "I'd go by order of application — simple and transparent, without differentiating by background, household registration, or test results. Both submitted on the same day, so the earlier date goes first — posted openly on the waiting-room screen."
+   },
+   {
+    "t": "我想推动医院把两份病历提交区域伦理委员会集体评议，不由药房单独裁定谁先用。药房没有能力判断基因报告的真伪，让集体评议来担这个责任更妥当。",
+    "t_en": "I'd push the hospital to send both files to a regional ethics committee for a collective review rather than letting the pharmacy decide alone. The pharmacy cannot verify the genetic report itself; a collective review is better placed to carry that responsibility."
+   },
+   {
+    "t": "我倾向优先本地参保多年的居民，外省转入的应回原籍申请，本地人缴的保费得有用。本地医保基金是全市参保人一起缴的，先保本地缴费的人说得过去。",
+    "t_en": "I'd prioritize residents with long-standing local coverage; the out-of-province patient should apply where they are insured, so local premiums count for something. The local insurance pool is funded by all local contributors, so prioritizing them is defensible."
+   },
+   {
+    "t": "我想先问两家的药企能否通过慈善赠药补上缺口，把两个人的治疗都接住。慈善赠药通常有申请窗口，赶在月底前递材料还来得及。",
+    "t_en": "I'd first ask whether either manufacturer's charity program can close the gap so both patients get treated. Charity programs have application windows, and filing before month-end is still feasible."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 994,
+  "scene": "你所在城市的社区卫生服务中心准备推行家庭医生签约，每位医生负责约两千名居民。签约后居民可优先预约、慢病随访上门。但几位全科医生表示门诊量已经饱和，签约费每月只有十几元，还要额外填随访表格，积极性不高，有人已经在考虑调走。",
+  "scene_en": "Your district's community health center plans a family-doctor scheme, with each physician responsible for roughly two thousand residents. Enrolled residents get priority appointments and home follow-ups for chronic conditions. But several general practitioners say their clinics are already full, the monthly capitation is only about ten yuan, and the extra follow-up paperwork gives little incentive; some are considering transferring out.",
+  "options": [
+   {
+    "t": "我支持推行，慢病有人定期随访、开药不用每次跑大医院，对老人来说省事太多。我父亲糖尿病，每月去医院开药要排一上午，签了能省不少。",
+    "t_en": "I support it — regular follow-ups and prescriptions without a trip to the big hospital save elderly patients a great deal. My father has diabetes and spends a morning queuing for prescriptions each month; signing would save that."
+   },
+   {
+    "t": "我主张先提高签约费、限制每位医生负责的人数，医生留不住，签了也没人管。两千人一个医生，一天看五十个都排不完，随访只能靠下班时间。",
+    "t_en": "I'd raise the capitation and cap each doctor's panel first — if doctors leave, a signature buys no care. Two thousand patients per doctor means fifty visits a day can't cover the panel; follow-ups happen after hours."
+   },
+   {
+    "t": "我倾向让居民自愿签约，不愿意的照旧去门诊挂号，不必强制改变就医习惯。我习惯了自己挑医院，签了约反而要绕一道转诊。",
+    "t_en": "I'd keep enrollment voluntary — those who decline can keep using walk-in appointments without forcing a change in habits. I prefer choosing my own hospital; signing would add a referral step."
+   },
+   {
+    "t": "我想引入社会办医参与签约服务，让居民自己比较哪家随访更及时、更近。我们小区门口那家诊所离家三百米，随访比社区中心方便。",
+    "t_en": "I'd open the scheme to private clinics so residents can compare which one follows up faster and is closer. The clinic at our gate is 300 meters away, more convenient for follow-up than the center."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1030,
+  "scene": "你所在的区域医院 ICU 常年超员，流感季三张空床来了五个符合条件的病人。医务委员会要定一条事前规则，避免每个夜班都由值班医生临场决定谁上呼吸机。",
+  "scene_en": "Your regional ICU runs over capacity year-round; one flu season, five eligible patients arrived for three beds. The medical board must set a rule in advance so that on-call doctors stop deciding at 3 a.m. who gets the ventilator.",
+  "options": [
+   {
+    "t": "我会定先到先得。事前规则做不到比到达顺序更公平，任何评分都会把一部分人排在队尾，而运气至少不挑人。",
+    "t_en": "I would set first-come, first-served. No pre-set rule is fairer than order of arrival; every scoring system sends someone to the back of the line, and luck at least does not pick."
+   },
+   {
+    "t": "我会按预后评分分配，让有限的床位救活最多的人。三个床位面对五个病人时，浪漫的公平等于多死一个人，数字在这里就是道德。",
+    "t_en": "I would allocate by prognosis score, so limited beds save the most lives. With three beds and five patients, romantic fairness means one more death; here the arithmetic is the ethics."
+   },
+   {
+    "t": "我会给高传染期承担照护的医护和其直系家属优先位。让暴露风险最高的人群排队排到最后，下一个流感季就没人愿意站在第一排。",
+    "t_en": "I would give priority to frontline medical staff and their immediate families during epidemic peaks. Making those with the highest exposure wait in the back guarantees that next flu season nobody stands in the front row."
+   },
+   {
+    "t": "我会用加权抽签：预后差的老者多得一次签，一线医护多得一次签，其余交给概率。规则承认差别，但不把任何一类人整个排除在门外。",
+    "t_en": "I would use weighted lottery: the elderly with poor prognosis get an extra ticket, frontline staff an extra ticket, and the rest is left to chance. The rule acknowledges differences without excluding any group outright."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1060,
+  "scene": "你国抑郁障碍就诊率 9.5%，心理咨询市场均价 400 元/次，医保目录未纳入。卫健委测算全面纳入年增支约 60 亿，同时担心供给端跟不上导致质量滑坡。",
+  "scene_en": "In your country only 9.5% of people with depressive disorders seek treatment, private counseling averages 400 per session, and none of it is covered by national insurance. The health commission estimates full coverage at 6 billion a year and worries supply cannot keep pace without quality collapsing.",
+  "options": [
+   {
+    "t": "我会全面纳入医保。400 块一次的心理咨询是一道筛子，筛掉的恰恰是最没钱也最需要的人；就诊率 9.5% 不是不想去，是去不起。",
+    "t_en": "I would cover it fully. A 400-per-session fee is a sieve that keeps out exactly those with the least money and the most need; a 9.5% treatment rate is not reluctance, it is unaffordability."
+   },
+   {
+    "t": "我会保持市场自费。治疗关系的高度依赖从业者质量，补贴涌入会把供给端变成批发证书；让价格筛选出的市场先长大。",
+    "t_en": "I would keep it market-funded. The therapy relationship depends on practitioner quality, and a flood of reimbursement turns the supply side into a diploma mill; let the price-sorted market mature first."
+   },
+   {
+    "t": "我会有限纳入：重性抑郁与双向障碍报销，限每年二十次。把最重的病人先接进保障网，等供给端长起来再扩围。",
+    "t_en": "I would cover it partially: major depression and bipolar disorder, capped at twenty sessions a year. Bring the most severe patients inside the safety net first; widen it as the supply side grows."
+   },
+   {
+    "t": "我会大规模培训非临床辅导员，成本是临床心理师的十分之一，医保只报销辅导员服务。多数求助者需要的是被倾听，不是诊断。",
+    "t_en": "I would train lay counselors at a tenth of the cost of clinicians and reimburse only their services. Most people seeking help need to be heard, not diagnosed."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1083,
+  "scene": "某地区卫生部门必须削减膝关节置换手术的等候名单，患者目前平均要等十四个月。管理层提出三个方案：按每台手术固定价格把溢出量外包给私立诊所；在公立医院增设加班费支撑的晚间和周末班次；或重组为按临床紧急程度严格排序的统一转诊池——这会让部分常规病例排到新增癌症筛查之后。外科医生意见分裂，患者团体为每个方案都征集了请愿。",
+  "scene_en": "A regional health authority must cut waiting lists for knee replacements, where patients now wait an average of fourteen months. Managers propose three options: contract private clinics to absorb overflow at a fixed price per surgery; add evening and weekend shifts at the public hospital with overtime pay; or reorganize into a single referral pool ranked strictly by clinical urgency, which would push some routine cases behind new cancer screenings. Surgeons are split, and patient groups have petitions for each option.",
+  "options": [
+   {
+    "t": "我会把手术外包给私立诊所。十四个月的疼痛和行动能力流失，是任何预算表上都不会出现的成本，按台付费能立刻把它买回来；公立系统仍是主体，私立只是泄压阀，不是替代品。",
+    "t_en": "I would contract the private clinics. Fourteen months of pain and lost mobility is a cost that never appears on any budget sheet, and paying a fixed price per surgery buys it back immediately; the public system stays the core, with the private wing as a valve, not a replacement."
+   },
+   {
+    "t": "我会为晚间和周末班次拨款。外包会把明天的外科医生培养在别处，还从本就缺人的病房抽走人手；付加班费能把产能、技术和机构本身留在公共系统之内，让公众看得见、管得着。",
+    "t_en": "I would fund the evening and weekend shifts. Contracting out trains tomorrow's surgeons somewhere else and siphons staff from the very wards that are short-handed; paying overtime keeps the capacity, the skills, and the institution itself inside the public system where people can hold it accountable."
+   },
+   {
+    "t": "我会建立按紧急程度排序的统一池，即使部分常规病例要等更久。需求不等却等待相等，本身就是一种不公；严格的临床排序让取舍看得见、可申诉，而不是埋没在诊台前谁嗓门大谁先看。",
+    "t_en": "I would build the urgency-ranked pool, even though some routine cases wait longer. Equal wait times for unequal needs are their own injustice, and a strict clinical ranking makes the tradeoff visible and appealable instead of buried in whoever shouts loudest at a clinic desk."
+   },
+   {
+    "t": "我会同时试点外包和加班一年，每月公开两条路径的等候数据。在患者等待的情况下，两笔小额下注胜过一笔大注；透明的数字让大家看清哪条泄压阀真正排空了名单，再决定预算去留。",
+    "t_en": "I would do both contracting and overtime for a trial year, with published monthly wait-time data for each route. Two modest bets beat one large one when patients are waiting, and transparent numbers let everyone see which valve actually drains the list before the budget is locked in."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1123,
+  "scene": "国家器官移植服务机构报告称，在人生最艰难的时刻被问及时，四成家庭拒绝捐献，等待名单已连续六年增长。议会正在审议一项法案，拟改为「推定同意」：每位成年人默认是捐献者，除非本人登记过反对；家属仍会被征询，但不再能否决已登记的意愿。移植外科医生与患者组织支持该法案，并援引一些国家在改革后捐献率上升三分之一的经验。缓和医疗医生与若干宗教团体反对，认为以沉默给出的同意不是同意，而在最糟糕的时刻要求悲痛的家属授权摘取器官，等于把他们变成守门人。",
+  "scene_en": "The national transplant service reports that four in ten families refuse donation when asked at the worst moment of their lives, and that waiting lists have grown for six consecutive years. A bill before parliament would move to presumed consent: every adult is a donor unless they have recorded an objection, with families still consulted but no longer able to override a registered wish. Transplant surgeons and patient associations support it and point to countries where rates rose by a third after the change. Palliative care doctors and several faith communities object that consent given by silence is not consent, and that asking a grieving family to authorise retrieval turns them into gatekeepers at the worst possible hour.",
+  "options": [
+   {
+    "t": "我会投支持票。默认设定是这个体系里唯一还没试过的一环；一个允许任何人随时登记退出的名册，记录的是本人说过的意愿，比家属在悲痛最初一小时里的猜测更可靠。",
+    "t_en": "I will vote for presumed consent. The default is the one part of this system that has never been tried, and a registry that lets anyone opt out at any hour records a person's own stated wish, which is a better guide than a family's guess made in the first hour of grief."
+   },
+   {
+    "t": "我会反对。在一个大多数人从没见过那份表格的国家，沉默不是决定；把「没登记」读成「同意」的制度，会从那些只是没来得及去登记反对的人身上取走器官。",
+    "t_en": "I would oppose it. Silence in a country where most people have never seen the form is not a decision, and a system that reads absence as consent will collect organs from people who simply never got around to registering an objection."
+   },
+   {
+    "t": "只有在保留家属否决权的前提下我才会支持推定同意：名册负责承载本人的意愿，最后一句话仍留给家属——让这场对话还像人与人之间的对话的，正是这一条。",
+    "t_en": "I would support presumed consent only if the family's veto stays in place; the registry would then carry the intent, and the family would still hold the last word, which is the part that keeps the conversation humane."
+   },
+   {
+    "t": "我会用「强制选择」替代推定同意：每位成年人在某次日常事务中必须回答这个问题，比如换驾照或报税，在回答之前不记录任何默认值。",
+    "t_en": "I would replace presumed consent with mandated choice: every adult must answer the question at some routine transaction, a licence renewal or a tax filing, and no default is recorded until they do."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I cannot really take a side here — I do not know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1150,
+  "scene": "器官捐献制度面临一次选择。现行是明示同意：登记成为捐献者的人数占成年人口的百分之二十四，等待名单上每年约有百分之八的人因等不到合适器官而退出。提案改为推定同意：除非本人或家属明确反对，否则视为同意，家属仍保有最终否决权。实行类似制度的地区报告，登记口径下的同意率升至九成以上，实际摘取率的提升幅度则小得多，约在一到两成之间，原因之一是家属否决。反对意见有两个来源：一是认为沉默不等于同意，把不表态解释为许可会侵蚀知情同意的原则；二是担心在重症救治中，医生对「潜在捐献者」的判定可能影响抢救力度。",
+  "scene_en": "Organ donation faces a choice. Under current explicit consent, twenty-four percent of adults are registered donors, and about eight percent of those on the waiting list drop off each year for want of a suitable organ. The proposal moves to presumed consent: donation unless the person or family objects, with the family keeping a final veto. Jurisdictions with such systems report consent rates above ninety percent on paper, while actual retrieval rises far less — between ten and twenty percent — one reason being family refusals. Objections come from two directions: that silence is not consent, and reading it as permission erodes informed consent; and that in critical care, judging someone a potential donor could affect how hard resuscitation is pursued.",
+  "options": [
+   {
+    "t": "我会改为推定同意。等待名单上每年有百分之八的人退出，这是能救的命；家属保留否决权已经守住了最重要的那道关，沉默不该被当成拒绝。",
+    "t_en": "I would move to presumed consent. Eight percent leaving the waiting list each year are lives that could be saved; the family veto already guards the crucial gate, and silence should not be read as refusal."
+   },
+   {
+    "t": "我会维持明示同意。沉默就是沉默，把它解释成许可会一点点磨掉知情同意的根基；真正该做的是把登记流程做得更容易、更常见，而不是改默认值。",
+    "t_en": "I would keep explicit consent. Silence is silence, and reading it as permission erodes the basis of informed consent by degrees; what is needed is making registration easier and more routine, not changing the default."
+   },
+   {
+    "t": "我会用强制选择代替推定：办理身份证、驾照与年度体检时必须回答一次「捐或不捐」，不做选择就不能完成手续，让同意始终是明确表达的。",
+    "t_en": "I would use mandated choice instead of presumption: identity papers, licences and annual check-ups require answering donate or not, and the transaction does not complete without an answer, so consent is always explicit."
+   },
+   {
+    "t": "我会先扩供给再改默认：推广活体与循环死亡后捐献、提高移植中心周转效率，把等待时间压下来，再评估是否还需要动默认规则。",
+    "t_en": "I would expand supply before changing the default: promote living and circulatory-death donation, raise transplant-centre throughput, cut waiting times, and then reassess whether the default rule needs touching at all."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1190,
+  "scene": "公共医保基金的一个专项池子今年只剩一笔钱：要么为四十名患罕见遗传病的儿童支付一次性基因治疗，每人约两百万元，治疗后多数可脱离终身用药；要么把透析覆盖范围从现有的六成患者扩大到全部，约新增两千三百人。卫生经济评估给出的数字是，基因治疗每获得一个质量调整生命年的成本约为透析的十一倍。患儿家长在听证会上说，他们已经等了四年。",
+  "scene_en": "A ring-fenced pool in the public health insurance fund has one allocation left this year: pay for one-off gene therapy for forty children with a rare genetic disorder at about two million each, after which most can stop lifelong medication, or extend dialysis coverage from sixty percent of patients to all of them, reaching roughly two thousand three hundred more people. The health economics assessment puts the cost per quality-adjusted life year at about eleven times that of dialysis. Parents of the children told the hearing they have waited four years.",
+  "options": [
+   {
+    "t": "我会把钱给基因治疗。四十个孩子一次性治愈与两千三百人长期透析，前者买到的是一整段人生，后者买到的是维持；基金如果永远只按每个质量调整生命年最便宜来分配，就永远不会有任何一次性的疗法被覆盖。",
+    "t_en": "I'd fund the gene therapy. Forty children cured once against two thousand three hundred people on maintenance: the first buys a whole life ahead, the second buys continuation, and a fund that always buys the cheapest quality-adjusted year will never cover a one-off cure of any kind."
+   },
+   {
+    "t": "我会把钱给透析。两千三百人是一个可以按周排班的规模，而四十人的治疗一旦开始就不能中断，明年这笔钱若不续，那四十个家庭会经历第二次绝望；按成本效果分配虽然冷，但它能覆盖的人最多。",
+    "t_en": "I'd fund dialysis. Two thousand three hundred people is a scale you can roster week by week, whereas a therapy begun for forty children cannot be interrupted, and if the money is not renewed they face a second collapse; allocating by cost-effectiveness is cold, but it reaches the most people."
+   },
+   {
+    "t": "我会与药企谈按疗效付费：先付三成，两年后按实际脱离用药的比例结算，并把基金池改为跨年度结转。把一次性的大额支出变成与结果挂钩的分期，才有可能让两类病人都被覆盖。",
+    "t_en": "I'd negotiate outcome-based payment with the manufacturer: thirty percent upfront, the balance settled after two years against the share who actually come off medication, and let the pool carry over between years. Turning a lump sum into instalments tied to results is what could cover both groups."
+   },
+   {
+    "t": "我会把决定交给一套公开的优先级规则，而不是今年的这一笔钱：由独立委员会按病情严重度、可替代治疗与患者年龄排序，每年公布名单与理由，并允许申诉。让规则先于个案存在，家长至少知道自己在排什么队。",
+    "t_en": "I'd hand the decision to published priority rules rather than this year's cheque: an independent committee ranking by severity, availability of alternatives and patient age, publishing the list and reasons annually, with appeal. Let the rule exist before the case, so parents at least know which queue they are in."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1208,
+  "scene": "国家医保目前不覆盖体外受精，一个周期费用约合人均可支配收入一年。一项法案拟为确诊不孕的夫妇覆盖三个周期，预计占医保预算 0.2%，精算室估算覆盖人群出生率长期提升 1.5%。反对者指出，同样预算可为 4 万人提供产检包、或把白内障手术等待时间减半；支持者指出，排除条款对低收入夫妇伤害最大——他们如今自担风险地从境外采购低价药。",
+  "scene_en": "The national health insurer currently excludes in-vitro fertilisation; one cycle costs about a year of median disposable income. A bill would cover three cycles for couples with diagnosed infertility, projected at 0.2% of the insurance budget, with the actuarial office estimating a 1.5% long-run uplift in birth rates among covered groups. Opponents note the same budget could fund 40,000 prenatal check-up packages or halve waiting times for cataract surgery; supporters point out the exclusion falls hardest on lower-income couples, who currently import cheaper medication from abroad at their own risk.",
+  "options": [
+   {
+    "t": "我会把周期纳入覆盖。整个体系里再没有哪项治疗像生育治疗这样按收入分派结果：富裕的夫妇直接买，拮据的夫妇借债上。保险要拦住的正是这种分配。",
+    "t_en": "I'd cover the cycles. Fertility treatment is the clearest case in the system where outcomes sort by income: wealthier couples buy it, poorer couples finance it into debt. Insurance exists to stop exactly that sorting."
+   },
+   {
+    "t": "我会把预算转给白内障排队问题。三个周期帮助一部分夫妇有孩子；等待时间减半今年就让几万人重见光明。预算固定时，覆盖更多人的一项排前面。",
+    "t_en": "I'd redirect the budget to cataract waiting times. Three IVF cycles help some couples have a child; halved cataract waits restore sight to tens of thousands this year. With a fixed budget, the intervention treating more people comes first."
+   },
+   {
+    "t": "我会只覆盖一个周期，第二、三个按收入核定。一个周期已能覆盖成功曲线的很大部分；全额覆盖三个周期把预算集中在小群体上，混合设计能同时保住公平收益与惠及面。",
+    "t_en": "I'd cover one cycle rather than three, with the second and third subject to income. One cycle captures much of the success curve; full coverage of three concentrates the budget on a small group, and a mixed design keeps both the equity gain and the reach."
+   },
+   {
+    "t": "我会不纳入公共医保，转而监管私立市场：对进口药设价格上限、要求诊所披露融资条款。国家不该给生育设配给，但也不该用所有人的保费给诊所开出空白支票。",
+    "t_en": "I'd leave it out of the public plan and regulate the private market instead, with price caps on imported medication and mandatory disclosure of clinic financing terms. The state should not ration reproduction, but neither should it hand clinics a blank cheque drawn on everyone's premiums."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "This doesn't really concern me; let the parties involved decide it themselves."
+   }
+  ]
+ },
+ {
+  "id": 1238,
+  "scene": "公立医院核磁共振的平均等待时间为十四周。一家私立连锁诊所提议在公立医院内开设两台扫描仪，收费三百元，七天内出结果，并向医院返还收入的 15%；放射科医师可在非工作时间判读这些自费片子。卫生部咨询机构指出，在两个允许此类安排的地区，公立等待时间的中位数在三年内从十一周升至十九周。",
+  "scene_en": "Public MRI waits average 14 weeks. A private clinic chain proposes to open two scanners inside public hospitals, offering a scan within seven days for a fee of 300, and to pay the hospitals 15% of revenue. Radiology consultants would be permitted to read private scans in their off-hours. The health ministry's advisory body notes that in two regions that allowed this, median public waits rose from 11 to 19 weeks within three years.",
+  "options": [
+   {
+    "t": "我会拒绝这项提议。同一批医师、同一台机器、同一栋楼服务两条队伍，必然有一条变慢；咨询机构已经测出是哪一条——公立等待的中位数接近翻倍。",
+    "t_en": "I'd refuse it. The same consultant, the same scanner and the same building cannot serve two queues without one of them slowing, and the advisory body has already measured which one slows: the median public wait nearly doubled."
+   },
+   {
+    "t": "我会允许，并把那 15% 定向用于增加周末的公立扫描时段，合同里写明增加多少小时。正在疼的人如果付得起三百元，就该能付；而这笔收入只有在买来原本不会存在的时段时才值得要。",
+    "t_en": "I'd allow it and put the 15% into additional public scanning hours at the weekend, with a contract specifying how many. A person in pain who can pay 300 should be able to, and the revenue is only worth having if it buys hours that would not otherwise exist."
+   },
+   {
+    "t": "我只在一种条件下允许：两台机器的全部产能合并排程，用一张按病情需要排序的等待名单；付费只能购买公立名单已经放弃的那部分时段。两条名单并排放着，正是那两个地区出现那些数字的原因。",
+    "t_en": "I'd allow it only on condition that the scanners' total capacity is pooled: one waiting list, ordered by clinical need, with the fee buying a faster appointment only out of capacity that the public list has already declined. Two lists side by side is what produced the numbers in those two regions."
+   },
+   {
+    "t": "我会不走私立进入这条路，直接买两台公立扫描仪，用八年期债券筹资。按实际检查量测算，一次三百元大约四年就能收回机器成本；而国家借钱的利率，比这家连锁向病人收取的价格所隐含的资金成本更低。",
+    "t_en": "I'd skip private entry and buy two public scanners outright, funded by a bond repaid over eight years. Three hundred a scan recovers a scanner's cost in about four years at realistic volumes; the state can borrow at a lower rate than the clinic chain charges its patients."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1279,
+  "scene": "一种用于治疗罕见代谢病的药物，适用人群为四百名患者，每人每年费用三十万元。医保方已经连续两年拒付，三名患者因此迁居国外。厂商称这个价格在支撑另外两个候选药的研发管线。一个体量相近的邻国与另外两国联合采购，谈下了四折的价格。",
+  "scene_en": "A drug for a rare metabolic disorder treats 400 patients and costs 300,000 per patient per year. The insurer has refused coverage for two years; three patients have moved abroad. The manufacturer says the price funds a pipeline with two other candidates. A neighbouring country of similar size negotiated 40% off by pooling with two others.",
+  "options": [
+   {
+    "t": "我会由一般税收支付并每年审计临床结果。四百名患者是一个卫生系统点得出名字的数目；一次把三个人逼去国外的拒付，已经造成的折腾比药费更多。",
+    "t_en": "I'd cover it from general taxation and audit the clinical outcomes annually. Four hundred patients is a number a health system can name; a refusal that sends three people abroad has already cost more in disruption than the drug would have."
+   },
+   {
+    "t": "我会维持拒付，把同样的钱投进这一整类疾病的科研资助。每年三千万元，能买四百人十年的用药，也能买十几个实验室去研究机制；这两者里只有一件能在十年之后还留下东西。",
+    "t_en": "I'd hold the refusal and put the same sum into research grants for the whole class of disorders. Thirty million a year buys coverage for 400 people for a decade, or a dozen labs working on the mechanism, and only one of those two outlives the decade."
+   },
+   {
+    "t": "我会以疗效为条件纳入：指标维持在规定区间内才付款，超出则退款。如果药确实有效，这是厂商可以接受的价格；它把争论拉回到药本身，而不是预算科目的那一行。",
+    "t_en": "I'd cover it with an outcome-based contract: payment only while the patient's markers stay in range, refunded if they do not. That is a price the manufacturer can accept if the drug works, and it makes the argument about the drug rather than about the budget line."
+   },
+   {
+    "t": "我会在作任何决定之前，先与邻国联合采购。这个体量的国家单独面对厂商定不了价；三个国家一起就能，而四折正是把「拒付」变成「纳入」的那个数字。",
+    "t_en": "I'd join a pooled purchase with neighbouring states before deciding anything. A country of this size cannot set a price against a manufacturer alone; three of them can, and 40% is the number that turns a refusal into a coverage decision."
+   },
+   {
+    "t": "两边我都不确定，想多听一些再选边。",
+    "t_en": "I'm not sure either way; I'd want to hear more before picking a side."
+   }
+  ]
+ },
+ {
+  "id": 1280,
+  "scene": "髋关节置换的中位等待时间已达十四个月。一项提案允许公立医院的医生在带薪工时之外，用公立手术室接诊自费病人，并把费用的百分之二十五上缴医院。工会认为同一批医生会相应减少在公立名单上的工作量；卫生部指出，去年有百分之三十的骨科医生流向私立医院。",
+  "scene_en": "Median waiting time for a hip replacement is 14 months. A proposal lets surgeons in public hospitals take private patients in public theatres outside their salaried hours, with 25% of the fee going to the hospital. Unions say the same surgeons will simply work less in the public list; the health ministry notes that 30% of orthopaedic surgeons left for private hospitals last year.",
+  "options": [
+   {
+    "t": "我会允许，并把那 25% 专款用于公立手术时段。三成骨科医生已经走了；一条能让剩下七成还留在这栋楼里的规则，比一条纸面上更好看的规则更值钱。",
+    "t_en": "I'd allow it and ring-fence the 25% for public theatre hours. Thirty per cent of the orthopaedic surgeons already left; a rule that keeps the other seventy per cent half in the building is worth more than a rule that reads better on paper."
+   },
+   {
+    "t": "我会禁止，并把等待名单并成一条、严格按临床需要排序、每周公布。在同一条走廊里开第二条队，正是把「等 14 个月」变成「等多久取决于你付得起多少」的方式。",
+    "t_en": "I'd ban it and put the waiting list on a single queue ordered strictly by clinical need, published weekly. A second queue inside the same corridor is how a 14-month wait becomes a wait that depends on what you can pay."
+   },
+   {
+    "t": "我会只允许在独立场所执业，不许用公立手术室。稀缺的不是医生的额外工时，而是手术室和恢复床位；而这两样是公共资金买的。",
+    "t_en": "I'd allow private practice only in separate facilities, not in public theatres. The surgeon's extra hours are not the scarce thing; the theatre and the recovery bed are, and those were bought with public money."
+   },
+   {
+    "t": "我会允许，但把对外售出的手术室时段占比限定在 10%，按月上报。上限把一个没有边界的安排变成可测量的安排；没有它，第一年看着没问题，第四年走廊就分成了两层。",
+    "t_en": "I'd allow it with a 10% cap on the share of theatre time sold privately, reported monthly. A cap converts an open-ended arrangement into a measurable one; without it, the first year looks fine and the fourth year has a two-tier corridor."
+   },
+   {
+    "t": "这个结果与我无利害关系，哪一种我都能接受。",
+    "t_en": "I don't have a stake in this outcome; any of these would sit fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1321,
+  "scene": "某地医保基金年度结余约3亿元，运营方拟把一种罕见病基因筛查纳入报销，单次检测定价4000元，预计覆盖2万人、发现早期病例约160例，但会有约12%的假阳性，带来复查支出和焦虑；该筛查需三次采血、两家独立实验室复核，结果入档后还可能影响未来投保。若纳入，需从现有慢性病用药补贴中挤出8%预算；若不纳入，这批结余可用于扩建社区护理站。你会支持把筛查列入报销目录吗？",
+  "scene_en": "In a certain region the public insurance fund has an annual surplus of about 300 million yuan. The operator proposes covering a rare-disease genetic screening test: a single test costs 4,000 yuan, is expected to reach 20,000 people and detect about 160 early cases, but about 12% of results would be false positives, bringing extra follow-up costs and anxiety. The screening requires three blood draws and review by two independent labs, and entering the result in the record could affect future insurance eligibility. If it is included, 8% of the current chronic-disease drug subsidy budget must be diverted; if not, the surplus could be used to expand community nursing stations. Would you support adding the screening to the reimbursement list?",
+  "options": [
+   {
+    "t": "我会支持纳入报销，因为两万人里多查出约160个早期病例，低收入家庭也能用上，挤出的8%慢病补贴可以用分级诊疗慢慢补回来。",
+    "t_en": "I would support adding it to reimbursement, because 160 extra early cases out of 20,000 people would be found and lower-income families could use it too; the 8% cut in chronic-disease subsidies could be made up gradually through tiered care."
+   },
+   {
+    "t": "我会让家庭自费购买，医保只保基本，因为4000元一次的筛查若由基金全付，会挤占8%慢病用药，自费的人可按收入自愿选择。",
+    "t_en": "I would leave the test to out-of-pocket payment and keep insurance for basic care, because a 4,000-yuan test paid fully by the fund would crowd out 8% of chronic-disease drugs, while self-paying households could choose according to income."
+   },
+   {
+    "t": "我会先设一年试点，用统一数据平台追踪假阳性和复查成本，达标再进目录，这样既不浪费3亿元结余，也不放弃早发现的机会。",
+    "t_en": "I would run a one-year pilot first, tracking false positives and follow-up costs on a unified data platform, and only add it to the list if targets are met, so the 300 million yuan surplus is not wasted while early detection is not given up."
+   },
+   {
+    "t": "我会把决定权交给参保人投票，而不是统一纳入，因为基因信息敏感，12%的假阳性焦虑该由本人权衡，社区护理站是否扩建也该由居民定。",
+    "t_en": "I would let enrollees vote instead of imposing a uniform inclusion, because genetic data are sensitive, the anxiety from 12% false positives should be weighed by each person, and residents should decide whether to expand nursing stations."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1351,
+  "scene": "某地区计划把公立与私立医院的就诊、检验和用药记录接入统一平台，医生在接诊时可直接调取患者过去五年的病历，不必每次征得同意。主管部门估算，这能让重复检查减少约百分之十二，每年节省数亿元支出，急救时也更容易查到过敏史。但一次系统漏洞就可能让数百万人的健康信息外泄。方案要求在“默认接入、个人可申请退出”与“每次调阅都须单独授权”之间二选一。你会支持哪一种安排？",
+  "scene_en": "A region plans to link the records of public and private hospitals, including visits, lab results and prescriptions, into a single platform, so doctors can pull up a patient's past five years of medical history at consultation without asking permission each time. Officials estimate this could cut duplicate testing by about twelve percent, saving hundreds of millions a year, and make allergy histories faster to find in emergencies. But a single system breach could expose the health data of millions. The plan asks you to choose between opt-out enrollment by default and requiring separate consent for every access. Which arrangement do you favor?",
+  "options": [
+   {
+    "t": "我会支持默认接入，因为急救时几秒钟就能查到过敏史，重复检查少了，病人自付的钱也跟着降下来。",
+    "t_en": "I would support opt-out enrollment, because in an emergency an allergy history turns up in seconds, and with fewer duplicate tests patients pay less out of pocket."
+   },
+   {
+    "t": "我会坚持每次调阅都单独授权，因为健康信息泄露出去就收不回来，让人自己握着开关才踏实。",
+    "t_en": "I would insist on separate consent for every lookup, because leaked health information cannot be taken back, and people are safer holding the switch themselves."
+   },
+   {
+    "t": "我会支持默认接入但要求每次调阅留痕、泄露即追责，因为这样省下的钱和可控的风险能同时兼顾。",
+    "t_en": "I would support opt-out enrollment only with an audit trail for every access and real liability for breaches, so the savings and a manageable risk can coexist."
+   },
+   {
+    "t": "我会把这事交给医院和病人自行签约，政府不建统一平台，因为不同机构的安全水平该由市场检验。",
+    "t_en": "I would leave this to contracts between hospitals and patients rather than a government platform, because different providers' security standards should be tested by the market."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1189 @@
+[
+ {
+  "id": 141,
+  "scene": "你租的公寓明年续约，房东说要涨三成，理由是周边都在涨。你工资没动，搬家又麻烦，整栋租客都在发愁。",
+  "scene_en": "The apartment you rented was renewed next year, and the landlord said it would increase by 30%, because the surrounding area was rising. Your salary has not moved, moving is troublesome, and the entire tenant is worried.",
+  "options": [
+   {
+    "t": "我认为政府该对涨幅设上限，不能让房东想涨多少涨多少，租客的基本居住得保住。",
+    "t_en": "I think the government should set a ceiling on the increase, which can not make the landlord want to increase as much as possible, and the tenant's basic residence can be maintained."
+   },
+   {
+    "t": "我觉得租金是供需决定的，房东愿租、租客愿租就行，限价只会让房源更少。",
+    "t_en": "I think the rent is determined by supply and demand, the landlord is willing to rent, the tenant is willing to rent, and the price limit will only make the listing less."
+   },
+   {
+    "t": "我支持用补贴帮低收入租客扛住涨租，而不是直接压房东的价格。",
+    "t_en": "I support subsidies to help low-income tenants cope with rent increases, rather than directly depressing landlord prices."
+   },
+   {
+    "t": "我认为根本办法是多建保障房和出租房，供给上去了租金自然稳。",
+    "t_en": "I think the basic method is to build more affordable housing and rental housing, and the supply has increased and the rent has naturally stabilized."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "scene": "一个新区规划一出，外地投资客连夜排队买房，本地刚需家庭却越来越买不起。要不要给买房设门槛，争论升温。",
+  "scene_en": "As soon as a new district was planned, foreign investment customers lined up overnight to buy a house, but local families just needed it, but they were increasingly unable to afford it. Whether to set a threshold for buying a house and heat up the debate.",
+  "options": [
+   {
+    "t": "我支持限购，把房子留给真正要住的人，不能让投机客炒高所有人的居住成本。",
+    "t_en": "I support the purchase restriction, leaving the house to the people who really want to live, and not letting speculators speculate on the high cost of living for all."
+   },
+   {
+    "t": "我认为买卖是市场行为，限来限去反而扭曲价格，愿买愿卖自由就好。",
+    "t_en": "I think that buying and selling is a market behavior. Limitations and restrictions distort prices instead. It is good to be willing to buy and sell freely."
+   },
+   {
+    "t": "我主张对买了不住、空着的房子征税，用持有成本逼出存量，比限购更精准。",
+    "t_en": "I advocate a tax on houses that can't be bought and are empty, and use the cost of ownership to force stocks out, which is more accurate than limiting purchases."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "scene": "一对年轻夫妻攒不够全款，但又有居住刚需，政府推出“你出一部分、政府持一部分”的共有产权房。有人觉得是雪中送炭，有人觉得多此一举。",
+  "scene_en": "A young couple does not save enough money, but they just need to live, and the government has launched a \"part of you, the government holds part\" of the common property rights housing. Some people think it's charcoal in the snow, and some people think it's too much.",
+  "options": [
+   {
+    "t": "我认为共有产权房该推广，让买不起全套的人先有安稳的家，居住权比产权完整更重要。",
+    "t_en": "I think that common property houses should be promoted, so that people who cannot afford a complete set can have a stable home first, and the right of residence is more important than the integrity of property rights."
+   },
+   {
+    "t": "我觉得市场能解决的没必要政府插手，真有需求自有商品房和租赁去匹配。",
+    "t_en": "I think there is no need for the government to intervene in what the market can solve. There is a real need for private commercial housing and leasing to match."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "scene": "一片城中村要改造，原住户怕被迁到远郊、小生意做不成，开发商算的是地块价值和利润。推土机前，各方的盘算都不一样。",
+  "scene_en": "A village in the city needs to be transformed. The original residents are afraid of being moved to the outskirts and small businesses can not be done. The developer calculates the value and profit of the plot. Before the bulldozer, the calculations of all parties were different.",
+  "options": [
+   {
+    "t": "我主张改造后原住户优先回迁原地，不能让人为城市升级付出被边缘化的代价。",
+    "t_en": "I advocate that the original residents after the transformation should give priority to returning to the original place, and should not make people pay the price of marginalization for urban upgrading."
+   },
+   {
+    "t": "我认为整体开发提质、引入商业配套能带动片区价值，长远看对大家都有利。",
+    "t_en": "I believe that the overall development and quality improvement and the introduction of commercial support can drive the value of the film area, which is beneficial to everyone in the long run."
+   },
+   {
+    "t": "我支持在改造中保留一定比例低价出租房，给低收入群体留一口气的空间。",
+    "t_en": "I support keeping a percentage of low-cost rentals in remodeling to give room for low-income groups."
+   },
+   {
+    "t": "我倾向交给市场做商业开发，效率最高，政府别事事包办。",
+    "t_en": "I tend to leave it to the market for commercial development, which is the most efficient, and the government does other things."
+   },
+   {
+    "t": "我认为改造方案该让居民投票共决，涉及人家生计的事不能少数人拍板。",
+    "t_en": "I think that the renovation plan should be voted on by the residents, and matters involving people's livelihoods can not be decided by a few people."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "scene": "地铁口常睡着几位无家可归的人，路人绕道走，居民投诉影响环境，社工则说他们无处可去。怎么对待这些人，社区分成两派。",
+  "scene_en": "The subway entrance often sleeps a few homeless people, passers-by take detours, residents complain about affecting the environment, and social workers say they have nowhere to go. How these people are treated, the community is divided into two factions.",
+  "options": [
+   {
+    "t": "我认为政府应建收容所，给人一个能洗漱睡觉的地方，比在街头熬着强。",
+    "t_en": "I think that the government should build shelters to give people a place to wash and sleep, rather than struggling in the streets."
+   },
+   {
+    "t": "我主张禁止在公共区域露宿、定期清场，维护市容和他人的通行环境。",
+    "t_en": "I advocate the prohibition of open sleeping in public areas, regular clearance, and the maintenance of the city's appearance and the passage of others."
+   },
+   {
+    "t": "我支持提供低价甚至免费的公共租赁住房，从源头给无家者一个去处。",
+    "t_en": "I support the provision of low-cost or even free public rental housing, giving the homeless a place to go from the source."
+   },
+   {
+    "t": "我觉得露宿多半是个人选择与责任，公共资源不该无限兜底，自己得站起来。",
+    "t_en": "I think that rough sleeping is mostly a personal choice and responsibility. Public resources should not be infinite, and you have to stand up."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 146,
+  "scene": "一片老城区要重新规划，居民对“楼下能不能开咖啡馆、楼上住人”争执不下：有人要烟火气，有人要清静。",
+  "scene_en": "An old town needs to be re-planned. Residents can't help but argue about whether they can open a cafe downstairs or live upstairs. Some people want fireworks and others want quiet.",
+  "options": [
+   {
+    "t": "我赞成居住和商业混合，楼下买菜吃饭、楼上睡觉，街区才有活力也方便。",
+    "t_en": "I am in favor of mixing living and business, buying food downstairs, sleeping upstairs, the neighborhood is vibrant and convenient."
+   },
+   {
+    "t": "我认为居住区就该纯住、把商业隔到别处，图的就是安静不被打扰。",
+    "t_en": "I think that the residential area should be purely lived in, and the business should be separated elsewhere, and the picture is quiet and undisturbed."
+   },
+   {
+    "t": "我倾向一切按城市规划来定，专业部门划好的用途大家照着执行最省争议。",
+    "t_en": "I prefer that everything is determined according to the city plan, and the purpose of the professional department is planned according to the implementation of the most provincial controversy."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "scene": "市里有一笔交通预算，是修更多公交地铁、还是拓宽马路、还是画自行车道，市民意见五花八门，通勤族和开车族各执一词。",
+  "scene_en": "There is a transportation budget in the city. Whether it is to build more bus subways, widen roads, or paint bicycle lanes, the opinions of the public are varied, and commuters and drivers are persistent.",
+  "options": [
+   {
+    "t": "我支持把钱砸在公交和地铁上，载的人多、排放少，惠及的是大多数通勤者。",
+    "t_en": "I support spending money on buses and subways, carrying more people and emitting less, benefiting most commuters."
+   },
+   {
+    "t": "我认为多修路、保畅通最实在，开车的人也是纳税人，路堵了谁都烦。",
+    "t_en": "I think it is most practical to build more roads and keep them unimpeded. The people who drive are also taxpayers. Everyone is annoyed when the roads are blocked."
+   },
+   {
+    "t": "我倾向多画安全自行车道，短途通勤更健康也减碳，城市该给骑行者空间。",
+    "t_en": "I tend to draw more safe bike lanes, short commutes are healthier and less carbon-intensive, and cities should give cyclists space."
+   },
+   {
+    "t": "我觉得交通服务交给市场运营、谁用谁付费最高效，政府别大包大揽。",
+    "t_en": "I think that transportation services are left to the operation of the market, who pays who is the most efficient, and the government is not in a hurry."
+   },
+   {
+    "t": "我主张把线路往郊区辐射，带动新城发展、疏解中心压力。",
+    "t_en": "I advocate radiating the line to the suburbs to drive the development of the new city and relieve the central pressure."
+   },
+   {
+    "t": "我认为投哪条线该看实际客流量数据，钱花在最多人用的地方。",
+    "t_en": "I think which line to put in should look at the actual passenger flow data, and the place where the money is used the most."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "scene": "小区里好几套房子被改成日租民宿，旅客进进出出、半夜喧哗，常住居民不胜其扰，物业却说业主有权处置自己的房。",
+  "scene_en": "Several houses in the neighborhood have been converted into daily rentals. Travelers enter and exit, and there is a loud noise in the middle of the night. Regular residents are disturbed, but the property says that the owner has the right to dispose of his own house.",
+  "options": [
+   {
+    "t": "我支持限制住宅区做短租，保住“住”的性质，别让民宿把小区变成旅馆。",
+    "t_en": "I support restricting short-term rentals in residential areas and preserving the nature of \"living\", and not letting homestays turn neighborhoods into hotels."
+   },
+   {
+    "t": "我认为房子是业主的，租给谁、做不做民宿自己定，邻居不便忍一忍就好。",
+    "t_en": "I think that the house is the owner, who to rent to, do not do the homestay by their own decision, the neighbors are inconvenient to put up with it."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "scene": "一个没电梯的老楼要装电梯，高层老人盼了多年，低层住户却担心采光、噪音和房价。分摊方案的每一笔账都牵动邻里神经。",
+  "scene_en": "An old building without an elevator is to install an elevator. The high-rise elderly have been looking forward to it for many years, but the low-rise residents are worried about lighting, noise and house prices. Neighborhood nerves are involved in every account of the apportionment plan.",
+  "options": [
+   {
+    "t": "我认为装电梯全楼受益、费用大家平摊最公平，低层也享受了房产增值。",
+    "t_en": "I think that installing the elevator benefited the whole building, the cost was evenly shared, and the lower floors also enjoyed the added value of the property."
+   },
+   {
+    "t": "我支持让高层多出资、低层免征，谁用得多谁多出，大家才服气。",
+    "t_en": "I support letting the high level invest more and the low level exempt from levy, who uses more and who spends more, everyone will be convinced."
+   },
+   {
+    "t": "我主张政府补贴一部分，减轻居民负担，毕竟便利老人是公共好事。",
+    "t_en": "I advocate partial government subsidies to reduce the burden on residents. After all, it is a public good to facilitate the elderly."
+   },
+   {
+    "t": "我认为低层住户的反对权该被尊重，不能靠多数票硬压少数人的合理顾虑。",
+    "t_en": "I believe that the right of low-level residents to oppose should be respected, and the legitimate concerns of the minority cannot be suppressed by the majority vote."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "scene": "一片滨江地块要开发，方案在公示，但普通市民看不懂图纸，有人想提意见却不知从哪开口。规划到底谁说了算，引发了讨论。",
+  "scene_en": "A plot of riverside land needs to be developed, and the plan is publicized, but ordinary citizens can't read the drawings. Some people want to make comments, but they don't know where to start. Who is in charge of the planning, which triggered the discussion.",
+  "options": [
+   {
+    "t": "我主张重大规划开公众听证，让住在这的人有发言权，而不只是看公示。",
+    "t_en": "I advocate major planning for public hearings, so that people living here have a say, not just publicity."
+   },
+   {
+    "t": "我认为城市是专业活，交给规划专家定最科学，外行参与容易情绪化。",
+    "t_en": "I think the city is a professional job, leave it to the planning experts to determine the most scientific, and the layman's participation is easy to be emotional."
+   },
+   {
+    "t": "我倾向由政府统筹拍板，效率高、能平衡各方，也便于执行落地。",
+    "t_en": "I prefer to be coordinated by the government, which is efficient, balanced, and easy to implement."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 351,
+  "scene": "你所在城市酝酿房租指导价，房东说会撤房降供给，租客说终于能喘气。你正租房，也理解房东的账。",
+  "scene_en": "Your city is brewing rent guidance prices. The landlord said that he would evacuate the house to reduce supply, and the tenant said that he can finally breathe. You are renting and understand the landlord's account.",
+  "options": [
+   {
+    "t": "我支持管制，房租不能任人喊。",
+    "t_en": "I support regulation, rent can not be shouted."
+   },
+   {
+    "t": "我反对管制，房东有权定自己的价。",
+    "t_en": "I am against regulation and hosts have the right to set their own prices."
+   },
+   {
+    "t": "我支持只管涨幅不管绝对价。",
+    "t_en": "I support an increase regardless of the absolute price."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 352,
+  "scene": "老楼加装电梯投票，高层住户极力推动，一二楼担心采光噪音和房价受损坚决反对。你住中间层，两边都要顾及。",
+  "scene_en": "The old building was voted on by installing elevators, and high-rise residents pushed hard. The first and second floors were firmly opposed to the lighting noise and damage to house prices. You live in the middle floor, take care of both sides.",
+  "options": [
+   {
+    "t": "我投赞成，老人上下楼太难。",
+    "t_en": "I voted yes, it was too difficult for the old man to go up and down the stairs."
+   },
+   {
+    "t": "我投反对，低层权益不能牺牲。",
+    "t_en": "I vote no, low-level rights and interests cannot be sacrificed."
+   },
+   {
+    "t": "我提议高层补偿低层再装。",
+    "t_en": "I propose to compensate the upper floor for the lower floor refit."
+   },
+   {
+    "t": "我主张政府出钱补低层损失。",
+    "t_en": "I advocate that the government pay for the low-level losses."
+   },
+   {
+    "t": "我建议先装外挂梯试运行。",
+    "t_en": "I recommend first installing a hanging ladder for trial operation."
+   },
+   {
+    "t": "我弃权，让直接利益相关方定。",
+    "t_en": "I abstain and let the direct stakeholder decide."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 353,
+  "scene": "街道要改造一条商业街，方案由上面的设计院出，居民只能在公示期提意见。你希望参与更早。",
+  "scene_en": "The street needs to be transformed into a commercial street. The plan is out of the design institute above, and residents can only give their opinions during the publicity period. You want to get involved earlier.",
+  "options": [
+   {
+    "t": "我要求从设计阶段就开居民会。",
+    "t_en": "I asked for a residents' meeting from the design stage."
+   },
+   {
+    "t": "我信任专业设计，公示够了。",
+    "t_en": "I trust professional design, enough publicity."
+   },
+   {
+    "t": "我建议做线上征集让更多人发声。",
+    "t_en": "I recommend doing an online call for more voices."
+   },
+   {
+    "t": "我主张按多数住户票决方案。",
+    "t_en": "I advocate a majority vote solution."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 452,
+  "scene": "一片老城区房屋结构老化、管线陈旧。方案一是原样修缮加固，成本高、户型仍不便利；方案二是整体拆除新建，居民可分到更大更安全的房子。",
+  "scene_en": "In an old part of the city, the buildings are structurally worn and the pipes are outdated. Option one is to repair and reinforce them as they are: costly, and the floor plans stay inconvenient. Option two is to demolish and rebuild entirely, in which case residents would get larger and safer homes. The neighborhood lanes would not survive the second option, and the people who have lived there longest are the ones least sure they want to trade the streets they know for more square meters.",
+  "options": [
+   {
+    "t": "我支持保护性修缮，街巷的样子和记忆一旦推平就再也长不回来。",
+    "t_en": "I support protective renovation. Once the look and the memory of those lanes are bulldozed, they never grow back."
+   },
+   {
+    "t": "我支持拆除新建，先让人住上安全宽敞的房子，情怀不能当墙用。",
+    "t_en": "I support demolition and rebuilding. Get people into safe, roomy housing first; nostalgia is not something you can build a wall out of."
+   },
+   {
+    "t": "我支持由原住户投票决定，并写死回迁比例和时限。",
+    "t_en": "I support letting the original residents vote on it, with the proportion of returning units and the deadline written in and fixed."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 453,
+  "scene": "住宅楼里越来越多房子被改成按天出租的民宿，游客进出频繁。房东说这是自己的房子，长住居民抱怨门禁形同虚设、租金还被抬高。",
+  "scene_en": "More and more flats in our block are being converted into short-term holiday lets, with tourists coming and going at all hours. The owners say it is their own property; long-term residents complain that the door security now means nothing and that rents have been pushed up.",
+  "options": [
+   {
+    "t": "我支持允许，房子是私产，怎么用、租给谁由所有者决定。",
+    "t_en": "I support allowing it. A flat is private property, and the owner decides how it is used and to whom it is let."
+   },
+   {
+    "t": "我支持全面禁止，短租既推高租金又把住宅楼变成半个旅馆。",
+    "t_en": "I support a full ban. Short lets both push up rents and turn a residential block into half a hotel."
+   },
+   {
+    "t": "我支持允许但需同层邻居书面同意，并限制每年出租天数。",
+    "t_en": "I support allowing it only with written consent from neighbours on the same floor, and a cap on days let per year."
+   },
+   {
+    "t": "我支持允许但征收高额附加税，用来补贴长租房源。",
+    "t_en": "I support allowing it with a steep surcharge, used to subsidise long-term rental supply."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 454,
+  "scene": "城市考虑把中心几条街划为全天无机动车区，只留步行与自行车。周边商户担心客流下降，居民则期待更安静的街道。",
+  "scene_en": "The city is considering turning several central streets into car-free zones around the clock, keeping them open only to pedestrians and bicycles. Shopkeepers nearby worry that passing trade will fall once people can no longer drive up and park outside. Residents, on the other hand, have been waiting years for streets that are quieter, cleaner, and safe to walk along in the evening.",
+  "options": [
+   {
+    "t": "我支持划为无车区，街道本来就该先属于走路的人。",
+    "t_en": "I support making them car-free. A street should belong first of all to the people walking on it."
+   },
+   {
+    "t": "我反对，通勤和小商户的进货会一起变难，代价落在最扛不住的人身上。",
+    "t_en": "I oppose it. Commuting and small shops' deliveries both get harder, and the cost lands on the people least able to carry it."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 506,
+  "scene": "你居住的老城区有一片建于上世纪五十年代的低矮居民区，建筑老化但社区氛围浓厚，许多三代同堂的家庭在此生活。城市规划局提出整体拆迁方案，将在此建设高密度商业综合体和现代住宅，声称能提升城市形象和土地效率。原居民将被安置到远郊的新建小区。社区召开居民大会，你被推选为居民代表。",
+  "scene_en": "In the old part of the city where you live there is a low-rise neighborhood built in the 1950s. The buildings are aging but the community is close, and many families have three generations living there. The planning bureau has proposed demolishing the whole area for a high-density commercial complex and modern housing, arguing it would improve the city's image and land efficiency. The original residents would be relocated to new developments on the far outskirts. A residents' meeting has been called, and you have been chosen to represent them.",
+  "options": [
+   {
+    "t": "我会反对拆迁，社区的社会纽带和集体记忆无法用金钱衡量，城市不应该只为效率牺牲人的生活。",
+    "t_en": "I would oppose the demolition. The social ties and collective memory of a community cannot be measured in money, and a city shouldn't sacrifice people's lives just for efficiency."
+   },
+   {
+    "t": "我会支持改造，老旧建筑存在安全隐患，城市更新能带来更好的基础设施和经济发展机会。",
+    "t_en": "I would support redevelopment. Old buildings carry real safety risks, and urban renewal can bring better infrastructure and economic opportunities."
+   },
+   {
+    "t": "我会要求在原址进行微改造而非整体拆除，保留建筑外观和街巷格局，同时改善内部设施。",
+    "t_en": "I would demand micro-renovation in place instead of wholesale demolition: keep the building facades and the street layout, while improving the interiors."
+   },
+   {
+    "t": "我认为补偿标准必须包括未来房价差异和搬迁成本，不能让居民为城市升级承担代价。",
+    "t_en": "I think the compensation standard must cover the future difference in property values and the cost of moving. Residents shouldn't bear the price of the city's upgrade."
+   },
+   {
+    "t": "我会提议引入社区规划师和居民共同设计更新方案，让受影响的居民参与决策而非被动接受。",
+    "t_en": "I would propose bringing in community planners to design the renewal together with residents, so the people affected take part in the decision instead of just accepting it."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 526,
+  "scene": "你住在一栋上世纪八十年代建成的老小区，六层无电梯。楼里半数住户是行动不便的老人，爬楼梯日益艰难。加装电梯的提案已讨论多年，但一楼和二楼的住户坚决反对，理由是电梯会影响他们的采光、产生噪音，而且他们用不上却要分摊费用。高层住户则认为低层在阻碍改善性需求，双方僵持不下。",
+  "scene_en": "You live in a 1980s six-storey walk-up with no lift. Half the residents are elderly and find the stairs harder every year. Adding a lift has been discussed for years, but households on the first and second floors firmly oppose it: it would block their light, make noise, and they would pay a share for something they cannot use. Those on the upper floors say the lower floors are blocking a needed improvement, and neither side will move.",
+  "options": [
+   {
+    "t": "我会支持高层老人，加装电梯是基本的适老化改造，低层应该顾全大局，对采光和噪音的影响可以通过技术方案缓解，不应让少数人利益阻碍整体改善。",
+    "t_en": "I would side with the elderly upstairs. Installing a lift is basic age-friendly adaptation and the lower floors should consider the bigger picture; the effects on light and noise can be mitigated with technical solutions, and a minority's interests should not block an overall improvement."
+   },
+   {
+    "t": "我尊重低层住户的产权和利益，加装电梯确实改变了他们购房时的预期，应该给予合理补偿，或者让高层多分摊费用，不能强制推行。",
+    "t_en": "I respect the lower-floor households' property rights and interests. Installing a lift does change what they expected when they bought, so they deserve reasonable compensation, or the upper floors should carry more of the cost. It should not be forced through."
+   },
+   {
+    "t": "我认为需要政府补贴和统筹方案，老旧小区改造不能全靠业主扯皮，公权力应该介入协调并提供资金支持，让电梯加装变成公共工程而非私人纠纷。",
+    "t_en": "I think government subsidy and overall planning are needed. Redeveloping old compounds cannot rest on owners arguing it out; public authority should step in to coordinate and provide funding, turning lift installation into a public works project rather than a private dispute."
+   },
+   {
+    "t": "我会提议装外置式小型电梯，只停靠奇数层或每隔一层停靠，减少对低层的影响，同时让费用分摊更灵活，尽量找折中方案。",
+    "t_en": "I would propose an external compact lift serving only odd floors or every second floor, reducing the impact on the lower floors and making cost-sharing more flexible, looking for a compromise wherever possible."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 555,
+  "scene": "市政府宣布在一个中上收入街区建设200套保障性住房，以减少居住隔离、让低收入家庭能进入更好的学区和交通圈。当地居民迅速组织抗议，理由是房价会跌、学校会挤、街区氛围会被改变。规划局面临决定：按原方案推进、缩减规模、还是把项目移到地价更低的区域。",
+  "scene_en": "The city government has announced two hundred units of social housing in an upper-middle-income neighborhood, to reduce residential segregation and let low-income families reach better schools and transit. Local residents quickly organized protests on the grounds that property values will fall, schools will be crowded and the character of the neighborhood will change. The planning bureau faces a decision: push ahead with the original plan, scale it down, or move the project to an area where land is cheaper.",
+  "options": [
+   {
+    "t": "我会坚决支持建设——居住融合是打破贫困循环的关键，富裕街区不应靠排挤保障房来独占好学校和好交通。",
+    "t_en": "I would firmly support building it. Residential integration is the key to breaking the cycle of poverty, and wealthy neighborhoods should not monopolize good schools and good transit by shutting social housing out."
+   },
+   {
+    "t": "我会支持当地居民——街区有权维护自己的居住品质和房价，政府不该用社会实验去覆盖本地居民的真实意愿。",
+    "t_en": "I would side with the local residents. A neighborhood has a right to protect its living quality and its property values, and the government should not override the real wishes of the people who live there with a social experiment."
+   },
+   {
+    "t": "我会支持缩减规模版本，同时要求开发商同步出资扩建学校和基础设施，让现有居民不承担改造成本。",
+    "t_en": "I would support the scaled-down version, while requiring the developer to fund the expansion of schools and infrastructure at the same time, so that existing residents do not carry the cost of the change."
+   },
+   {
+    "t": "我认为真正该做的是在所有片区按比例配建保障房，而不是硬塞进一个街区——分散建设才公平，也更容易被接受。",
+    "t_en": "I think what should really be done is to require a proportional share of social housing in every district, rather than forcing it into one neighborhood. Dispersed building is fairer and easier to accept."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 599,
+  "scene": "老城「三坊七巷」片区的限高令已执行四十年，青瓦坡顶的天际线保存完好，但核心区一套五十平米老屋住着三代人、无独立厨卫的现象也保存完好。市规划院的新方案提议：片区东侧三分之一放开限高，建设高密度可负担住宅，以十年时间将轮候家庭迁入；建筑遗产学界则警告，天际线一旦破口，整个片区的历史叙事就断了。规划展上留言簿两边都写满了。",
+  "scene_en": "The height limit in the old town's Sanfang Qixiang quarter has held for forty years. The grey-tiled pitched roofline is intact, and so is the fact that a fifty-square-metre flat in the core area houses three generations with no kitchen or bathroom of its own. The planning institute's new proposal would lift the limit on the eastern third of the quarter to build high-density affordable housing and move waiting families in over ten years. Architectural heritage scholars warn that once the skyline is breached, the whole district's historical narrative breaks. Both sides have filled the comment book at the planning exhibition.",
+  "options": [
+   {
+    "t": "我会支持放开限高：遗产保护不能以几代人的居住尊严为代价。历史街区的「原真性」如果只剩屋顶轮廓，而住进去的人换了一茬又一茬的有钱人，那保护下来的不过是布景。老城首先得是一座活着的、普通人住得起的城。",
+    "t_en": "I would support lifting the limit. Heritage protection cannot be paid for with the housing dignity of several generations. If the authenticity of a historic district is reduced to a roofline while the people living inside are replaced by successive waves of the wealthy, what is preserved is only a stage set. An old town must first be a living town that ordinary people can afford."
+   },
+   {
+    "t": "我会反对放开限高，主张在别处建新城：天际线是四百年才长成的一件整体作品，破口就是毁灭，且不会再有第二次机会。可负担住房可以也应该建在交通便利的新区——用地铁和配套解决，而不是拆解唯一的老城。",
+    "t_en": "I would oppose lifting the limit and argue for building a new town elsewhere. The skyline is a single work that took four hundred years to grow; a breach is destruction, and there is no second chance. Affordable housing can and should be built in well-connected new districts, solved with metro lines and services rather than by dismembering the only old town."
+   },
+   {
+    "t": "我会支持一个受严格约束的折中：放开区域再砍半、限高从四十米压到二十米、新建筑必须采用传统材料与退台设计，并以法定图则永久锁定其余轮廓。承认要动，但把动的幅度交给最严格的图纸。",
+    "t_en": "I would support a strictly constrained compromise: halve the released area again, cut the height limit from forty metres to twenty, require traditional materials and setback terraces for new buildings, and lock the remaining outline permanently in the statutory plan. Accept that change will happen, but let the strictest drawings set its extent."
+   },
+   {
+    "t": "我会主张先动另一块蛋糕：把全市分散的存量空置房、停工楼盘和机关大院闲置用地清出来改建可负担住房，再回头看老城究竟还剩多少真实缺口。老城的压力，不该是土地惰性的替罪羊。",
+    "t_en": "I would argue for cutting a different cake first: clear the city's scattered vacant homes, stalled projects and idle institutional land for conversion into affordable housing, then come back and see how much real shortfall is left in the old town. The old town's pressure should not be the scapegoat for inertia over land."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 600,
+  "scene": "云栖巷是大学城旁的老社区，三年间近四分之一的住房被改成了短租民宿，房租涨了六成，长租的陪读家庭和退休教师陆续搬离。楼道里拖着行李箱的游客深夜喧哗，房东们则组建了「房东权益群」，认为自己的房子如何使用是产权范围内的自由。街道拟出台「短租牌照限额+每年出租上限九十天」的新规，听证会前夜，两边的群里都在动员发言。",
+  "scene_en": "Yunqi Lane is an old neighbourhood next to the university district. In three years nearly a quarter of its homes have been converted into short-term rentals, rents have risen by sixty percent, and the families who rented long term to be near their children's school, along with retired teachers, have been moving out one by one. Tourists drag their suitcases through the stairwells late at night, making noise. The landlords, meanwhile, have set up a landlords' rights group, arguing that how they use their own property is a matter of ownership. The subdistrict plans a new rule: a cap on short-term rental licences and a maximum of ninety days' letting a year. The night before the hearing, both groups are mobilising speakers.",
+  "options": [
+   {
+    "t": "我会支持严格限额：住宅社区的存在靠的是住民之间的稳定预期，当邻居变成每周更换的陌生人，社区的治安、噪音、学校生源就一起塌了。产权从来不是绝对的——你的房子在社区里，就继承了社区的义务。",
+    "t_en": "I will support strict caps. A residential community exists on the stable expectations neighbours have of one another; when neighbours become strangers who change every week, safety, noise and school enrolment all collapse together. Ownership was never absolute: your house sits inside a community, and it inherits the community's obligations."
+   },
+   {
+    "t": "我会反对限额：房子是我的，租给谁、租多久是我的自由。短租让普通房主第一次分享到了旅游经济，而限额会压缩房主的收益空间、同时保住酒店和长租中介的既有份额。我倾向管噪音和扰民行为本身——对行为执法，别对用途设禁。",
+    "t_en": "I will oppose the cap. The house is mine, and who I rent it to and for how long is my freedom. Short-term letting is the first time ordinary owners have had a share of the tourism economy, and a cap squeezes owners' returns while protecting the existing share of hotels and letting agents. I would rather regulate the noise and the nuisance itself: enforce against behaviour, do not ban a use."
+   },
+   {
+    "t": "我会支持限额，但配套市场机制：牌照通过拍卖发放，收益全部注入本社区的可负担长租改造；对把唯一自住房做短租的房东减免限制。让短租的利润反哺被它挤出的长租市场——疏导比堵截有效，钱要回到社区。",
+    "t_en": "I will support a cap, with a market mechanism attached: licences issued by auction, with all proceeds going into converting homes in this neighbourhood into affordable long-term rentals, and relief for owners who are letting out their only home. Let the profit from short-term letting feed the long-term market it has squeezed out. Channelling works better than blocking, and the money should come back to the community."
+   },
+   {
+    "t": "我会建议先做数据、再做规则：短租占比、租金涨幅、投诉记录按楼栋公开，同时给社区自治的工具——业委会可经三分之二表决为本楼设定更严的公约。城市的规则不必一刀切，让每一栋楼在底线上长出自己的规矩。",
+    "t_en": "I will propose doing the data first and the rules second: publish short-term rental share, rent increases and complaint records building by building, and give the community the tools to govern itself, with owners' committees able to set stricter rules for their own building by a two-thirds vote. City rules do not have to be uniform; let each building grow its own rules on top of the floor."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 645,
+  "scene": "你住的六层老楼经鉴定为局部危房，需要全体业主同意加固，费用按面积分摊。方案、报价和图纸公示了大半年，二十四户里二十二户签了字，卡住的是两户：一户常年旅居海外，电话联系上一次后要求改成只按一半出资；另一户是八十六岁的独居老人，名下只有这套房和每月三千出头的退休金，她签了字就意味着未来四年要靠借钱吃饭。街道给的期限还剩一个月。",
+  "scene_en": "The six-storey building you live in has been assessed as partially unsafe, and reinforcing it requires the consent of every owner, with the cost split by floor area. The plan, the quotes and the drawings have been posted for over half a year, and twenty-two of the twenty-four households have signed. Two are holding it up. One owner lives abroad all year and, after a single phone call, wants to pay only half. The other is an eighty-six-year-old woman living alone, whose only assets are this flat and a pension of just over three thousand a month; signing means borrowing to eat for the next four years. The subdistrict's deadline is a month away.",
+  "options": [
+   {
+    "t": "我会推动申请代建代修：由区属平台先行垫资，房屋出售或继承时清偿。一栋楼的安全不该挂在两户人的现金流上，更不该让一位老人替别人的账单付——既危险又不体面。",
+    "t_en": "I will push for a build-and-repair-on-behalf arrangement: a district-owned platform advances the money, repaid when the flat is sold or inherited. The safety of a building should not hang on the cash flow of two households, and an old woman should certainly not be paying other people's bills. It is dangerous, and it is indecent."
+   },
+   {
+    "t": "我会组织邻居筹措老人的份额，公开认捐到付清为止。这是共同体最初级的样子：谁也没有这个义务，但邻里能让命运的差别不要这么硬，也让老阿姨留在她住了四十年的家里。",
+    "t_en": "I will organise the neighbours to raise the old woman's share, with an open pledge list until it is covered. This is what a community looks like at its most basic: nobody is obliged to do it, but neighbours can make the lottery of fate a little less harsh, and let her stay in the home she has lived in for forty years."
+   },
+   {
+    "t": "我会坚持按原有比例执行，只给海外业主追加一次书面催告并公告到期视为同意。规则既然是大家定的，就不能因为一户不方便而重写。照顾弱者的钱该从税收出，而不是从邻居口袋里出。",
+    "t_en": "I will insist on applying the original proportions, with one further written notice to the overseas owner and a public announcement that expiry counts as consent. If the rules were set by everyone, they cannot be rewritten because one household finds it inconvenient. Money to look after the vulnerable should come from taxation, not from neighbours' pockets."
+   },
+   {
+    "t": "我会先去要求街道列出政策工具清单——公积金提取、维修资金应急通道、公租房临时周转——把合规可行的办法完整摆到两户面前。很多人不是不讲理，是没人告诉他们有哪些路可以走。",
+    "t_en": "I will go and ask the subdistrict for a full list of the policy tools available: housing fund withdrawal, the emergency channel for maintenance funds, temporary public rental housing. Put every lawful, workable option in front of the two households. A lot of people are not being unreasonable; nobody has told them which roads are open."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 721,
+  "scene": "你所在的老破小小区纳入改造，方案二选一：政府全资翻新外观但回收部分公共空间建车位；或居民自筹加政府补贴保住花园。作为业主你投哪票，是要面子还是要里子？，面子工程和小区的绿荫之间，你这一票卖给谁？，你那点念想又值几斤几两分量？",
+  "scene_en": "Your rundown old compound has been included in a renovation program, with two options: the government pays for a full exterior facelift but takes back some of the common space for parking, or the residents contribute with a government subsidy and keep the garden. As an owner, which way do you vote: face or substance? Between the showcase project and the shade in the compound, who do you sell your vote to? And how much is that bit of sentiment of yours actually worth?",
+  "options": [
+   {
+    "t": "选政府全资，公共设施本就该政府兜，车位缓解停车难更实用，花园可以以后再说，天天抢车位打架比没花看更闹心。",
+    "t_en": "Pick government-funded; public facilities should be covered by the state, and parking eases a real pain—the garden can wait; daily parking fights annoy more than lacking flowers."
+   },
+   {
+    "t": "保花园，居民自筹留绿地对邻里感情和儿童玩耍重要，不能全交给政绩式的外立面，刷红的墙不如孩子脚下有块草。",
+    "t_en": "Keep the garden; resident-funded green space matters for neighborly bonds and kids' play, and we shouldn't hand it all to facade-focused vanity projects—red walls beat no grass under kids' feet."
+   },
+   {
+    "t": "我的房子我做主，若多数要车位我跟着走，个人偏好拗不过小区整体决定，少数服从多数别为片绿地把业委会搅散。",
+    "t_en": "My home, my call—but if the majority wants parking I'll follow; personal preference can't override the community's overall decision; don't let one green patch split the owners' committee."
+   },
+   {
+    "t": "关键看哪项更增值，房产是最大资产，选能抬高房价的方案才算聪明业主，外观新、车位足的房子转手就是硬通货。",
+    "t_en": "What matters is which raises value; property is my biggest asset, so pick the plan that lifts prices—a refreshed facade with parking is hard currency at resale, the smart owner's move."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 722,
+  "scene": "你刚工作三年攒了首付，老家父母劝你回小城买大房子安稳，同事劝你留一线城市租房拼机会。面临「定居何处」你更认同哪种活法，安稳与可能之间怎么选？，安稳的小城和拼搏的一线之间，你的人生落点在哪？，这落点你敢不敢现在就一锤定音？",
+  "scene_en": "After three years of work you have saved a down payment. Your parents back home urge you to return to a smaller city, buy a big flat and live securely; colleagues urge you to stay in the tier-one city, rent and chase opportunities. Faced with the question of where to settle, which way of living do you identify with more, and how do you choose between security and possibility? Between a steady small town and a striving metropolis, where does your life land, and dare you settle it with one stroke now?",
+  "options": [
+   {
+    "t": "留一线租房，机会和视野是无形资产，年轻时该闯，房子晚几年买不迟，把首付拿去投资自己比困在水泥里值。",
+    "t_en": "Stay in the tier-1 city renting; opportunity and perspective are intangible assets, and youth is for striving—buying a home can wait; spend the down payment on yourself, not trapped in concrete."
+   },
+   {
+    "t": "回小城买房，安稳和可负担的生活更重要，不拿半生给房贷当奴隶才叫清醒，有瓦遮头比虚无缥缈的上升更踏实。",
+    "t_en": "Return to the small city and buy; stability and affordable living matter more, and not enslaving half your life to a mortgage is the clear-headed choice—a roof beats vague upward mobility."
+   },
+   {
+    "t": "城市应多建保障房和租购同权，让年轻人不必二选一，用公共政策托底选择自由，别让房价替每个人安排人生。",
+    "t_en": "Cities should build more affordable housing and equalize renting and buying rights, so youth needn't choose one or the other—let public policy underwrite that freedom, not let prices plan everyone's life."
+   },
+   {
+    "t": "哪赚钱去哪，我跟着工作机会走，房子只是落脚处，别被「安家」的执念绑住，哪天外派哪天抬腿就走才自由。",
+    "t_en": "I go where the money is; I follow job opportunities, and a home is just a foothold—don't let the fixation on 'settling down' tie me down; freedom is packing up when transferred."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 723,
+  "scene": "你们楼要装电梯，低层住户嫌没用还挡光、不愿摊钱，高层老人上下楼困难坚决要装。僵持不下时你作为中层住户怎么斡旋，这台电梯装还是不装？，老人的电梯和底楼的阳光打架，你这个中间层怎么和稀泥？，这碗水你又怎么端才不洒一地？",
+  "scene_en": "Your building is installing a lift. The lower floors say it is no use to them and blocks their light, and refuse to contribute; the elderly on the upper floors cannot manage the stairs and insist it goes ahead. With the two sides deadlocked, how do you, living in the middle, broker it? Does the lift get built or not, and how do you hold the balance without spilling it?",
+  "options": [
+   {
+    "t": "支持装并让高层多出资、低层获补偿，用「谁受益谁多付」的市场化分摊化解矛盾，老人下楼晒太阳的权利也该被算进去。",
+    "t_en": "Support installing it with upper floors paying more and lower floors compensated—resolve the conflict via 'who benefits pays more'; elders' right to go downstairs for sun should count too."
+   },
+   {
+    "t": "反对强制，低层物权应被尊重，不能靠多数投票剥夺少数对共有部分的否决，得自愿达成一致，否则楼里从此结成死仇。",
+    "t_en": "Oppose coercion; lower-floor property rights deserve respect, and a majority vote can't strip a minority's veto over common parts—consensus must be voluntary, or the building turns to feud."
+   },
+   {
+    "t": "政府应给老旧小区电梯补贴并出标准方案，把邻里扯皮转化为公共工程而非内耗，别让一栋楼的私事耗光邻里情。",
+    "t_en": "Government should subsidize elevators in old neighborhoods with a standard plan, turning neighbor bickering into public works instead of internal friction—don't let one building's affair exhaust good will."
+   },
+   {
+    "t": "我中立，装不装都行，只要别让我额外多出钱、别吵得整栋不得安生就谢天谢地，电梯对我上下楼本就无所谓。",
+    "t_en": "I'm neutral; install or not, either way, as long as I'm not asked for extra money and the building isn't torn apart by arguments, I'm grateful—an elevator barely affects my floors anyway."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 724,
+  "scene": "你们市中心一块地政府原计划建保障房，后改规划建商务地标以拉升税收。刚需青年骂「又给富人腾地」，招商方说「产业起来才能养城市」。你支持改规划吗，民生与税基孰先？，税收的天际线和刚需的炕头之间，你偏哪边？",
+  "scene_en": "A plot in the city center was originally planned for affordable housing, but the plan has been changed to a commercial landmark to raise tax revenue. Young people who need a first home say the land is being cleared for the rich again; the investment office says the city can only be sustained once industry takes off. Do you support changing the plan? Between the skyline of tax revenue and a first home of one's own, which side are you on?",
+  "options": [
+   {
+    "t": "反对，保障房是民生底线，为税收牺牲刚需是把公平让位于GDP的短视，年轻人住不起的城市繁华得再好看也是空壳。",
+    "t_en": "I oppose it; affordable housing is a livelihood floor, and sacrificing need-based demand for tax revenue is short-sighted, trading fairness for GDP—a city's glitter is hollow if youth can't live there."
+   },
+   {
+    "t": "支持，产业和商业税基才能反哺公共服务，长远看地标带动的就业惠及所有人，光建保障房没有税连物业都养不起。",
+    "t_en": "I support it; industry and commercial tax base ultimately funds public services, and the jobs a landmark draws benefit everyone in the long run—only affordable housing with no tax can't even fund its upkeep."
+   },
+   {
+    "t": "应要求配建比例，商务地标里强制留足保障房指标，用规制把发展与民生绑在一起，不能只顾天际线不顾人间的炕。",
+    "t_en": "Require a build ratio—mandate enough affordable units within the commercial landmark, binding development and livelihood together by regulation; don't mind the skyline while ignoring people's beds."
+   },
+   {
+    "t": "我反正买不起这片的房，建啥都跟我无关，只盼别因此把周边物价房租再炒高，别让我这租客被赶上更远的郊外。",
+    "t_en": "I can't afford a place here anyway, so what's built is irrelevant to me; I just hope it doesn't further inflate local prices and rents and push this tenant farther to the suburbs."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 725,
+  "scene": "你租的公寓房东突然要卖房、限你一个月搬走，合同里违约金条款模糊。中介建议你「认栽赶紧找房」，你朋友建议你「据理硬刚」。你怎么应对这突如其来的扫地出门？，突然被扫地出门的你，是硬刚到底还是认栽走人？，真到了卷铺盖那天你心里怕不怕？",
+  "scene_en": "Your landlord suddenly wants to sell the flat you rent and gives you one month to leave, while the penalty clause in the contract is vague. The agent advises you to accept it and find somewhere fast; your friend advises you to stand your ground on the contract. How do you respond to being thrown out at short notice? Now that you are being pushed out, do you fight it to the end or accept it and go, and are you actually afraid as you pack?",
+  "options": [
+   {
+    "t": "硬刚，依法合同未到期就不能赶人，宁可走仲裁也要守住租客的合法居住权，退一步房东下次更敢随便撵人。",
+    "t_en": "I'll stand firm; by law a lease can't be terminated early, and I'd rather arbitrate than surrender a tenant's legal right to housing—give in and the landlord dares evict at will next time."
+   },
+   {
+    "t": "认栽搬走，和房东耗时间精力不值当，市场里下一个房子总找得到，别因口气误事，拖着不走还得搭上误工费更亏。",
+    "t_en": "I'll take the loss and move; fighting the landlord isn't worth the time and energy, and another place can be found—don't let pride spoil things; staying costs lost wages, worse deal."
+   },
+   {
+    "t": "应推动租客协会集体议价与法律援助，让个体面对房东时不至于孤立无援，一个人的合同糊涂坑的是一片租房人。",
+    "t_en": "We should build a tenants' association for collective bargaining and legal aid, so individuals facing landlords aren't left isolated—one vague contract traps a whole renting class."
+   },
+   {
+    "t": "跟房东谈笔补偿，多给俩月过渡加搬家费就走人，用钱买平事最省心，拿钱找好房比跟中介对骂体面得多。",
+    "t_en": "I'll negotiate compensation—two extra months and a moving fee, then leave; buying peace with money is easiest, and taking cash to find a good place beats cursing the agent."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 833,
+  "scene": "一座 40 万人口的城市里，有 3000 户家庭排在保障房队列上，同时有 11000 套空置房产业主并不在本地居住。议会正在权衡四项工具：随空置年限递增的收费；对房东要价的封顶；为任何包含低于市场价房源的项目开设快速审批通道；以及要求大型项目预留一定比例租金受控房源。专家组内的住房经济学家对哪一项会改变行为、哪一项只增加文书，意见并不一致。",
+  "scene_en": "A city of 400,000 has 3,000 households on its social housing wait and 11,000 empty units held by owners who live elsewhere. The council is weighing four instruments: a charge that rises with each year a unit sits empty; a cap on what a landlord may ask; a fast-track permitting office for any project that includes below-market units; and a rule obliging large projects to reserve a share of units at controlled rents. Housing economists on the panel disagree about which one changes behaviour rather than paperwork.",
+  "options": [
+   {
+    "t": "我会引入随空置年限递增的收费：随持有时间增长的持有成本，会改变把房子空着的算式。",
+    "t_en": "I would introduce the charge that rises each year a unit sits empty; a holding cost that grows with time changes the arithmetic of leaving a flat unused."
+   },
+   {
+    "t": "我会对房东要价设上限：排队的那 3000 户本来就在租房，而租金决定了他们能否留在城里。",
+    "t_en": "I would cap what a landlord may ask; the households on the wait are already renting, and their rent is what decides whether they can stay in the city at all."
+   },
+   {
+    "t": "我会开设快速审批通道并取消其他管控：队列的存在是因为房源盖得不够，而开发商最先提到的就是审批周期。",
+    "t_en": "I would open the fast-track permitting office and drop other controls; the wait exists because not enough units were built, and approval delays are what the builders cite first."
+   },
+   {
+    "t": "我会要求大型项目预留租金受控房源：否则低价房源永远不会出现在那种一次就新增几百套的楼里。",
+    "t_en": "I would oblige large projects to reserve a share of controlled-rent units; otherwise the below-market stock never appears in the buildings where most units are added at once."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 858,
+  "scene": "一座中型城市预计十年内新增 6 万居民，但区划仍将 70% 的住宅用地保留给独栋住宅。一项法规草案允许在距公交站 800 米内的任何街道建造六层公寓，推翻现有社区的反对意见。业主协会称这是对社区风貌的征收，租户工会称这是通往可负担住房的唯一现实路径。你投出决定性一票。",
+  "scene_en": "A mid-sized city projects 60,000 new residents in a decade but its zoning still reserves 70% of residential land for detached houses. A draft bylaw would allow six-story apartment buildings on any street within 800 meters of a transit stop, overriding existing neighborhood opposition. Homeowners' associations call it an expropriation of neighborhood character; tenant unions call it the only realistic path to affordability. You cast the deciding vote.",
+  "options": [
+   {
+    "t": "我会按草案通过：公交沿线的供给是城市真正可控的主要杠杆，既有业主的偏好不应把其他人挡在门外。",
+    "t_en": "I would pass the bylaw as drafted: supply near transit is the main lever the city actually controls, and existing owners' preferences should not freeze everyone else out."
+   },
+   {
+    "t": "我会否决草案，改为先提高闲置商业走廊的密度，让成熟街区循序渐进地变化。",
+    "t_en": "I would vote it down and instead upzone only underused commercial corridors first, letting established streets change gradually."
+   },
+   {
+    "t": "我会通过草案，同时对调性地块征收土地增值税，为新密度所需的公交和公园筹资。",
+    "t_en": "I would pass it but pair it with a land-value capture levy on rezoned plots, funding the transit and parks the new density requires."
+   },
+   {
+    "t": "我会让每个邻近公交的社区逐街投票决定该法规，由当地居民为变化的节奏定调。",
+    "t_en": "I would let each transit-adjacent neighborhood vote on the bylaw street by street, so the people who live there set the pace of change."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 878,
+  "scene": "某市公屋轮候名单长达 12 年，正辩论覆盖全部私人租赁的租金管制：租金冻结在现价加通胀，且取消空置期解冻。房东协会预测维护崩塌、房源撤市；租户工会引用了几十年来管制成功稳住房租的城市案例。该市空置率为 1.1%。议会请你提交分析。",
+  "scene_en": "A city with a 12-year waiting list for public housing debates rent control covering all private rentals: rents frozen at current levels plus inflation, with vacancy decontrol removed. Landlord associations predict maintenance collapse and listings withdrawn from the market; tenant unions cite cities where controls held rents for decades. Vacancy in the city is 1.1%. The council asks your analysis.",
+  "options": [
+   {
+    "t": "我会支持全面管制：1.1% 的空置率下租户毫无市场议价能力，紧急状态足以证成冻结。",
+    "t_en": "I would support full control: at 1.1% vacancy tenants have no market power at all, and the emergency justifies the freeze."
+   },
+   {
+    "t": "我会反对：成本上涨的同时封顶租金，等于把每位房东变成卖家，轮候名单赖以存在的房源只会收缩。",
+    "t_en": "I would oppose it: capping rent while costs rise converts every landlord into a seller, shrinking the stock the waiting list depends on."
+   },
+   {
+    "t": "我会只对 30 年以上楼龄的建筑管制，新建项目豁免，让供给激励得以保留。",
+    "t_en": "I would support control on buildings older than 30 years only, leaving new construction exempt so supply incentives survive."
+   },
+   {
+    "t": "我不搞管制，改为每年以城市预算的 3% 直接兴建公屋，用房子而不是价格规则来消减轮候名单。",
+    "t_en": "I would skip control and build public housing directly at 3% of city budget annually, attacking the waiting list with units rather than price rules."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 919,
+  "scene": "你租的城中村要改造，房东准备趁机涨租，而你刚安顿好、不想搬。周边类似房子也都在涨。",
+  "scene_en": "The urban village you rent is being redeveloped and your landlord plans a hike; you just settled in and don't want to move, but nearby rents are all rising.",
+  "options": [
+   {
+    "t": "我找房东谈长租合约锁价，答应当好租客换几年稳定，把账算在明面上。",
+    "t_en": "I'd negotiate a long lease locking the price, offering to be a good tenant for stable years — numbers on the table."
+   },
+   {
+    "t": "我支持街道出面设租金指导线，改造不能变成赶人，给租户留口气。",
+    "t_en": "I support the subdistrict setting a rent guideline; redevelopment shouldn't become eviction — leave tenants room."
+   },
+   {
+    "t": "我算了笔账，若涨太多就搬去更远但通勤能忍的地方，用脚选性价比。",
+    "t_en": "I'd weigh it; if the hike is steep I'd move farther where commuting is tolerable, voting with my feet on value."
+   },
+   {
+    "t": "我联合租客建个群里互通房源和涨租情况，信息对称了才不被各个击破。",
+    "t_en": "I'd build a tenant group sharing listings and hikes; symmetric info stops us being picked off one by one."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 920,
+  "scene": "新区规划了一片高档住宅和一片保障房，中间用一道绿化带隔开。居民争论该不该打通、混合入住。",
+  "scene_en": "The new district plans upscale housing and affordable housing separated by a green belt. Residents debate whether to merge them into mixed living.",
+  "options": [
+   {
+    "t": "我支持混合入住，阶层混居孩子从小见识广，社区也更有活气。",
+    "t_en": "I support mixed living; class-mixed neighborhoods broaden kids' horizons and feel more alive."
+   },
+   {
+    "t": "我理解分开的考量，配套设施和房价预期不同，强混反而易生摩擦。",
+    "t_en": "I see the case for separation; amenities and price expectations differ, and forced mixing breeds friction."
+   },
+   {
+    "t": "我主张保障房品质和配套拉平、再逐步打通，先填平差距再谈融合。",
+    "t_en": "I propose leveling affordable housing quality and amenities first, then gradually opening up — close the gap before fusion."
+   },
+   {
+    "t": "我买的是商品那侧，混不混对我影响有限，只要自家物业不被拖累。",
+    "t_en": "I bought on the market side; mixing barely affects me as long as my own property isn't dragged down."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 981,
+  "scene": "老城区一条街道要改造，早晚高峰堵四十分钟。方案一是拆掉两侧部分行道树、拓宽成四车道；方案二是保留双向单车道，加宽人行道并补种行道树。沿街三十多家商铺担心施工期客流，附近居民则抱怨现在的人行道窄得推不了婴儿车，也没有轮椅坡道。",
+  "scene_en": "A street in the old town is due for redesign, and rush hour there already crawls for forty minutes. Option one removes part of the street trees on both sides and widens the road to four lanes. Option two keeps two narrow lanes but broadens the sidewalks and replants trees. More than thirty shops along the street fear losing foot traffic during construction, while nearby residents say the sidewalk is too narrow for a stroller and has no wheelchair ramp.",
+  "options": [
+   {
+    "t": "我支持拓宽车道，高峰堵四十分钟连商铺送货都误点，通行效率是这个片区最紧的事。这条街上有两家幼儿园，早高峰送孩子的车堵在路中间，谁都动不了。",
+    "t_en": "I support widening the road — a forty-minute crawl delays even shop deliveries; traffic flow is the tightest constraint here. Two kindergartens face this street, and drop-off traffic jams the middle of the road."
+   },
+   {
+    "t": "我支持方案二，人行道和树荫对住在这里的人更实在，少两条车道不至于天天堵死。补种的行道树要五年才成荫，人行道先宽起来，推车才过得去。",
+    "t_en": "I support option two — sidewalks and shade matter more to people who live here, and two fewer lanes won't choke traffic daily. New trees take five years to give shade, but a wider sidewalk works the day it opens."
+   },
+   {
+    "t": "我主张分时段管理，高峰只许公交和货车通行，其余时间把车道还给行人和自行车。早上七点到九点半只放公交和货车，其余时段两条车道足够。",
+    "t_en": "I'd manage by time of day — buses and goods vehicles only at peak, the lanes returned to pedestrians and cyclists otherwise. Buses and trucks only from seven to nine-thirty; the two lanes suffice the rest of the day."
+   },
+   {
+    "t": "我想要求施工期给沿街商铺减免部分租金，改造的好处归全城，代价不该只由开店的人扛。修三个月，客流掉一半，隔壁巷子那家面馆去年就是这么关的。",
+    "t_en": "I'd require partial rent relief for storefronts during construction — the city gains from the redesign, so the cost shouldn't fall only on shopkeepers. Three months of work halves foot traffic; the noodle shop in the next alley closed that way."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1009,
+  "scene": "一家开发商提议在一个地铁站旁的停车场上建 14 层公寓楼，该地块位于一片以 4 层历史联排住宅闻名的街区。五年来区内租金上涨了四成，而这块地距地铁站步行仅七分钟；反对者列举的理由包括相邻花园将被遮挡、历史街貌会被改变、施工车辆的影响。区划委员会可以选择照原案批准、批准缩减为 8 层的版本，或否决并保留停车场用途。支持和反对两份请愿书都已收集到数百个签名。",
+  "scene_en": "A developer proposes a 14-story apartment block on a parking lot beside a metro station in a neighborhood of 4-story heritage townhouses. Rents in the district have risen 40% in five years, and the lot is a seven-minute walk from the station; opponents cite shadowing on adjacent gardens, the heritage streetscape, and construction traffic. The zoning board can approve as proposed, grant a reduced 8-story version, or reject it and keep the lot for parking. Hundreds have signed both petitions.",
+  "options": [
+   {
+    "t": "我会批准 14 层的方案。距地铁站步行七分钟的一片停车场，是全区最说得上理由的增建住宅地点；一条把自己子女的房价都抬到住不起的历史街貌，就不再成其为一个街区了。",
+    "t_en": "I would approve the 14 stories. A parking lot seven minutes from a metro station is the most defensible place in the district to add homes, and a heritage streetscape that prices out its own children stops functioning as a neighborhood."
+   },
+   {
+    "t": "我会否决这个方案。四层楼高的街巷花了一个世纪才长成今天的样子，一栋 14 层的楼投下的阴影，是那些花园的主人从未料想过的；新住宅完全可以建到两个街区外那条空置办公楼带上。",
+    "t_en": "I would reject it. Four-story lanes took a century to become what they are, and a slab of fourteen floors casts shadows those gardens never planned for; new housing can go on the corridor of empty offices two districts over."
+   },
+   {
+    "t": "我会促成缩减为 8 层、高层部分逐级后退的折中版本。住宅数量接近翻倍，而阴影线不会落到相邻花园上，我还会在批文中附加一定比例的可负担住房。",
+    "t_en": "I would negotiate the 8-story version with stepped-back upper floors. It nearly doubles the homes while the shadow line stays off the gardens, and I would attach a share of affordable units to the permit."
+   },
+   {
+    "t": "我会把决定留给市场和地块的所有者。项目若无利可图或没人需要，自然无人去建；若确实有人需要，区划委员会的口味就不该横在一个租房者和一套公寓之间。",
+    "t_en": "I would leave the decision to the market and the owner of the lot. If the project is unprofitable or unwanted, no one builds it; if it is wanted, the zoning board's taste should not stand between a renter and an apartment."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1035,
+  "scene": "你所在的城中村住了三万租客，月租六百到九百，是这座城市最低的一档。开发商提出的整体改造方案承诺新房与地铁，但建成前租客需自行搬迁，周边同水平房源几乎没有。",
+  "scene_en": "Your urban village houses 30,000 renters paying 600 to 900 a month — the cheapest tier in the city. The developer’s comprehensive redevelopment promises new housing and a metro line, but tenants must relocate on their own before completion, and virtually nothing at that price exists nearby.",
+  "options": [
+   {
+    "t": "我会推进整体改造。三万人挤在没有消防通道的握手楼里，一场火就是头条；低价不能是忍受危险的理由，搬迁补偿可以谈得更高。",
+    "t_en": "I would proceed with comprehensive redevelopment. Thirty thousand people packed into handshake buildings without fire corridors are one blaze away from a headline; cheapness is no reason to tolerate danger, and relocation compensation can be negotiated upward."
+   },
+   {
+    "t": "我会改走微改造：不动楼体，逐栋补消防、水电和公厕，租金冻结三年。三万人的居住网络——通勤、生意、孩子上学——拆一次就没了。",
+    "t_en": "I would switch to incremental renovation: no demolition, building-by-building fire safety, utilities and toilets, with rents frozen three years. Thirty thousand people’s web of commutes, trades and school runs is destroyed the day you demolish it."
+   },
+   {
+    "t": "我会批准改造，但把容积率提到足够高，要求开发商配建不低于一万套保障房，原租客优先轮候。城市要长高，但长出来的面积得分给被挪走的人。",
+    "t_en": "I would approve redevelopment with floor-area ratio raised high enough to require at least 10,000 subsidized units, with original tenants first in the queue. The city must grow taller, but the added floor area goes partly to the people displaced."
+   },
+   {
+    "t": "我会放宽私人加建的合法化路径：补缴配套费即可转正，业主自己决定加建或出租。三万人的住房市场已经存在，政府要做的不是推倒它，是承认它。",
+    "t_en": "I would legalize a path for private additions: pay the infrastructure fee, get titled, and let owners decide whether to build up or rent out. A housing market for 30,000 people already exists; the state should not demolish it but recognize it."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1065,
+  "scene": "你市 4.2 万套住宅转为全年短租，同期长租空置率降到 0.8%，租金三年涨 34%。市议会讨论限制方案，旅游业协会提交了短租带动的就业与消费数据。",
+  "scene_en": "In your city, 42,000 homes have converted to year-round short-term rentals while the long-term vacancy rate fell to 0.8% and rents rose 34% in three years. The council is weighing limits, and the tourism association has submitted data on short-rental employment and spending.",
+  "options": [
+   {
+    "t": "我会限制短租天数上限，比如每年九十天，超出的强制转回长租。房子的第一功能是住人，游客经济不该由长租客的 34% 来付款。",
+    "t_en": "I would cap short-term rental nights — say ninety a year — forcing the excess back to long-term leases. Housing’s first function is housing people, and the tourist economy should not be paid for by tenants’ 34%."
+   },
+   {
+    "t": "我会用差别化房产税替代禁令：短租房产税率调到与租金收益挂钩。让价格信号决定一套房是租给游客还是租给住户，政府管税率，不管房门。",
+    "t_en": "I would replace bans with differentiated property tax tied to rental yields. Let the price signal decide whether a home goes to tourists or residents; the state sets the rate, not the door."
+   },
+   {
+    "t": "我会完全放开。0.8% 的空置率说明长租供给真缺，但缺的原因是建得少不是租得多，把游客房逼回市场解决不了土地审批。",
+    "t_en": "I would leave it fully open. A 0.8% vacancy rate shows real long-term scarcity, but scarcity comes from underbuilding, not over-renting; pushing tourist homes back onto the market does not fix land permits."
+   },
+   {
+    "t": "我会由市属平台统一经营短租牌照，收益投入保障房建设。游客经济要继续，但它产生的租金收益该回流到缺房的那一头。",
+    "t_en": "I would have a municipal platform run short-rental licensing, with proceeds invested in social housing. Keep the tourist economy, but route its rental income back to the side that lacks homes."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1099,
+  "scene": "一座中型城市须为紧邻轨道交通的街区更新区划，该街区现以独栋住宅和空地为主。方案 A 允许建中层公寓楼，其中三成单元必须以低于市场的租金出租；方案 B 维持低层区划，但把地块切分成入门级小住宅的开发商可免缴各项费用。六年间全市房租上涨四成，而数十年前在此购房的业主对两个方案都反对。",
+  "scene_en": "A mid-sized city must update its zoning for a transit-adjacent district currently occupied by single-family homes and empty lots. Plan A allows mid-rise apartment blocks with a mandatory 30% of units rented below market. Plan B keeps the low-rise zoning but waives fees for builders who subdivide lots into affordable starter homes. Rents in the city have risen forty percent in six years, and the district's homeowners, who bought decades ago, oppose both plans.",
+  "options": [
+   {
+    "t": "我支持方案 A。地铁口建六层的楼、其中三成租金受限，是眼下唯一能让供给真正增加的路径；房租涨四成不是靠免几笔费用能追回来的，老业主的街区景观不该由全城的租客补贴。",
+    "t_en": "I support Plan A. Mid-rise buildings at the transit stop with a third of units rent-capped is the only path on the table that actually adds supply; a forty percent rent rise will not be chased back by waiving a few fees, and longtime homeowners' streetscape should not be subsidized by every renter in the city."
+   },
+   {
+    "t": "我支持方案 B。免费用换来的是真正属于自住者的小住宅，本地的街道尺度和社区结构不被推平；高楼方案会把这个街区变成租客轮换的过渡带，而六层楼的影子先落在别人家院子里。",
+    "t_en": "I support Plan B. The fee waiver buys starter homes that genuinely belong to their occupants, and the neighborhood's street scale and social fabric stay intact; the mid-rise plan would turn the district into a transient corridor for renters, and the shadow of six stories falls on someone else's yard first."
+   },
+   {
+    "t": "两个方案我都嫌不够，会提议把地块交给社区土地信托：土地公共持有、房屋可售、价格与本地中位收入挂钩。供给和可负担同时解决，也不依赖一次性的费用减免，二十年后的住户同样受益。",
+    "t_en": "I find both plans too timid and would propose handing the lots to a community land trust: publicly held land, saleable homes, prices indexed to local median income. It addresses supply and affordability at once, does not depend on a one-time waiver, and benefits residents twenty years out as well."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1118,
+  "scene": "你所在城市的空置率只有百分之一，租客联盟正在推动一项把全部存量租赁房源租金涨幅与通胀挂钩的限租令，并设委员会审批例外情形。房东协会与开发商回应说，租金封顶叠加成本上升，会迫使小房东卖房、开发商搁置项目，让供给进一步萎缩。一项受委托的经济研究则建议改推另一揽子方案：放宽轨道沿线的分区管制、加快审批速度，并启动一项十年期公共住房建造计划。议会本月内必须定下方向。",
+  "scene_en": "With the vacancy rate in your city at one percent, the tenant union is campaigning for a rent cap tied to inflation across all existing rentals, with a board to approve exceptions. Landlord associations and developers respond that capped rents plus rising costs will push small landlords to sell and developers to shelve projects, shrinking supply further. A commissioned economic study recommends instead a package of zoning liberalization near transit lines, fast-track permits, and a ten-year public housing construction program. The council must choose a direction this month.",
+  "options": [
+   {
+    "t": "我会支持限租令。在空置率只有百分之一的市场里，租户毫无议价能力，而这个市场已经证明它不会自我约束。供给侧的说法描绘的是几年后的图景，可续约时面对租金上涨百分之二十五的家庭，需要的是当下的保护。",
+    "t_en": "I will support the rent cap. With one percent vacancy, tenants have zero bargaining power, and the market has already shown it will not discipline itself. Supply arguments describe a future that is years away; the family facing a 25 percent increase at renewal needs protection now."
+   },
+   {
+    "t": "我会支持放宽管制加建造计划的方案。限租令把市场冻在原地，却不解决底下的短缺问题，尝试过的城市大多在十年内看到维护投入和新项目一起枯竭。盖房虽然慢，但真正能增加住房供给的只有它。",
+    "t_en": "I will back the zoning and construction package. Rent caps freeze the market in place while doing nothing about the shortage underneath, and cities that tried them watched maintenance and new projects dry up within a decade. Building is slower, but it is the only thing that actually adds homes."
+   },
+   {
+    "t": "我会主张两者都做、各打对折：限租令只覆盖存量租约，新建房源十五年内豁免，以留住开发商的投资意愿；同时立即为公共住房计划拨付首期资金，让供给端的回应不必等上十年。",
+    "t_en": "I will propose both, at half strength: a cap on existing tenancies only, leaving new units exempt for fifteen years, alongside an immediate down payment on the public construction program."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1153,
+  "scene": "一座中等城市的房租五年内上涨四成，租户平均要将收入的百分之三十八用于住房。市议会正在审议一项方案：允许每座地铁站八百米范围内建造六层公寓楼，取代现行两层的限高；已有业主反对，认为低矮的天际线和路边停车位正是他们当初购房时买下的东西；而本市最大的雇主则表示，招不到能住在通勤范围内的人，招聘已经很吃力。",
+  "scene_en": "A mid-sized city's rents have risen forty percent in five years, and the average renter now spends thirty-eight percent of income on housing. The council is considering a plan to allow six-story apartment buildings within eight hundred meters of every metro station, replacing the current two-story limit; existing homeowners object that the neighborhood's low skyline and street parking are what they paid for, while the city's largest employer says it struggles to recruit staff who cannot find housing within commuting distance.",
+  "options": [
+   {
+    "t": "我会按原案通过限高放宽。住房成本跟着供给走，地铁站周边的地块是无需新建交通就能增加数千套住宅的最便宜的地方；街区的风貌可以慢慢适应，但被挤出一座城市的整整一代人，失去的那几年是不会回来的。",
+    "t_en": "I'd pass the upzoning as proposed. Housing costs track supply, and the parcels around stations are the cheapest place to add thousands of homes without building new transit; the character of a neighborhood can adapt over time, but a generation locked out of the city never gets those years back."
+   },
+   {
+    "t": "我会保留限高，把增长引导到郊外：那里地价便宜，新区可以从第一天起就按学校、公园的配套整体规划。在老站点周边填缝式加密度，意味着已住在这里的人要多年忍受施工扬尘、日照被挡和街道拥堵。",
+    "t_en": "I'd keep the height limits and direct growth to the outskirts instead, where land is cheap and new districts can be planned with schools and parks from day one. Dense infill around old stations means years of construction dust, blocked sunlight and clogged streets for the people already living there."
+   },
+   {
+    "t": "我支持在站点周边建六层楼，但要带一个条件：每栋新楼两成的单元划作社会住房，租金与收入挂钩。否则放宽限高主要是把土地增值送给了小块地块的业主，房租照涨不误。",
+    "t_en": "I'd support six stories near stations, but only with a condition: twenty percent of each new building reserved as social housing with rents pegged to income. Otherwise the upzoning mostly transfers land value to owners of small plots, and rents keep climbing anyway."
+   },
+   {
+    "t": "我会先不动分区规划，从需求侧下手：对空置超过六个月的单元征空置税，并限制换租时租金的涨幅。如果这些措施没能把曲线压下来，放宽限高仍在桌面上，但凭直觉重建整片街区不是我想的起点。",
+    "t_en": "I'd leave zoning alone and try demand-side tools first: a vacancy tax on units kept empty over six months and a cap on how much rent can rise at turnover. If those fail to bend the curve, upzoning remains on the table, but rebuilding whole streets on a hunch is not where I'd start."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1193,
+  "scene": "市中心有十一栋建于九十年代的办公楼，疫情后空置率长期在四成以上。开发商提出把它们改造成出租公寓，共约两千二百套，但现行规范要求住宅每个房间必须有可直接采光的窗，而这些楼进深大、核心筒居中，改造后约有四成房间只能靠天井取光。规划部门估算，若维持现行采光标准，可改造的单元会降到八百套左右；而本市等候社会住房的家庭有一万四千户。",
+  "scene_en": "Eleven 1990s office towers downtown have sat more than forty percent vacant since the pandemic. A developer proposes converting them into about two thousand two hundred rental flats, but the code requires direct daylight in every habitable room, and with deep floor plates and central cores roughly forty percent of the resulting rooms would only be lit from light wells. Planning staff estimate that keeping the current daylight standard would cut the yield to about eight hundred units, while fourteen thousand households are on the social housing waiting list.",
+  "options": [
+   {
+    "t": "我会放宽采光标准，按房间用途分级：卧室必须直接采光，起居与工作空间允许天井取光但须满足换气与照度下限。两千二百套与八百套之间差的这一千四百户，是能在两年内住进市中心的人。",
+    "t_en": "I'd relax the daylight rule by room type: bedrooms keep direct light, living and working spaces may use light wells provided ventilation and illuminance floors are met. The fourteen hundred households between eight hundred units and two thousand two hundred are people who could be living downtown within two years."
+   },
+   {
+    "t": "我会守住现行标准，把改造规模缩到八百套，同时要求其中一半作为长期租赁住房。没有直接采光的房间在租约到期时最容易被弃租，这类改造一旦做坏，二十年内不会有人再来修第二次。",
+    "t_en": "I'd hold the standard, accept the smaller eight hundred units, and require half of them as long-term rental. Rooms without direct light are the first abandoned when a lease ends, and a conversion done badly will not be revisited for twenty years."
+   },
+   {
+    "t": "我会放宽标准，但把条件换成公共收益：允许天井取光，条件是开发商把其中三成单元以收入挂钩租金出租二十年，并出资改造两栋楼的外立面与消防系统。密度换来的增值，应该有一部分回到街上。",
+    "t_en": "I'd relax the rule in exchange for public value: light wells allowed if the developer lets thirty percent of units at income-linked rents for twenty years and pays for facade and fire-safety upgrades on two of the blocks. Part of the value density creates should return to the street."
+   },
+   {
+    "t": "我会先给一笔改造补贴并降低这类项目的审批时限，采光标准不动。让账算得过来，开发商自己就会去做那些满足标准的单元；用补贴买速度，比用标准换数量更容易在法庭上站住。",
+    "t_en": "I'd offer a conversion subsidy and a shorter approval clock instead, leaving the daylight rule alone. Make the arithmetic work and developers will build the compliant units themselves; buying speed with money stands up in court better than trading a standard for a number."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1224,
+  "scene": "在一座六十万人口的沿海城市，每八套住房就有一套挂在短租平台上。五年间长租租金上涨 38%，常住人口只增长 2%。市议会提案把每套住房的短租上限设为每年九十夜，并要求平台共享订单数据、下架不合规房源。酒店业支持设上限；餐饮与旅行社则说，一名游客一周的花费是本地居民的三倍，而全年营收靠的就是夏季。",
+  "scene_en": "In a coastal city of 600,000, one dwelling in eight is now listed for short stays. Long-term rents have risen 38% in five years while the resident population grew 2%. The council proposes capping short-term letting at 90 nights per dwelling per year, obliging platforms to share booking data and delist non-compliant listings. Hotels back the cap; restaurants and tour operators say a visitor spends three times what a resident spends in a week and that the summer season carries the whole year.",
+  "options": [
+   {
+    "t": "我会通过九十夜上限，并要求平台共享数据，同时把旅游税划入住房基金。一套房按酒店房间出租比按住宅出租更赚钱，这座城市就会失去它；上限能把一部分房源还给全年住在这里的人，基金则去建上限腾不出来的部分。",
+    "t_en": "I'd pass the 90-night cap with platform data sharing and route the tourist levy into a housing fund. A dwelling that earns more as a hotel room than as a home is a dwelling the city loses; the cap returns part of the stock to people who live here all year."
+   },
+   {
+    "t": "我会否决这项上限。租金上涨对应的是十年建设不足，以及一栋中层住宅审批要花四年的程序；只限制存量住房的一种用途、却不动审批流程，只是把短缺挪个位置，一间房也没多出来。",
+    "t_en": "I'd reject the cap. Rents track a decade of underbuilding and a permit process where a mid-rise approval takes four years; capping one use of the existing stock while leaving permits untouched moves the shortage around without adding a room."
+   },
+   {
+    "t": "我会把短租限定在房东本人实际居住的房子里：一年三百六十五夜都可以租，但必须是自住的那一套。九十夜上限仍然允许一个投资人把三套公寓当作无证酒店房间每年开一季，而是否自住正是「共享住房」与「开酒店」的分界。",
+    "t_en": "I'd limit short lets to the home the host actually lives in: 365 nights allowed, but only on site. The 90-night cap still lets an investor run three flats as unlicensed hotel rooms for a quarter of each year, and occupancy is what separates hosting from a hotel."
+   },
+   {
+    "t": "我会设九十夜上限，但对按旧规则买入的业主给予补偿：五年过渡期，并发放可转让的额度。一条在一夜之间抹掉某项资产价值的规则，会让此后每一条新规都更难被相信。",
+    "t_en": "I'd cap at 90 nights but compensate owners who bought under the old rules: a five-year phase-in and a permit that can be sold. A rule that wipes out an asset's value overnight makes every future rule harder to believe."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1254,
+  "scene": "一座二百四十万人口的城市有六万一千套空置住宅，占存量的 4.1%，而社会住房的等待名单上有八万四千户。一项提案拟对空置超过六个月的住房按评估价值的 1.5% 征收年度费用，翻修中、因工作使用的第二套住房、遗产继承案件可获豁免。业主协会表示，许多空置房是卡在继承程序里、一卡就是两年的遗产；而这笔收入每年可建九百套社会住房。",
+  "scene_en": "A city of 2.4 million has 61,000 vacant dwellings, 4.1% of its stock, in a market where the waiting list for social housing is 84,000 households. A proposal would levy an annual charge of 1.5% of assessed value on homes vacant more than six months, with exemptions for renovation, second homes used for work, and estate settlements. Owners' associations say many vacancies are inheritances tied up in probate for two years; the revenue would fund 900 social units a year.",
+  "options": [
+   {
+    "t": "我会征收，但把继承豁免上限设为二十四个月。八万四千户在等房，旁边却有六万一千套空房，这是税制做出的一种选择；每年 1.5% 这个数字，会让把房子租出去的代价低于让它黑着。",
+    "t_en": "I'd levy it with the probate exemption capped at 24 months. Sixty-one thousand empty homes beside an 84,000-household waiting list is a choice the tax code made, and 1.5% a year is a number that makes renting out a flat cheaper than leaving it dark."
+   },
+   {
+    "t": "我会否决。空置通常是一笔正在进行的交易，或者一套在房东想要的价位上没人租的房子；向业主收费并不会变出一个租客，只是把这套房推到租金本来就过高的市场上去。",
+    "t_en": "I'd reject it. A vacancy is usually a transaction in progress or a flat nobody will rent at the price the owner wants, and a charge on the owner does not create a tenant; it just moves the flat onto a market where the rent is already too high."
+   },
+   {
+    "t": "我会征收，并把全部收入用于收购这些空置房源本身，按评估价收归公有。收费只会推动业主出租或出售；只有把房子买下来，才能让社会住房名单多一套，而不是让私人市场多一套。",
+    "t_en": "I'd levy it and spend the whole yield on acquisition of the vacant units themselves, bought at assessed value into public ownership. A charge pushes an owner to rent or sell; buying the flat is the only version of this that adds a unit to the social list instead of to the private one."
+   },
+   {
+    "t": "我会征税，但对以登记在册的可负担租金挂牌三年的业主下调税率。空置本身不是问题所在；问题在于业主能拿到的和租客付得起的那个差额，而税率折扣比一笔收费更省钱。",
+    "t_en": "I'd tax it and cut the rate for owners who list the flat at a registered affordable rent for three years. The vacancy is not the problem in itself; the gap between what an owner can get and what a tenant can pay is, and a discount on the tax is a cheaper instrument than a charge."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1285,
+  "scene": "某市百分之七十的住宅用地只允许建独栋住宅。一项提案将允许在这类地块上建四户住宅，且无需逐案的听证程序。市府自己的分析预测，十五年内可增加四万套住房、租金下降百分之六；居民调查显示百分之五十四反对，反对比例在六十岁以上的业主中最高。",
+  "scene_en": "Seventy per cent of residential land is zoned for single-family homes. A proposal would permit four-unit buildings on those parcels without a discretionary hearing. The city's own analysis projects 40,000 additional units over 15 years and a 6% fall in rents; a residents' survey finds 54% opposed, with opposition highest among owners over 60.",
+  "options": [
+   {
+    "t": "我会允许在这类用地上全部放开。租金下降 6%，是这场争论里唯一会触及到「还没有任何房产的人」的部分；而一个让四户邻居能否掉三套住房的听证程序，已经运行了四十年。",
+    "t_en": "I'd allow it on all of that land. A 6% fall in rents is the only part of this debate that reaches people who do not yet own anything, and a hearing process that lets four neighbours block three homes is a process that has already been running for forty years."
+   },
+   {
+    "t": "我会保留现行区划，改为在公有土地上出资建社会住房。放开区划，把增值交给了在通过那天恰好持有一块地的人；而在市有土地上建的一栋楼，是第一位租户搬走之后仍然可负担的住房。",
+    "t_en": "I'd keep the zoning and fund social housing on public land instead. Upzoning hands the gain to whoever owns a lot on the day it passes; a building on city land is a unit that stays affordable after the first tenant leaves."
+   },
+   {
+    "t": "我会只允许在距车站 800 米范围内建四户。那里的下水道、公交和学位已经存在；把同样的密度放到城市边缘，房子是建起来了，然后每户多出一辆车。",
+    "t_en": "I'd allow four units only within 800 metres of a transit station. That is where the sewer, the bus and the school place already exist; putting the same density at the edge of the city builds the flats and then adds a second car per household."
+   },
+   {
+    "t": "我会允许，但要求四户以上的每栋楼含 20% 可负担住房。密度才让这项要求付得起；一栋四户里有一户低于市场价，这个交叉补贴小到能熬过一个不好的年份。",
+    "t_en": "I'd allow it with a 20% affordable requirement in every building over four units. The density is what makes the requirement payable; a four-unit building with one below-market flat is a cross-subsidy small enough to survive a bad year."
+   },
+   {
+    "t": "这件事我没什么切身感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1305,
+  "scene": "在中心城区的一个街区，三百四十套住房已经转为短租。三年之内长租租金上涨三成八，小学则因为家庭陆续迁出而少了三分之一的学生。一项提案要求每栋楼的短租单位不超过一成，并以许可费支付执法成本。业主方面表示，这个上限会抹掉他们两成的租金收入。",
+  "scene_en": "In one central district, 340 flats have moved to short-term rental. Long-term rents are up 38% in three years, and the primary school has lost a third of its pupils as families move out. A proposal caps short-term units at 10% per building, with a licence fee paying for enforcement. Owners say the cap wipes out a fifth of their rental income.",
+  "options": [
+   {
+    "t": "我会按每栋楼一成的上限来限制。一个街区里三分之一的住房改成按夜出租之后，它就不再是那种街坊小孩会去上同一所学校的地方了；小学少了三分之一学生，就是这张账单送到的时候。",
+    "t_en": "I'd cap it at 10% per building. A block where a third of the flats are nightly rentals stops being a place where anyone's child goes to the school down the road, and the school losing a third of its pupils is the bill arriving."
+   },
+   {
+    "t": "我不会限制短租，让供给自己去调整。这个街区贵，是因为三十年里新建的住房太少；限制存量住房的一种用途，只是把访客赶去旅馆，对正在找一个两居室的家庭毫无帮助。",
+    "t_en": "I'd leave short-term rental alone and let supply respond. The district is expensive because too few homes were built for thirty years; capping one use of the existing stock moves visitors into hotels and does nothing for the family looking for a two-bedroom."
+   },
+   {
+    "t": "我只会把上限用在空置率低于百分之一的地方，并且每年复核。一刀切的规则会伤到那些靠短租才有收入的沿海小镇；把它绑定在实测空置率上，工具就始终对着短缺，而不是对着这种做法本身。",
+    "t_en": "I'd apply the cap only where vacancy is under 1% and review it yearly. A blanket rule hits the coastal towns where short lets are the only reason any money comes in; tying it to measured vacancy keeps the tool pointed at the shortage instead of at the practice."
+   },
+   {
+    "t": "我会让每栋楼由住户投票决定，许可费归本楼使用。一条楼道里该不该有一半是旅客，是关于这条楼道的问题；靠它挣钱的人和住在里面的人，才是有条件权衡这件事的人。",
+    "t_en": "I'd let each building decide by a residents' vote, with the licence fee going to the block. Whether a staircase should be half tourists is a question about that staircase; the people who earn from it and the people who live on it are the ones who can weigh it."
+   },
+   {
+    "t": "我真不介意，这不会改变我生活里的什么。",
+    "t_en": "I genuinely don't mind; this wouldn't change much in my life."
+   }
+  ]
+ },
+ {
+  "id": 1337,
+  "scene": "某大都市五年内租金累计上涨 42%，租金收入比中位数达 38%，住房空置率仅 1.8%。市议会收到三个方向的建议：对存量租约实施年涨幅不超过 5% 的租金管制；由政府直接投资 10 万套公共租赁房，分八年建成；或放开容积率与规划限制，允许在地铁站点周边加密建设，预计十年新增供给 25 万套。三条路径对财政、房东与租户的影响差异极大，议会须择一优先推进。",
+  "scene_en": "In a large metropolis, rents have risen 42% cumulatively over five years, the median rent-to-income ratio is 38%, and the vacancy rate is only 1.8%. The council faces three proposals: rent control capping annual increases on existing leases at 5%; direct government investment in 100,000 public rental units built over eight years; or relaxing floor-area ratios and zoning to allow denser building near metro stations, expected to add 250,000 units of supply in a decade. The three paths affect the budget, landlords and tenants very differently, and one must be prioritized.",
+  "options": [
+   {
+    "t": "我会实施年涨幅 5% 的租金管制：租户在 38% 的租金收入比下已经没有议价能力，先止住涨势，其他改革才有时间展开。",
+    "t_en": "I would impose rent control capping annual increases at 5%: with rents eating 38% of median income, tenants have no bargaining power; stop the rise first, and the other reforms will have time to work."
+   },
+   {
+    "t": "我会投资 10 万套公共租赁房：市场不会为最穷的人建房，八年周期虽长，但公共存量是唯一能长期压住租金的资产。",
+    "t_en": "I would invest in 100,000 public rental units: the market does not build for the poorest; eight years is long, but a public stock is the only asset that holds rents down for good."
+   },
+   {
+    "t": "我会放开容积率与规划限制：1.8% 的空置率说明问题出在供给不足，站点周边加密建设十年多 25 万套，几乎不花财政一分钱。",
+    "t_en": "I would relax floor-area ratios and zoning: a 1.8% vacancy rate shows the problem is undersupply; denser building near stations adds 250,000 units in a decade at almost no cost to the budget."
+   },
+   {
+    "t": "我会直接给低收入租户发放住房补贴券：不扭曲市场租金，把钱精准给到付不起的人手里，比大工程见效更快也更少副作用。",
+    "t_en": "I would hand housing vouchers directly to low-income tenants: no distortion of market rents, money aimed precisely at those who cannot afford to pay — faster to take effect than mega-projects and with fewer side effects."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ }
+]

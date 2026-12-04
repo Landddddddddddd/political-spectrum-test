@@ -1,0 +1,1189 @@
+[
+ {
+  "id": 271,
+  "scene": "城市定减排目标，工厂、个人、政府互相看对方动。张力在：谁该带头。",
+  "scene_en": "Cities set emission reduction targets, and factories, individuals, and governments look at each other. Tension in: Who should take the lead.",
+  "options": [
+   {
+    "t": "我认为减排得政府下指标、立规矩，靠自觉根本推不动。",
+    "t_en": "I believe that emission reduction requires the government to set targets and establish rules, and it cannot be driven by consciousness."
+   },
+   {
+    "t": "我主张从自己做起，少开空调多公交，聚沙成塔也是力。",
+    "t_en": "I advocate starting from myself, turning on less air conditioning and more buses, and gathering sand into a tower is also a force."
+   },
+   {
+    "t": "我倾向抓大头，企业排放占绝大多数，管住工厂比管百姓有效。",
+    "t_en": "I tend to take the lead, companies account for the vast majority of emissions, and managing factories is more effective than managing the people."
+   },
+   {
+    "t": "我认为这是全球病，各国一齐定标准、互通技术才治本。",
+    "t_en": "I think this is a global disease. Only by setting standards and interoperating technologies can countries cure the root cause."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 272,
+  "scene": "洪灾过后，灾民往哪安置起分歧。张力在：政府统筹、互助还是保险。",
+  "scene_en": "After the floods, there were disagreements about where to place the victims. The tension is in: government planning, mutual aid or insurance.",
+  "options": [
+   {
+    "t": "我认为这种时刻得政府统一安置、发物资，秩序才稳。",
+    "t_en": "I think that such moments must be unified by the government to place and distribute materials, so that order can be stable."
+   },
+   {
+    "t": "我支持邻里和民间救援先顶上，乡亲凑物资、腾空房，人情最及时。",
+    "t_en": "I support the neighborhood and folk rescue first, and the folks gather supplies and vacate the house, which is the most timely."
+   },
+   {
+    "t": "我倾向让巨灾保险赔，事前的保费换来事后的底气，少靠临时拨款。",
+    "t_en": "I tend to make catastrophe insurance claims, and the premiums beforehand are exchanged for the confidence afterwards, relying less on temporary allocations."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 273,
+  "scene": "海平面上升，临海村落要不要整体搬。张力在：避险还是恋土。",
+  "scene_en": "If the sea level rises, should the coastal villages move as a whole? Tension is in: risk aversion or love.",
+  "options": [
+   {
+    "t": "我认为该早搬，命比房子金贵，淹了再悔就晚，政府规划好新村。",
+    "t_en": "I think it is time to move early, life is more expensive than the house, it is late to repent after flooding, and the government plans a new village."
+   },
+   {
+    "t": "我倾向加固堤坝、原地守着，祖辈的地挪不走，能扛就扛。",
+    "t_en": "I tend to reinforce levees and guard them in place. My ancestors can't move the ground, so they can carry it if they can."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 274,
+  "scene": "一笔适应资金，投工程、生态还是搬迁吵。张力在：硬防护还是软恢复。",
+  "scene_en": "An adaptation fund, investment in engineering, ecology or relocation noise. Tension in: hard protection or soft recovery.",
+  "options": [
+   {
+    "t": "我认为先修堤、建蓄水池这些硬杠杠，挡灾最立竿见影。",
+    "t_en": "I think that the hard bars such as repairing the levee and building the reservoir first are the most immediate effects of preventing disasters."
+   },
+   {
+    "t": "我主张种红树林、复湿地，自然系统兜底的性价比高也持久。",
+    "t_en": "I advocate the planting of mangroves and complex wetlands, and the high cost performance and durability of natural systems."
+   },
+   {
+    "t": "我倾向把钱用在帮高危区的人搬走，人挪活，比硬抗自然省。",
+    "t_en": "I tend to use my money to help people in high-risk areas move away, and people move, which is harder to resist natural provinces."
+   },
+   {
+    "t": "我支持用保险和再保险分散风险，市场工具补政府短板。",
+    "t_en": "I support the use of insurance and reinsurance to spread risk, and market tools to make up for the shortcomings of the government."
+   },
+   {
+    "t": "我看重社区自己练应急、囤物资、互帮，韧性从下往上长。",
+    "t_en": "I value the community to practice emergency response, hoard materials, and help each other, and resilience grows from bottom to top."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 275,
+  "scene": "台风预警发到哪一层起争议。张力在：普惠、精准还是市场。",
+  "scene_en": "The level of the typhoon warning is disputed. The tension is in: Pratt & Whitney, Precision or Market.",
+  "options": [
+   {
+    "t": "我认为预警该人人免费收到，这是保命信息，不能设门槛。",
+    "t_en": "I think the warning is free for everyone, this is a life-saving message, and there is no threshold."
+   },
+   {
+    "t": "我主张结合位置推送到户，老人小孩也能被提醒，别只发公众号。",
+    "t_en": "I advocate combining location push to households, the elderly and children can also be reminded, do not just issue public numbers."
+   },
+   {
+    "t": "我倾向基础免费、深度分析付费，愿多知的买增值包。",
+    "t_en": "I prefer to pay for basic free, in-depth analysis, and buy value-added packages if I want to know more."
+   },
+   {
+    "t": "我支持社区大喇叭和网格员兜底，网络不通的地方靠人喊。",
+    "t_en": "I support community loudspeakers and grids, and people shouting where the Internet is not working."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 276,
+  "scene": "收上来的碳税花哪引分歧。张力在：返贫、投绿技还是减税。",
+  "scene_en": "Where the carbon tax is collected leads to disagreement. Tension is in: returning to poverty, investing in green technology, or reducing taxes.",
+  "options": [
+   {
+    "t": "我认为碳税压穷人最狠，税款该返给低收入家庭，别让他们买单。",
+    "t_en": "I think the carbon tax is the hardest on the poor, and the tax should be returned to low-income families, don't let them pay for it."
+   },
+   {
+    "t": "我主张把钱砸进清洁能源研发，从源头减碳，长远看最值。",
+    "t_en": "I advocate throwing money into clean energy research and development, reducing carbon from the source, the best value in the long run."
+   },
+   {
+    "t": "我倾向拿去对冲其他税，整体税负别因碳税抬高，企业轻一点。",
+    "t_en": "I prefer to hedge against other taxes. The overall tax burden should not be raised due to carbon taxes, and companies should be lighter."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 277,
+  "scene": "富国该不该掏钱帮穷国减排起争议。张力在：国际责任还是本国优先。",
+  "scene_en": "It is debatable whether rich countries should pay poor countries to cut their emissions. The tension is in: international responsibility or national priority.",
+  "options": [
+   {
+    "t": "我认为历史上排碳多的该出钱帮脆弱国，公平也互利。",
+    "t_en": "I think that in history, we should pay for more carbon emissions to help fragile countries, which is fair and mutually beneficial."
+   },
+   {
+    "t": "我主张带条件的援，钱花在实打实减排上，别养懒账。",
+    "t_en": "I advocate conditional aid. Spend money on actual emission reduction, and don't be lazy."
+   },
+   {
+    "t": "我支持转清洁技术代替直接给钱，授人以渔更长效。",
+    "t_en": "I support the transfer of clean technology instead of direct payment, giving people a longer fishing effect."
+   },
+   {
+    "t": "我倾向先把自己的家和穷人顾好，往外撒钱我投反对。",
+    "t_en": "I tend to take care of my home and the poor first, and I vote against throwing money out."
+   },
+   {
+    "t": "我认为用碳交易等市场手段撮合，钱跟项目走，别搞捐赠。",
+    "t_en": "I think that with market means such as carbon trading, the money will go with the project, don't make a donation."
+   },
+   {
+    "t": "这种国际扯皮离我太远，援不援都行，我不关心。",
+    "t_en": "This kind of international trolling is too far away from me, whether you want to help or not, I don't care."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 278,
+  "scene": "限塑令要不要加码引议。张力在：强制还是倡导。",
+  "scene_en": "Should the plastic limit order be overweighted? Tension in: compulsion or advocacy.",
+  "options": [
+   {
+    "t": "我认为限塑得强制，塑料袋白给惯了，不罚不改，海洋等不起。",
+    "t_en": "I think the plastic limit is mandatory, the plastic bag is used to it, no penalty will not change, the ocean can't wait."
+   },
+   {
+    "t": "我倾向多宣传、提供布袋，自愿减比硬罚更顺心，慢慢来。",
+    "t_en": "I tend to advertise more, provide cloth bags, and voluntarily reduce the hard penalty more easily and slowly."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 279,
+  "scene": "地震带要不要强制巨灾险起分歧。张力在：强制共担还是自愿。",
+  "scene_en": "Seismic zones should force the risk of catastrophe to diverge. Tension: compulsory sharing or voluntary.",
+  "options": [
+   {
+    "t": "我认为高风险区该强制投保，摊薄损失，灾后不用全靠哭穷。",
+    "t_en": "I think that high-risk areas should be compulsorily insured, dilute losses, and do not rely on crying poverty after the disaster."
+   },
+   {
+    "t": "我倾向愿保就保，有人觉得自己命硬或手头紧，强扭的瓜不甜。",
+    "t_en": "I tend to be willing to keep it. Some people feel that they are fierce or tightly handed, and the strong melon is not sweet."
+   },
+   {
+    "t": "我主张真出了大事政府先顶，保险补不上处由财政填。",
+    "t_en": "I advocate that if something really big happens, the government will top it first, and the insurance will not be filled by the finance."
+   },
+   {
+    "t": "我支持政府补贴、商业公司承保，性价比和覆盖面都顾到。",
+    "t_en": "I support government subsidies, commercial company underwriting, value for money and coverage."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 280,
+  "scene": "给每人开碳账户记排放，有人赞激励、有人嫌监控。张力在：行为激励还是隐私。",
+  "scene_en": "Open a carbon account for everyone to record emissions. Some people like incentives and others suspect monitoring. The tension is in: behavioral motivation or privacy.",
+  "options": [
+   {
+    "t": "我认为建碳账户、攒积分换优惠挺好，正向引导比罚有效。",
+    "t_en": "I think it is good to set up a carbon account and save points for discounts, and positive guidance is more effective than penalties."
+   },
+   {
+    "t": "我倾向自愿开通，想省想绿的自己来，不强加给所有人。",
+    "t_en": "I tend to open it voluntarily, and I want to think of myself as green and not impose it on everyone."
+   },
+   {
+    "t": "我反对把个人生活盯得这么细，碳排多少是我的事，别拿数据绑人。",
+    "t_en": "I object to focusing on my personal life so closely. How much carbon is my business, don't use data to kidnap people."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 391,
+  "scene": "河边低洼区年年泡水，政府想整体搬迁住户到高地，给补偿但要离祖辈根。居民去留两难。",
+  "scene_en": "The low-lying areas along the river are soaking in water every year, and the government wants to relocate residents to the highlands as a whole, compensating them but leaving their ancestors. Residents went to stay in the dilemma.",
+  "options": [
+   {
+    "t": "我支持强制搬，命比老屋重要。",
+    "t_en": "I support forced relocation, life is more important than the old house."
+   },
+   {
+    "t": "我反对强搬，根在这里不愿离。",
+    "t_en": "I am opposed to forced relocation, and Root is reluctant to leave here."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 392,
+  "scene": "气象推出灾害预警小程序，会按定位推送。有人觉得安心，有人嫌天天弹窗烦。",
+  "scene_en": "Weather launched a disaster warning applet, which will be pushed by location. Some people felt at ease, and some people were annoyed by the popping of windows every day.",
+  "options": [
+   {
+    "t": "我开着推送，关键时刻能保命。",
+    "t_en": "I drive and push, and I can save my life at critical moments."
+   },
+   {
+    "t": "我关掉，太吵自己看天就行。",
+    "t_en": "I turn it off, it's okay if I make too much noise and look at the sky."
+   },
+   {
+    "t": "我只开严重级别提醒。",
+    "t_en": "I only want severity level reminders."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 393,
+  "scene": "为减缓极端天气，有人提议对高排放行为征税，返给受影响的弱者。支持者说长远划算，反对者说又添税。",
+  "scene_en": "To mitigate extreme weather, it has been proposed to tax high-emission behaviour and return it to the vulnerable affected. Supporters say it's a long-term deal, opponents say it's a tax.",
+  "options": [
+   {
+    "t": "我支持碳税，谁排多谁多出。",
+    "t_en": "I support a carbon tax, who gets more and who gets more."
+   },
+   {
+    "t": "我反对，税只会越加越多。",
+    "t_en": "I object, taxes will only increase."
+   },
+   {
+    "t": "我支持税但全额返弱势群体。",
+    "t_en": "I support taxes but return the full amount to the vulnerable."
+   },
+   {
+    "t": "我主张用奖励减排代替收税。",
+    "t_en": "I advocate for incentive emission reductions instead of taxes."
+   },
+   {
+    "t": "我支持先试点看效果。",
+    "t_en": "I support piloting the results first."
+   },
+   {
+    "t": "我认为该大企业先担，不先压个人。",
+    "t_en": "I think that the big company should shoulder the responsibility first, and not press the individual first."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 491,
+  "scene": "某片低洼区历史上多次进水。有人主张禁止在此新建住宅并逐步搬迁，有人认为世代住在这里的人不该被赶走。",
+  "scene_en": "A low-lying district has flooded repeatedly over the years. Some people want to ban new housing there and gradually relocate the residents. Others say the people who have lived there for generations should not be pushed out. The district contains a mix of old family homes and newer buildings put up after the last flood, and the insurance companies have already started quietly withdrawing from the area.",
+  "options": [
+   {
+    "t": "我支持禁止新建并有计划搬迁，一次次重建的钱最后还是大家出。",
+    "t_en": "I support banning new construction and planning a relocation. The money for rebuilding over and over ends up coming from everyone anyway."
+   },
+   {
+    "t": "我支持允许继续住和新建，但风险和保费完全自己承担。",
+    "t_en": "I support allowing people to keep living there and to keep building, but with the risk and the insurance premiums entirely on them."
+   },
+   {
+    "t": "我支持用公共资金修好防洪工程，让人能留在自己长大的地方。",
+    "t_en": "I support using public money to finish the flood defenses properly, so people can stay where they grew up."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 492,
+  "scene": "一场风灾之后，重建资金远不够所有需求。是先修学校医院道路，还是先补偿损失最重的家庭，还是交给保险和外部援助，各方争执不下。",
+  "scene_en": "After a windstorm, the reconstruction money falls far short of what is needed. Whether to rebuild schools, hospitals and roads first, to compensate the worst-hit households first, or to leave it to insurers and outside aid, the sides cannot agree.",
+  "options": [
+   {
+    "t": "我支持先重建学校、医院和道路，公共设施恢复了个体才恢复得起来。",
+    "t_en": "I support rebuilding schools, hospitals and roads first. Once public facilities are back, individuals can recover."
+   },
+   {
+    "t": "我支持先足额补偿损失最重的家庭，最惨的人等不起排队。",
+    "t_en": "I support compensating the worst-hit households in full first. The people in the worst state cannot wait in a queue."
+   },
+   {
+    "t": "我认为应主要靠保险赔付，公共资金只处理极端个案。",
+    "t_en": "I think it should rest mainly on insurance payouts, with public money handling only extreme cases."
+   },
+   {
+    "t": "我支持由外部援助机构统一调配资源，本地此时最缺的是组织能力。",
+    "t_en": "I support outside aid agencies coordinating the resources. What is scarcest locally right now is organisational capacity."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 493,
+  "scene": "极端天气预警发布后，是否强制关闭道路和暂停营业存在分歧。强制会造成经济损失，不强制则可能有人低估风险。",
+  "scene_en": "Once an extreme weather warning is issued, there is disagreement over whether roads should be closed and businesses forced to shut. Compulsion costs money and stops people earning; without it, some will underestimate the risk and go out anyway. The authorities have to decide how much judgement to leave with individuals when the forecast is at its worst, and who answers for the consequences if that judgement is wrong.",
+  "options": [
+   {
+    "t": "我支持在高等级预警下强制停运停业，风险时刻不适合各自判断。",
+    "t_en": "I support mandatory shutdowns of transport and business under a high-level warning. A moment of risk is no time for everyone to judge for themselves."
+   },
+   {
+    "t": "我支持只发预警不作强制，把信息给足，出不出门自己决定自己负责。",
+    "t_en": "I support issuing the warning without compulsion. Give people the full information; whether to go out is their decision and their responsibility."
+   },
+   {
+    "t": "我支持按预警等级分级，用统一系统自动触发不同程度的限制。",
+    "t_en": "I support graduating the response by warning level, with a single system automatically triggering different degrees of restriction."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 518,
+  "scene": "你所在的城市近年来极端降雨频繁，内涝日益严重。市政府提出一项「气候韧性改造」计划：搬迁低洼易涝区的部分居民、修筑大型防洪设施，这需要大幅提高市政税或发行长期债券。部分商户和居民担心成本与动迁损失而反对；也有居民认为拖延下去损失只会更大。你是一名受影响的社区代表，需要表达立场。",
+  "scene_en": "Your city has seen increasingly frequent extreme rainfall and worsening flooding. The government proposes a 'climate resilience' plan: relocating some residents from low-lying flood-prone areas and building large flood-control facilities, which requires sharply raising municipal taxes or issuing long-term bonds. Some merchants and residents oppose it over costs and relocation losses; others argue that delaying only makes losses worse. You are an affected community representative and must state your position.",
+  "options": [
+   {
+    "t": "我会支持提前投入：气候风险只会越来越大，现在花大钱防灾，比未来一次次受灾的损失和生命代价要划算得多，政府该果断负债上马。",
+    "t_en": "I will support investing early: climate risk is only growing. Spending heavily now on prevention is far cheaper than the repeated losses and lives at stake later; the government should borrow decisively and get started."
+   },
+   {
+    "t": "我会反对大幅加税和强制动迁：改造应量力而行，不能以「未来风险」为由让当下的人承担沉重负担，应优先做低成本的预警和疏导。",
+    "t_en": "I will oppose sharp tax hikes and forced relocation: improvements should be within our means, not impose heavy burdens on present people in the name of 'future risk'; low-cost early warning and drainage should come first."
+   },
+   {
+    "t": "我会主张让受益更多、风险更高的区域和产业多承担成本，而不是全民平均分摊，谁更暴露于洪水、谁就更该为防护付费。",
+    "t_en": "I will argue that areas and industries with higher exposure and greater benefit should bear more of the cost, rather than spreading it evenly—those more exposed to flooding should pay more for protection."
+   },
+   {
+    "t": "我会推动把防灾与城市更新、绿色基建结合，让搬迁居民获得体面安置和就业机会，把一次性的救灾变成系统性的升级。",
+    "t_en": "I will push to combine disaster prevention with urban renewal and green infrastructure, giving relocated residents dignified resettlement and jobs, turning one-off relief into systematic upgrading."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 539,
+  "scene": "你所在的海滨城市遭遇五十年一遇的飓风，沿海低洼区的数千户居民房屋被淹。市政府宣布启动「气候移民」计划，提议将高风险区的居民整体迁往内陆新城，并补偿房产损失；但许多受灾者拒绝离开，他们世代住在这里，对土地有深厚感情，也担心补偿款不够在新城买房。同时，气象学家警告说未来这类极端天气会越来越频繁。",
+  "scene_en": "The coastal city you live in has been hit by the worst hurricane in fifty years, and thousands of homes in the low-lying districts along the shore are underwater. The city government announces a climate migration programme: whole communities in the high-risk zone would move inland to a new town, with compensation for lost property. Many of the people affected refuse to go. Their families have lived here for generations, they are attached to the land, and they doubt the compensation will buy anything in the new town. Meteorologists warn that extreme weather of this kind will only become more frequent.",
+  "options": [
+   {
+    "t": "我会支持强制搬迁，人命比房产重要，政府应该提供足够的安置住房和就业支持，对抗自然规律只会造成更大伤亡。",
+    "t_en": "I will support compulsory relocation. Human lives matter more than property, and the government should provide enough replacement housing and employment support. Fighting the laws of nature only produces a higher death toll."
+   },
+   {
+    "t": "我尊重不愿离开的居民，但我会建议政府在原址加高堤防、改善排水系统，让他们有选择留下的技术条件，而不是简单把人赶走。",
+    "t_en": "I respect the residents who do not want to leave, but I will propose that the government raise the sea defences in place and improve drainage, so that they have the technical conditions to choose to stay, rather than simply driving people out."
+   },
+   {
+    "t": "我觉得应该让居民自己决定，政府提供搬迁补偿和留下加固两个方案，各选各的，但以后如果再次受灾，留下者不能要求额外救济。",
+    "t_en": "I think the residents should decide for themselves, with the government offering two schemes: compensated relocation, or help to strengthen their homes. Each household picks, but if disaster strikes again, those who stayed cannot ask for extra relief."
+   },
+   {
+    "t": "我会主张把省下的救灾资金投给减排和全球气候谈判，飓风频率上升是气候变化的后果，不解决根源，今天迁这批人，明天还有下一批。",
+    "t_en": "I will argue that the disaster money saved should go into emissions cuts and global climate negotiations. More frequent hurricanes are a consequence of climate change; if the root cause is not addressed, we move these people today and there will be another group tomorrow."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 568,
+  "scene": "河畔小镇哈威克七年里被淹了三次，一次比一次损失惨重，中央政府给了它一次性的选择。方案一：加高堤防并建泵站，可保护大多数住宅约四十年，主要由国家拨款，但每户需终身缴纳维护费，还要把一线河滨花园让给混凝土。方案二：自愿收购——政府按灾前估值买下易涝房屋，并资助家庭迁往高处——小镇因此缩水三分之一，两所学校关闭，哈威克延续两百年的河畔社区认同就此终结。镇民大会上，一批年长的居民干脆两个都拒绝，坚称这条河历来有涨有落，搬走的邻居就是散了的邻居。话筒传到你手里，你有一分钟。",
+  "scene_en": "The river town of Harwick has flooded three times in seven years, each disaster costlier than the last, and the national government has offered a one-time choice. Plan One: a raised levee and pump system protecting most homes for perhaps forty years, funded largely by a national grant, but requiring every household to pay a lifelong maintenance levy and ceding a strip of riverfront gardens to concrete. Plan Two: a voluntary buyout — the state purchases flood-prone homes at pre-disaster value and helps families relocate uphill — shrinking the town by a third, closing two schools, and ending Harwick's two-hundred-year identity as a river community. At the town hall, an older faction simply refuses both, insisting the river has always risen and always fallen, and that neighbors who leave are neighbors lost. You have one minute at the microphone.",
+  "options": [
+   {
+    "t": "我会发言支持修堤。两百年的小镇史不是可有可无的爱好；它是码头、节庆、祖坟和生计的总和，搬不到山上去。加固堤防昂贵而不完美——四十年也不是永远——但与河流谈判，这座镇子历来靠的就是工程。必要时把河滨花园浇上混凝土也认了；一个交出河岸的镇子，其实已经开始溶解了。",
+    "t_en": "I would speak for the levee. Two hundred years of town history is not a hobby; it is an inheritance of docks, festivals, graves and livelihoods that cannot be relocated uphill. Fortifying is expensive and imperfect — forty years is not forever — but engineering has always been how this town negotiated with the river. Pave the gardens if we must; a town that surrenders its riverfront has already begun to dissolve."
+   },
+   {
+    "t": "我会发言支持政府收购，尽管说这话很痛。对抗一条正在上涨的河，等于订购一份按期送达的悲伤：交维护费、失去花园，四十年后水照样赢——只是那时已没有补偿。趁现在按灾前估值成交、整建制地搬上山、还住同几条街，是所有结局里唯一能保住「哈威克人」这个整体的方案。社区的定义是邻居，不是洪泛区；选邻居。",
+    "t_en": "I would speak for the buyout, however much it hurts. Fighting a rising river is a subscription to grief: pay the levy, lose the gardens, and in forty years the water wins anyway — only then without compensation. Taking pre-disaster value now and relocating uphill together — as a town, to the same streets — is the only ending that keeps Harwick's people intact. A community is its neighbors, not its floodplain; choose the neighbors."
+   },
+   {
+    "t": "我会在话筒前把两个方案都拒绝。收购案是拿我们自己的灾难给我们付账；修堤案是抵押我们的花园，买断我们已不再做主的四十年。想卖的人尽管卖；留下的人就像历代农人那样接受这条河——沙袋、诚实的保险、邻居的船。不是每种风险都需要一个国家方案；有些风险，就是住在你祖辈住过的地方的代价。",
+    "t_en": "I would refuse both plans from the microphone. The buyout pays us with our own tragedy, and the levee mortgages our gardens to buy forty years of a life we no longer own. Let those who want to sell, sell; those who stay accept the water as farmers always have — with sandbags, honest insurance, and neighbors' boats. Not every risk needs a state solution; some are simply the terms of living where your people lived."
+   },
+   {
+    "t": "我会用这一分钟换掉问题本身：凭什么像哈威克这样的小镇，要为一堵墙终身交费？制造这些暴雨的排放大多发生在别处、由盈利的产业排出。我会动议：镇里接受修堤——但附带条件，加入洪泛区小镇联盟，要求设立永久的国家级气候补偿基金，资金来自对高碳产业本身征收的附加费。适应的账单，应该寄给造成适应需求的人。",
+    "t_en": "I would use my minute to change the question: why should a town of Harwick's means pay a lifelong levy for a wall at all? The emissions that loaded these storms were mostly released elsewhere, by industries that profited. I would move that the town accept the levee — on condition of joining a coalition of floodplain towns demanding a permanent national climate-compensation fund, financed by a levy of its own on carbon-intensive industry. Adaptation should be billed to those who caused the adapting."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 618,
+  "scene": "气象部门的新模型将东湾海堤后的三个街区划入「五十年一遇」洪水区——模型显示，海堤再加高也只能买到二十年。市政府提出「有序后退」方案：以高于市价三成的价格征收易淹房屋，居民迁往高地的安置社区；老住户们组成「守土会」，第三代渔民的会长说：「你们买得走房子，买不走祖坟和滩涂上的路。」公开征求意见的最后一天，你在留言栏前停了很久。",
+  "scene_en": "The weather service's new model puts three blocks behind the East Bay seawall inside a one-in-fifty-year flood zone, and shows that raising the wall higher buys only another twenty years. The city proposes an orderly retreat: buy out the flood-prone houses at thirty percent above market price and move residents to a resettlement community on higher ground. The old residents have formed a keep-the-land association, and its chairman, a third-generation fisherman, says: you can buy the houses, but you cannot buy the ancestral graves or the paths across the tidal flats. On the last day of public comment, you stand a long time in front of the comment box.",
+  "options": [
+   {
+    "t": "我会支持征收与迁置：气候模型不会谈判，二十年后的决堤不会按补偿标准出牌。三成溢价、整体社区搬迁、原址改为湿地公园与缓冲带——用今天的硬决定，换明天没有人被从屋顶上救走。悲伤是真的，但账也是真的。",
+    "t_en": "I will support the buyout and resettlement. Climate models do not negotiate, and the seawall giving way in twenty years will not follow the compensation schedule. A thirty percent premium, a whole community moved together, and the old site turned into wetland park and buffer zone: a hard decision today so that nobody is lifted off a roof tomorrow. The grief is real, but so is the arithmetic."
+   },
+   {
+    "t": "我会反对强制征收，改为自愿加退出：愿走的以溢价收购，愿留的自担风险——政府不再为高风险区修建和维护海堤，洪水保险按真实风险定价。纳税人没有义务为有人想住在滩涂上的诗意无限买单，居民也没有义务为规划的历史欠账搬家。",
+    "t_en": "I will oppose compulsory purchase and replace it with voluntary exit: those who want to go are bought out at a premium, those who want to stay carry the risk themselves. The government stops building and maintaining the seawall in the high-risk zone, and flood insurance is priced at true risk. Taxpayers have no duty to underwrite the poetry of living on a tidal flat, and residents have no duty to move because of a planning debt run up decades ago."
+   },
+   {
+    "t": "我会主张把钱花在硬防御上：加高海堤、建设排洪泵站与可渗透街区，二十年就是一代人的安居。城市化的历史就是与水争地的历史，「后退」一旦开始就没有终点——今天东湾退了，明天轮到哪个街区？",
+    "t_en": "I will argue for putting the money into hard defences instead: raise the seawall, build stormwater pumping stations and permeable streets. Twenty years is a generation of settled life. The history of cities is the history of taking land from water, and once retreat begins there is no end to it: East Bay pulls back today, which block is next tomorrow?"
+   },
+   {
+    "t": "我会支持方向，但反对现在的方案：搬迁社区必须先建好——学校、渔港的替代泊位、祖坟的整体迁置和每年的祭扫交通，都要写进有法律效力的时间表。否则「有序后退」就只是「无序抛弃」的行政用语。买得走房子，就也要容得下滩涂上的路。",
+    "t_en": "I will support the direction but oppose the plan as it stands: the resettlement community must be built first, with schools, a replacement berth for the fishing port, the collective relocation of the graves and annual transport for tomb-sweeping all written into a legally binding timetable. Otherwise orderly retreat is just the administrative term for disorderly abandonment. If you can buy the houses, you can also make room for the paths on the tidal flats."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 628,
+  "scene": "连续三周四十度高温，市政避暑中心每天开放但入夜后空无一人——老人们怕回家路上中暑，宁可整夜睡在地铁站、商场楼梯间。一位政协委员提议「高温期间全市地铁二十四小时开放，露宿人员可在指定车厢过夜」，运营公司反对：清洁、安保、设备损耗成本每年预估三千万，且「鼓励露宿」有损城市形象。街道办说「先小范围试行」。",
+  "scene_en": "For three weeks running the temperature has hit forty degrees. The city's cooling centers open every day but are empty after nightfall. Old people are afraid of heatstroke on the walk home and would rather sleep all night in subway stations and shopping mall stairwells. A political advisor proposes keeping the whole subway system open around the clock during heat waves, with people sleeping rough allowed to stay overnight in designated carriages. The operator objects: cleaning, security and equipment wear are estimated at thirty million a year, and encouraging rough sleeping damages the city's image. The subdistrict office says try it on a small scale first.",
+  "options": [
+   {
+    "t": "我会支持全市地铁二十四小时开放：高温是公共卫生紧急事件——死人是真问题，「城市形象」是伪问题。三千万摊到全市人均不到三十元，省下的医保和殡葬费远超此数。先救人，再谈优化。",
+    "t_en": "I would support opening the whole subway system around the clock. A heat wave is a public health emergency. People dying is a real problem; the city's image is a fake one. Thirty million spread across the city is under thirty yuan per person, and the savings in medical and funeral costs far exceed that. Save lives first, then talk about optimizing."
+   },
+   {
+    "t": "我会反对全市全开，主张精准开放：高需求站点夜间开放，需求小的维持现状。地铁不是廉价旅馆——清洁、噪音、其他乘客权益都要管。开放的同时配套社工对接、医疗巡诊，才能解决「露宿」本身。",
+    "t_en": "I would oppose opening everything and argue for opening precisely: stations with high demand open at night, the rest stay as they are. The subway is not a cheap hotel. Cleaning, noise and the rights of other passengers all have to be managed. Alongside opening, provide social work outreach and medical patrols, or the rough sleeping itself never gets solved."
+   },
+   {
+    "t": "我会反对开放，主张加强社区级避暑中心与上门服务：地铁是出行设施，让地铁承担避难所功能是本末倒置。钱应该花在二十四小时值班的社区避暑中心、志愿上门送水和健康监测——把服务送到老人身边。",
+    "t_en": "I would oppose opening the subway and argue for strengthening community cooling centers and home visits instead. The subway is a transport facility, and making it serve as a shelter is putting the cart before the horse. The money should go to community cooling centers staffed around the clock and volunteers delivering water and health checks, bringing the service to where the old people are."
+   },
+   {
+    "t": "我会主张长期看，城市基础设施设计就要为极端高温重做预算：地铁、图书馆、社区中心都应预设「高温开放」模式。新建公共建筑强制配独立通风避暑层；老城区分批改造。把应急变成日常。",
+    "t_en": "I would argue that in the long run, the city's infrastructure design has to budget for extreme heat. Subways, libraries and community centers should all have a built-in heat wave mode. New public buildings should be required to include a dedicated ventilated cooling floor; old districts should be retrofitted in phases. Turn the emergency into the everyday."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 792,
+  "scene": "今夏连续40℃以上，建筑工地工人中暑事件频发。人社拟规定高温红色预警时户外强制停工；包工头说工期紧、停工亏钱；工人既怕热又怕停了没工钱。劳动保护与工程进度尖锐对立，烈日下的选择题谁都不好答。相关讨论在舆论场里持续发酵。",
+  "scene_en": "This summer has brought a run of days above forty degrees, and heatstroke among construction workers has become frequent. The labour ministry plans to require outdoor work to stop when a red heat alert is issued. Contractors say the schedule is tight and a stoppage loses money; the workers fear the heat but also fear no wages if they stop. Labour protection and the construction timetable stand in sharp opposition, and this multiple-choice question in the blazing sun is one nobody finds easy to answer.",
+  "options": [
+   {
+    "t": "我支持高温强制停工，劳动者生命健康至上，再紧的工期也大不过人命，用几天产值去赌工人的安全是彻头彻尾的本末倒置。",
+    "t_en": "I support mandatory heat stops; workers' life and health come first, and no schedule beats human life—betting worker safety for output is a total inversion of priorities."
+   },
+   {
+    "t": "我反对一刀切停工，耽误工期损失大，应弹性调整作息、发津贴而非全停，让企业在保人命和保进度之间自己找到可行的节奏。",
+    "t_en": "I oppose blanket stops; lost time costs dearly—adjust hours flexibly and pay allowances rather than full shutdown, letting firms find a viable rhythm."
+   },
+   {
+    "t": "我主张错峰作业加高温补贴，早晚干、午休，用补偿换产出，平衡人命与生计，既不拿健康开玩笑也不让一家老小断了收入。",
+    "t_en": "I'd shift work to cooler hours plus heat allowances—work mornings/evenings, rest midday, trading compensation for output, balancing life and livelihood."
+   },
+   {
+    "t": "我更信市场调节，把高温风险写进合同、工伤全赔，让雇主自担成本自然防护，用经济账倒逼老板把人的安全真正放在心上。",
+    "t_en": "I trust market adjustment: write heat risk into contracts with full injury pay, so employers internalize cost and naturally protect workers via the economic calculus."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 793,
+  "scene": "长江支流年年溃堤的蓄滞洪区里，老周一家世代种地，政府动员整体搬迁到高地新镇，补偿有限、故土难离；水利部门说这是保大局的必要牺牲。家园与洪患在取舍间拉扯，搬迁通知书压在桌上迟迟签不下去。平衡各方诉求显得格外不易。",
+  "scene_en": "In a flood detention area along a tributary of the Yangtze, where the dike breaches every year, Zhou and his family have farmed for generations. The government is urging the whole village to relocate to a new town on higher ground, but the compensation is limited and leaving the ancestral land is hard. The water authority says this is a necessary sacrifice to protect the larger whole. Home and flood risk pull against each other, and the relocation notice sits on the table, unsigned. Balancing the claims of all sides looks especially difficult.",
+  "options": [
+   {
+    "t": "我支持整体搬迁，蓄滞洪区年年险，人退让水是大局，政府安置是负责，与其年年抢险不如早点把人搬到安全的地方去。",
+    "t_en": "I support whole relocation; the flood-storage zone is risky yearly, people yielding to water serves the bigger picture, and government resettlement is responsible."
+   },
+   {
+    "t": "我反对强迁，祖辈土地是根，应加固堤防保家园而非让人离开，故土的权利不可夺，不能为了下游的安稳就让上游的人迁走。",
+    "t_en": "I oppose forced moves; ancestral land is roots—reinforce the dikes to keep homes rather than displace people; the right to homeland can't be taken for downstream calm."
+   },
+   {
+    "t": "我主张加固与搬迁并行，能守的加固、愿走的补偿，尊重个体选择不强制，让留与走都各有尊严而不是被一道命令决定。",
+    "t_en": "I'd reinforce and relocate in parallel: fortify what can be held, compensate those who wish to leave—respect individual choice, no coercion, dignity either way."
+   },
+   {
+    "t": "我更看重生态蓄洪，退耕还河、恢复湿地自然消纳，少建工程多顺应自然，把水留在它该去的河漫滩而不是和人抢地盘。",
+    "t_en": "I value ecological flood storage: return farmland to river and restore wetlands to absorb water naturally—less engineering, more following nature's flow."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 794,
+  "scene": "沿海城市面临海平面上升，市里要不要在老城区建昂贵海堤、还是把钱投到产业转型与民生？财政有限，保守派要防浪、务实派要搞钱。防灾投入的方向之争愈演愈烈，预算表上每一笔都牵动选票。最终的方案仍在反复权衡之中。",
+  "scene_en": "A coastal city faces rising sea levels. Should it build an expensive sea wall in the old town, or put the money into industrial transition and basic welfare? The budget is limited: the conservatives want defences against the waves, the pragmatists want to make money. The argument over where disaster-prevention spending should go is intensifying, and every line in the budget touches votes. The final plan is still being weighed.",
+  "options": [
+   {
+    "t": "我支持优先建海堤，防灾是底线工程，淹了城什么都没了，安全投入不能省，再精明的经济账也抵不过一次灭顶之灾。",
+    "t_en": "I support prioritizing seawalls; disaster defense is baseline infrastructure—if the city floods everything's lost, so safety spending can't be spared before any clever calculus."
+   },
+   {
+    "t": "我反对把钱砸混凝土，不如投产业与人口疏散预案，硬防不如软适应灵活，把钱花在让城市更有韧性而不是一道僵死的墙。",
+    "t_en": "I oppose pouring money into concrete; better invest in industry and evacuation plans—hard defense is less flexible than soft adaptation building real resilience."
+   },
+   {
+    "t": "我主张自然方案，修复红树林与滩涂缓冲，生态堤岸比钢筋便宜还养生态，让自然替城市挡浪也比硬砌墙更可持续。",
+    "t_en": "I'd go natural: restore mangroves and tidal flats as buffers—eco-shorelines are cheaper than steel and nurture ecology too, letting nature shield the city."
+   },
+   {
+    "t": "我更信风险共担，推巨灾保险让市场分散损失，政府不必全包硬防，用金融手段把不确定的灾害成本摊到可承受的每一年。",
+    "t_en": "I trust risk-sharing: promote catastrophe insurance so markets spread losses, and government needn't fully fund hard defense—smear disaster cost across affordable years."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 795,
+  "scene": "西南连旱，水库见底，水务局拟分时段供水、对超量用水加价；农户愁灌溉、洗车店老板愁生意；节水倡议者与保生产方争执。缺水下的分配正义考验城市治理，一滴水映出的是不同群体的生存账本。围绕它的争论远未到落幕之时。",
+  "scene_en": "A long drought in the southwest has left the reservoirs nearly dry, and the water authority plans to supply water in fixed periods and to charge more for excess use. Farmers are anxious about irrigation, the car wash owner about his business, and the water-saving campaigners are arguing with those defending production. Distributive justice under scarcity tests how the city is governed, and a single drop of water reflects the survival accounts of very different groups. The argument around it is nowhere near over.",
+  "options": [
+   {
+    "t": "我支持阶梯水价加限时供，缺水就得节制，多用水多付费，倒逼节约，用价格杠杆把有限的水引向最该去的地方去。",
+    "t_en": "I support tiered pricing plus timed supply; scarcity demands restraint, and heavier users pay more, forcing conservation and steering water to where it's most needed."
+   },
+   {
+    "t": "我反对对农业加价，粮食用水是命脉，旱年该补贴农户而非收费，保生产优先，不能让种粮的人在旱灾里再被水价补一刀。",
+    "t_en": "I oppose surcharging agriculture; crop water is lifeline, and drought years should subsidize farmers not charge them—protect production, don't tax growers in a drought."
+   },
+   {
+    "t": "我主张保基本、限奢侈，居民基本用水免费、洗车泳池等高耗水重税，把公平和节约结合起来，让穷人不慌、浪费者肉疼。",
+    "t_en": "I'd protect basics and limit luxury: free basic household water, heavy taxes on car-washes and pools—pairing fairness and conservation, poor calm wastrels hurt."
+   },
+   {
+    "t": "我更信工程调水，加快跨流域引水工程，用基建解旱而非靠限与罚，从根上增加供给比天天盯着每户人家的水龙头更治本。",
+    "t_en": "I trust engineering transfers: speed cross-basin water diversion projects to solve drought via infrastructure, not limits and fines—boost supply at the root."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 796,
+  "scene": "超强台风逼近，气象台发撤离令，渔村部分老人信不过预报、不愿离祖屋；村干部要强行转移保人命，也有人说该尊重老人选择、不能强制。应急状态下的自由与安全冲突，把村干部推到了情与法的两难里。此事一时难有定论，各方仍在角力。",
+  "scene_en": "A super typhoon is approaching and the weather service has issued an evacuation order. Some elderly people in the fishing village do not trust the forecast and refuse to leave their ancestral homes. Village officials want to move them out by force to save lives; others say the old people's choice should be respected and that force is not acceptable. This conflict between freedom and safety in an emergency puts village officials in a dilemma between compassion and the law. There is no conclusion for now, and the parties are still at odds.",
+  "options": [
+   {
+    "t": "我支持强制撤离，天灾面前人命第一，犹豫就会出人命，基层有权强转，紧急状态下个体的固执不能凌驾于众人的安全之上。",
+    "t_en": "I support mandatory evacuation; before natural disaster life is first, hesitation costs lives, and grassroots authorities have the right to move people—stubbornness can't override safety."
+   },
+   {
+    "t": "我反对强制，成年人有对自己风险自担的权利，政府应劝导而非强拖，自由不可侵，不能借救灾之名把人连人带尊严一起搬走。",
+    "t_en": "I oppose compulsion; adults may bear their own risk, and government should persuade not drag—liberty can't be violated even under the name of disaster relief."
+   },
+   {
+    "t": "我主张柔性劝导加兜底，派车接、设安置点、保财产看管，用服务换配合，把强制降到最低也能把人平安带离危险区。",
+    "t_en": "I'd use soft persuasion with a safety net: send vehicles, set shelters, guard property—exchange service for cooperation, minimizing force while moving people to safety."
+   },
+   {
+    "t": "我更信平时演练与社区互助，邻里结对照应，灾时自然有人帮老人撤，靠长期的信任网络比临时上任的行政命令更让人心安。",
+    "t_en": "I trust routine drills and community mutual aid; paired neighbors look out for each other so elders get evacuated naturally—trust networks beat abrupt orders."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 797,
+  "scene": "国家研究对钢铁、水泥等高排放行业征碳税，倒逼减排。钢厂说成本转嫁、国际竞争吃亏；环保界叫好；下游消费者则怕物价涨。碳定价谁买单的博弈拉开序幕，一张税单牵动的是整个产业链的神经。不同立场的人各执一词，僵持不下。",
+  "scene_en": "The state is studying a carbon tax on high-emission industries such as steel and cement to force cuts. Steel mills say the cost will be passed on and they will lose out in international competition; environmentalists applaud; downstream consumers fear higher prices. The contest over who pays for carbon pricing has begun, and a single tax bill sets the nerves of an entire supply chain on edge. People of different standpoints each hold their own view, and no one gives way.",
+  "options": [
+   {
+    "t": "我支持征碳税，污染者付费天经地义，用价格信号逼绿色转型，让排碳的真成本显形，而不是由全社会默默承受气候恶化的代价。",
+    "t_en": "I support a carbon tax; polluter-pays is natural, and price signals force a green transition, making the true cost of emissions visible instead of society silently bearing climate harm."
+   },
+   {
+    "t": "我反对征碳税，高耗能是本国制造业根基，税会削弱出口竞争力、推高物价，把减排的成本转嫁给普通消费者并不公平。",
+    "t_en": "I oppose carbon tax; heavy industry is the bedrock of manufacturing, and the tax weakens export competitiveness and raises prices—unfairly passing the bill to consumers."
+   },
+   {
+    "t": "我主张碳交易而非碳税，设配额让市场买卖，灵活低成本减排，用可交易的额度代替固定的税，给企业留出转型的弹性空间。",
+    "t_en": "I'd use carbon trading not tax; set quotas for market trading—flexible, low-cost emission cuts, giving firms tradable allowances and room to transition."
+   },
+   {
+    "t": "我更信技术补贴，政府砸钱攻关低碳工艺，帮企业转型而非只加税，用财政杠杆把减排从惩罚变成可以赢利的机会。",
+    "t_en": "I trust tech subsidies; government funds low-carbon process R&D to help firms transition rather than just taxing them—turning cuts from penalty into profit opportunity."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 798,
+  "scene": "去年山洪冲垮半个村，灾后重建靠政府拨款与社会捐款，农户自己几乎无保障。金融部门推政策性农房巨灾险，保费低但保障有限；有人嫌白交钱，有人盼兜底。风险社会化如何落地，成了村口大槐树下反复聊起的话题。争议背后是利益与价值的多重拉扯。",
+  "scene_en": "Last year a flash flood washed away half the village. Reconstruction after the disaster depended on government grants and public donations, and the farming households themselves had almost no cover. The financial authorities are promoting a policy-backed catastrophe insurance for rural homes: low premiums, but limited cover. Some think it is money thrown away; others are hoping for a floor under them. How to socialise risk on the ground is a topic that keeps coming up under the big tree at the village entrance, and behind the argument is a tangle of interests and values.",
+  "options": [
+   {
+    "t": "我支持政策性巨灾险，小保费换大保障，政府补贴普惠，防灾比救灾划算，让一次天灾不至于把一辈子的积蓄连根拔起。",
+    "t_en": "I support policy catastrophe insurance; small premiums buy big coverage, government-subsidized and universal—prevention beats relief, so one disaster can't uproot a lifetime's savings."
+   },
+   {
+    "t": "我反对强制投保，农户本就紧，多年不出险等于白交，应自愿而非摊派，尊重老百姓对自己那点钱怎么花的最终决定权。",
+    "t_en": "I oppose mandatory coverage; farmers are already stretched and years without disaster mean wasted premiums—make it voluntary, respecting their say over scarce money."
+   },
+   {
+    "t": "我主张政府全包灾后救助，别搞保险名目，直接财政兜底最实在，让受灾群众不必先交钱再等赔，救灾就是政府该扛的底。",
+    "t_en": "I'd have government fully cover post-disaster relief; skip insurance schemes and directly backstop with fiscal funds—most real, victims needn't pay-then-wait for aid."
+   },
+   {
+    "t": "我更信社区互助基金，邻里凑份子互保，比商业保险更贴近乡土，用熟人社会的信任把风险在村子里内部消化掉。",
+    "t_en": "I trust community mutual-aid funds; neighbors pool contributions for mutual cover, closer to rural life than commercial insurance, digesting risk within the village."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 849,
+  "scene": "某沿海县获得一笔国家补助，可承担两项方案之一 70% 的成本：一是保护镇中心的海堤，二是用十年时间买下洪水区内 340 户住宅的搬迁计划。工程评估给出海堤约 40 年的设计使用年限；搬迁方案把居民迁往内陆，那里租金高出约 25%。该县必须在今年内决定，否则失去补助，而洪水区内的住宅是它最大的单一房产税来源。",
+  "scene_en": "A coastal county has been offered a national grant covering 70 percent of the cost of either a seawall protecting the town centre or a managed-retreat programme buying out the 340 homes in the flood zone over ten years. An engineering assessment gives the seawall a design life of about 40 years; the retreat option moves residents inland, where rents run about 25 percent higher. The county must commit this year or lose the grant, and the homes in the zone are its largest single source of property tax.",
+  "options": [
+   {
+    "t": "我会修建海堤：40 年的设计年限足以让镇中心及其税基维持原样，而补助承担了大部分成本。",
+    "t_en": "I would build the seawall; 40 years of design life is long enough for the town centre and its tax base to exist as it is, and the grant covers most of it."
+   },
+   {
+    "t": "我会选择买断并同时补足租金差额：被迁往租金高 25% 的地区却没有补贴的住户，等于自己为搬迁买单。",
+    "t_en": "I would take the buyout and cover the rent gap as well; households moved inland at 25 percent higher rent with no top-up end up paying for the retreat themselves."
+   },
+   {
+    "t": "我会现在修海堤，并为它到达设计年限的那一年预先备好搬迁资金：这样决定就不必落到第四十年在任的那届议会头上。",
+    "t_en": "I would build the seawall now and pre-fund a retreat for the year it reaches design life; the decision then does not fall on whichever council is sitting in year 40."
+   },
+   {
+    "t": "我会按户自愿提供买断：由每个家庭自己决定是否留在已知的风险里，补助给接受的人。",
+    "t_en": "I would make buyout offers voluntary household by household; a family decides whether to stay with a known flood risk, and the grant goes to whoever takes it."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 945,
+  "scene": "你所在城市汛期易内涝，市政要不要在低洼老街全面抬高路面、还是先疏通排水。",
+  "scene_en": "Your flood-prone city debates fully raising low-lying old streets versus first clearing drainage.",
+  "options": [
+   {
+    "t": "我支持先疏通排水，花钱少、见效快，抬高路面动静大还扰民。",
+    "t_en": "I support clearing drainage first — cheaper, faster, versus raising roads which is disruptive."
+   },
+   {
+    "t": "我主张抬路加排涝双管齐下，老街屡屡淹，治标不治本迟早还涝。",
+    "t_en": "I argue raising plus drainage together; the old street floods repeatedly, and half-measures will flood again."
+   },
+   {
+    "t": "我要求给沿街商户和住户上财产险补贴，工程再快也防不住异常年景。",
+    "t_en": "I demand subsidy for property insurance for along-street households; even fast works can't beat abnormal years."
+   },
+   {
+    "t": "我自家把重要东西放高处、备好沙袋，市政动不动我先护住自己家。",
+    "t_en": "I keep valuables high and sandbags ready; whatever the city does, I secure my own home first."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 946,
+  "scene": "连续高温预警，学校是否该在午后停课、把户外活动挪到清晨。家长群两派意见。",
+  "scene_en": "Under repeated heat alerts, should school cancel afternoon classes and move outdoor activity to early morning? Parents split.",
+  "options": [
+   {
+    "t": "我支持高温停午课，孩子中暑不是小事，安全比进度要紧。",
+    "t_en": "I support canceling afternoon classes in heat; kids' heatstroke is no small matter, safety before schedule."
+   },
+   {
+    "t": "我反对动不动停课，家长还得上班，建议只调时段、室内照常。",
+    "t_en": "I oppose frequent closures; parents still work, so just shift times and keep indoors normal."
+   },
+   {
+    "t": "我主张按温度分级响应，到阈值自动转室内、超阈值才停，规则清晰。",
+    "t_en": "I propose temperature-tiered response — auto indoor at threshold, closure beyond — clear rules."
+   },
+   {
+    "t": "我自家给孩子备好水壶和防晒，学校怎么定我配合，不掺和争论。",
+    "t_en": "I prep my child's bottle and sunscreen; whatever school decides I comply, no arguing."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 958,
+  "scene": "台风季前，你所在的沿海街道要决定是否把一段年久失修的海堤加高两米，工程款需要沿街住户按受益面积分摊三成，地势高的住户质疑自己凭什么掏钱。",
+  "scene_en": "Before typhoon season, your coastal district must decide whether to raise a crumbling seawall by two meters. Households along the street would cover thirty percent of the cost by benefited floor area, and residents on higher ground question why they should pay at all.",
+  "options": [
+   {
+    "t": "我支持按受益面积分摊，堤防是整体，高处的住户也别想搭便车白保护。",
+    "t_en": "I support cost-sharing by benefited area — the seawall works as a whole, and high-ground residents shouldn't ride free on its protection."
+   },
+   {
+    "t": "我反对强制分摊，应由财政全额承担防灾工程，防灾本来就是公共品。",
+    "t_en": "I oppose mandatory cost-sharing — disaster works should be fully publicly funded; protection is a public good by nature."
+   },
+   {
+    "t": "我提议只加高地势低街段的堤段并配挡水板，把钱花在刀刃上。",
+    "t_en": "I'd raise only the low-lying segments and add flood boards — spend the money where it cuts risk most."
+   },
+   {
+    "t": "我想先要一份海平面与风暴潮的十年预测模型，再决定加多高、摊多少。",
+    "t_en": "I'd first request a ten-year sea-level and storm-surge model, then decide how high to build and how to split the cost."
+   },
+   {
+    "t": "我家在三层从没淹过，摊派名单里有我我就投反对。",
+    "t_en": "My third-floor home has never flooded; if the assessment list includes me, I'll vote no."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 987,
+  "scene": "你所在的城市今年第三次发布高温红色预警，正午路面温度超过五十度，环卫、快递和建筑工地仍在照常作业，上周已有两名环卫工中暑送医。工会建议气温超过三十八度时强制停止户外作业，市政部门担心垃圾清运和快递积压，提出改为缩短工时并发放高温津贴。",
+  "scene_en": "Your city has issued its third red heat alert this year; at noon the road surface exceeds fifty degrees, yet street cleaning, courier delivery, and construction continue as usual, and two sanitation workers were hospitalized for heatstroke last week. The union proposes mandatory suspension of outdoor work above 38°C. The municipal department worries about piled-up refuse and undelivered parcels, and suggests shorter shifts plus a heat allowance instead.",
+  "options": [
+   {
+    "t": "我支持强制停工，中暑进急诊的代价不是津贴能抵的，停工的那几个小时可以挪到清晨补。我们环卫班组六个人，去年夏天有三个人中过暑。",
+    "t_en": "I support mandatory stoppage — a heatstroke trip to the ER isn't offset by an allowance, and the lost hours can shift to early morning. Three of the six people on our sanitation crew suffered heatstroke last summer."
+   },
+   {
+    "t": "我倾向缩短工时加津贴，愿意多干的多拿钱，不愿意的可以休，把选择留给工人自己。有人家里两个孩子要养，愿意顶着太阳多干两小时，这个选择他自己做。",
+    "t_en": "I'd go with shorter shifts plus an allowance — those willing to work earn more, others can rest, leaving the choice to the workers. Some have two children to feed and will take two extra hours in the sun by their own choice."
+   },
+   {
+    "t": "我主张按工种区分，环卫必须停，快递可以调成早晚班避开正午，工地要错峰浇筑。工地可以凌晨四点浇筑，环卫的活没法挪到夜里，性质不一样。",
+    "t_en": "I'd differentiate by job — street cleaning must stop, couriers shift to early and evening hours, and sites pour concrete off-peak. A site can pour concrete at four in the morning; street cleaning can't move to night, which is the difference."
+   },
+   {
+    "t": "我想在主要街面增设遮阳棚和补水点，再开放几个地铁站厅当临时休息处。去年那个补水点放在树荫下，最热的两周每天要补四五次水。",
+    "t_en": "I'd add shade canopies and water points along main streets and open a few subway concourses as temporary rest areas. Last year's water point under the shade needed refilling four or five times a day in the hottest fortnight."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1018,
+  "scene": "一个三年内遭两次洪水的沿海辖区正在决定如何花一笔恢复资金。方案一：加高河湾处的堤防，保护 400 户人家；方案二：买断最低洼处 40 户住宅，把该地块改成蓄洪区；方案三：把钱用于全区预警系统和疏散演练。住在洼地的业主表示，他们家三代人都住在那儿，而买断报价低于向内陆一公里处的重置成本。",
+  "scene_en": "A coastal district hit by two floods in three years is deciding how to spend a recovery grant. One plan rebuilds the levee higher along the river bend protecting 400 homes; a second buys out the 40 homes in the lowest pocket and turns that land into a retention basin; a third spends the money on an early-warning system and evacuation drills for the whole district. Homeowners in the pocket say their families have lived there for three generations and the buyout offer is below replacement cost a kilometer inland.",
+  "options": [
+   {
+    "t": "我会加高堤防。四百户人家保住了房子，工程在下一个雨季之前就能看见，洼地的人也不必按他们觉得不公平的价格卖房。",
+    "t_en": "I would raise the levee. Four hundred households keep their homes, the work is visible before the next rainy season, and the people in the pocket are not asked to sell at a price they consider unfair."
+   },
+   {
+    "t": "我会买断洼地并建蓄洪区。保护四百户人家的堤防同时也会抬高它背后的水位，下一次漫堤时，下游所有人面对的洪水会来得更快、更深。",
+    "t_en": "I would buy out the pocket and build the basin. A levee that protects four hundred homes also raises the water level behind it, and the next flood that overtops it arrives faster and deeper for everyone downstream."
+   },
+   {
+    "t": "我会把钱用在预警系统和演练上。三年两次洪水，遇难的人大多不知道夜里水会来；对一家人在水到时还在睡觉的家庭，堤防帮不上忙。",
+    "t_en": "I would fund the warning system and drills. Two floods in three years killed people who had no idea the water was coming at night; a levee does not help a family that is still asleep when it arrives."
+   },
+   {
+    "t": "我会把资金分给堤防和预警系统，并让洼地住户各自决定是否按重置成本接受买断。有人会拿钱搬到内陆，也有人留下的理由是一个辖区规划看不到的。",
+    "t_en": "I would split the grant between the levee and the warning system, and let the pocket households decide individually whether to accept the buyout at replacement cost. Some will take it and move inland; others have reasons to stay that a district plan cannot know."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1048,
+  "scene": "你所在的河谷镇七年内被淹四次，气象模型显示五十年一遇洪水已变成十二年一遇。州政府方案：按灾前市价回购高风险地段三百户并退让为泄洪区；镇政府担心税基和人口流失。",
+  "scene_en": "Your river town has flooded four times in seven years, and climate models show the once-in-50-year flood is now a once-in-12-year event. The state proposes buying out 300 households in the high-risk zone at pre-flood market value and returning the land to the floodplain; the town fears losing its tax base and people.",
+  "options": [
+   {
+    "t": "我会推进强制回购。第四次洪水证明了概率，不是运气；留下来的人每一次都是新的受灾户，早搬一年少一年风险。",
+    "t_en": "I would push the buyout through. Four floods in seven years is a pattern, not luck; whoever stays is a new disaster victim every time, and every year earlier out is a year of risk removed."
+   },
+   {
+    "t": "我会改成自愿回购，并让洪水保险费率如实反映风险。有人愿意用便宜的房价换风险，那是他的账；政府该做的是把账算给他看。",
+    "t_en": "I would make the buyout voluntary and let flood-insurance premiums honestly track the risk. Someone may trade cheap housing for risk, and that is his ledger; the government’s job is to show him the math."
+   },
+   {
+    "t": "我会投资堤防加高和泵站升级，让镇子留在原地。三百户是一个镇的学校、教会和商业街，搬迁一个镇不是补偿能算平的账。",
+    "t_en": "I would fund higher levees and upgraded pumping stations to keep the town in place. Three hundred households are a school, a church and a main street; you do not balance relocating a town with compensation math."
+   },
+   {
+    "t": "我会只建预警系统，土地问题交给居民自己决定。第四次洪水没搬的人已经用行动表过态，政府该补的是警报的十分钟，不是替三百户搬家。",
+    "t_en": "I would only build the early-warning system and leave the land question to residents. The people still there after four floods have already voted with their feet; what they need is ten more minutes of siren, not a moving company."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1078,
+  "scene": "一座河畔小镇十年内被淹了三次，最近一次洪水漫过了百年一遇地图上标注为安全的街道。政府向居民提供选择：按灾前市场价接受回购、搬到高处重建生活，或留在原地，小镇用国家基建拨款重建并加高堤坝。洪泛区内的保险费已经翻倍，一些年长居民说，他们将失去的不只是房子，而是小镇本身。",
+  "scene_en": "A river town has flooded three times in ten years, and the last flood reached streets the hundred-year maps said were safe. The government offers residents a choice: take a buyout at pre-flood market value and relocate to higher ground, or stay while the town rebuilds and raises the levee using a national infrastructure grant. Insurance premiums in the flood zone have already doubled, and some older residents say the town itself, not just the houses, is what they would be losing.",
+  "options": [
+   {
+    "t": "我会接受回购。十年三淹是趋势而不是运气差，在一个河水漫不到的地方重新开始，比再来十年的沙袋和翻倍的保险费更值得。",
+    "t_en": "I'd take the buyout. Three floods in ten years is a pattern, not bad luck, and starting over somewhere the river doesn't reach is worth more than another decade of sandbags and doubled premiums."
+   },
+   {
+    "t": "我会留下并支持堤坝工程。镇上的学校、诊所和商铺是这里生活的根基，回购方案带不走它们；如果国家拨款能保护这些，让社区就此散掉，代价会高过一道混凝土堤坝。",
+    "t_en": "I'd stay and back the levee project. The town's school, clinic and shops are what make life here work, and they can't be moved by any buyout; if the national grant can protect them, letting the community scatter would cost the region more than concrete."
+   },
+   {
+    "t": "我会留下，但自掏腰包把自家房子架高重建，邻居们怎么选随他们。没有哪套方案适合每个家庭——还清房贷的退休者和背着新房贷的年轻家庭，面对同一场洪水的权衡并不相同。",
+    "t_en": "I'd stay but rebuild my own house elevated on stilts with my own money, and let neighbors decide for themselves. No single plan fits every household — the retiree with a paid-off mortgage and the young family with a new one weigh the same flood differently."
+   },
+   {
+    "t": "我会推动整社区分阶段搬迁：全镇一起搬到一处新址，学校和诊所一并重建。零散的回购会无声地瓦解一个社区，而有计划的搬迁能把让小镇之所以成为小镇的那张关系网保留下来。",
+    "t_en": "I'd push for a staged community relocation: the town moves together to one new site with a shared school and clinic. Individual buyouts quietly dissolve a community, but a planned move keeps the networks that make the town a town."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1108,
+  "scene": "河畔街区八年内三次被淹，新修订的洪泛区地图刚把街区大半划入高风险区，保险费翻倍。县里为居民提供了两项计划的选择：按灾前市值自愿收购、土地退还为湿地；或堤防加房屋抬高的工程方案，保住每一栋房子，但每户成本是收购方案的四倍，且需要发行公债通过全民投票。",
+  "scene_en": "A riverside neighborhood has flooded three times in eight years, and the floodplain map just redrew most of it into the high-risk zone, doubling insurance premiums. The county offers residents a choice between two programs: voluntary buyouts at pre-flood market value with the land returned to wetland, or a levee-and-elevation program that protects every house but costs four times as much per household and needs a bond referendum to pass.",
+  "options": [
+   {
+    "t": "我会接受收购方案搬走。第三次被淹之后，我对『这次不一样』的说法已经没有信心；钱落袋、新家在坡上，比再赌一轮堤坝的批复和施工期实在，恢复的湿地还能替下游分洪。",
+    "t_en": "I would take the buyout and move. After the third flood I no longer have faith in 'this time it's different'; money in hand and a new house on higher ground beats betting again on a levee's approval and construction schedule, and the restored wetland would also hold water for downstream."
+   },
+   {
+    "t": "我支持堤防方案并会投公债赞成票。街区是几代人攒出来的，学校、教堂和邻居网络搬不走；按户算账贵四倍，但把一个扎了根的社区连根买断，这笔账从来不只写在预算表里。",
+    "t_en": "I support the levee program and will vote for the bond. The neighborhood took generations to build, and its school, congregation, and neighbor networks do not relocate; per household it costs four times as much, but the ledger on buying out a rooted community has never been only the budget line."
+   },
+   {
+    "t": "我会推动两案合并：先修堤防保住五年的防护窗口，同时保留自愿收购给想走的人，比例由报名情况决定。强制所有人给同一个答案的方案，在洪水面前和投票箱前都最脆弱。",
+    "t_en": "I would push to merge the two: build the levee to hold a five-year protection window while keeping the voluntary buyout open to those who want out, with proportions set by uptake. A program forcing one answer on everyone is the most fragile kind, both in a flood and at the ballot box."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1139,
+  "scene": "洪水保险制度要重设。现行做法是政府兜底：任何被淹住宅都能获得按重置成本七成赔付，保费与风险无关，全市统一。过去十年理赔集中在沿河的三个区，占全部赔款的八成，而那三个区的新建住宅仍在增加。精算部门提出改为风险定价：保费按海拔与历史淹没频率分档，最高档是最低档的六倍，同时给低收入家庭发放保费补贴券。支持者说，价格不反映风险，就等于用全体投保人的钱鼓励在洪泛区继续盖房；反对者说，那些区的住户多是几十年前就住在那里的老居民，他们没有能力搬家，风险定价等于对无法选择的人收罚金。",
+  "scene_en": "Flood insurance must be rebuilt. Today the government backstops it: any flooded home gets seventy percent of replacement cost, and premiums are flat citywide, unrelated to risk. Claims over the past decade concentrated in three riverside districts that account for eighty percent of payouts — and new housing there is still increasing. Actuaries propose risk-based pricing: premiums banded by elevation and historical inundation frequency, the top band six times the bottom, with vouchers for low-income households. Supporters say a price that ignores risk spends all policyholders' money encouraging more building on the floodplain; opponents say most residents there have lived in place for decades, cannot afford to move, and risk pricing amounts to a fine on people who never had a choice.",
+  "options": [
+   {
+    "t": "我会改成风险定价加补贴券。价格不反映风险，就等于全体投保人出钱鼓励在洪泛区继续盖房；补贴券管住老住户的负担，新建的房子则必须按真实风险付费。",
+    "t_en": "I would move to risk pricing with vouchers. A price that ignores risk has all policyholders funding more building on the floodplain; vouchers protect long-standing residents, while new construction pays what the risk actually costs."
+   },
+   {
+    "t": "我会维持统一保费，但把差别做在别处：洪泛区新建项目一律不批、也不给保险，存量住宅继续按统一费率承保，不让老住户替规划失误付账。",
+    "t_en": "I would keep flat premiums and put the difference elsewhere: no new permits and no cover for new construction on the floodplain, while existing homes stay insured at the flat rate, so long-standing residents do not pay for planning failures."
+   },
+   {
+    "t": "我会按政府再保的思路改：私人保险按风险定价，政府只对超过某额度的大灾损失做再保，用公共钱兜住尾部风险而不是日常保费。",
+    "t_en": "I would restructure it as public reinsurance: private cover priced by risk, with government reinsuring only catastrophic losses above a threshold — public money carrying the tail, not everyday premiums."
+   },
+   {
+    "t": "我会先做搬迁与改造的选项再动价格：对三个区逐户评估抬高、防洪墙与迁建的成本，把更便宜的那条路先铺出来，价格改革放在后面。",
+    "t_en": "I would put relocation and retrofit options on the table before touching prices: cost out elevation, flood walls and resettlement home by home in the three districts, build the cheaper path first, and leave pricing reform for later."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1159,
+  "scene": "一座九千人的河畔小镇十年内被淹三次，最近一次的洪水灌进小学，积水深达一米。州政府提出按灾前价格收购被淹街区，把土地改造成永久蓄洪区，小学迁往高处；镇上则想要一道堤坝，理由是收购方案会拆散一个存在了两百年的社区，而堤坝省下的灾害损失足以覆盖造价。水文学者预测，河流洪峰还会继续抬升。",
+  "scene_en": "A river town of nine thousand has flooded three times in ten years; the last one put a meter of water through the primary school. The state offers to buy out the flooded blocks at pre-flood prices and convert the land into a permanent floodplain, moving the school uphill; the town wants a levee instead, arguing the buyout dissolves a community that has existed for two centuries and that the levee will pay for itself in avoided damages. Hydrologists project river peaks to keep rising.",
+  "options": [
+   {
+    "t": "我会接受收购，然后搬走。水文学者的曲线只指一个方向，按这十年的洪水规模设计的堤坝，是一张由镇上的孙辈来付的账单。社区是真实存在的，但社区是人，不是地块；人们可以搬到两条街之外重建，教堂还是那座教堂，酒馆还是那间酒馆，邻居也还是那些邻居。",
+    "t_en": "I'd take the buyout, and I'd move. The hydrologists' curve points one way, and a levee sized for this decade's floods is a bill the town's grandchildren inherit; the community is real, but a community is people, not parcels, and people can rebuild two streets over and keep the same church, the same pub and the same neighbors."
+   },
+   {
+    "t": "我会修堤坝。总得有蓄洪区来装水，但不必装在这里、装在一座供水、就业与祖坟都在同一片土地的小镇上面。按灾前价格付钱让人们放弃自己的生活，州政府的账本好看了，人们的生活却空了。",
+    "t_en": "I'd build the levee. Floodplains somewhere have to hold water, but they don't have to hold it here, on top of a town whose water supply, jobs and family graves all sit in the same ground. Paying people at pre-flood prices to abandon their own history makes the state's balance sheet cleaner and their lives emptier."
+   },
+   {
+    "t": "我会两条都做、分先后：先修堤坝，同时开放自愿收购，想走的人今年就能卖掉房子，而不是等到第四次洪水冲垮我们建的东西。把人捆住不放才会让邻里反目；一个真实的退出选项和一道真实的堤坝，完全可以并存。",
+    "t_en": "I'd do both, sequenced: build the levee now, and open a voluntary buyout at the same time so that whoever wants out can sell this year, not after the fourth flood breaks whatever we build. Compulsion is what turns neighbors against each other; a real exit option and a real levee can coexist."
+   },
+   {
+    "t": "在两个方案里挑之前，我会先停止对风险本身的补贴：今年起，高水位线以下重建的房屋不再续保联邦洪水保险、灾后也不再赔付，改由按风险定价的保费。如果小镇靠自己的钱还立得住，答案就有了；如果人走空了，答案也有了。",
+    "t_en": "I'd stop subsidizing the risk before choosing between the two: no federal flood-insurance renewals and no disaster payouts for rebuilt homes below the high-water line after this year — risk-priced premiums instead. If the town still stands on its own dime, it has its answer; if it empties, it also has its answer."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1199,
+  "scene": "一条河下游的圩区在过去十二年里被淹了五次，最近一次水深一米八，区内有两个镇共八千户。工程部门评估，加高堤防并改建泵站需要十一亿，能让这个圩区在未来三十年抵御二十年一遇的洪水，但遇上限更高的情况仍有溃堤风险。另一方案是政府按市场价加两成回购房屋，把圩区恢复为蓄洪区，居民迁往地势较高的新镇，那里有现成的学校和医院。",
+  "scene_en": "A polder on the lower river has flooded five times in twelve years, the last time under 1.8 metres of water, across two towns of eight thousand households. Engineers estimate 1.1 billion to raise the embankment and rebuild pumping stations, which would protect the polder against a one-in-twenty-year flood for thirty years, though a larger event could still breach it. The alternative is for the government to buy homes at market price plus twenty percent, return the polder to flood storage, and resettle residents in a new town on higher ground that already has schools and a hospital.",
+  "options": [
+   {
+    "t": "我会加高堤防。八千户人家搬走之后，那些店铺、祠堂、邻里关系与几十年的地缘都留在原地；工程能让这个圩区再撑三十年，而三十年里我们还有机会把上游的蓄洪能力补上。",
+    "t_en": "I'd raise the embankment. When eight thousand households move, the shops, the ancestral halls, the neighbour networks and decades of local knowledge stay behind; the works buy this polder thirty years, and thirty years is time to restore upstream storage."
+   },
+   {
+    "t": "我会做回购与搬迁。五次洪水已经说明了这个位置的地基条件，加高堤防只是把水挡得更高，一旦超过设计标准，损失会比现在更大；蓄洪区恢复后，下游那三座城市的防洪压力也会一起下降。",
+    "t_en": "I'd buy out and resettle. Five floods have already described the ground conditions of this site, and a taller embankment only holds water back higher, so an event beyond the design standard costs more than today's; restoring the polder as storage also lowers the flood risk of three cities downstream."
+   },
+   {
+    "t": "我会把两件事分开：先加高堤防，同时立法规定圩区内新建与改建一律停止审批，二十年内逐步回购。这样不逼人立刻搬，但也别在会被淹的地上再盖一层楼。",
+    "t_en": "I'd separate the two: raise the embankment now while legislating that no new construction or renovation is permitted inside the polder, with buyouts phased over twenty years. Nobody is forced out next month, and nobody adds another floor to a building that will flood."
+   },
+   {
+    "t": "我会让居民自己选：愿意搬的按市场价加两成回购并提供新镇住房优先权，愿意留的必须自行承担保险费用，且保险费按实际风险定价。把补贴与风险绑在一起，比替八千户做一次集体决定更尊重每个人的处境。",
+    "t_en": "I'd let residents choose: those who move get market price plus twenty percent and priority for housing in the new town, while those who stay carry their own insurance at risk-based premiums. Tying subsidy to risk respects each household's situation more than one collective decision made for eight thousand."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1230,
+  "scene": "一座四千人的河畔小镇十二年里被淹了三次，其中两次超过堤防的设计水位。政府提出按灾前价值收购房屋，并不再加高堤防，腾出的洪泛区将改为蓄滞区。六成住户已经接受。其余住户中不少是老人、没有房贷，他们说这笔钱在任何地方都买不到一套能同时靠近工作、诊所和孙辈的房子。",
+  "scene_en": "A river town of 4,000 has flooded three times in twelve years, twice above the level the levee was built for. The government offers to buy homes at pre-flood value and will not rebuild the levee higher; the floodplain would become a retention area. Sixty percent of households have accepted. The remainder, many of them elderly and without a mortgage, say the offer buys a comparable house nowhere near their jobs, their clinic and their grandchildren.",
+  "options": [
+   {
+    "t": "我会推进收购并恢复洪泛区。一道十二年内被漫顶两次的堤防还会有第三次；到那时，救援与重建的费用会落到所有人身上，而不只是留在原地的那些家庭。",
+    "t_en": "I'd carry out the buyout and restore the floodplain. A levee that has been overtopped twice in twelve years will be overtopped again, and the third time the water arrives the rescue costs fall on everyone rather than on the households that stayed."
+   },
+   {
+    "t": "我会加高堤防，把这座镇子留下。搬迁补偿按一套房子的价值定价，而不是按一个地方的价值定价——那里的人认识药房的师傅，孙辈放学就能走过来，这两者不是同一个数字。",
+    "t_en": "I'd raise the levee and keep the town. Relocation offers are priced at the value of a house, not at the value of a place where a person knows the pharmacist and the grandchildren walk over after school, and those are not the same number."
+   },
+   {
+    "t": "我会把补偿提高到同区内重新购置的成本，另加搬迁补助和一套社会住房的保障名额。一项只对「走得起的那些人」有效的收购政策，最后会让镇子只剩下无处可去的人。",
+    "t_en": "I'd raise the offer to replacement cost within the same district, plus a moving grant and a guaranteed place in social housing. A buyout that only works for people who can afford to leave is a policy that empties a town of everyone except those with nowhere to go."
+   },
+   {
+    "t": "我会停止公共收购，让保险给风险定价。一个家庭若选择留在洪泛区，保费就应该说明这个选择的代价；而一份把数字藏起来的补贴保单，会让人在同一块地上反复重建。",
+    "t_en": "I'd end the public buyout and let insurance price the risk. If a household chooses to stay on a floodplain, the premium should say what that choice costs, and a subsidised policy that hides the number keeps rebuilding in the same place."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1260,
+  "scene": "保险公司已撤出两个沿海县，其他地区的保费三年间上涨 44%。一项提案拟设立公共再保险人，向私营保险公司销售巨灾再保，并把业主保费上限设为保额的 2%，资金来自对所有保单征收的一笔费用加上政府担保。财政部警告这会形成没有上限的负债；受灾县则说，一个连保险公司都没有的市场，谈不上被保费上限扭曲。",
+  "scene_en": "Insurers have withdrawn from two coastal counties, and premiums elsewhere rose 44% in three years. A proposal would create a public reinsurer that sells catastrophe cover to private insurers and caps the homeowner's premium at 2% of insured value, funded by a levy on all policies and a government guarantee. The finance ministry warns of an uncapped liability; the affected counties say a market with no insurer is not a market that a premium cap is distorting.",
+  "options": [
+   {
+    "t": "我会设立，但对担保设硬上限，并要求保费在十年内随风险逐步上调。一个买不到保险的家庭既卖不掉也贷不到，整个县会冻住；而没有上限的担保，只是把冻住的那一刻挪到风暴来临那年的财政部。",
+    "t_en": "I'd create it with a hard cap on the guarantee and a requirement that premiums rise with risk over ten years. A household that cannot insure cannot sell and cannot borrow, so the county freezes; a guarantee without a ceiling just moves the freeze to the treasury in the year of the storm."
+   },
+   {
+    "t": "我会拒绝，让保费承载风险，改为向低收入业主直接发放补助。被压住的保费发出的是「继续在这里建房」的信号；而对所有保单收费，等于让内陆家庭为一桩它看不见的沿海决策付钱。",
+    "t_en": "I'd refuse and let premiums carry the risk, with direct grants to low-income owners instead. A capped premium sends a price signal that says build here, and the levy on all policies makes an inland household pay for a coastal decision it cannot see."
+   },
+   {
+    "t": "我会设立，但把这笔费用用于两个县的房屋收购，而不是用于压低保费。保险让房子留在水会来的地方继续立着；收购才是把人搬走，而保费上限正是让人在同一处反复重建的那一环。",
+    "t_en": "I'd create it and use the levy for buyouts in the two counties rather than for a premium cap. Insurance keeps a house standing where the water comes; a buyout moves the household, and the cap is the part that keeps rebuilding the same structure."
+   },
+   {
+    "t": "我会设立，并要求保险公司把防火隔离带与屋顶抗风标准作为承保条件出资。保费是对一种风险定的价，而这种风险可以通过屋顶和清出的周边实实在在地降低；为降低风险付钱，比为损失付钱便宜。",
+    "t_en": "I'd create it and require the insurer to fund defensible space and roof standards as a condition of the cover. The premium is a price for a risk that a roof and a cleared perimeter can measurably reduce, and paying for the reduction is cheaper than paying for the loss."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1298,
+  "scene": "三百户住宅位于一道每年后退一点五米的沙丘之后，房屋与海水之间只剩这道沙丘。修一道海堤需二点一亿元，可防护四十年；而现在买断这些住宅只需七千万元。其中六十户已还清贷款，二百四十户仍在还贷，保险公司则已撤出一百八十户的承保。",
+  "scene_en": "Three hundred homes sit behind a dune eroding 1.5 metres a year. A sea wall costs 210 million and protects for 40 years; buying out the homes costs 70 million. Sixty residents own outright, 240 have mortgages, and insurers have withdrawn from 180 of them.",
+  "options": [
+   {
+    "t": "我会趁房子还卖得掉时现在就买断。七千万对两亿一，是三分之一的价钱，换来一项四十年后照样结束的防护；而那 180 户已经失去保险的家庭，无论海堤修不修，都在承担这个风险。",
+    "t_en": "I'd buy out now while the houses still have buyers. Seventy million against 210 is a third of the price for a defence that ends in forty years, and the 180 households already without insurance are carrying the risk whether or not the wall is built."
+   },
+   {
+    "t": "我会修海堤。四十年，是那些学校里的两代孩子；而一道每年后退一点五米的沙丘，是配了维护预算的海堤真能止住的问题。",
+    "t_en": "I'd build the wall. Forty years is two generations of children in those schools, and a dune that moves 1.5 metres a year is a problem that a wall with a maintenance budget actually stops."
+   },
+   {
+    "t": "我会买断，同时允许业主自担风险重建，不提供保险、也不承诺救援。想留在那道沙丘上的人应当可以留；不该发生的是，第一栋房子没了之后，由全国为第二栋出钱。",
+    "t_en": "I'd buy out and allow rebuilding at the owner's own risk, with no insurance and no rescue obligation. A person who wants to stay on that dune should be able to; what should not happen is that the rest of the country pays for the second house after the first one is lost."
+   },
+   {
+    "t": "我会先修海堤，2040 年后分批买断，并从现在就为买断基金注资。四十年的防护买来的是搬一所学校和一间诊所的时间；现在就对 2060 年的岸线下判断，等于在没有那些将住在那儿的人参与的情况下作决定。",
+    "t_en": "I'd build the wall and buy out in phases after 2040, with the buyout fund financed from the start. Forty years of protection buys the time to move a school and a clinic; a decision taken now about a 2060 shoreline is a decision taken without the people who will live there."
+   },
+   {
+    "t": "我觉得这是个假选择；真碰上了，我会完全换个方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1318,
+  "scene": "一座四千人的河畔小镇在十一年里被淹了三次。按二百年一遇标准加高堤防要花两亿一千万元，可为八成建筑提供大约三十年的保护。买断搬迁方案要一亿五千万元，可把九百户迁到高处，其余住户则得不到保护。年长居民已经联名请愿，反对搬迁。",
+  "scene_en": "A river town of 4,000 has flooded three times in eleven years. Levees to a one-in-two-hundred standard cost 210 million and would protect 80% of the buildings for perhaps thirty years. A buyout would move 900 households to higher ground for 150 million and leave the rest unprotected. Older residents have signed a petition against leaving.",
+  "options": [
+   {
+    "t": "我会修堤防。两亿一千万元能保住十栋建筑里的八栋，也能让一座存在了一百年的镇子继续是座镇子；这个规模的买断会终结这个地方，而在请愿书上签名的那些人，将再也没有可回去之处。",
+    "t_en": "I'd build the levees. Two hundred and ten million protects eight out of ten buildings and keeps a town that has been there for a century a town; a buyout at this size ends the place, and the people who signed that petition would be left with nothing to return to."
+   },
+   {
+    "t": "我会买断并迁走这九百户。十一年三次洪水是一种模式，不是运气不好；而一道只保三十年的堤防，等于把这个决定留给二〇五六年的市长，届时钱更少、挡在路上的房子更多。",
+    "t_en": "I'd buy out and move the nine hundred households. Three floods in eleven years is a pattern, not bad luck, and a levee that protects for thirty years leaves the same decision to whoever is mayor in 2056 with less money and more houses in the way."
+   },
+   {
+    "t": "我会修堤防，同时提供自愿买断。有些家庭会拿钱走人，他们应该可以这样做；留下来的人得到请愿所求的那份保护；两组人都不必被要求接受对方的答案作为唯一答案。",
+    "t_en": "I'd build the levee and offer a voluntary buyout alongside. Some households will take the money and go, and they should be able to; the ones who stay get the protection their petition asked for, and neither group is told the other's answer is the only one."
+   },
+   {
+    "t": "两件我都不做，让保险价格传递信号。反映洪灾风险的保费，会把「住在这里每年要付多少」告诉每个家庭，看重河景的人可以自己付；堤防把这个价格藏起来，买断则直接越过它。",
+    "t_en": "I'd do neither and let insurance prices carry the signal. A premium that reflects the flood risk tells a household what the location costs every year, and people who value the river view can pay it; a levee hides that price and a buyout overrides it."
+   },
+   {
+    "t": "我确实无所谓，这事无论怎样都几乎不影响我的生活。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1347,
+  "scene": "某地连续3年遭遇极端高温，累计损失约50亿元。政府拟对企业营业额征收0.8%的气候适应附加费，每年筹资约80亿元，用于防洪堤和200个降温中心；企业测算这会减少约12万个岗位。另一方案是不征税，靠商业保险和私人防灾投入应对。方案要求明确选择“征收适应附加费”或“不新增税费、由市场承担”，两者不能并行。",
+  "scene_en": "After 3 consecutive years of extreme heat causing cumulative losses of about 5 billion yuan, a government plans a 0.8% climate adaptation levy on enterprise turnover, raising about 8 billion yuan a year for flood walls and 200 cooling centers; businesses estimate it would cost about 120,000 jobs. The alternative is no new tax, relying on commercial insurance and private disaster preparedness. The proposal demands a clear choice between levying the adaptation fee and no new taxes with the market bearing it, and the two cannot run in parallel.",
+  "options": [
+   {
+    "t": "我会支持征收0.8%附加费，80亿元建防洪堤和降温中心能减少50亿元级别的损失；12万岗位代价虽重，但防灾不能等。",
+    "t_en": "I would support the 0.8% levy; 8 billion yuan for flood walls and cooling centers can reduce losses on the scale of 5 billion, and although 120,000 jobs are a heavy price, disaster preparedness cannot wait."
+   },
+   {
+    "t": "我会支持不新增税费、由市场承担，0.8%会让12万人失业；保险和私人防灾能更精确地定价风险，政府征税只会抬高成本。",
+    "t_en": "I would support no new taxes with the market bearing it; 0.8% would put 120,000 people out of work, insurance and private preparedness price risk more precisely, and a government levy only raises costs."
+   },
+   {
+    "t": "我会支持附加费但对营业额低于500万元的企业免征，把80亿元优先投向200个降温中心；12万岗位里多数在小企业，不该一刀切。",
+    "t_en": "I would support the levy but exempt firms with turnover under 5 million yuan, directing the 8 billion first to 200 cooling centers; most of the 120,000 jobs are in small firms and should not be hit uniformly."
+   },
+   {
+    "t": "我会支持把80亿元改由发行灾害债券筹集，不征0.8%附加费；用未来年度偿还替代对企业营业额征税，能把12万岗位的压力延后。",
+    "t_en": "I would support raising the 8 billion through disaster bonds instead of the 0.8% levy; repaying in future years rather than taxing enterprise turnover can defer the pressure on 120,000 jobs."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ }
+]

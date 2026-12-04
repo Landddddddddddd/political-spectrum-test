@@ -1,0 +1,1201 @@
+[
+ {
+  "id": 111,
+  "scene": "你常看的插画师接单越来越少，因为客户发现用AI几秒钟就能生成差不多的图，还便宜。创作者担心被替代，平台则说这是效率进步，观众也分两派。",
+  "scene_en": "You're seeing fewer and fewer illustrators accepting orders because clients find it cheaper to generate similar graphs in seconds with AI. The creators are worried about being replaced, the platform says it is an efficiency improvement, and the audience is divided into two groups.",
+  "options": [
+   {
+    "t": "我要求所有AI生成的内容都明确标注，让观众知道是人还是机器做的，知情权比方便更重要。",
+    "t_en": "I require all AI-generated content to be clearly annotated to let the audience know whether it is made by humans or machines, and the right to know is more important than convenience."
+   },
+   {
+    "t": "我认为用不用AI是个人和企业的自由，技术带来便宜好用的东西，没必要限制。",
+    "t_en": "I think that using AI without AI is a freedom for individuals and businesses, and technology brings things that are cheap and easy to use, and there is no need to limit it."
+   },
+   {
+    "t": "我主张在创作、新闻等核心领域限制AI完全替代人类，保住真人谋生的空间。",
+    "t_en": "I advocate restricting AI to completely replace humans in core fields such as creation and journalism, and preserving the space for real people to make a living."
+   },
+   {
+    "t": "我让市场去选——读者愿不愿意为AI内容买单，自然会分出胜负，不用提前干预。",
+    "t_en": "I let the market choose - readers are willing to pay for AI content, and will naturally divide the winners and losers without intervention in advance."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "scene": "你打开新闻App，首页全是和你昨晚搜过的话题一模一样的内容，越刷越窄。你想看点不一样的却找不到入口，朋友也说“它好像只喂我爱的”。",
+  "scene_en": "When you open the news app, the homepage is all the same content as the topic you searched for last night, and the brush is narrower and narrower. You want to see something different, but you can't find the entrance, and your friend also says, \"It seems to feed only my love.\"",
+  "options": [
+   {
+    "t": "我认为必须给用户一个能一键关掉个性化推荐、自己挑来源的开关，算法不该替我决定看什么。",
+    "t_en": "I think it is necessary to give users a switch that can turn off personalized recommendations and pick their own sources with one click. The algorithm should not decide what to watch for me."
+   },
+   {
+    "t": "我觉得推荐省了我自己找的麻烦，刷着顺手就行，没必要为这点控制权较真。",
+    "t_en": "I think the recommendation saves me the trouble I found myself, just brush it smoothly, there is no need to be more real control for this point."
+   },
+   {
+    "t": "我要求平台说清楚推荐是怎么算出来的、凭什么推这条，至少让我明白自己被怎么对待。",
+    "t_en": "I asked the platform to clarify how the recommendation was calculated and why it was pushed, at least let me understand how I was treated."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "scene": "一辆开启自动驾驶的车在路口出了事，撞了人。车主说“是车自己开的”，厂商说“车主没及时接管”。责任该落在谁头上，双方各执一词。",
+  "scene_en": "A self-driving car crashed into a person at the intersection. The owner said \"the car drove itself\", and the manufacturer said \"the owner did not take over in time\". The responsibility rests with who, and each side insists on a word.",
+  "options": [
+   {
+    "t": "我认为既然主打自动驾驶，出了事厂商作为技术提供方就该负主要责任，不能把锅甩给信任系统的车主。",
+    "t_en": "I think that since the main focus is on autonomous driving, the accident manufacturer, as a technology provider, should bear the main responsibility and cannot throw the pot to the owner of the trust system."
+   },
+   {
+    "t": "我觉得车主既然坐在驾驶位、系统也提示了需随时接管，那责任就还是在使用者身上。",
+    "t_en": "I think that since the owner is sitting in the driver's seat and the system also prompts him to take over at any time, the responsibility is still on the user."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "scene": "市里打算给市民提供AI政务助手，有人设想人人免费可用，有人担心大家以后啥都问机器、不动脑子。提供方式成了争论点。",
+  "scene_en": "The city intends to provide AI government assistants to the public. Some people think that everyone can use it for free, and some people worry that everyone will ask the machine and not think about it in the future. The way in which they are provided becomes a point of contention.",
+  "options": [
+   {
+    "t": "我认为政府应当出资提供全民免费的AI助手，像图书馆一样成为基本公共服务，别让穷人用不起。",
+    "t_en": "I believe that the government should fund free AI assistants for all, and become basic public services like libraries, so that the poor can not afford them."
+   },
+   {
+    "t": "我觉得这类服务交给市场去做就好，谁愿意买谁用，政府不必亲自下场。",
+    "t_en": "I think that this kind of service should be left to the market, and whoever is willing to buy and use it, the government does not have to do it personally."
+   },
+   {
+    "t": "我倾向由社区和开发者共同维护开源的版本，透明、可审计，也避免一家独大。",
+    "t_en": "My preference is for the community and developers to work together to maintain open source versions that are transparent, auditable, and avoid one-size-fits-all."
+   },
+   {
+    "t": "我主张对公共AI设使用边界，防止大家过度依赖机器、丢掉自己的判断能力。",
+    "t_en": "I advocate the use of boundaries for public AI to prevent people from relying too much on machines and losing their judgment."
+   },
+   {
+    "t": "我认为想用的人自己掏钱买商业产品就行，不需要公共资源来铺这件事。",
+    "t_en": "I think that people who want to use it can buy commercial products at their own expense, and do not need public resources to pave this matter."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "scene": "网上流传一段看起来很像某公众人物说话的视频，后来被指是伪造的，但已经传疯了。平台、监管、观众都在问：这种假得逼真的东西该怎么管。",
+  "scene_en": "A video that appeared to resemble the voice of a public figure circulated online and was later accused of being fake, but it has gone viral. Platforms, regulation, audiences are all asking: what to do with this fake, realistic thing.",
+  "options": [
+   {
+    "t": "我支持对明知是深度伪造还故意传播的人严打，造谣传谣的成本必须高起来。",
+    "t_en": "I support the strict construction of those who know that it is deep forgery and deliberately spread, and the cost of creating rumors must be high."
+   },
+   {
+    "t": "我认为只要强制标注“此为合成内容”就够了，剩下的交给观众自己判断，不必一禁了之。",
+    "t_en": "I think that as long as the mandatory label \"this is synthetic content\" is enough, the rest is left to the judgement of the audience, there is no need to prohibit it."
+   },
+   {
+    "t": "我主张平台对深度伪造内容承担把关责任，发现未标注的就下架，别把鉴别负担全推给用户。",
+    "t_en": "I advocate that the platform bears the responsibility for checking the depth of forged content. If it is found that it is not marked, it will be removed. Do not put the burden of identification on the user."
+   },
+   {
+    "t": "我觉得提高点媒介素养、自己学会辨别更实在，管来管去不如让人人都长点心。",
+    "t_en": "I think that it is more real to improve the media literacy and learn to distinguish yourself, and it is better to let everyone grow snacks."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "scene": "偏远乡镇的老人想办医保线上认证，却连不上网、也没人教，而城里孩子早用平板上课了。同一项政策，落地时两边体验天差地别。",
+  "scene_en": "Old people in remote towns want to do online authentication for medical insurance, but they don't even have access to the Internet and no one teaches, and the children in the city use tablets to attend classes early. With the same policy, you can experience the difference between the two sides when you land.",
+  "options": [
+   {
+    "t": "我认为政府应该用补贴把宽带铺到偏远地区、给困难群体发设备，别让数字时代把人落下。",
+    "t_en": "I think the government should use subsidies to spread broadband to remote areas and send equipment to disadvantaged groups, so as not to leave people behind in the digital age."
+   },
+   {
+    "t": "我觉得网络覆盖交给运营商按市场节奏扩展就行，有利可图自然会去，不用财政硬推。",
+    "t_en": "I think the network coverage will be handed over to the operators to expand at the pace of the market, and the profits will naturally go, without the financial push."
+   },
+   {
+    "t": "我更看好公益组织和志愿者去补盲区，教老人用手机、设社区服务点，比单纯砸钱更见效。",
+    "t_en": "I am more optimistic about public welfare organizations and volunteers to make up for blind areas, teach the elderly to use mobile phones, and set up community service points, which is more effective than simply throwing money."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "scene": "一家公司上线了AI简历筛选系统，上线半年后发现它悄悄偏好某类学校的申请人。求职者毫无察觉，HR却开始怀疑机器在替公司做有偏见的决定。",
+  "scene_en": "A company went online with an AI resume screening system, and half a year later found that it quietly preferred applicants from a certain type of school. The candidate is unaware, but HR begins to suspect that the machine is making biased decisions for the company.",
+  "options": [
+   {
+    "t": "我主张AI不能直接决定录用谁，关键判断必须留在人手里，机器不该替人做这种人生走向的决定。",
+    "t_en": "I advocate that AI cannot directly decide who to hire, the key judgment must remain in the hands of people, and machines should not make such life direction decisions for people."
+   },
+   {
+    "t": "我认为AI当辅助工具、给人提供初筛参考没问题，最终拍板还是招聘官。",
+    "t_en": "I think it's okay for AI to act as an auxiliary tool and provide preliminary screening references to people. In the end, it's still the recruitment officer."
+   },
+   {
+    "t": "我要求AI打分的标准对员工公开，并且给被刷的人申诉和复核的通道。",
+    "t_en": "I require the AI scoring criteria to be open to employees, and to give access to those who have been swiped for grievances and reviews."
+   },
+   {
+    "t": "我觉得用AI筛人效率高、成本低，企业有动力用，效率本身就是优点。",
+    "t_en": "I think using AI to screen people has high efficiency, low cost, and the enterprise is motivated to use it. Efficiency itself is an advantage."
+   },
+   {
+    "t": "我支持定期对招聘AI做独立审计，发现它带了性别、学校等偏见就强制整改。",
+    "t_en": "I support independent audits of recruiting AI on a regular basis and find that it is forced to rectify if it carries prejudices such as gender, school, etc."
+   },
+   {
+    "t": "说真的我反感把找工作这种事交给算法，冷冰冰的机器不该决定一个人的机会。",
+    "t_en": "Seriously, I hate to give things like job hunting to algorithms, and cold machines shouldn't decide a person's chances."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "scene": "一个实验室训练出了效果不错的AI模型，内部争论要不要把代码和权重公开。公开方能拿来研究改进，闭源方能靠它做生意、也护住技术。",
+  "scene_en": "A laboratory has trained an AI model that works well, and there is an internal debate about whether to make the code and weights public. Public parties can use it to research and improve, and closed-source parties can rely on it to do business and also protect technology.",
+  "options": [
+   {
+    "t": "我认为模型应当开源共享，知识本就该流动，更多人用才能更快进步、也便于监督。",
+    "t_en": "I think that the model should be open source and shared, knowledge should flow, and more people can use it to make faster progress and facilitate supervision."
+   },
+   {
+    "t": "我觉得企业投入巨资研发的模型有权闭源变现，这是人家的知识产权，不该被道德绑架。",
+    "t_en": "I think that the models that companies invest heavily in research and development have the right to be closed-source monetized, which is the intellectual property of others, and should not be ethically kidnapped."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "scene": "亲戚家上小学的孩子捧着平板一看就是半天，家长一边怕伤眼一边又靠它哄娃。学校和家长群都在讨论该怎么管这件事。",
+  "scene_en": "The children of relatives who went to primary school held the tablet for half a day, and the parents relied on it while they were afraid of hurting their eyes. Schools and groups of parents are discussing how to manage this.",
+  "options": [
+   {
+    "t": "我支持对未成年人设使用时长上限、防沉迷系统，孩子的自控力还没长好，得有外部护栏。",
+    "t_en": "I support the use of the upper limit for minors, anti-addiction system, children's self-control is not good, there must be an external guardrail."
+   },
+   {
+    "t": "我认为用多久由每个家庭自己决定，外人包括平台都不该替父母立规矩。",
+    "t_en": "I think that how long it takes is up to each family to decide for themselves, and outsiders, including the platform, should not set the rules for their parents."
+   },
+   {
+    "t": "我主张对学龄前和小龄儿童直接禁止使用智能设备，那个阶段他们需要的是真实世界的玩耍。",
+    "t_en": "I advocate a direct ban on smart devices for preschool and young children, who need real-world play at that stage."
+   },
+   {
+    "t": "我更看重教孩子怎么用好设备——查资料、辨别信息，把素养提上去比单纯限时间更治本。",
+    "t_en": "I pay more attention to teaching children how to use the equipment - check the data, identify the information, and lift the literacy more than just the limited time to cure the root cause."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "scene": "一家AI公司用网上几百万本书和图片训练模型，作者们发现自己被“喂”了进去却分文未得。创作者要版权费，公司说这是合理借用。",
+  "scene_en": "An AI company trains models with millions of books and images online, and authors find themselves “fed” into them for nothing. Creators want royalties, and the company says it's a reasonable borrowing.",
+  "options": [
+   {
+    "t": "我认为训练前必须取得创作者授权并付费，人的劳动成果不该被白拿去赚钱。",
+    "t_en": "I believe that before training, it is necessary to obtain the authorization of the creator and pay for it, and the fruits of human labor should not be used to make money."
+   },
+   {
+    "t": "我倾向把公开网络内容用于训练视为合理使用，过度授权会拖慢整个行业。",
+    "t_en": "I tend to view the use of public web content for training as fair use, and over-licensing can slow down the industry as a whole."
+   },
+   {
+    "t": "我支持设立法定补偿机制，不用逐人谈判，按使用量给创作者一个托底的回报。",
+    "t_en": "I support the establishment of a statutory compensation mechanism that does not negotiate on a case-by-case basis, giving creators a backing return based on usage."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 341,
+  "scene": "公司试点用算法给员工每月打分排绩效，称客观公平。你发现算法看不懂你那些难量化的贡献。",
+  "scene_en": "The company pilot uses algorithms to rate and rank the performance of employees on a monthly basis, calling it objective and fair. You find that the algorithm can't read your hard-to-quantify contributions.",
+  "options": [
+   {
+    "t": "我支持用算法，减少人主观偏心。",
+    "t_en": "I support the use of algorithms to reduce subjective eccentricity."
+   },
+   {
+    "t": "我反对，评价人不能全交给模型。",
+    "t_en": "I object that the reviewer cannot be completely handed over to the model."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 342,
+  "scene": "一辆自动驾驶小巴在小区接驳路上为避让小孩急刹，导致车内乘客轻伤。责任算谁，厂商、乘客还是系统，众人争不休。",
+  "scene_en": "An autonomous minibus was on the community shuttle road to avoid the sudden braking of the children, causing minor injuries to the passengers in the car. Who is responsible, the manufacturer, the passenger or the system, everyone is in constant contention.",
+  "options": [
+   {
+    "t": "我主张责任归厂商，它该为系统兜底。",
+    "t_en": "I advocate that responsibility rests with the manufacturer, which should be the backbone of the system."
+   },
+   {
+    "t": "我认为乘客自担风险，坐了就该认。",
+    "t_en": "I think riders are at their own risk and should acknowledge it once they're seated."
+   },
+   {
+    "t": "我支持设强制保险池，出事统一赔。",
+    "t_en": "I support the establishment of a compulsory insurance pool for unified compensation in the event of an accident."
+   },
+   {
+    "t": "我主张算法决策要可解释并公开。",
+    "t_en": "I advocate that algorithmic decisions be interpretable and public."
+   },
+   {
+    "t": "我倾向保留人类司机最终负责。",
+    "t_en": "I prefer to keep the human driver ultimately in charge."
+   },
+   {
+    "t": "我觉得该让乘客上车前自选风险等级。",
+    "t_en": "I think it's time to let riders choose their risk level before they get in the car."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 343,
+  "scene": "你常看由模型生成的图文和视频，平台多数不标明。有人提议强制标注AI生成，有人认为多此一举。",
+  "scene_en": "You often see images and videos generated by the model, most of which are not specified on the platform. Some have proposed mandatory labeling for AI generation, others have argued that this is an extra step.",
+  "options": [
+   {
+    "t": "我支持强制标注，读者有权知道来源。",
+    "t_en": "I support mandatory tagging and readers have the right to know the source."
+   },
+   {
+    "t": "我反对标注，内容为王何必管怎么来。",
+    "t_en": "I objected to the annotation. Why did Wang have to do with the content?"
+   },
+   {
+    "t": "我支持标注但由平台自定方式。",
+    "t_en": "I support annotation, but it's up to the platform."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 344,
+  "scene": "你做个小工具，朋友劝你开源免费，也有人劝你闭源收费，两种做法各有一批拥趸。",
+  "scene_en": "You make gadgets, your friends advise you to open source for free, and others advise you to charge for closed source, both of which have a group of followers.",
+  "options": [
+   {
+    "t": "我选开源，让更多人改进步。",
+    "t_en": "I choose open source to get more people to improve my steps."
+   },
+   {
+    "t": "我选闭源收费，劳动该有回报。",
+    "t_en": "I choose to charge the closed source, and the labor should be rewarded."
+   },
+   {
+    "t": "我开源核心、高级功能收费。",
+    "t_en": "I charge for open source core, premium features."
+   },
+   {
+    "t": "我交给社区共管，不自己定。",
+    "t_en": "I leave it to the community to manage, not to decide for myself."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 442,
+  "scene": "一家公司启用算法自动筛选简历，通过率明显下降但招聘周期缩短。有候选人反映自己连人都没见到就被刷掉了。",
+  "scene_en": "A company has started using an algorithm to screen CVs automatically. The share of applicants getting through has fallen noticeably, while the hiring cycle has become much shorter. Some candidates say they were filtered out without ever speaking to a human being, and cannot tell what they were rejected for. The company says the system is faster and applies exactly the same standard to every applicant.",
+  "options": [
+   {
+    "t": "我支持继续用，算法至少不会因为照片和口音产生个人偏见。",
+    "t_en": "I support keeping it. An algorithm at least does not form a personal bias from a photo or an accent."
+   },
+   {
+    "t": "我反对，历史数据里的偏见会被算法学走并放大成规则。",
+    "t_en": "I oppose it. The biases buried in historical data get learned by the algorithm and then applied as rules."
+   },
+   {
+    "t": "我支持用，但必须允许任何被拒者申请人工复核并给出理由。",
+    "t_en": "I support using it, but anyone rejected must be able to request a human review, with reasons given."
+   },
+   {
+    "t": "我支持用，同时公开评分维度和权重，让候选人知道自己被怎么衡量。",
+    "t_en": "I support using it and publishing the scoring dimensions and their weights, so candidates know how they are being measured."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 443,
+  "scene": "一款助手可以模仿你的语气自动回复日常消息，回复质量已经难以分辨。同事群里有人开始用它应付寒暄。",
+  "scene_en": "An assistant can mimic your tone of voice well enough to reply to everyday messages on your behalf, and the quality is now hard to tell apart from your own. In the colleagues' group chat, some people have started using it to handle the small talk. Nobody has announced that they are doing it. I noticed because a reply to me arrived in wording that was slightly too polished, and then I started wondering how many of the conversations I'd had that week were actually with the person I thought.",
+  "options": [
+   {
+    "t": "我会用，寒暄本来就消耗时间，省下来的精力可以放在真正的事上。",
+    "t_en": "I'd use it. Small talk eats up time anyway, and the energy I save can go into things that actually matter."
+   },
+   {
+    "t": "我不会用，人跟人说话的价值就在于是本人在说。",
+    "t_en": "I wouldn't. The whole value of one person talking to another is that it's actually them talking."
+   },
+   {
+    "t": "我会用，但每条自动回复都会标明是助手代回。",
+    "t_en": "I'd use it, but every automatic reply would be marked as sent by an assistant."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 444,
+  "scene": "一辆自动驾驶车在复杂路况下发生剐蹭。车主说自己没碰方向盘，厂商说驾驶员应保持接管准备，保险公司拒绝先行赔付。",
+  "scene_en": "A self-driving car scraped another vehicle in complicated traffic. The owner says his hands never touched the wheel; the manufacturer says the driver should have stayed ready to take over; the insurer refuses to pay out up front.",
+  "options": [
+   {
+    "t": "我认为责任应归厂商，系统是谁设计的谁就得为它的判断负责。",
+    "t_en": "I think liability should fall on the manufacturer. Whoever designed the system should answer for its judgments."
+   },
+   {
+    "t": "我认为责任归车主，选择开启这个功能就等于接受它的风险。",
+    "t_en": "I think liability falls on the owner. Choosing to switch the function on means accepting its risks."
+   },
+   {
+    "t": "我主张由全行业出资建立共同赔付基金，先赔人再慢慢分责任。",
+    "t_en": "I argue for an industry-wide compensation fund. Pay the injured first, then sort out liability slowly."
+   },
+   {
+    "t": "我主张强制全程记录行车数据并接受监管调取，否则永远说不清。",
+    "t_en": "I argue for mandatory recording of all driving data, open to regulators on request. Otherwise it can never be settled."
+   },
+   {
+    "t": "我主张在责任规则明确之前，这类功能就不该放上公共道路。",
+    "t_en": "I argue that until liability rules are clear, this kind of function should not be allowed on public roads at all."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 445,
+  "scene": "学校发现越来越多作业由生成工具完成，文笔整齐但看不出思考过程。老师之间对是禁还是教产生分歧。",
+  "scene_en": "The school has noticed that more and more assignments are being produced with generation tools. The prose comes back tidy and well organised, but there is no visible trace of anyone actually thinking the problem through. Some teachers want the tools banned outright in coursework. Others argue that students will use them anyway once they leave school, and that the school's job is to teach them how to use the tools honestly rather than pretend they do not exist.",
+  "options": [
+   {
+    "t": "我支持允许并专门教怎么用，这类工具早晚会成为基本功。",
+    "t_en": "I support allowing them and teaching explicitly how to use them. These tools will be basic literacy sooner or later."
+   },
+   {
+    "t": "我支持全面禁止，基础的读写和推理必须自己一遍遍练出来。",
+    "t_en": "I support a full ban. Basic reading, writing and reasoning have to be built up by doing them yourself, over and over."
+   },
+   {
+    "t": "我支持允许，但必须一并提交思路草稿和修改记录。",
+    "t_en": "I support allowing them, but a draft of the thinking and the revision history must be submitted alongside the final work."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 552,
+  "scene": "一家心理健康创业公司上线了AI情感陪伴聊天机器人，可提供全天候的认知行为疗法式对话，价格只有人类咨询师的十分之一，随叫随到。但它没有临床执照，不能做诊断，偶尔会给出令人不安的建议。一位付不起人类咨询师的大学生觉得它真的帮到了自己；一位持证心理学家警告它可能误导脆弱群体。是否需要监管成了焦点。",
+  "scene_en": "A mental health startup has launched an AI companion chatbot that offers round-the-clock cognitive behavioral therapy style conversation at a tenth of the price of a human counselor, available whenever you need it. But it holds no clinical license, cannot make a diagnosis, and occasionally gives disturbing advice. A university student who cannot afford a human counselor says it has genuinely helped. A licensed psychologist warns that it could mislead vulnerable people. Whether it needs regulation has become the focus of the argument.",
+  "options": [
+   {
+    "t": "我会支持要求任何提供心理健康建议的AI工具必须获得临床许可——不能让无照机器在脆弱人群身上练手，哪怕它便宜也不是借口。",
+    "t_en": "I would support requiring any AI tool that offers mental health advice to hold a clinical license. Vulnerable people should not be where unlicensed machines practice, and being cheap is no excuse."
+   },
+   {
+    "t": "我会允许它自由运营，但要求明确标注「非专业护理」——可负担的帮助总比没有帮助好，质量交给市场淘汰。",
+    "t_en": "I would let it operate freely, but require it to be clearly labeled as not professional care. Affordable help is better than no help, and the market can sort out quality."
+   },
+   {
+    "t": "我会支持分级制度：基础情感陪伴AI可以运行，但诊断和治疗计划必须有人类持证专家参与，哪怕远程接入也行。",
+    "t_en": "I would support a tiered system: basic emotional companionship AI can operate, but diagnosis and treatment plans must involve a licensed human expert, even if only remotely."
+   },
+   {
+    "t": "我对AI涉足心理健康整体持谨慎态度——对处于危机中的人来说误导的代价太高了，与其放任AI，不如把精力放在让人类护理变得可负担上。",
+    "t_en": "I am cautious about AI in mental health overall. For someone in crisis, the cost of misleading advice is far too high. Rather than letting AI run loose, put the effort into making human care affordable."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 593,
+  "scene": "生成式AI让一段以假乱真的「某名人宣布参选」视频在两小时内转发过百万，辟谣的浏览量不到其十分之一。内容监管草案提出两项措施：一是强制所有AI生成内容嵌入不可见水印与元数据标记，二是在重大选举前九十天，平台对政治类AI内容实行「先审后发」。行业代表抗议创新将被审批流程扼杀，选举委员会则称这是「信息免疫系统的最后补丁」。公开听证排在下周。",
+  "scene_en": "A generative AI produced a convincing video of a public figure announcing a run for office, shared a million times in two hours, while the fact-check reached less than a tenth of that. The draft content regulation proposes two measures: mandatory invisible watermarks and metadata on all AI-generated content, and, in the ninety days before a major election, pre-approval before publication for political AI content on platforms. Industry representatives protest that innovation would be strangled by approvals, while the electoral commission calls it the last patch for the information immune system. The public hearing is next week.",
+  "options": [
+   {
+    "t": "我会支持两项措施全部落地：水印解决「是什么」，先审后发解决「什么时候放」。言论自由保护的是人的表达，不是机器的量产——当一条谣言的制造成本趋近于零而辟谣成本恒定，平台的事前义务就是新的必要成本。",
+    "t_en": "I would support both measures in full. Watermarks answer what this is; pre-approval answers when it may go out. Free speech protects human expression, not machine mass production; when a rumour costs almost nothing to make and debunking costs the same as ever, ex ante obligations on platforms are the new necessary cost."
+   },
+   {
+    "t": "我会支持水印强制，反对事前审查：标记AI内容是技术上可验证的中性义务，任何负责任的厂商都该做；但「先审后发」必然滑向对讽刺、戏仿与合法批评的误伤。用可验证的标记武装受众，而不是用审查员的胆量决定公众能看什么。",
+    "t_en": "I would support mandatory watermarks and oppose pre-publication review. Labelling AI content is a neutral, technically verifiable duty any responsible vendor should meet, but pre-approval inevitably catches satire, parody and legitimate criticism. Arm the audience with verifiable labels instead of letting a reviewer's nerve decide what the public may see."
+   },
+   {
+    "t": "我会两项都反对，走司法与市场路线：水印应由行业标准和采购门槛推动，事前审查则应交给竞争——平台为留住用户自会投资识别与降权，被误导的受害者保留诽谤与欺诈之诉。信息生态的健康，最终靠的是免疫而不是无菌。",
+    "t_en": "I would oppose both and take the judicial and market route: watermarks driven by industry standards and procurement requirements, and pre-publication review left to competition, since platforms will invest in detection and demotion to keep users, and victims of deception keep defamation and fraud claims. A healthy information ecosystem ultimately relies on immunity, not sterility."
+   },
+   {
+    "t": "我会支持水印强制，同时要求公共部门先行：政府自身的公告、新闻稿与政务影像全面存证并公开验证接口，学校开设媒介素养课。监管的对象不该只有平台——一个习惯了随手验证的社会，比一百道审查闸门都坚固。",
+    "t_en": "I would support mandatory watermarks and require the public sector to go first: government announcements, press releases and official imagery fully attested with public verification interfaces, and media literacy taught in schools. Platforms should not be the only object of regulation; a society used to checking things at a glance is sturdier than a hundred review gates."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 594,
+  "scene": "医保局的智能审核系统在新一年度拒赔率上升了三成：系统依据历史数据自动判定「该疗法对六十岁以上患者收益不显著」。一位退休教师申诉后，得到的是系统生成的第二条拒绝理由，格式与第一条相同，落款是「自动审核」。技术方称系统整体准确率百分之九十四、节省的经费扩大了覆盖面；申诉人则说：「我想跟一个能被我说服的东西讲道理。」听证会上双方都在等你的问题。",
+  "scene_en": "The health insurance agency's automated review system has pushed the denial rate up by thirty percent this year: on the basis of historical data, it rules that a given therapy offers no significant benefit to patients over sixty. When a retired teacher appealed, what came back was a second ground for denial generated by the system, in the same format as the first, signed automated review. The technical side says the system is ninety-four percent accurate overall and that the money saved has widened coverage. The appellant says: I want to argue with something that can be persuaded by me. At the hearing, both sides are waiting for your question.",
+  "options": [
+   {
+    "t": "我会先要一条铁律：任何拒赔决定的最终署名必须是人，AI输出只能作为参考意见。算法可以计算概率，但「这个人例外」的判断需要能被恳求、能被说服的主体。百分之九十四的准确率，意味着每年数万个具体的人被统计平均数碾过。",
+    "t_en": "I will start with one hard rule: every denial must be signed by a human being, and AI output can only ever be an opinion for reference. An algorithm can calculate probabilities, but the judgement that this person is an exception needs a subject who can be appealed to and persuaded. Ninety-four percent accuracy means tens of thousands of specific people are being run over by the statistical average every year."
+   },
+   {
+    "t": "我会支持系统继续运行并扩大：百分之九十四的准确率高于人工审核，节省的经费实实在在扩大了覆盖人数——那些因此多报销的患者没有资格上听证会，但他们的账单是真的。要做的是修好坏的百分之六：建申诉快速通道、公开决策规则。",
+    "t_en": "I will support the system carrying on and expanding. Ninety-four percent accuracy is higher than human review, and the savings have genuinely widened the number of people covered. The patients who get reimbursed because of it are not the ones who get to speak at a hearing, but their bills are real. What needs fixing is the bad six percent: fast-track appeals and published decision rules."
+   },
+   {
+    "t": "我会主张公开算法并引入独立审计：训练数据、权重逻辑、每类人群的错误率全部向监管机构和研究者开放，像药品说明书一样发布「适应症与副作用」。公众不需要看懂代码，但必须有权知道规则——黑箱做公共裁决，本身就是程序不正义。",
+    "t_en": "I will argue for publishing the algorithm and bringing in independent audit: training data, weighting logic and error rates for each population group all opened to regulators and researchers, issued like a drug label with indications and side effects. The public does not need to read the code, but it must have the right to know the rules. A black box making public decisions is itself a failure of procedural justice."
+   },
+   {
+    "t": "我会主张敏感决策分级禁入：医保拒赔、低保资格审查、监护权评估这类直接决定个人命运的领域，禁止AI作为决策依据，只允许做材料预处理。效率的归效率，人的归人——有些决定慢一点，是文明的价格。",
+    "t_en": "I will argue for a tiered ban on sensitive decisions: in areas that directly decide a person's fate, such as denial of medical cover, means-testing for welfare, or custody assessment, AI should be barred as a basis for decision and allowed only to pre-process materials. Leave efficiency to efficiency and people to people. Some decisions being slower is the price of being civilised."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 642,
+  "scene": "你们医院放射科上线 AI 辅助读片系统满一年，漏诊率明显下降，报告出具时间从四小时缩到四十分钟。代价也摆在台面上：住院医师上手看片的机会被系统挤占，带教老师担心五年后没人会独立读疑难片子；更棘手的是院内复核数据——这套模型在深色皮肤人群上的假阴性率明显偏高，而你们恰恰接诊这样的人群。你是科室主任，明天要在院务会上给建议。",
+  "scene_en": "Your hospital's radiology department has had an AI reading-assist system for a year. The miss rate has fallen noticeably and report turnaround has gone from four hours to forty minutes. The costs are also on the table: residents get less chance to read films themselves, and the teaching consultants worry that in five years nobody will be able to read a difficult case unaided. More awkward still is the internal audit data: the model's false negative rate is clearly higher on darker skin, and that is precisely the population you serve. You are the department head, and tomorrow you have to make a recommendation to the hospital board.",
+  "options": [
+   {
+    "t": "我会主张继续用并扩大覆盖，同时把教学用的原始片子单独留给住培医生。诊断效率和漏诊率是我此刻最硬的证据；至于教学是否掉队，那是管理问题，不该让患者的检出率去补这个窟窿。",
+    "t_en": "I will argue for continuing and extending coverage, while setting aside original films for the residents to train on. Diagnostic efficiency and the miss rate are the hardest evidence I have right now; whether teaching falls behind is a management problem, and patients' detection rates should not be used to plug that hole."
+   },
+   {
+    "t": "我会要求暂停扩大，先把偏差查清楚：用院内历史病例按人群分层跑一遍指标，哪家厂商拿不出分层数据就换厂商。工具在我的科室里不能有偏心，否则我签的每一份报告都不干净。",
+    "t_en": "I will ask for expansion to be paused until the bias is properly investigated: run the hospital's historical cases through the metrics stratified by population group, and replace any vendor that cannot produce stratified data. A tool in my department cannot be partial, or every report I sign is tainted."
+   },
+   {
+    "t": "我会把系统降级为第二阅片人：AI 先看，医生独立看完再对答案，不一致处强制双签，同时保留住培医生的原片训练。既拿到效率，也保住会读片子的人和最后那道纠错闸门。",
+    "t_en": "I will demote the system to second reader: the AI reads first, the doctor reads independently and then compares, any disagreement requires two signatures, and residents keep their training on original films. That way we take the efficiency and keep both the people who can read films and the final error-correction gate."
+   },
+   {
+    "t": "我会反对在诊断环节使用黑箱模型，只在随访提醒、结构化归档这类辅助环节保留。医学的责任链必须能追到一个人；当一台机器做出判断而我只在它的结论上签字时，出事那天站上被告席的还是我。",
+    "t_en": "I will oppose using a black box model in the diagnostic step, keeping it only for ancillary work such as follow-up reminders and structured filing. The chain of medical responsibility has to trace back to a person. When a machine makes the judgement and I only sign under its conclusion, the one standing in the dock on the day it goes wrong is still me."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 706,
+  "scene": "你负责的小团队引入自动排班AI，它依据历史数据把夜班更多分给单身员工，理由是「他们没家庭负担」。有同事投诉算法在变相歧视。你作为主管，在效率与公平之间怎么调？，效率与公平掐架时，你准备怎么调顺这盘棋？",
+  "scene_en": "The small team you lead has brought in an automatic scheduling AI, and based on historical data it assigns more night shifts to single employees, on the grounds that they have no family obligations. A colleague has complained that the algorithm is discriminating by proxy. As the supervisor, how do you adjust the balance between efficiency and fairness? When efficiency and fairness are at each other's throats, how do you straighten out this board?",
+  "options": [
+   {
+    "t": "算法基于效率最优，单身同事确实更灵活，我用技术降管理成本，只要总工时公平、补贴到位，把夜班集中安排也不算亏待。",
+    "t_en": "The algorithm optimizes efficiency; single colleagues are genuinely more flexible, so I use tech to cut management cost as long as total hours stay fair and subsidies are paid—clustering nights isn't mistreatment."
+   },
+   {
+    "t": "立刻叫停这种设定，用婚姻状态排班是歧视，应改成人人轮流、可自主申报偏好的人本规则，效率不能凌驾于人的尊严。",
+    "t_en": "I'd halt that setting at once; scheduling by marital status is discrimination and should become a human-centered rule of equal rotation with self-declared preferences—efficiency can't override dignity."
+   },
+   {
+    "t": "让全员讨论排班原则并写进团队公约，用集体商定的规则约束AI，而不是默认听系统的，谁加班多补贴怎么给大家定。",
+    "t_en": "Let the whole team discuss scheduling principles and write them into a team charter, using a collectively agreed rule to bound the AI rather than defaulting to the system—overtime pay decided by all."
+   },
+   {
+    "t": "我懒得改系统，谁有意见私下找我调，个案灵活处理比推翻算法更省事，团队别为套排班规则内耗得天天开会。",
+    "t_en": "I can't be bothered to change the system; whoever objects can come to me privately and I'll adjust case by case—more convenient than overturning the algorithm and meeting daily over scheduling rules."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 707,
+  "scene": "本地图书馆要撤掉半数人工借阅台、改成人脸借书机和AI导览。老年读者抱怨不会用、像被赶走。馆长说这是降本增效的必然。你怎么看用机器替换人工服务这件事？，机器替换人之后，那些被甩在门外的读者谁来管？，被挡在门外的那位你打算管不管？",
+  "scene_en": "The local library plans to remove half its staffed lending desks and replace them with face-scan self-service machines and an AI guide. Older readers complain that they cannot use them and feel driven away. The director says this is the inevitable price of cutting costs and raising efficiency. What do you think about replacing human service with machines? Once machines replace people, who takes care of the readers left outside the door, and will you take care of the one you saw turned away?",
+  "options": [
+   {
+    "t": "支持，公共服务要跟上数字化，省下的人力可投入到更深的内容服务，落伍的环节该淘汰，总不能为了怀旧拖住整个社会。",
+    "t_en": "I support it; public service must keep up with digitalization, and the saved labor can go into deeper content services—outdated steps should be phased out; we can't halt society for nostalgia."
+   },
+   {
+    "t": "反对，技术不能把一部分人甩在门外，图书馆必须保留人工窗口，数字鸿沟不是淘汰弱者的理由，老人也有进馆看书的的权利。",
+    "t_en": "I oppose it; tech must not shut anyone out. Libraries must keep a human desk—the digital divide is no reason to discard the vulnerable; elders too have the right to enter and read."
+   },
+   {
+    "t": "可以智能化，但保留足够人工岗并配志愿者教老人，用社区互助弥合使用门槛，别让省下的钱变成老人的眼泪。",
+    "t_en": "Digitalization is fine, but keep enough human posts and add volunteers to teach seniors, using community mutual aid to bridge the usage gap—don't let saved money become elders' tears."
+   },
+   {
+    "t": "我反正都用手机借书了，老人跟不上那是他们的事，社会进步总要有人掉队，总不能为几个不习惯的人拖着全馆不升级。",
+    "t_en": "I already borrow by phone; if seniors can't keep up, that's on them. Social progress always leaves some behind; we can't hold the whole library back for a few who won't adapt."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 708,
+  "scene": "你开发的产品被要求接入大模型自动生成用户评论「水军」内容以冲好评。老板说同行都这么干、不跟进就吃亏。你接不接这活，会不会用「大家都在做」说服自己？，当大家都这么干遇上你的底线，这笔活你接不接？，你的良心这道关又怎么过？",
+  "scene_en": "The product you are building is being asked to plug in a large model that generates fake user reviews to inflate the ratings. The boss says everyone in the trade does it, and that you lose out by not keeping up. Do you take the job, and will you talk yourself into it by telling yourself that everybody is doing it? How do you get past your own conscience on this one?",
+  "options": [
+   {
+    "t": "接，商业竞争讲结果，别人都用AI刷量，我不做就亏了，技术本身没有善恶，工具落在谁手里决定好坏而非工具本身。",
+    "t_en": "I'll do it; business competition is about results. If rivals all use AI to inflate numbers, not doing it loses out—tech itself is amoral; the wielder decides good or bad, not the tool."
+   },
+   {
+    "t": "拒绝，用算法造假误导消费者是欺骗，我宁可丢工作也不写这种坑人的功能，今天帮人刷好评明天也可能骗到我头上。",
+    "t_en": "I refuse; using algorithms to fake and mislead consumers is fraud, and I'd rather lose the job than build such harmful functionality—boost others' reviews today and it may defraud me tomorrow."
+   },
+   {
+    "t": "应推动行业公约和监管，禁止AI生成虚假评论，用规则把劣币赶出市场而非个人硬扛，让守规矩的厂也有活路。",
+    "t_en": "We should push industry covenants and regulation banning AI-generated fake reviews, using rules to drive bad actors out rather than individuals bearing it alone, so compliant firms survive too."
+   },
+   {
+    "t": "我无所谓接不接，按合同和工资办事，伦理问题留给老板和立法者去操心，我不过是颗拧螺丝的齿轮而已。",
+    "t_en": "I don't mind either way; I work per contract and salary, and leave ethical questions to the boss and lawmakers—I'm just a cog turning a screw."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 709,
+  "scene": "学校引入AI批改作文，老师说能秒出分数和润色建议，学生却说「机器读不懂我的真心话」。家长会上两种声音对立：该不该让算法给孩子的文字打分？你作为家长怎么表态？，机器打分和孩子真心之间，你这个家长挺谁？，你这份挺法会不会反而伤了孩子？",
+  "scene_en": "The school has brought in AI to grade essays. Teachers say it produces a score and polishing suggestions in seconds; students say the machine does not understand what they really mean. At the parents' meeting two positions face off: should an algorithm be allowed to score a child's writing? As a parent, where do you come down? Between the machine's score and the child's sincerity, which side are you on as a parent? And could the way you take that side end up hurting your child instead?",
+  "options": [
+   {
+    "t": "欢迎，AI批改高效、反馈及时，能解放老师去关注更难的育人工作，是好事，重复劳动交给机器本就是进步的方向。",
+    "t_en": "I welcome it; AI grading is efficient with timely feedback, freeing teachers for harder mentoring work—a good thing, and handing repetitive labor to machines is progress."
+   },
+   {
+    "t": "反对，文字里有情感和独特思考，机器打分会窄化学术标准，孩子的表达权不该交给算法，分数背后该有个人看见的温度。",
+    "t_en": "I oppose it; writing carries emotion and unique thought, and machine scoring narrows academic standards—a child's expressive rights shouldn't be handed to an algorithm; scores deserve a human's warmth."
+   },
+   {
+    "t": "可作辅助，但final分数必须由老师定，AI只给参考，并把使用权交回班级共同约定，别让机器悄悄成了判卷的主宰。",
+    "t_en": "It can assist, but the final score must be the teacher's; AI only advises, and its use should be collectively agreed by the class—don't let the machine quietly become the grader-in-chief."
+   },
+   {
+    "t": "我让孩子自己习惯工具，将来本来就和AI共事，早点适应比抗拒更有用，抵触新东西到社会上反而吃亏的是自己。",
+    "t_en": "I'll have my child get used to the tool; they'll work alongside AI anyway, so adapting early beats resisting—resenting new things only hurts them in the real world."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 710,
+  "scene": "城市开放了「算法备案」窗口，要求外卖、打车等平台公开派单逻辑以防大数据杀熟。有公司抱怨商业机密受损。作为天天被平台算计的单车用户，你支持强制公开吗？，平台的秘密和你的钱包之间，你站哪头？，你的那点隐私到底还守不守得住？",
+  "scene_en": "The city has opened an algorithm filing window, requiring delivery and ride-hailing platforms to disclose how they dispatch orders, in order to prevent algorithmic price gouging of regular customers. Some companies complain that trade secrets would be harmed. As someone who is daily at the mercy of platform pricing, do you support mandatory disclosure? Between the platform's secrets and your wallet, which side are you on, and can what little privacy you have left still be defended?",
+  "options": [
+   {
+    "t": "支持，算法影响千万人的价格和机会，公众有权知道规则，透明胜过黑箱里的任性行为，秘密不能是平台割韭菜的护身符。",
+    "t_en": "I support it; algorithms affect millions' prices and opportunities, the public has a right to know the rules, and transparency beats capricious behavior inside black boxes—secrecy isn't a shield for fleecing users."
+   },
+   {
+    "t": "反对，派单模型是企業核心资产，强制公开等于逼走创新，监管可用抽查代替全透明，把配方交给对手公司太不划算。",
+    "t_en": "I oppose it; dispatch models are a company's core asset, and forced disclosure drives away innovation—regulators can use spot checks instead of full transparency; handing the recipe to rivals is unwise."
+   },
+   {
+    "t": "折中，只公开「不杀熟」的约束性规则和投诉通道，核心技术细节留给监管闭环审查，既给用户交代也护住企业饭碗。",
+    "t_en": "A compromise: disclose only the binding rules against price discrimination and a complaint channel, leaving core technical details to closed-loop regulatory review—accountable to users yet protecting the firm."
+   },
+   {
+    "t": "我不在乎它公开不公开，平台给的优惠券我照领，规则黑不黑跟我日常省钱没关系，真贵了我换一家便是。",
+    "t_en": "I don't care if it's disclosed; I'll still claim the platform's coupons, and whether the rules are opaque doesn't affect my daily savings—if it's pricey I'll switch."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 822,
+  "scene": "一家中型公司开始使用评分模型处理应聘者的短时长录制面试，在任何人阅读简历之前就排出名次。一个求职权益组织取得了一份抽样审计，指出该模型系统性地压低了带地方口音者、以及因照护家人而中断职业者的评分。公司回应说，模型大幅缩短了人手不足工厂的招聘周期，并援引内部数据称排名靠前的员工平均留任期更长。你正在为起草这类系统规则的监管机构提供咨询。",
+  "scene_en": "A mid-sized company has begun using a screening model that scores short recorded interviews and ranks applicants before any human reads a file. An applicants' advocacy group obtained a sample audit suggesting the model systematically downgrades candidates who speak with a regional accent and those who took career breaks for caregiving. The company replies that the model substantially reduced time-to-hire at its understaffed plants and points to internal figures showing longer average tenure among applicants it ranked highest. You are advising the regulator drafting rules for this class of system.",
+  "options": [
+   {
+    "t": "我会禁止在人事决策中使用不可解释的排序；当一个系统说不出是哪些因素导致拒绝，被拒者连请求复议的起点都没有。",
+    "t_en": "I would prohibit unexplained ranking in hiring decisions; when a system cannot state which factors drove a rejection, the person rejected has no starting point from which to ask anyone to reconsider."
+   },
+   {
+    "t": "我会要求年度独立偏见审计并留存记录，同时允许继续使用；一律禁止会把筛选推回非正式的熟人网络，而后者更难被外部机构检视。",
+    "t_en": "I would require annual independent bias audits with retained records while allowing continued use; a flat ban pushes screening back toward informal networks, which an outside body can examine far less easily."
+   },
+   {
+    "t": "我会强制要求披露而非事前审查：告知每位应聘者决策有模型参与，公布其权衡的因素，并提供有明确时限的人工复议通道。",
+    "t_en": "I would mandate disclosure rather than prior review: tell every applicant that a model was involved, publish the factors it weighs, and provide a human reconsideration path with a stated deadline."
+   },
+   {
+    "t": "我会把这交给市场压力：争抢人手的雇主有理由弃用会滤掉合格者的工具，而强制审计往往变成文档作业，只记录厂商选择度量的那部分。",
+    "t_en": "I would leave this to market pressure; employers competing for scarce staff have reasons to drop tools that filter out qualified people, while mandated audits tend to become paperwork recording whatever the vendor chose to measure."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 846,
+  "scene": "某市交通管理局希望把交通卡、手机位置数据与摄像头画面接入同一个运营平台，用于预测拥挤与识别逃票。其隐私办公室报告称，这种关联会让工作人员回溯一个人数月内的行动轨迹，而摄像头最初是为安全而非执法安装的。现有方案：运行平台但 24 小时后清除标识符；只基于聚合计数运行、不保留个人记录；完整运行但允许支付更高票价者退出；或者放弃平台，改为在闸机口加派人员。",
+  "scene_en": "A city transit authority wants to link fare cards, phone location data and camera footage into one operations platform to predict crowding and detect fare evasion. Its privacy office reports that the linkage would let staff reconstruct an individual's movements over months, and that the camera feed was installed for safety, not enforcement. Proposals are: run the platform but purge identifiers after 24 hours; run it only on aggregated counts with no individual records; run it fully with an opt-out at a higher fare; or drop it and station staff at the gates instead.",
+  "options": [
+   {
+    "t": "我会运行平台并在 24 小时后清除标识符：预测拥挤需要一天的移动数据，而这个用途实际所需的也就是 24 小时。",
+    "t_en": "I would run the platform and purge identifiers after 24 hours; crowding prediction needs a day of movement data, and a 24-hour window is what the use actually requires."
+   },
+   {
+    "t": "我会只基于聚合计数运行、不保留个人记录：回溯一个人数月轨迹是一种能力，而能力总会被用上。",
+    "t_en": "I would run it on aggregated counts only, with no individual records; a reconstruction of one person's movements over months is a capability, and capabilities get used."
+   },
+   {
+    "t": "我会完整运行，但允许支付更高票价者退出：价差就反映出这些数据对管理局值多少，乘客也能看到这个数字。",
+    "t_en": "I would run it fully with an opt-out at a higher fare; the price difference then reflects what the data is worth to the authority, and riders can see that figure."
+   },
+   {
+    "t": "我会放弃平台、改为在闸机口加派人员：逃票是管理局能核算清楚的一笔损失，而数月的行动轨迹是它无法归还的东西。",
+    "t_en": "I would drop the platform and station staff at the gates; fare evasion is a loss the authority can price, and months of movement history is not something it can give back."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 913,
+  "scene": "你公司客服准备全面换成 AI 应答，能省下大半人力成本，但老年客户常反映听不懂机器、问题绕不出去。",
+  "scene_en": "Your company plans to fully replace support with AI, saving most labor cost, but elderly customers often can't understand the machine and get stuck in loops.",
+  "options": [
+   {
+    "t": "我支持上 AI，效率摆在那，但必须留一条人工通道给弄不来的老人。",
+    "t_en": "I support AI; efficiency is real, but a human channel must stay for those who can't manage."
+   },
+   {
+    "t": "我反对全换，服务对象的感受是底线，省下的钱不该以老人被晾为代价。",
+    "t_en": "I oppose full replacement; customer dignity is the floor, and savings shouldn't come by leaving the elderly stranded."
+   },
+   {
+    "t": "我主张 AI 处理常规、人工接复杂，并设「一键转人」，按难度分流最稳。",
+    "t_en": "I argue AI for routine, humans for complex, plus one-tap-to-human — routing by difficulty is safest."
+   },
+   {
+    "t": "我先教会家里老人用转人工的按键，技术浪潮挡不住，自己人先护住。",
+    "t_en": "I'd first teach my own elders the human-transfer button; the tide won't stop, so protect my people."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 914,
+  "scene": "你常用的写作工具开始默认在草稿里插入 AI 生成内容并标注「建议」，你担心分不清哪句是自己写的。",
+  "scene_en": "Your writing tool now defaults to inserting AI-generated 'suggestions' into drafts, and you worry about losing track of your own words.",
+  "options": [
+   {
+    "t": "我把自动插入关了，只在我主动点「帮我写」时才用，主权得捏在自己手里。",
+    "t_en": "I'd turn off auto-insert and use it only on explicit 'help me write' — keep the authorship in my hands."
+   },
+   {
+    "t": "我觉得提示挺好，卡壳时给个方向省时间，最后我自己定稿就行。",
+    "t_en": "I find the hints helpful; when stuck they save time and I finalize anyway."
+   },
+   {
+    "t": "我要求工具把 AI 内容用底色标清、可一键全删，透明比偷偷塞强。",
+    "t_en": "I demand the tool clearly shades AI content and allows one-click removal — transparency beats sneaking it in."
+   },
+   {
+    "t": "我联合同事向厂商提反馈，建议默认关、显式开，把选择权还给写作者。",
+    "t_en": "I'd join colleagues pressing the vendor for opt-in by default, returning choice to writers."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 955,
+  "scene": "你所在的医院打算引入 AI 分诊系统，初诊准确率略高于值班医生，但系统是黑盒，出错时医生要花额外时间复核并承担签字责任。",
+  "scene_en": "Your hospital plans to roll out an AI triage system whose initial-assessment accuracy slightly exceeds on-duty doctors' — but the model is a black box, and when it errs, doctors spend extra time reviewing and bear signature liability.",
+  "options": [
+   {
+    "t": "我欢迎上线，整体准确率更高就是更少人被误判，黑盒不是理由。",
+    "t_en": "I welcome the rollout — higher overall accuracy means fewer misjudged patients; a black box is no objection."
+   },
+   {
+    "t": "我要求可解释版本或先做影子运行，签字责任落在我头上，我就得看得懂它为什么这么判。",
+    "t_en": "I'd demand an explainable version or a shadow run first — if the liability lands on my signature, I must understand why it decides as it does."
+   },
+   {
+    "t": "我建议人机双轨并行一年，用真实病例对账后再决定谁主导。",
+    "t_en": "I'd run human and AI tracks in parallel for a year, reconciling real cases before deciding who leads."
+   },
+   {
+    "t": "我担心医院借机压缩医生编制，要求合同写明 AI 只辅助不替代。",
+    "t_en": "I suspect the hospital will use this to cut doctor headcount, so I'd require contract language that AI assists but never replaces."
+   },
+   {
+    "t": "轮到谁签字谁操心，反正系统好用我就用，不好用我照样按老办法来。",
+    "t_en": "Whoever signs takes the worry; I'll use the system if it works and fall back on old habits if it doesn't."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 988,
+  "scene": "你在一家二十人的设计公司工作，公司引进生成式工具后，客户开始要求「先用 AI 出十版，再挑一版深化」。设计总监打算把报价下调三成以保住订单，说同行已经在这么做了。几位同事担心这会把整个行业的定价一路拉下来，也担心客户的品牌资料被喂进模型。",
+  "scene_en": "You work at a twenty-person design studio that has adopted a generative tool. Clients now ask for ten AI-generated options before one is developed further. The design director plans to cut quotes by thirty percent to keep the work, saying competitors already have. Several colleagues fear this drags pricing down across the industry, and worry that client brand materials are being fed into the model.",
+  "options": [
+   {
+    "t": "我支持降价接单，工具让出图快了，报原来的价客户就会去找别家，先把单接下来再说。客户已经把十版当成了免费的样板，不降价他们就会问另外两家。",
+    "t_en": "I'd cut prices to keep the work — the tool speeds up drafts, and at the old price clients will go elsewhere; win the job first. Clients already treat ten options as free samples; without a cut they'll ask the other two studios."
+   },
+   {
+    "t": "我主张价格不变，但在合同里写明 AI 生成稿的版权归属和使用范围，免得日后扯不清。上个月一个客户拿 AI 稿去印包装，我们连一句版权的话都没写进合同。",
+    "t_en": "I'd hold the price but write the copyright and usage scope of AI-generated drafts into the contract so nothing is left ambiguous. Last month a client printed packaging from an AI draft, and our contract said nothing about rights."
+   },
+   {
+    "t": "我想联合几家同行发布最低报价指引，避免互相压价把整个行业的活钱压没。降价三成之后，二十个人的工资就发不出来了，先撑住报价再谈别的。",
+    "t_en": "I'd work with peer studios on a minimum-quote guideline so we stop undercutting one another and squeezing the industry's margin dry. A thirty-percent cut means twenty salaries can't be paid; hold the price first."
+   },
+   {
+    "t": "我倾向把 AI 稿作为免费初稿、深化阶段单独计价，让报价跟着实际工序走。客户看到的只是十张图，深化里改的那二十稿才是真正花时间的地方。",
+    "t_en": "I'd treat AI drafts as free first passes and price the development stage separately, so quotes track the actual work performed. Clients see ten images; the twenty revisions in development are where the hours actually go."
+   },
+   {
+    "t": "我担心客户资料被传进模型训练，要求公司改用本地部署的版本，并关闭数据回传。客户的品牌手册里写明不许外传，上个月有人不小心传进了默认的云端版本。",
+    "t_en": "I worry client materials end up in model training and would ask the studio to run a locally deployed model with data uploads disabled. Client brand books forbid sharing, yet last month someone uploaded to the default cloud model by mistake."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1006,
+  "scene": "你所在城市的交通管理中心目前仍由人工调控信号灯。一家供应商推出了号称能把平均通勤时间缩短 18% 的人工智能系统，它靠预测拥堵来调灯，但系统是个黑箱，供应商拒绝公开源代码。另有一个开源替代方案，预测精度稍逊，但任何人都能逐行审查其代码。议会必须在预算内二选一，两套系统都配有紧急情况的人工接管开关。",
+  "scene_en": "Your city's traffic management center still relies on human operators adjusting signals. A vendor offers an AI system that claims to cut average commute time by 18% by predicting congestion, but it operates as a black box and the vendor refuses to open the code. An open-source alternative is less accurate in its predictions but can be audited line by line by anyone. The council must pick one within budget, and both come with an emergency manual override.",
+  "options": [
+   {
+    "t": "我会选供应商系统，要那 18%。堵车每天都在消耗城市的钱并制造排放，人工接管开关加上写进合同的追责条款，能覆盖主要的故障情形。交通路网的存在意义就是通行效率。",
+    "t_en": "I would take the vendor system and its 18%. Gridlock costs the city money and emissions every day, and the manual override plus a contract-backed liability clause covers the main failure modes. Performance is what a traffic network exists for."
+   },
+   {
+    "t": "我会选开源系统。当公共路网由一份不许任何人查看的代码来操控时，市民就无从追问为什么自己家门口的街道被降低了通行优先级；收益小一点，换来一套城市真正能掌控、能核验的系统，这个代价我接受。",
+    "t_en": "I would choose the open-source system. When a public road network is run by code no one may inspect, citizens cannot check why their street was deprioritized; a smaller gain is an acceptable price for a system the city can actually own and verify."
+   },
+   {
+    "t": "我只会在城市拥有全部数据、保留人工接管权、并在合同里拿到对模型决策的审计权的情况下签约。只要结果能被独立核验，供应商的代码可以继续保密。",
+    "t_en": "I would sign only if the city owns all the data, keeps the override, and gets contractual audit rights over the model's decisions. The vendor's code can stay closed as long as outcomes can be verified independently."
+   },
+   {
+    "t": "我会继续用人工调控。交通管理是公共服务，自动化程度越深，出了问题越难说清责任；而且那个 18% 是卖方给的数字，不是从这座城市自己的街道上测出来的。",
+    "t_en": "I would keep the human operators. Traffic control is a public function where responsibility gets hard to attribute once automation deepens, and the 18% figure comes from the seller, not from this city's own streets."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1032,
+  "scene": "你所在城市把政务热线换成 AI 客服后，日均处理量翻倍，但老年用户投诉集中在：方言识别失败、材料清单说不清、转人工要排队四十分钟。热线中心 next 年度预算听证在即。",
+  "scene_en": "Since your city replaced the government hotline with an AI agent, daily case volume has doubled, but elderly users complain that dialects fail recognition, required-document lists come out garbled, and transfer-to-human queues run forty minutes. The hotline center’s budget hearing is next month.",
+  "options": [
+   {
+    "t": "我会为 AI 追加训练预算，方言和清单问题都是数据量问题。退回人工等于把翻倍的效率还回去，老年人需要的接线员，年轻人同样需要。",
+    "t_en": "I would add training budget for the AI; dialects and document lists are data-volume problems. Rolling back to humans hands back the doubled throughput, and the operator elderly users need, younger users need too."
+   },
+   {
+    "t": "我会把人工窗口设为默认，AI 只做前置分流和表格预填。政务热线的用户没有义务先通过机器的面试才轮得到人，尤其是替这座城市交了几十年税的人。",
+    "t_en": "I would make the human line the default, with AI doing upfront triage and form pre-fill. Users of a public hotline owe no interview with a machine before reaching a person — least of all those who have paid this city’s taxes for decades."
+   },
+   {
+    "t": "我会推动立法：任何政务办理必须永久保留线下人工通道，AI 只能做增量。效率是平台的指标，不是市民的义务。",
+    "t_en": "I would push a law: every government service must permanently keep an in-person human channel, with AI allowed only as an addition. Throughput is the platform’s metric, not the citizen’s obligation."
+   },
+   {
+    "t": "我会把预算转投社区数字助老培训，让志愿者教老人用 AI 热线。机器的门槛会随熟练消失，把市民挡在门外的往往不是技术，是没人教。",
+    "t_en": "I would redirect the budget to community digital-literacy training, with volunteers teaching seniors to use the AI hotline. The machine’s threshold fades with practice; what keeps citizens out is rarely the tech, it is that nobody taught them."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1062,
+  "scene": "你国的生成式 AI 公司被两万名作者和插画师起诉：模型在未授权情况下用了他们的作品训练。法院请立法机关表态，四条路径都在桌上。",
+  "scene_en": "Generative-AI companies in your country are being sued by 20,000 authors and illustrators: their work trained the models without license. The courts have asked the legislature to weigh in, and four paths are on the table.",
+  "options": [
+   {
+    "t": "我会要求事前授权并支付版税。训练集是几百万人的劳动垒起来的，模型值几十亿而作者收不到一分钱，这不是创新，是搬运。",
+    "t_en": "I would require prior licensing with royalties. The training corpus is stacked from millions of people’s labor; a model worth billions paying its sources nothing is not innovation, it is moving goods."
+   },
+   {
+    "t": "我会确认合理使用豁免。学习的概念不该对机器和人类执行双重标准，作者学大师的作品不付版税，机器学公开作品也不该付。",
+    "t_en": "I would confirm fair-use exemption. Learning should not run on a double standard for machines and people; a human studies the masters without royalties, and a machine studying public work should not pay either."
+   },
+   {
+    "t": "我会强制披露训练数据来源清单，权属争议个案诉讼。阳光先照进来，该赔谁、赔多少，让每一条数据在法庭上自己排队。",
+    "t_en": "I would mandate disclosure of training-data sources and settle ownership case by case. Let the light in first; who gets paid and how much, each datum can queue up in court on its own."
+   },
+   {
+    "t": "我会立法支持作者集体与平台谈判许可费率。两万个单独的作者斗不过一家模型公司，两万个作者加起来是一张谈判桌。",
+    "t_en": "I would legislate support for collective bargaining between authors’ bodies and platforms over license rates. Twenty thousand individual authors cannot outspend one model company; twenty thousand authors together are a table."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1085,
+  "scene": "某市住房部门想部署一套 AI 分诊系统，读取维修申请并按预测的紧急程度调度维修班组，号称能把响应时间缩短三分之一。租户权益组织指出，模型的训练数据来自十年间的调度日志，其中富裕城区报修更频繁、获得服务更快，而供应商以商业机密为由拒绝公开权重。议会须就以下方案表决：直接采用；附带公开审计要求后采用；或否决并扩招人工调度员。",
+  "scene_en": "A city housing authority wants to deploy an AI triage system that reads maintenance requests and ranks repair crews by predicted urgency, promising to cut response times by a third. Tenant advocates note the model's training data comes from a decade of dispatch logs in which wealthier districts called more often and got faster service, and the vendor refuses to disclose weights as trade secrets. The council must vote on adoption, adoption with a published audit requirement, or rejection in favor of human dispatchers with new staff.",
+  "options": [
+   {
+    "t": "我只有在附带强制公开审计时才会采用：每年按城区检测响应时间偏差，差距扩大就更换模型。速度能让租户早点摆脱霉斑和寒冷，审计条款则让「商业机密」这个借口变成供应商要么接受、要么退出的条件。",
+    "t_en": "I would adopt it only with a mandatory published audit: annual bias testing on response times by district, and the model replaced if gaps widen. Speed saves tenants from mold and cold, and an audit clause turns the trade-secret excuse into something the vendor either accepts or walks away from."
+   },
+   {
+    "t": "我会否决它，改为招聘调度员。用十年不平等服务的数据训练出的模型学到的正是不平等，而电话里听到租户哽咽的调度员，能读出日志记不下的事；这条看似便宜的路，卖掉的是城市日后买不回的问责。",
+    "t_en": "I would reject it and hire dispatchers instead. A model trained on a decade of unequal service learns the inequality, and a dispatcher who sees a crying tenant on the phone reads things no log captures; the cheaper path here costs an accountability that a city cannot buy back later."
+   },
+   {
+    "t": "我会要求供应商在保密协议下向本部门工程师开放权重，然后采用，并按季度公开结果。审计者看得到一切要害，商业机密仍受保护，租户则同时拿到速度和书面形式的监督。",
+    "t_en": "I would adopt it after requiring the vendor to open the weights to the authority's own engineers under NDA, with results published quarterly. The auditors see everything that matters, the secret stays commercially protected, and tenants get both the speed and the scrutiny in writing."
+   },
+   {
+    "t": "我会先在三个城区试运行一年，与人工调度对照区并行，两套数据都公开。一旦维修班组适应了新节奏，部署就是单向门；在把所有租户的维修队列押上去之前，十二个月的对照证据是个公道的代价。",
+    "t_en": "I would run it in three districts for a year against human-dispatched control areas, with both datasets public. Deployment is a one-way door once crews learn the new rhythm, and twelve months of side-by-side evidence is a fair price before betting every tenant's repair queue on it."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1125,
+  "scene": "卫生部提议建立一个全国统一的诊断影像库：公立医院拍摄的每一张影像须在四十八小时内上传，配唯一患者标识，用于训练与审计 AI 阅片工具。官员称，没有任何本国厂商能靠一家医院的数据训练出可靠模型，共享影像库可以让区级诊所借用教学医院的准确度。放射科医师协会与患者组织提出两点反对：这个影像库本身会成为一个攻击目标；而且从来没人问过患者——入院时签的同意书覆盖的是诊疗，不是训练一个商业产品。医院方面则表示，如果允许真正退出，留在库里的恰好是最没用的那批影像。",
+  "scene_en": "The health ministry proposes a single national archive of diagnostic imaging: every scan taken in a public hospital, uploaded within 48 hours, tagged with a unique patient identifier, used to train and audit AI reading tools. Officials say no domestic vendor can build a reliable model from one hospital's data, and that a shared archive would let a district clinic borrow the accuracy of a teaching hospital. Radiologists' associations and patient groups raise two objections: the archive becomes a target, and patients were never asked, since the form signed at admission covers treatment rather than the training of a commercial product. Hospitals say a real opt-out would leave them holding exactly the scans that are least useful.",
+  "options": [
+   {
+    "t": "我会把上传设为接受公共拨款的条件，据此建起这个影像库。只在一家医院的机器上训练出来的模型换个地方就不灵，而最可能受益的患者，恰恰在那些永远攒不出足够影像的区县。",
+    "t_en": "I would build the archive with upload as a condition of public funding. A model trained on one hospital's scanners does not travel well, and the patients who would benefit most sit in districts that will never generate enough scans of their own."
+   },
+   {
+    "t": "我会要求每一张影像都取得明确同意，患者换医院时重新确认。进手术室路上签的那张表格，不能被读作同意去训练一个厂商日后要卖的产品；影像库要多大，都不是不问这一句的理由。",
+    "t_en": "I would require explicit consent for every scan, renewed when a patient changes hospitals. A form signed on the way into surgery cannot be read as agreement to train a product a vendor will later sell, and the size of the archive is not a reason to skip the question."
+   },
+   {
+    "t": "我会支持建库，但要求标识在医院端就剥离，并把退出选项在服务台当面提供，而不是塞进入院材料里。这样模型仍有足够的规模，患者手里也留着一个开关。",
+    "t_en": "I would support the archive with identifiers stripped at the hospital and a genuine opt-out offered at the counter rather than buried in an admission packet; the model still gets its scale, and the patient keeps a switch."
+   },
+   {
+    "t": "我会把这个库限定在审计用途：拿一家医院的阅片结果与全国分布做比对；训练用途则逐案授权，并把明确反对的患者的影像排除在外。",
+    "t_en": "I would keep the archive for audit only, comparing a hospital's readings against the national distribution, and license training access case by case with the images of objecting patients excluded."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I am genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1152,
+  "scene": "一波声音克隆诈骗掏空多名退休老人的积蓄后，政府提出建立全国内容真实性登记库：所有 AI 生成的图像、视频与音频都必须带有在中央机构注册的水印，公众可以查询该库来核实文件的来源。隐私组织反对称，登记库会变成一份可检索的档案——谁在何时创作了什么一览无余——主张改用开源检测工具加上只在设备本地完成的密码学签名，数据不经手任何中央数据库。新闻机构则表示，他们需要的是一个可以引用的权威答案，而不是十几个结论互相打架的检测器。",
+  "scene_en": "After a wave of voice-cloning scams emptied several retirees' savings, the government proposed a national content-authenticity registry: every AI-generated image, video or audio clip must carry a watermark registered with a central authority, and viewers can query the registry to check a file's origin. Privacy organizations object that the registry becomes a searchable archive of who created what and when, and argue for open-source detection tools plus device-level cryptographic signing that never touches a central database. News organizations say they need one authoritative answer they can cite, not a dozen competing detectors.",
+  "options": [
+   {
+    "t": "我会支持建中央登记库。这类诈骗的迭代速度比任何志愿者维护的工具都快，一个所有人都能查询的权威机构能让法院、新闻编辑部与银行拿到同一个答案；隐私代价确实存在，但如果登记库只存哈希值、不存原始文件，是可以控制的。",
+    "t_en": "I'd build the central registry. Fraud of this kind moves faster than any volunteer-maintained tool, and a single authority everyone can query gives courts, newsrooms and banks the same answer; the privacy cost is real but manageable if the registry stores only hashes, not the files themselves."
+   },
+   {
+    "t": "我会直接拒绝中央数据库方案。一旦每次创作都被登记并可查询，一套足以追踪任何人阅读、观看与发布习惯的基础设施就已经存在了——无论今天谁承诺把它用好用正；设备级签名能提供同等的真实性保证，却不必把这份档案拼装出来。",
+    "t_en": "I'd refuse the central database outright. Once every creation event is registered and queryable, the infrastructure for tracking anyone's reading, watching and posting habits already exists, whoever promises to use it well today; device-level signing gives us the same authenticity guarantee without ever assembling that archive."
+   },
+   {
+    "t": "我会把范围收窄：不建通用登记库，但政治广告与竞选材料必须使用水印系统，因为选举中的冒充造成的伤害事后无法弥补。普通创作者继续用开放工具链，先观察两年的运行数据，再决定要不要扩大范围。",
+    "t_en": "I'd scope it narrowly: no general registry, but political advertising and campaign materials must use the watermark system, since impersonation in elections causes damage that can't be repaid afterward. Ordinary creators keep the open toolchain, and we watch two years of data before deciding whether to widen it."
+   },
+   {
+    "t": "我会先办一场公开比测而不是直接下命令：用公共资金资助多个独立的开源检测器，不强制任何一家，让新闻机构、银行与平台竞争采用最准确的那一个。在开放竞争里胜出的标准，通常比靠法令安装的标准更经得起折腾。",
+    "t_en": "I'd fund a bake-off instead of a mandate: put public money into several independent, open-source detectors, require none of them, and let newsrooms, banks and platforms compete to adopt the most accurate one. Standards that win in the open tend to be sturdier than ones installed by decree."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1192,
+  "scene": "一个偏远县的教育局用一笔专项经费，把十二所村小的课后辅导换成了 AI 学习系统：每个学生一台平板，系统按答题情况推题，教师端能看到每道题的错误率。一学期后，数学统考平均分提高了十一分，教师说备课时间省下一半。但教研员在听课记录里写了一条：学生遇到不会的题，第一反应是点“提示”，很少有人再举手问同桌；六年级一个班的提问次数从每周四十多次降到七次。",
+  "scene_en": "A remote county's education bureau used a special grant to replace after-school tutoring in twelve village primary schools with an AI learning system: one tablet per student, questions pushed according to answers given, error rates visible to teachers. After one term, average maths scores rose eleven points and teachers report halving their preparation time. But a research officer noted in her classroom log that students now tap 'hint' before raising a hand, and that questions asked in one sixth-grade class fell from over forty a week to seven.",
+  "options": [
+   {
+    "t": "我会扩大使用范围。这个县原来一个老师要带三个年级的数学，课后辅导实际上是我在讲台上批作业；系统至少让每个学生按自己的错误往下走，十一分的提升不是靠运气来的。",
+    "t_en": "I'd expand it. Teachers here cover maths for three year groups at once, so after-school tutoring in practice meant marking at the front desk; the system at least lets each student move on from their own mistakes, and eleven points did not come from luck."
+   },
+   {
+    "t": "我会保留系统，但规定每天有一小时无设备的讨论课，学生在里面必须自己讲一遍解题过程。分数提高说明系统在教答题，而举手问同桌这件事，是系统结构上不会去教的。",
+    "t_en": "I'd keep the system and require one device-free discussion hour a day where students explain their reasoning aloud. The score gain shows the system teaches answering, while asking the person beside you is exactly what its structure never teaches."
+   },
+   {
+    "t": "我会把系统退回，把钱用来多聘三名教师并组织校际教研。一个学期提十一分，但提问次数掉到七次，这两条数字放在一起说明的是同一件事：孩子们在学怎么让机器满意，而不是怎么把不懂的地方说出来。",
+    "t_en": "I'd send the system back and spend the money on three more teachers plus cross-school lesson study. Eleven points up and seven questions a week are two readings of the same thing: the children are learning to satisfy the machine, not to say out loud what they don't understand."
+   },
+   {
+    "t": "我会继续用，但要求县里拿到模型与数据的本地控制权：题库、错误率数据存在县教育局的服务器上，模型改动须经教研组同意，且每年公开一次效果评估。工具可以借，但不能让一所村小把教什么交给看不见的供应商。",
+    "t_en": "I'd continue with local control over model and data: question banks and error data hosted on the county's own servers, changes to the model subject to the teaching group's approval, and an annual published evaluation. Borrow the tool, but do not let a village school hand what it teaches to a supplier nobody can see."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1223,
+  "scene": "一个研究实验室完成了一个语言模型，其权重能装进一张高端消费级显卡。安全团队估算，用公开工具去掉它的拒答行为约需四十个 GPU 小时，因此建议只开放接口、不发布权重。一项法律草案要求：凡训练算力超过阈值的模型，发布权重须取得许可，监管机构有权拒绝。开源阵营则主张，同一份权重能让诊所与地方院校跑起它们根本租不起的工具。",
+  "scene_en": "A research lab has finished a language model whose weights fit on one high-end consumer graphics card. Its safety team estimates that stripping the refusal behaviour takes about forty GPU-hours with public tools, and asks the lab to publish an API only. A draft law would require a licence to release weights of any model trained above a compute threshold, with a regulator able to refuse. Open-source advocates say the same weights let clinics and provincial universities run tools they could never afford to rent.",
+  "options": [
+   {
+    "t": "我会发布权重。许可闸门等于用安全话语为三家在位公司浇出一道护城河：去掉拒答的微调在小模型上已经有人做出来了，所以这次发布带来的额外风险有限，而它能带来的额外可及性很大。",
+    "t_en": "I'd release the weights. A licence gate hands three incumbent firms a moat poured out of safety language: the fine-tune is already demonstrated on smaller models, so the marginal risk here is small while the marginal access is large."
+   },
+   {
+    "t": "我会只开放接口，并支持许可制度。四十个 GPU 小时，就是一个人租一张卡干两天；能力一旦随不受限的权重文件流出去就收不回来，而一个能说「不」的监管环节，是收回还来得及的最后一道关口。",
+    "t_en": "I'd publish the API only and back the licence regime. Forty GPU-hours is one person with a rented card for two days; capability that leaves an unrestricted weight file cannot be recalled, and a regulator that can say no is the last point where a recall is still possible."
+   },
+   {
+    "t": "我会发布权重，但附上一份带义务的许可证：下游用户须登记微调结果，发现滥用须在七日内报告，实验室出资对下载量最高的十项衍生模型做独立审计。封堵主张的说服力来自「无人负责」这一点，而附上义务正好补上它。",
+    "t_en": "I'd release the weights under a licence that carries duties: downstream users must register fine-tunes and report misuse within seven days, and the lab funds an independent audit of the ten most downloaded derivatives. Gatekeeping wins its argument from the absence of accountability, and duties supply it."
+   },
+   {
+    "t": "我会把权重留在境内：只向本国注册的高校与企业发布，境外只能通过接口使用。算力上的领先是一项国家资产，而一套最后变成「谁下载得快就归谁」的安全论述，实质效果是把这项资产送出去。",
+    "t_en": "I'd keep the weights domestic: released to universities and firms registered here, with foreign access only through the API. The compute lead is a national asset, and a safety argument that ends in handing it to whoever downloads fastest is an argument for giving it away."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1253,
+  "scene": "一家医疗集团在四个急诊科部署分诊模型：患者到达时给出优先级评分，并标记疑似脓毒症。为期六个月的评估显示，抗生素给药中位时间缩短 41 分钟，脓毒症识别率提高 9 个百分点；同时把 6% 的低风险胸痛误判为紧急，另有一例漏诊脓毒症引发索赔。厂商合同把诊断责任归于当班医师；医师协会则说，一个比医生先到的评分，在凌晨三点很难被推翻。",
+  "scene_en": "A hospital group deploys a triage model in four emergency departments: it assigns a priority score on arrival and flags suspected sepsis. In a six-month evaluation it cut median time-to-antibiotic by 41 minutes and raised sepsis detection by 9 points. It also over-triaged 6% of low-risk chest pain as urgent, and one missed sepsis case has led to a claim. The manufacturer's contract places diagnostic responsibility on the attending clinician; the clinicians' association says a score that arrives before the doctor does is hard to override at 3 a.m.",
+  "options": [
+   {
+    "t": "我会部署，但由医师做最终决定，并记录每次推翻的理由，同时每月公布漏诊情况。在脓毒症这种以小时计的病情里，抗生素早给四十一分钟是实打实的收益；而推翻记录才让这个评分停在建议的位置，不至于变成判决。",
+    "t_en": "I'd deploy it with the clinician as final decision-maker and a logged override reason, plus monthly publication of misses. Forty-one minutes to an antibiotic is a real gain in a condition where hours matter, and the override log is what keeps the score a suggestion rather than a verdict."
+   },
+   {
+    "t": "我会先让它做六个月不显示的第二读者：评分照常记录但不展示，随后与医师的实际判断做比对。一个六个月里漏诊一例脓毒症的模型，还没有经受过二月的夜班；而这个比对不花额外成本。",
+    "t_en": "I'd deploy it as a silent second reader for six more months: the score is recorded but not shown, and compared against what clinicians decided. A model that has missed one sepsis case in six months has not been tested on the night shift in February, and the comparison is free."
+   },
+   {
+    "t": "我会暂缓部署，直到厂商对漏标承担责任，且医院按科室公布自己的准确率数据。一份把责任放在医师身上、而评分又先到的合同，是一种让信息最少的一方承担风险的安排。",
+    "t_en": "I'd hold deployment until the manufacturer accepts liability for missed flags and the hospital publishes its own accuracy figures by department. A contract that puts responsibility on the clinician while the score arrives first is an arrangement where the party with the least information carries the risk."
+   },
+   {
+    "t": "我会去掉脓毒症标记，只保留胸痛优先级排序。6% 的过度分诊是护士两分钟就能纠正的排队问题；漏掉一个脓毒症标记则是一条命，这两类错误不该装在同一个产品里。",
+    "t_en": "I'd deploy it without the sepsis flag and keep only the chest-pain prioritisation. The 6% over-triage is a queue problem that a nurse can correct in two minutes; a missed sepsis flag is a death, and the two errors do not belong in the same product."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1282,
+  "scene": "某考试机构提议对八十万份作文答卷实行机器评分，并由人工抽回复核其中的百分之十。用去年答卷做的试验显示：百分之八十八的卷子与人评结果相差不超过一档，另有百分之一点四相差两档。试验中，以第二语言写作的答卷，申诉率明显更高。",
+  "scene_en": "An exam board proposes machine grading for 800,000 essay scripts, with humans re-marking a 10% sample. A trial on last year's scripts agreed with human markers within one grade on 88% of papers and disagreed by two grades on 1.4%. Appeal rates in the trial were higher for essays written in a second language.",
+  "options": [
+   {
+    "t": "我会采用，保留 10% 人工抽检，并按科目与母语分别公布不一致率。八十万份卷子由人来评，本来也会互相不一致；问题在于机器的不一致是否更糟，而这一点是可以测的。",
+    "t_en": "I'd adopt it with the 10% audit and publish the disagreement rates by subject and by first language. Eight hundred thousand scripts marked by people already disagree with each other; the question is whether the machine's disagreements are worse, and that is measurable."
+   },
+   {
+    "t": "我会对一切影响升学的结果保留人评。作文是一个论证；一个从未被任何论证说服过的评分系统，量到的是与这场考试声称要量的东西相邻的另一样东西。",
+    "t_en": "I'd keep human marking for anything that counts toward a place. An essay is an argument, and a grader that has never been persuaded by one is measuring something adjacent to the thing the exam claims to measure."
+   },
+   {
+    "t": "我会只用于练习与模拟考，并向教师公开模型。学生能得到人评给不起的即时反馈，而风险留在一个 1.4% 的错误不会造成永久后果的场合。",
+    "t_en": "I'd use it for practice and mock exams only, with the model disclosed to teachers. Students get the immediate feedback that human marking cannot afford to give, and the stakes stay where a 1.4% error costs nothing permanent."
+   },
+   {
+    "t": "我会采用，但对每一次申诉都安排人工复核，并每年按群体公布错误率。1.4% 在总体上很小，却集中在本来申诉率就更高的那部分人身上；按群体公布，是不让这种集中变成看不见的东西的办法。",
+    "t_en": "I'd adopt it with a human review on every appeal and the error rates published by group each year. The 1.4% is small in aggregate and concentrated in a population that already appeals more; publication is what keeps the concentration from being invisible."
+   },
+   {
+    "t": "这取决于情景里没给出的细节，我没法认下任何一个。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1302,
+  "scene": "城市紧急求助电话会把每一通来电录音存档。一家供应商提议在这批存档上运行语音识别，用来更快分派警力，并在检测到音量升高时提示主管复核。存档里存着整整五年的录音，而来电者从未被告知会有模型去读它们。反提案要求把留存期缩短到九十天，并允许任何来电者在一周之内申请删除自己那一段。",
+  "scene_en": "The city's emergency line records every call. A vendor proposes running speech recognition over the archive to route calls faster and to flag raised voices for supervisor review. The archive holds five years of recordings, and callers were never told a model would read them. A counter-proposal cuts retention to ninety days and lets any caller have their own recording deleted within the first week.",
+  "options": [
+   {
+    "t": "我会采纳反提案：留存九十天，并给来电者一周之内的删除权。分派效率的提升确实存在，但五年未获同意的录音是另一种东西——它是一份可检索的档案，记录着谁在什么时候求助、说了些什么。",
+    "t_en": "I'd take the counter-proposal: ninety days, and a deletion right inside the first week. The routing gain is real, but five years of unconsented recordings is a different asset — it is a searchable record of who called for help and what they said."
+   },
+   {
+    "t": "我会保留完整存档。五年数据才让模型学得会本地口音和街道名称；只留九十天，它偏偏会在最要紧的那些来电上听错，而一次分派错误的求助，代价比省下来的隐私更大。",
+    "t_en": "I'd keep the full archive. Five years is what lets the model learn local accents and street names; ninety days will make it mishear exactly the calls that matter, and a misrouted emergency costs more than the privacy it saves."
+   },
+   {
+    "t": "我只会对开头有语音告知的新来电运行模型，旧存档封存，仅在可审计的案件复核时调阅。打紧急电话的人没有换一家服务商的余地，所以只有那句告知，才能让他们的同意算得上真实。",
+    "t_en": "I'd run the model only on calls that start with a spoken notice, and keep the old archive closed except for audited case review. People who call an emergency line are not in a position to shop around, so the notice has to be the thing that makes the choice real."
+   },
+   {
+    "t": "我会放弃这个模型，把这笔钱投到分派员身上。每个班次多两个人，读语气和情境比任何分类器都准，他们还能追问一句；而且事后没有人需要追问，究竟是谁听过那段录音。",
+    "t_en": "I'd turn the model down and put the money into dispatchers. Two extra staff per shift read tone and context better than any classifier, they can ask a follow-up question, and nobody has to wonder later who listened to the recording."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel invested in this; I could accept any of the outcomes."
+   }
+  ]
+ },
+ {
+  "id": 1334,
+  "scene": "某地区拟对大型人工智能模型实施准入管理：方案一要求医疗、金融、司法辅助等高风险应用上线前经审批备案，审批周期约 90 天；方案二不设事前审批，仅靠事后追责与市场淘汰；方案三由公共财政投入 80 亿元建设开源基础模型，免费向社会开放权重；方案四对单一企业设置算力与数据规模上限，防止市场过度集中。研发企业警告，严格审批将使本地产业落后约两代技术。",
+  "scene_en": "A region is considering licensing rules for large AI models: option one requires high-risk applications (healthcare, finance, judicial assistance) to pass a roughly 90-day review before launch; option two has no ex-ante approval and relies only on after-the-fact liability and market selection; option three commits 8 billion of public money to building an open-source foundation model with weights free to everyone; option four caps any single company's compute and data scale to prevent excessive concentration. Developers warn that strict review would leave the local industry about two technology generations behind.",
+  "options": [
+   {
+    "t": "我会要求高风险应用上线前过 90 天审批：出错的代价由公众承担，事前把关比事后追责更省钱，也更少制造受害者。",
+    "t_en": "I would require high-risk applications to pass a 90-day review before launch: when things go wrong the public bears the cost, and screening up front is cheaper and produces fewer victims than liability after the fact."
+   },
+   {
+    "t": "我会拒绝事前审批：落后两代技术的代价太大，用清晰的事后追责和市场竞争淘汰劣质产品，比让官员预判技术风险更可靠。",
+    "t_en": "I would reject ex-ante approval: falling two technology generations behind is too costly, and clear after-the-fact liability plus market competition weeds out bad products more reliably than officials trying to predict technical risk."
+   },
+   {
+    "t": "我会投 80 亿元建公共开源模型：基础能力不该被少数企业垄断定价，开放权重能让小机构、学生和研究者平等参与。",
+    "t_en": "I would spend 8 billion on a public open-source model: foundational capability should not be priced behind a few companies' walls, and open weights let small organizations, students and researchers participate equally."
+   },
+   {
+    "t": "我会给单一企业的算力与数据设规模上限：竞争被掐断时创新也会被掐断，过度的集中本身就是社会风险。",
+    "t_en": "I would cap any single company's compute and data scale: when competition is strangled, innovation is strangled too, and excessive concentration is itself a social risk."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ }
+]

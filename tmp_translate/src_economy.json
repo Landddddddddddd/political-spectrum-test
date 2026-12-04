@@ -1,0 +1,1204 @@
+[
+ {
+  "id": 31,
+  "scene": "财政吃紧，有关部门拟对高收入群体加税，把多收的部分用于补贴低收入家庭，方案在征求意见。支持者看重缩小差距，反对者担心挫伤投资和创富积极性。这是再分配与激励之间的经典权衡。",
+  "scene_en": "The financial situation is tight. The relevant departments intend to raise taxes on high-income groups and use the overcharged part to subsidize low-income families. The plan is seeking opinions. Proponents value closing the gap, while opponents worry about discouraging investment and wealth creation. This is the classic trade-off between redistribution and incentives.",
+  "options": [
+   {
+    "t": "我支持，收入差距太大不健康，用税收把贫富差距往下拉一拉，社会更稳。",
+    "t_en": "I support that the income gap is too large and unhealthy. Use taxes to pull down the gap between the rich and the poor, and the society will be more stable."
+   },
+   {
+    "t": "我反对，应该降税而不是加税，让资本和创业更有活力、把蛋糕做大。",
+    "t_en": "I oppose that taxes should be reduced rather than raised to make capital and entrepreneurship more vibrant and the cake bigger."
+   },
+   {
+    "t": "我倾向只对奢侈品消费加税，不动辛勤赚来的资产，既调节又不伤根本。",
+    "t_en": "I prefer to raise taxes only on luxury consumption, not on hard-earned assets, neither regulating nor hurting the bottom line."
+   },
+   {
+    "t": "我无所谓，税怎么定我依法交就是，个人改变不了大局。",
+    "t_en": "I don't care. How the tax determines that I pay according to the law is that individuals can't change the overall situation."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "scene": "是否设立并定期上调法定最低工资，在政策讨论中争得厉害。劳方说保底尊严，资方说会挤压小微企业和就业。这是保障底线与自由议价之间的拉锯。",
+  "scene_en": "Whether to establish and regularly increase the statutory minimum wage is a matter of great contention in policy discussions. The labor side said that it would guarantee the dignity of the bottom, and the management said that it would squeeze small and micro enterprises and employment. This is a pull saw between securing the bottom line and free bargaining.",
+  "options": [
+   {
+    "t": "应该设，并且随物价定期上调，让最底层劳动者也有体面收入。",
+    "t_en": "It should be set up and adjusted regularly with prices, so that the lowest level of workers also have a decent income."
+   },
+   {
+    "t": "不应该设，工资高低该由市场供求决定，强制定价反而害了想就业的人。",
+    "t_en": "It should not be set. The level of wages should be determined by the supply and demand of the market. Mandatory pricing instead harms people who want to work."
+   },
+   {
+    "t": "设是应该的，但要分地区定标准，发达地区和不发达地区不能一个价。",
+    "t_en": "It should be, but to set standards by region, developed and underdeveloped regions cannot be priced at the same price."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "scene": "你意外中了五百万彩票，扣除税后到手一大笔钱，周围人都盯着你打算怎么花。你是想慷慨撒向社会，还是稳妥留给家人，内心自有盘算。这关乎财富观和取舍。",
+  "scene_en": "You accidentally won five million lottery tickets. After deducting taxes, you got a lot of money, and everyone around you was staring at how you planned to spend it. Do you want to give generously to the society, or leave it to your family and have your own calculations? It's about perceptions of wealth and trade-offs.",
+  "options": [
+   {
+    "t": "我把大部分捐给公益项目和困难群体，自己留够生活就好，钱花在更需要的地方更有意义。",
+    "t_en": "I donate most of my money to charity projects and difficult groups. It makes more sense for me to keep enough for myself and spend it where I need it most."
+   },
+   {
+    "t": "我拿去投资理财，给家人攒下资产、留好退路，辛苦中一次奖得为长远打算。",
+    "t_en": "I used it to invest in financial management, save assets for my family, and leave a good way back. During my hard work, I won a prize for a long-term plan."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "scene": "公司年底有了可观利润，董事会和员工代表在吵：是给股东分红、还是先给全员普涨工资？也有人提员工持股或留作发展基金。这是利润归谁、怎么分的根本问题。",
+  "scene_en": "The company had a considerable profit at the end of the year, and the board and employee representatives were arguing: Is it a dividend for shareholders, or a general salary increase for all employees first? Employees also hold shares or are set aside as development funds. This is the fundamental question of who and how to divide the profits.",
+  "options": [
+   {
+    "t": "利润该先给基层普涨工资，干活的人最该先分享成果，而不是都流去分红。",
+    "t_en": "Profits should first be increased to the grassroots, and those who work should first share the results, rather than flowing to dividends."
+   },
+   {
+    "t": "按股份分红才合理，谁投了资、承担了风险，谁就该拿回报。",
+    "t_en": "It is only reasonable to distribute dividends according to shares. Whoever invests and assumes risks should get a return."
+   },
+   {
+    "t": "设个员工持股计划，让大伙都当「小股东」，利润共享、干劲也足。",
+    "t_en": "Set up an employee shareholding plan, so that everyone can become a \"small shareholder\", profit sharing, and motivation."
+   },
+   {
+    "t": "留作发展基金，用来扩产研发，公司做强了大家长远才更好。",
+    "t_en": "It is reserved as a development fund to expand production and research and development, and it is better for the company to strengthen everyone in the long run."
+   },
+   {
+    "t": "高管少拿点、把钱多拨给基层员工，顶层已经拿够了，该往下倾斜。",
+    "t_en": "Executives take less and allocate more money to grassroots employees. The top floor has enough and should be tilted downward."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "scene": "关于是否开征、怎么开征遗产税，学界和公众吵得凶。支持者说能促进代际公平，反对者说财产既然是私人合法所得就不应再被征一遍。这是公平与产权之间的张力。",
+  "scene_en": "Regarding whether and how to levy an inheritance tax, the academic community and the public are fiercely arguing. Proponents say it promotes intergenerational equity, while opponents say property should not be requisitioned again since it is a legitimate private gain. This is the tension between equity and property rights.",
+  "options": [
+   {
+    "t": "应该征较高的遗产税，把代际积累的差距拉平，让出身不那么决定命运。",
+    "t_en": "Higher inheritance taxes should be levied to level the gap accumulated between generations and make origin less destiny-determining."
+   },
+   {
+    "t": "财产是私人合法所有，辛苦挣的传给子女不该再被征一道税。",
+    "t_en": "Property is privately and legally owned, and hard-earned passes to children should not be taxed again."
+   },
+   {
+    "t": "小额遗产免税、超出大额部分才征，既保普通人家、也调超高财富。",
+    "t_en": "Small inheritance is exempt from taxation, and only the large amount is levied, which not only insures ordinary people, but also promotes super-high wealth."
+   },
+   {
+    "t": "完全取消遗产税，尊重个人处置自己财产的全部权利。",
+    "t_en": "Completely abolish the estate tax and respect the individual's full right to dispose of their property."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "scene": "失业救济金该发多久，政策讨论中两派对立：一派主张长保到再就业，一派主张短促人尽快找工作。这关乎安全网该织多厚。",
+  "scene_en": "How long should unemployment benefits be paid? In the policy discussion, two parties are at odds: one advocates long-term protection until re-employment, and the other advocates short-term people looking for work as soon as possible. It's about how thick the safety net should be woven.",
+  "options": [
+   {
+    "t": "救济应该长期保障，一直发到他重新就业为止，不能让人断了生计。",
+    "t_en": "Relief should be provided in the long term, until he is re-employed, and livelihoods should not be cut off."
+   },
+   {
+    "t": "救济宜短，给一阵缓冲就好，太长反而让人不想找工作、养懒汉。",
+    "t_en": "Relief should be short, just give a buffer for a while, it is too long but people don't want to look for work and raise lazy people."
+   },
+   {
+    "t": "按你之前缴费年限来定能领多久，缴得多领得久，公平又讲贡献。",
+    "t_en": "Determine how long you can receive according to the number of years you have paid before, pay more, and contribute fairly."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "scene": "某地公共福利资源紧张，有人提议福利该跟户籍或本地缴纳挂钩，也有人主张全民普惠、不论来源。这关乎「谁有资格享受公共品」。",
+  "scene_en": "In a place where public welfare resources are tight, some people propose that benefits should be linked to household registration or local payment. Others advocate universal benefits, regardless of source. It's about “who qualifies for public goods”.",
+  "options": [
+   {
+    "t": "公共服务应当全民普惠，只要在这片土地上生活就该同等享受，不该分三六九等。",
+    "t_en": "Public services should be universal, and as long as they live on this land, they should be equally enjoyed, not divided into 369 grades."
+   },
+   {
+    "t": "我倾向先保障本地缴纳社保的人，资源有限，先顾为这个地方出过力的住户。",
+    "t_en": "I tend to protect local social security contributors first, with limited resources, and first look out for households who have worked hard for this place."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "scene": "一笔产业补贴该怎么发，决策层犯难：是扶那些吸纳就业多的小商户，还是补给效率高的大企业？也有人主张按受困程度或公开竞标。这是效率与公平、救急与淘汰的权衡。",
+  "scene_en": "How should an industrial subsidy be issued, and the decision makers are in trouble: are they supporting small businesses that absorb more employment, or large enterprises with high supply efficiency? There are also advocates for bidding based on the degree of distress or openness. This is a trade-off between efficiency and equity, first aid and obsolescence.",
+  "options": [
+   {
+    "t": "钱该扶小商户，它们吸纳的就业最多，保住它们就是保住普通人的饭碗。",
+    "t_en": "Money should support small businesses. They absorb the most jobs. To keep them is to keep ordinary people's jobs."
+   },
+   {
+    "t": "补给大企业效率最高，它们体量大、拉动强，有限的钱花在刀刃上。",
+    "t_en": "The supply of large enterprises is the most efficient, they are large and powerful, and limited money is spent on the blade."
+   },
+   {
+    "t": "按谁更受困来分，哪家真的快撑不住就先救哪家，不看出身看难处。",
+    "t_en": "According to who is more trapped, which family really can't hold out and which one to save first, don't see the difficulty."
+   },
+   {
+    "t": "少搞直接补贴，多减税降费，让市场自己决定谁活谁死更干净。",
+    "t_en": "Reduce direct subsidies, reduce taxes and fees, and let the market decide who lives and dies cleaner."
+   },
+   {
+    "t": "公开竞标分配补贴，谁的方案好、性价比高就给谁，透明不偏袒。",
+    "t_en": "Open bidding for the allocation of subsidies, whose plan is good and cost-effective will be given to whoever, transparency and non-selectivity."
+   },
+   {
+    "t": "不补贴，让市场自然淘汰，该倒的的倒，资源才能重新配置。",
+    "t_en": "No subsidies, let the market naturally eliminate, the pour should be poured, the resources can be reallocated."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "scene": "大家聊起为什么贫富差距越拉越大，有人归咎制度、有人归咎个人努力、有人提教育和全球化。怎么归因，决定了该开什么药方。这是关于不平等根源的价值观分歧。",
+  "scene_en": "People talk about why the gap between the rich and the poor is widening, some people blame the system, some people blame personal efforts, some people mention education and globalization. How it is attributed determines what prescription should be prescribed. This is a divergence of values about the root causes of inequality.",
+  "options": [
+   {
+    "t": "是制度还不够均，分配机制该往更平等的方向改，光靠个人努力补不上结构漏洞。",
+    "t_en": "It is that the system is not yet even, and the distribution mechanism should be changed in a more equal direction, and individual efforts alone cannot make up for structural loopholes."
+   },
+   {
+    "t": "说到底是个人的努力和选择不同，有人拼有人躺，差距自然就来了。",
+    "t_en": "After all, personal efforts and choices are different. If someone is lying down, the gap will naturally come."
+   },
+   {
+    "t": "根子在教育和机会不均，出身决定了起跑线，这才是差距的真正来源。",
+    "t_en": "Roots are unequal in education and opportunity, and origin determines the starting line, which is the real source of the gap."
+   },
+   {
+    "t": "这是全球化带来的，资本和产业链流动放大了群与群的落差。",
+    "t_en": "This is brought about by globalization, and the flow of capital and industrial chains amplifies the gap between the group and the group."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "scene": "每年公共预算就那么多，议会和民众在争优先投哪：是民生福利、基建增长，还是先还债求稳健？钱往哪花，体现的是治理的重心。",
+  "scene_en": "With so many public budgets each year, parliament and the public are competing over which to prioritize: people's livelihoods, infrastructure growth, or debt repayment first for soundness? Where the money goes, it reflects the center of gravity of governance.",
+  "options": [
+   {
+    "t": "优先民生福利，养老、医疗、低保这些直接关系普通人冷暖，该排第一。",
+    "t_en": "Prioritize people's livelihood welfare, elderly care, medical care, and low security, which are directly related to the cooling and warming of ordinary people, ranking first."
+   },
+   {
+    "t": "优先基建和增长，把路、网、产业搞起来，盘子做大了福利才有源头。",
+    "t_en": "Prioritize infrastructure and growth, build roads, grids, and industries, and only when the plate is bigger can the welfare have a source."
+   },
+   {
+    "t": "先还债、求财政稳健，别寅吃卯粮，账本健康比花出去更重要。",
+    "t_en": "Repay the debt first, seek financial stability, don't eat dirty food, the health of the ledger is more important than spending."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 313,
+  "scene": "你所在行业传出要立法设定更高的最低报酬标准。小商户担心成本，基层员工盼望保障，舆论两边都有道理。",
+  "scene_en": "There is talk in your industry of legislating a higher minimum wage. Small businesses worry about costs, grassroots employees want protection, and public opinion is justified on both sides.",
+  "options": [
+   {
+    "t": "我支持政府定底线，避免有人被过度压价。",
+    "t_en": "I support the government to set the bottom line and avoid being overpriced."
+   },
+   {
+    "t": "我反对统一标准，报酬应由供需自己谈。",
+    "t_en": "I am opposed to uniform standards, and remuneration should be discussed by the supply and demand themselves."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 314,
+  "scene": "小区物业以人工涨价为由拟上调物业费两成。部分老人觉得负担重，物业说不涨就降服务。",
+  "scene_en": "The property in the community is proposed to increase the property fee by 20% due to manual price increase. Some elderly people feel that the burden is heavy, and the property says that the service will not go up or down.",
+  "options": [
+   {
+    "t": "我投赞成，环境好大家都受益。",
+    "t_en": "I voted yes, the environment is good, everyone benefits."
+   },
+   {
+    "t": "我反对，钱应先公开账本再谈。",
+    "t_en": "I object that the money should be discussed in the open ledger first."
+   },
+   {
+    "t": "我建议按面积分档收费，大房子多掏。",
+    "t_en": "I recommend charging by area, and paying more for a big house."
+   },
+   {
+    "t": "我要求把支出明细上链公开接受监督。",
+    "t_en": "I request that the spending breakdown be publicly monitored."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 315,
+  "scene": "你参与的一个合作社年底有盈余可分。创始成员主张按初始出资分，干活多的成员希望按劳动分。",
+  "scene_en": "One of the cooperatives you participate in has a year-end surplus. The founding members advocate that according to the initial contribution, the members who work more want to be divided according to labor.",
+  "options": [
+   {
+    "t": "我主张平均分配，大家是一起扛过来的。",
+    "t_en": "I advocate equal distribution, and everyone carries it together."
+   },
+   {
+    "t": "我认为该按实际贡献分，多劳才公平。",
+    "t_en": "I think it should be based on the actual contribution points, more work is fair."
+   },
+   {
+    "t": "我建议留一半作公共基金，一半按贡献分。",
+    "t_en": "I suggest leaving half as a public fund and half as a contribution."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 316,
+  "scene": "地方讨论税制调整：一种方案对日常消费多征税，另一种对收入多征税。两种都会影响你的钱包，方向却相反。",
+  "scene_en": "Local discussion of tax system adjustments: one plan to tax more on daily consumption, the other to tax more on income. Both can affect your wallet, but in the opposite direction.",
+  "options": [
+   {
+    "t": "我偏好对高收入多征，消费税最伤普通人。",
+    "t_en": "I prefer to levy more on high incomes, and consumption tax hurts ordinary people the most."
+   },
+   {
+    "t": "我偏好消费税，收入归自己更能激励努力。",
+    "t_en": "I prefer consumption tax, and I am more motivated by my own income."
+   },
+   {
+    "t": "我主张两头都轻，政府少花钱最重要。",
+    "t_en": "I advocate that both ends are light, and the government spends less money is the most important."
+   },
+   {
+    "t": "我支持设基本免征额，保底后再谈怎么征。",
+    "t_en": "I support the establishment of a basic exemption, and we will talk about how to collect it after the guarantee."
+   },
+   {
+    "t": "我认为税制该公开辩论而非内部定。",
+    "t_en": "I think the tax system is a public debate, not an internal one."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 413,
+  "scene": "一座虚构城市准备试点：向所有成年常住居民每月无条件发放一笔基本生活补贴，资金来自新增的财产税。支持者说这能让人有底气拒绝糟糕的工作，反对者说这会养懒人。",
+  "scene_en": "A fictional city is preparing a pilot program: every adult long-term resident would receive an unconditional monthly basic living allowance, funded by a newly introduced property tax. Supporters say this gives people the confidence to walk away from bad jobs. Opponents say it will simply breed laziness. The scheme would apply to everyone regardless of income or employment status, and the debate has split the city along lines that do not match the usual political ones.",
+  "options": [
+   {
+    "t": "我赞成无条件发放，有了托底人才敢辞掉压榨自己的工作。",
+    "t_en": "I'm in favor of unconditional payments, because having a floor under you is what makes it possible to quit a job that's grinding you down."
+   },
+   {
+    "t": "我反对，无条件发钱削弱劳动意愿，要发也该改成与就业挂钩的补贴。",
+    "t_en": "I'm against it. Unconditional cash weakens the will to work; if we're going to pay anything at all, it should be tied to employment instead."
+   },
+   {
+    "t": "我赞成，但主张只发给收入低于某条线的人，钱要用在刀刃上。",
+    "t_en": "I'm in favor, but only for people below a certain income line. The money needs to go where it actually makes a difference."
+   },
+   {
+    "t": "我认为应由各社区自行筹资、自行决定发多少，而不是全城一个标准。",
+    "t_en": "I think each neighborhood should raise its own funds and decide how much to pay out, rather than having one standard for the whole city."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 414,
+  "scene": "某虚构城邦讨论对超过一定规模的遗产征收高比例税，税款专用于公共教育。一些家族企业主表示这等于对同一笔钱征两次税。",
+  "scene_en": "A fictional city-state is debating a steep tax on inheritances above a certain size, with all the revenue earmarked for public education. Some owners of family businesses say this amounts to taxing the same money twice.",
+  "options": [
+   {
+    "t": "我支持高比例征收并全额投入公共教育，出身不该决定一个人的起点。",
+    "t_en": "I support the high rate and putting every cent into public education. Where you start in life should not be decided by whose family you were born into."
+   },
+   {
+    "t": "我反对，财产在赚取时已经完税，怎么传给子女是家庭内部的事。",
+    "t_en": "I oppose it. The money was already taxed when it was earned, and how a family passes it on to its children is the family's own business."
+   },
+   {
+    "t": "我支持征收但把起征点定得极高，只影响极少数人。",
+    "t_en": "I support a tax, but with the threshold set very high, so that it only touches a very small number of people."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 415,
+  "scene": "一家公司的创始人年薪是普通员工中位数的数百倍。员工代表提议在公司章程里写入最高薪酬与最低薪酬的倍数上限。",
+  "scene_en": "At one company, the founder's annual pay is several hundred times the median salary of an ordinary employee. Employee representatives have proposed writing a cap into the company charter, setting a maximum ratio between the highest and the lowest pay in the firm. Management says pay reflects how scarce a skill is in the market and what each person actually delivers; staff say that once the gap grows this wide, the first thing to break down is how people work together.",
+  "options": [
+   {
+    "t": "我支持设倍数上限，差距大到一定程度，协作关系会先垮掉。",
+    "t_en": "I support a ratio cap. Once the gap gets wide enough, the working relationship is the first thing to collapse."
+   },
+   {
+    "t": "我反对设限，薪酬由市场稀缺度和实际贡献决定，行政划线只会赶走人。",
+    "t_en": "I oppose a cap. Pay is set by how scarce a skill is in the market and by what someone actually contributes; drawing an administrative line will only drive people away."
+   },
+   {
+    "t": "我支持强制公开完整薪酬结构，透明本身就会产生约束。",
+    "t_en": "I support requiring the full pay structure to be published. Transparency by itself creates pressure to justify itself."
+   },
+   {
+    "t": "我支持把超出上限的部分强制转成全员持股。",
+    "t_en": "I support converting anything above the cap into shares held by all employees."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 416,
+  "scene": "一条老街的商铺租金连续几年上涨，开了二十年的修鞋铺和面馆陆续搬走，取而代之的是连锁店。居民既怀念老店，也承认新店更干净。",
+  "scene_en": "Rents on an old street have climbed for several years running. A shoe repair shop and a noodle restaurant that had been there for twenty years have gradually moved out, replaced by chain stores. Residents miss the old places and at the same time admit the new shops are cleaner. The street is busier than ever, but the people who actually live there say it no longer feels like somewhere they can afford to linger.",
+  "options": [
+   {
+    "t": "我支持给这类街区设定租金涨幅上限，保住小店和它们带来的生活便利。",
+    "t_en": "I support capping rent increases in neighborhoods like this, to keep the small shops and the everyday convenience they bring."
+   },
+   {
+    "t": "我认为房东有权自由定价，租不起说明这个位置该换更有效率的用途。",
+    "t_en": "I think landlords have the right to set their own prices. If you can't afford the rent, that's a sign this location should go to a more efficient use."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 544,
+  "scene": "你所在的城市正在讨论是否对空置房屋征收惩罚性税收，以抑制投机炒房、增加住房供给。数据显示全市约有12%的住宅长期空置，而很多年轻人买不起房只能租房。房产业主协会强烈反对，称这是侵犯财产权、政府过度干预市场；支持者则认为住房是基本需求，不应该被当作投机工具，空置税的收入还可以用于建设保障性住房。你的家庭有两套住房，其中一套是父母留下的老房，目前无人居住。",
+  "scene_en": "Your city is debating a punitive tax on vacant homes to curb speculation and increase supply. Data shows about twelve percent of dwellings sit empty long term, while many young people cannot afford to buy and can only rent. The property owners' association is strongly opposed, calling it an attack on property rights and excessive state meddling in the market; supporters argue that housing is a basic need and should not be treated as a speculative instrument, and that the revenue could fund social housing. Your family owns two homes, one of them an old flat left by your parents that currently stands empty.",
+  "options": [
+   {
+    "t": "我支持征收空置税，房子是用来住的、不是用来炒的，用税收手段把闲置房源逼入市场，既能平抑租金也能增加政府收入建保障房，对多数人有利。",
+    "t_en": "I support the vacancy tax. Housing is for living, not for speculation; using tax to push idle homes onto the market both steadies rents and raises revenue to build social housing, which benefits most people."
+   },
+   {
+    "t": "我反对，这是我的合法财产，空不空是我自己的事，政府凭什么惩罚我？今天能征空置税，明天就能征其他税，财产权没有保障谁还敢投资？",
+    "t_en": "I oppose it. This is my lawful property and whether it is empty is my own affair, so what right does the government have to punish me? If it can tax vacancy today it can tax something else tomorrow; with no security of property, who would invest?"
+   },
+   {
+    "t": "我觉得可以收，但标准要合理比如只针对拥有三套及以上住房的人，或者空置超过五年的，我这种继承的老房应该豁免，避免误伤普通中产。",
+    "t_en": "I think it can be levied, but the criteria must be reasonable, for example only for owners of three or more homes or vacancies over five years. An inherited old flat like mine should be exempt, so that ordinary middle-class families are not caught."
+   },
+   {
+    "t": "与其征税，不如放松土地供应和建筑限制，让市场自己增加供给，需求多了价格自然下来，政府干预往往是越管越乱。",
+    "t_en": "Rather than taxing, loosen land supply and building restrictions and let the market add supply. With more supply prices will come down naturally; government intervention usually makes things messier."
+   },
+   {
+    "t": "我认为应该把空置税和租金管制结合起来，强制空置房要么出租要么交税，政府用这笔钱大规模建设公共住房，逐步实现住房去商品化。",
+    "t_en": "I think the vacancy tax should be combined with rent control: idle homes must either be let or taxed, and the government should use the money to build public housing on a large scale, gradually decommodifying housing."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 577,
+  "scene": "财政委员会就遗产税改革举行听证。现行制度下，一对企业家夫妇留给独生女的股份与房产，经信托安排后实际税负不足百分之五；而统计显示，最富的十分之一家庭传承的财富，已相当于最穷一半家庭总财富的数倍。反对者强调财富是税后所得的再积累，重复征税惩罚勤俭与创业；支持者则称，起点不平等正在让「出身」重新成为命运的支配变量。听证记录员把话筒递给了你。",
+  "scene_en": "The finance committee is holding a hearing on inheritance tax reform. Under the current system, the shares and property an entrepreneurial couple leave to their only daughter carry an effective tax burden of under five percent after trust arrangements, while statistics show that the wealth passed down by the richest tenth of households is already several times the total wealth of the poorest half. Opponents stress that wealth is after-tax income accumulated again, and that taxing it twice punishes thrift and enterprise. Supporters say inequality at the starting line is making birth the variable that decides a life. The hearing's recorder hands you the microphone.",
+  "options": [
+   {
+    "t": "我会主张大幅提高累进遗产税，并对信托、赠与、离岸架构一揽子堵漏：这笔税源定向投入学前教育与全民医疗，让每一代的起点向中间收拢。遗产税针对的不是奋斗，而是「生在罗马」的世袭优势。",
+    "t_en": "I would argue for a sharply higher progressive inheritance tax, and for closing the loopholes in trusts, gifts and offshore structures in one package. Direct the revenue into preschool education and universal health care, so that each generation's starting point moves toward the middle. The inheritance tax is not aimed at hard work; it is aimed at the inherited advantage of being born at the finish line."
+   },
+   {
+    "t": "我会主张维持低税负：财富已完成一道所得税，身后再征一遍是对财产处分权的二次侵犯；且家族企业的股权被迫出售缴税，往往意味着裁员与产业收缩。一个社会若总在惩罚积累，最后惩罚的是所有人。",
+    "t_en": "I would argue for keeping the burden low. The wealth has already paid income tax once, and taxing it again at death is a second infringement on the right to dispose of one's property. And when family firms are forced to sell shares to pay the tax, it often means layoffs and industrial contraction. A society that keeps punishing accumulation ends up punishing everyone."
+   },
+   {
+    "t": "我会支持调高税率，但对经营性资产设豁免与递延：企业股份只要持续经营、员工不减，可以缓缴甚至抵免；纯金融资产与多套房产从严征收。既打断食利阶层的固化，又不伤及创造就业的实体。",
+    "t_en": "I would support a higher rate, but with an exemption and deferral for operating assets. Shares in a business that keeps operating and keeps its employees can defer or even offset the tax; purely financial assets and multiple properties are taxed strictly. That breaks the entrenchment of a rentier class without wounding the real economy that creates jobs."
+   },
+   {
+    "t": "我会质疑「遗产税能解决起点不平等」的前提：富豪有的是办法规避，税负最终落在中产的专业人士头上。与其在税率上象征性加码，不如把教育、医疗这些真正的起点公共品做扎实，机会平等比税收复仇更实在。",
+    "t_en": "I would question the premise that an inheritance tax can fix inequality at the starting line. The very rich have ways of avoiding it, and the burden ends up on middle-class professionals. Rather than a symbolic increase in the rate, build the things that actually equalize the starting line, education and health care. Equality of opportunity is more real than tax as revenge."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 578,
+  "scene": "临江镇的经济支柱汉特精工宣布把整条生产线迁往劳动力成本更低的地区，两千一百个岗位将在一年内消失，镇上的餐饮、驾校和两家小学都依赖这家厂。镇长提出用十年期税收减免加免费工业用地换它留下；反对的议员算了一笔账：减免总额折算下来每保留一个岗位要花掉财政近百万元，而厂方从未承诺留下多少年。镇议事会今晚表决，旁听席坐满了穿工装的居民。",
+  "scene_en": "Hante Precision, the economic pillar of Linjiang township, has announced that it will move its entire production line to a region with cheaper labour. Twenty-one hundred jobs will disappear within a year, and the town's restaurants, driving school and two primary schools all depend on the plant. The mayor proposes ten years of tax relief plus free industrial land to keep it; an opposing councillor has done the sums: the relief works out at nearly a million in public money per job retained, and the company has never promised how many years it would stay. The town council votes tonight, and the public gallery is full of residents in work overalls.",
+  "options": [
+   {
+    "t": "我会投反对票，但把话说明白：用千万级财政赎买一个去意已决的工厂，是把全镇的未来押在别人的商业计划上。钱应该直接花在人身上——失业保障、技能再培训、吸引新雇主的产业基金，让工人不依赖任何单一雇主。",
+    "t_en": "I would vote against, but say it plainly: buying a factory that has already decided to leave with tens of millions in public money is betting the town's future on someone else's business plan. The money should go directly to people, through unemployment support, retraining and an industrial fund to attract new employers, so that workers do not depend on any single employer."
+   },
+   {
+    "t": "我会投赞成票：两千一百个岗位背后是两千一百个家庭的房贷和学费，镇子撑不过产业空心化。留住工厂哪怕只多留十年，就为转型争取了十年缓冲。财政数字上难看，但社会账不能这么算，稳定的社区本身就是公共品。",
+    "t_en": "I would vote in favour. Behind those twenty-one hundred jobs are twenty-one hundred households' mortgages and school fees, and the town cannot survive deindustrialisation. Keeping the plant, even for another ten years, buys ten years of buffer for the transition. It looks ugly on the fiscal numbers, but the social ledger cannot be kept that way; a stable community is itself a public good."
+   },
+   {
+    "t": "我会投反对票，且一分钱补贴都不给：用纳税人的钱补贴私人企业，只会教会有实力的企业轮番要挟。市场在重新配置资源，镇子该做的是修好基础设施、简化营商手续，让下一个愿意来的人来得容易。",
+    "t_en": "I would vote against, and give not a cent in subsidy. Subsidising private firms with taxpayers' money only teaches capable companies to take turns holding you to ransom. The market is reallocating resources, and what the town should do is fix infrastructure and simplify business procedures so that the next willing investor finds it easy to come."
+   },
+   {
+    "t": "我会提修正案：补贴可以谈，但必须写进有法律效力的对赌协议——留厂年限、最低雇佣人数、违约返还全部减免，并且逐年向镇民公开履约情况。公共的钱换公共的可验证承诺，而不是换一场新闻发布会。",
+    "t_en": "I would move an amendment: subsidy is negotiable, but it must be written into a legally binding performance agreement covering years of operation, minimum headcount and full repayment of relief on breach, with compliance published to residents every year. Public money should buy verifiable public commitments, not a press conference."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 634,
+  "scene": "你们村三百多户的集体土地被征收，账上进了一笔九位数的补偿款。村民大会连开三晚没散：外出打工的青壮年主张按人头一次性分到户，说钱在自己手里最稳；几位老人坚持留一部分做厂房或入股冷链库，让后代年年有分红；还有人拍桌子质问，同村的十二户低保和两位正在化疗的人，凭什么不能先重补一份。你是村民推选出的分配小组成员，明天要拿出草案。",
+  "scene_en": "The collective land of your village, more than three hundred households, has been expropriated and a nine-figure compensation payment has landed in the account. The village assembly has run three nights without breaking up. The young adults who work away from home want a one-off per-capita distribution to each household, saying money in your own hands is safest. Several elders insist on keeping part of it for a workshop or a stake in a cold storage facility, so that their descendants get a dividend every year. Others bang the table and ask why the twelve households on minimum living support and the two people in chemotherapy should not get a larger share first. You are on the distribution group elected by the villagers, and tomorrow you have to produce a draft.",
+  "options": [
+   {
+    "t": "我会主张一次性分到户。集体的钱最容易在每个环节被稀释，而村民等不起年年分红；让三百多个家庭各自做主——有人还债、有人盖房、有人让孩子上学——比一个村委替他们决定更可靠。",
+    "t_en": "I would argue for a one-off distribution to households. Collective money is most easily diluted at every step, and villagers cannot wait years for a dividend. Let more than three hundred families each decide for themselves: one pays off debt, one builds a house, one sends a child to school. That is more reliable than a village committee deciding for them."
+   },
+   {
+    "t": "我会主张把大半留下来变成集体资产，并写死分红机制，同时给困难户定额补助。一次性分光是最省事的选项，十年后没有地的村庄会回到原点；钱变成资产，才谈得上代际。",
+    "t_en": "I would argue for keeping most of it as collective assets, with the dividend mechanism written in and fixed, plus a fixed allowance for the households in difficulty. Dividing it all up at once is the easiest option, and in ten years a village with no land left will be back where it started. Only when money becomes an asset can anyone talk about generations."
+   },
+   {
+    "t": "我会主张先做困难优先的分层：重病户与低保户加计份额，剩余部分再按人头分。补偿不只是一笔产权清算，也是一个共同体最后一次照顾自己最弱成员的机会，这个顺序不该被票数推翻。",
+    "t_en": "I would argue for a needs-first tier: households with serious illness and those on minimum living support get an additional share, and the remainder is divided per capita. Compensation is not just a settlement of property rights; it is the last chance for a community to look after its weakest members, and that order should not be overturned by a vote count."
+   },
+   {
+    "t": "我会先要求公开全部账目和每亩单价的测算依据，谈清楚总数怎么来的再谈怎么分。分法可以争，但如果连进账都不透明，任何方案都是在替别人签字。",
+    "t_en": "I would first demand that all the accounts and the calculation basis for the per-mu price be made public. Settle how the total was arrived at before talking about how to divide it. The division can be argued over, but if even the intake is not transparent, then any plan is someone signing on another person's behalf."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 666,
+  "scene": "某大城市研究对多套房产征收持有税，用以补贴保障房和公共服务。有房者担心资产缩水、无房者盼着房价降温，学界对「劫富济贫」还是「伤及社会活力」争论不休。这是再分配与效率的拉锯。，利弊明摆在面前，怎样取舍成了绕不开的现实难题。",
+  "scene_en": "A large city is studying a holding tax on second and further homes, with the revenue going to subsidised housing and public services. Owners worry about their assets shrinking, people without property are hoping prices cool, and academics argue endlessly over whether it is taking from the rich to help the poor or damaging the vitality of the city. It is a tug of war between redistribution and efficiency, and every number in the proposal lands on someone differently.",
+  "options": [
+   {
+    "t": "我支持征房产税，财富多了就该多担税、反哺公共服务，利于缩小贫富差距。，权衡之下也只能这么选。",
+    "t_en": "I support a property tax. More wealth means more tax to fund public goods, narrowing inequality."
+   },
+   {
+    "t": "我反对，加税最终转嫁租金、伤的是中产和租客，也打击持有与改善住房的积极性。，说到底还是更合我的脾气。",
+    "t_en": "I oppose it. The tax lands on rents, hurting the middle class and tenants, and dulls the incentive to improve housing."
+   },
+   {
+    "t": "我主张只对第二套以上或豪宅征收、设高免税额，精准调节不误伤普通自住。，照这个思路走最省心。",
+    "t_en": "Tax only second homes or mansions with a high exemption — targeted, sparing ordinary owner-occupiers."
+   },
+   {
+    "t": "我倾向用增值税、消费税等替代，不动房产存量，靠流量税种调节更平稳。，于情于理我都站这边。",
+    "t_en": "Use VAT or consumption taxes instead, leaving housing stock alone; flow-based taxes adjust more smoothly."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 667,
+  "scene": "经济下行期，地方政府盘算怎么刺激消费：一种是直接给居民发现金，一种是发限定在本地的消费券。商家盼人来、居民盼到手，财政则盘算杠杆与成本。这是「普惠直补」与「定向拉动」的取舍。，争论持续发酵，大家都在等一个能服众的收场。",
+  "scene_en": "In a downturn, the local government is working out how to boost consumption: one option is handing cash directly to residents, the other is issuing vouchers that can only be spent locally. Businesses want people coming through the door, residents want money in hand, and the finance office is weighing leverage and cost. This is the choice between universal direct transfers and targeted stimulus. The argument keeps going, and everyone is waiting for an ending that people can accept.",
+  "options": [
+   {
+    "t": "我支持直接发现金，钱到手居民自己决定怎么花，最实在也最尊重个人选择。，这最贴合我一贯的想法。",
+    "t_en": "I support direct cash. People decide how to spend it — most concrete and respectful of choice."
+   },
+   {
+    "t": "我倾向发本地消费券，钱留在街坊商家、杠杆更大，能真救活小店和餐饮。，我觉得这样最说得通。",
+    "t_en": "I prefer local vouchers; money stays with neighborhood shops, a bigger lever that rescues small businesses."
+   },
+   {
+    "t": "我觉得都不如减税降费、扶持企业，把生产端搞活了就业和收入自然就上来。，毕竟现实里只能两害相权。",
+    "t_en": "Neither beats tax cuts for firms. Revive production and jobs and incomes follow naturally."
+   },
+   {
+    "t": "我主张政府定向补贴受冲击的行业稳就业，钱花在保岗位上比撒给个人更有效。，这是我更认可的出路。",
+    "t_en": "I'd have government target aid to hit industries to protect jobs — more effective than spraying cash on individuals."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 668,
+  "scene": "多地拟上调最低工资标准，工会欢迎、小商户叫苦。支持者说保底层生活，反对方说会推高用工成本、逼老板少招人。这是「劳工底线」与「市场出清」之间的交锋。，两种诉求都有人撑腰，协调起来格外费劲。，不同居民各有各的难处，最后怎么平衡仍没有标准答案。",
+  "scene_en": "Several places plan to raise the minimum wage; unions welcome it and small shopkeepers complain. Supporters say it protects the living standards of those at the bottom; opponents say it pushes up labour costs and forces owners to hire fewer people. This is the clash between a wage floor and market clearing. Each claim has its backers, which is exactly why reconciling them is so hard, and different residents each have their own difficulty, so there is still no standard answer on how to balance them.",
+  "options": [
+   {
+    "t": "我支持大幅提高最低工资，劳动者体面生活是底线，企业也该承担相应成本。，权衡之下也只能这么选。",
+    "t_en": "I back a big hike. A dignified life is the floor; firms should shoulder the cost too."
+   },
+   {
+    "t": "我反对猛涨，小本生意利润薄，工资硬抬只会裁员、让最弱的人先失业。，说到底还是更合我的脾气。",
+    "t_en": "I oppose sharp hikes. Thin-margin shops will just cut staff, and the weakest lose jobs first."
+   },
+   {
+    "t": "我主张分区域、按生活成本浮动设定，一线城市高、县域低，不搞全国统一数。，照这个思路走最省心。",
+    "t_en": "Set it regionally by cost of living — higher in metropolises, lower in counties, not one national number."
+   },
+   {
+    "t": "我认为应由劳资双方集体谈判定工资，政府别统一定价，行业差异实在太大。，于情于理我都站这边。",
+    "t_en": "Wages should be set by collective labor-management bargaining; government pricing ignores huge sector gaps."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 669,
+  "scene": "在一般竞争领域，国企与民企同台竞技，有人主张国企退出让市场更有效率，也有人认为国企保民生稳定、不能退。这关乎「市场主导」与「国有兜底」的路线之争。，不同居民各有各的难处，最后怎么平衡仍没有标准答案。，支持和反对的声音都不少，社区内部一时难以形成共识。",
+  "scene_en": "In ordinary competitive sectors, state-owned and private firms compete on the same ground. Some argue the state firms should withdraw so the market works more efficiently; others say they keep livelihoods stable and must not withdraw. It is a contest over whether the market or the state should be the backstop, and both sides can point to real cases that support them.",
+  "options": [
+   {
+    "t": "我支持国企退出一般竞争领域，民企更讲效率，把市场交还给民营资本。，这最贴合我一贯的想法。",
+    "t_en": "SOEs should exit ordinary competition; private firms are more efficient — hand the market back to them."
+   },
+   {
+    "t": "我反对退出，国企在民生、就业波动时是稳定器，不能完全交给逐利的民企。，我觉得这样最说得通。",
+    "t_en": "Don't exit. SOEs stabilize livelihoods and employment; leaving it all to profit-seeking private firms is risky."
+   },
+   {
+    "t": "我主张分类改革：关键战略领域国有、一般领域混改放开，因业施策。，毕竟现实里只能两害相权。",
+    "t_en": "Reform by category: state-owned in strategic sectors, mixed-ownership opening elsewhere — tailor by industry."
+   },
+   {
+    "t": "我倾向让市场自然选择，谁效率高谁留，政府少定身份、少给输血。，这是我更认可的出路。",
+    "t_en": "Let the market pick winners by efficiency; government should stop labeling and subsidizing by ownership."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 670,
+  "scene": "关于是否开征遗产税，主张者说能削贫富代际传递，反对者说会逼资产外流、伤创富动力。富裕家庭筹划移民避险，普通家庭则盼更公平。这是「代际公平」与「私产激励」的对峙。，支持和反对的声音都不少，社区内部一时难以形成共识。",
+  "scene_en": "On whether to introduce an inheritance tax, supporters say it would weaken the transmission of wealth across generations, and opponents say it would drive assets abroad and damage the incentive to create wealth. Wealthy families are planning emigration to protect themselves, while ordinary families hope for something fairer. This is the standoff between fairness across generations and the incentive of private property. There are plenty of voices on both sides, and the community cannot form a consensus for now.",
+  "options": [
+   {
+    "t": "我支持开征遗产税，财富代际传递拉大差距，税收能让起点更公平。，权衡之下也只能这么选。",
+    "t_en": "I support an estate tax. Inherited wealth widens gaps; taxation makes the starting line fairer."
+   },
+   {
+    "t": "我反对开征，辛苦创下的家业该由家人继承，重税打击奋斗和储蓄意愿。，说到底还是更合我的脾气。",
+    "t_en": "I oppose it. Hard-earned family wealth should pass on; heavy tax kills the drive to build and save."
+   },
+   {
+    "t": "我主张设很高免税额、只对巨额遗产征收，普通家庭不受影响、巨富适当贡献。，照这个思路走最省心。",
+    "t_en": "Set a high exemption, taxing only huge estates — ordinary families untouched, the ultra-rich contribute."
+   },
+   {
+    "t": "我倾向用慈善抵税来替代，鼓励富人以捐赠换减税，比强制征收更柔和。，于情于理我都站这边。",
+    "t_en": "Use charity tax credits instead, nudging the rich to donate for deductions — softer than forced collection."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 818,
+  "scene": "你所在国家立法机构正在辩论大幅提高遗产税，提议从对超过一定门槛的遗产适度提高，到高额征收将吞没大部分多代财富。支持者认为继承财富固化了不平等，税收收入可用于资助教育和医疗，造福那些生来没有优势的人。反对者反驳说人们有权将劳动成果传给子女，高额遗产税迫使家族企业和农场出售。公众舆论在将继承视为不劳而获的特权，和视为父母牺牲的自然结果之间分裂。",
+  "scene_en": "Your national legislature is debating a significant increase in inheritance tax, with proposals ranging from a modest hike on estates over a certain threshold to a steep levy that would capture most of multi-generational wealth. Proponents argue that inherited wealth entrenches inequality and that the revenue could fund education and healthcare for those born without advantage. Opponents counter that people have a right to pass the fruits of their labor to their children, and that high estate taxes force the sale of family businesses and farms. Public opinion is split between seeing inheritance as unearned privilege and as the natural outcome of parental sacrifice.",
+  "options": [
+   {
+    "t": "我会支持对高门槛以上征收高额遗产税；大规模的代际转移创造了世袭贵族，税收可以资助实质性的机会平等项目。",
+    "t_en": "I would support a steep inheritance tax above a high threshold; large intergenerational transfers create a hereditary aristocracy, and the revenue can fund substantive equal-opportunity programs."
+   },
+   {
+    "t": "我会反对任何增加；父母工作部分是为了给孩子更好的起点，对这种转移征税惩罚了远见和牺牲，同时迫使以不利价格出售资产。",
+    "t_en": "I would oppose any increase; parents work partly to give their children a better start, and taxing that transfer punishes foresight and sacrifice while forcing asset sales at distressed prices."
+   },
+   {
+    "t": "我会支持适度税收，家庭农场和小企业免税，只针对流动性金融财富，这样生产企业不会被拆分。",
+    "t_en": "I would support a moderate tax with exemptions for family farms and small businesses, targeting only liquid financial wealth so that productive enterprises are not broken up."
+   },
+   {
+    "t": "我会倡导用终身财富赠与额度取代遗产税；让父母在有生之年免税转移固定金额，减少单次死亡税事件的冲击。",
+    "t_en": "I would advocate replacing inheritance tax with a lifetime wealth-gift allowance; let parents transfer a fixed amount tax-free during their lifetime, reducing the shock of a single death-tax event."
+   },
+   {
+    "t": "我不怎么考虑税收政策，对此没有确定的观点。",
+    "t_en": "I don't think about tax policy much and don't have a settled view on this."
+   }
+  ]
+ },
+ {
+  "id": 852,
+  "scene": "某市议会正在审议一项新税：对净资产超过一千万本币的个人每年征收 2%。预计税收将足以全额覆盖免费公共托育和牙科保健扩容。反对者警告受影响家庭会迁走、侵蚀税基，支持者则指出本地财富集中度已非常高。作为议员，你必须投票并说明理由。",
+  "scene_en": "A city council is weighing a new annual levy of 2% on personal net assets above ten million in local currency. The projected revenue would fully fund free public childcare and a dental-care expansion. Critics warn that affected households will relocate, cutting the tax base, while supporters point to how concentrated local wealth has become. As a council member, you must vote and explain.",
+  "options": [
+   {
+    "t": "我会投赞成票：公共托育和牙科保健在一代人内就能收回成本，且只触及最顶层的一小部分家庭。",
+    "t_en": "I would vote for the levy: public childcare and dental care pay for themselves in a generation, and only the top sliver of households is touched."
+   },
+   {
+    "t": "我会投反对票：流动的财富会直接搬走，税基变薄后项目无钱可依，缺口最终压到中产头上。",
+    "t_en": "I would vote against it: mobile wealth simply moves, and a thinner tax base would leave the programs unfunded and the middle class carrying the gap."
+   },
+   {
+    "t": "我会支持一个区域统一版本，这样任何一座城市都不会把居民推向邻城，收入在整个都市圈统筹。",
+    "t_en": "I would support a regional version instead, so no single city loses residents to its neighbor and the revenue is pooled across the metro area."
+   },
+   {
+    "t": "我会提议把这笔预计收入改成向全体居民发放一次性育儿金，让每个家庭自己决定怎么用。",
+    "t_en": "I would propose spending the projected revenue on a lump-sum baby bonus to all residents instead, letting each family decide what it needs."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 872,
+  "scene": "一家拥有 2.5 万名骑手的外卖平台将所有人归为独立承包商。一项法案草案将强制改为雇员身份，配送成本增加 19%：平台模型预测骑手名额减少 4000 个，但余下的人获得最低工资保障、病假和工伤覆盖。骑手自己的调查也分裂：55% 最看重灵活自由，45% 报告扣除车辆成本后收入低于最低工资。你是上议院议员。",
+  "scene_en": "A delivery platform with 25,000 couriers classifies them all as independent contractors. A draft law would force reclassification as employees, adding 19% to delivery costs: platform modeling predicts 4,000 fewer courier slots but guaranteed minimum pay, sick leave, and injury coverage for the rest. Couriers themselves split in surveys: 55% value the flexibility above all, 45% report earnings below minimum wage after vehicle costs. You sit in the upper house.",
+  "options": [
+   {
+    "t": "我会投改籍赞成票：一种把工伤成本留给骑手的利润模式，等于用身体支付的补贴。",
+    "t_en": "I would vote for reclassification: a business model whose margin exists because injury costs sit with the courier is a subsidy paid by bodies."
+   },
+   {
+    "t": "我会投反对票：强制雇员身份会删掉一半骑手为它而来的随叫随到的自由。",
+    "t_en": "I would vote against it: forcing employment status deletes the on-demand schedule that half the couriers chose this work for."
+   },
+   {
+    "t": "我会立法设立第三种身份：按平台工时累积的可携带保障，但不设固定班次、不赋予雇主排班权。",
+    "t_en": "I would legislate a third status: portable benefits accruing per platform hour worked, without fixed shifts or an employer's scheduling power."
+   },
+   {
+    "t": "我会强制规定每单最低收入和工伤保险，但保留承包商身份，修补最坏的后果而不重组整个行业。",
+    "t_en": "I would mandate minimum per-delivery earnings and injury insurance while leaving the contractor status untouched, fixing the worst outcomes without reorganizing the industry."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 897,
+  "scene": "你所在城市准备对高收入群体加征一笔地方附加税，用于补贴低收入家庭的子女托育。听证会上两派争得很凶。",
+  "scene_en": "Your city plans a local surtax on high earners to subsidize childcare for low-income families. The hearing is fiercely contested.",
+  "options": [
+   {
+    "t": "我支持这笔税，收入高的人多担一点，能让更多孩子有得起托育，整体更公平。",
+    "t_en": "I support the tax; those earning more shoulder a bit more so more children can afford childcare, which is fairer overall."
+   },
+   {
+    "t": "我反对，钱应该靠刺激就业和经济增长去分，加税只会把人逼走、税基反而缩水。",
+    "t_en": "I oppose it; the money should come from boosting jobs and growth, and the tax only drives people away and shrinks the base."
+   },
+   {
+    "t": "我赞成方向但要求公开每一笔补贴的去向和效果，钱花得明明白白大家才服气。",
+    "t_en": "I like the direction but demand public tracking of every subsidy's flow and effect — clear spending earns public trust."
+   },
+   {
+    "t": "我更愿意自己和企业做定向捐赠、结对帮扶，不靠强制征税，自愿比摊派更可持续。",
+    "t_en": "I would rather give targeted donations and mentorship myself than rely on forced taxation; voluntarism outlasts compulsion."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 898,
+  "scene": "你们小区旁边的老工业区要改造，政府拿出一笔补偿款，但居民对「按面积补」还是「按人头补」分歧很大。",
+  "scene_en": "The old industrial zone by your neighborhood is being redeveloped with a compensation fund, but residents split sharply over 'by area' versus 'by headcount.'",
+  "options": [
+   {
+    "t": "我主张按人头补，家里人口多的本来就挤，补偿该照顾实际居住的人。",
+    "t_en": "I favor per-head compensation; larger households are cramped and the payout should cover actual residents."
+   },
+   {
+    "t": "我认为按面积补最清楚，房产证写多少补多少，少了扯皮、也尊重产权。",
+    "t_en": "I think by-area is clearest — compensate what the deed says, less haggling and more respect for property."
+   },
+   {
+    "t": "我建议两套结合：保底按人、增量按面积，既托住困难户也不亏了大户。",
+    "t_en": "I suggest a blend: a per-head floor plus area-based surplus, protecting the struggling while not shorting larger owners."
+   },
+   {
+    "t": "我懒得掺和怎么分，拿到自己那份就行，别人的账随他们争。",
+    "t_en": "I won't meddle in the split; I'll take my share and let others argue theirs."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 976,
+  "scene": "你所在的城市正在讨论对闲置住宅征收累进空置税。供水与电表数据显示，中心城区约一成住房常年用量接近零，而同一片区租金两年涨了三成，一套两居室的月租已经涨到年轻人收入的四成以上。房产持有者认为这是对合法财产的重复征税，租客群体则在推动尽快落地。",
+  "scene_en": "Your city is debating a progressive tax on vacant homes. Utility data shows about one in ten units downtown uses almost no water or power year-round, while rents in the same district have risen thirty percent in two years — a two-bedroom now costs more than forty percent of a young worker's income. Property owners call it double taxation of a lawful asset; tenant groups are pressing for quick adoption.",
+  "options": [
+   {
+    "t": "我支持开征，空置的房子推向租赁市场，供给多了租金才有下来的空间，这比发补贴直接。同片区空置的房子一旦挂出来，房东就没法拿「房源紧张」当涨租理由。",
+    "t_en": "I support the tax — bringing empty units onto the rental market adds supply and gives rents room to fall, more directly than subsidies. Once empty units come onto the market, landlords lose the \"tight supply\" justification for raising rents."
+   },
+   {
+    "t": "我反对，房主已经缴了房产税，再按空置加征等于同一笔财产收两遍，房主会把成本转进租金。我姨的房子在老家县城空着，那是我表弟以后结婚要用的钱。",
+    "t_en": "I oppose it — owners already pay property tax, and taxing vacancy charges the same asset twice; owners will pass the cost into rents. My aunt's flat sits empty in the home county; it is money set aside for her son's wedding."
+   },
+   {
+    "t": "我倾向先给半年出租过渡期，期满仍空置才计税，同时规定出租不得低于指导价上限。真要出租，半年只够刷墙换锁，家电配齐往往要一年。",
+    "t_en": "I'd prefer a six-month window to rent the unit out, with the tax applying only after it lapses, plus a cap tying rental prices to a guidance ceiling. Half a year is barely enough for paint and locks; furnishing usually takes a year."
+   },
+   {
+    "t": "我想推动空置认定标准公开听证，避免把装修中、照顾病人暂时不住的房子也算进去。我姑父住院两年，房子一直空着，这种不该被算成囤房。",
+    "t_en": "I'd push for public hearings on the definition of vacancy so homes under renovation or temporarily empty for caregiving aren't swept in. My uncle has been hospitalized two years with the flat empty; that shouldn't count as hoarding."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 999,
+  "scene": "你所在的县要拍卖一块工业用地，两家企业竞标。一家是本地经营了十八年的老厂，承诺不搬迁、保留八百个岗位；另一家是外地新企，出价高出四成，但只承诺三百个岗位，且技术岗要从总部调入，本地只招普工。评标委员会里有你的一个席位，下周开会表决。",
+  "scene_en": "Your county is auctioning an industrial plot with two bidders. One is a local manufacturer that has operated for eighteen years, promising to stay and keep eight hundred jobs. The other is an outside newcomer offering forty percent more money but committing to only three hundred jobs, with technical roles filled by transfers from headquarters and only general labor hired locally. You hold a seat on the bid committee, which votes next week.",
+  "options": [
+   {
+    "t": "我支持给本地老厂，八百个岗位撑着的是一整片街区的生计，学校和菜市场都靠这个。老厂那八百人里有三百多住在这条街上，孩子都在镇小学读书。",
+    "t_en": "I'd favor the local firm — eight hundred jobs hold up a whole neighborhood's livelihood, from the school to the market. More than three hundred of those eight hundred live on this street, with children at the town school."
+   },
+   {
+    "t": "我主张价高者得，国有土地出让就该按最高出价成交，差价能修两条路。高出四成的差价，够把镇口那条断头路修通，还能补两所学校。",
+    "t_en": "I'd award it to the highest bidder — public land should sell at the best price offered, and the difference could pave two roads. The forty-percent premium could finish the dead-end road and fund two schools."
+   },
+   {
+    "t": "我想在标书里加就业与本地用工比例条款，让出价、岗位数、本地招工一起评分。只写「优先本地招工」太虚，要写明比例和违约怎么处理。",
+    "t_en": "I'd add employment and local-hiring terms to the tender so price, job count, and local recruitment are scored together. \"Prioritize local hiring\" is vague; the ratio and penalties for breach must be spelled out."
+   },
+   {
+    "t": "我倾向请第三方评估两家五年内的税收与就业贡献，按测算结果而不是承诺来定。承诺谁都会写，往后五年交多少税、招多少人，得有测算。",
+    "t_en": "I'd have a third party project both firms' tax and job contributions over five years and decide on projections rather than promises. Anyone can promise; five years of taxes and hiring need a projection."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1024,
+  "scene": "你国的统计年鉴显示：GDP 增长 4.8%，基尼系数却升到 0.49，青年失业率 15%。财政部明年只有一个名额的旗舰政策，四套方案都在桌上。",
+  "scene_en": "The national yearbook shows GDP growth of 4.8% while the Gini coefficient has climbed to 0.49 and youth unemployment stands at 15%. The finance ministry can fund only one flagship policy next year, and four proposals are on the table.",
+  "options": [
+   {
+    "t": "我会选择给中小企业减税。把蛋糕做大是分配的前提，企业多雇一个人，胜过任何一笔转移支付，且不用养一套征税机器。",
+    "t_en": "I would pick tax cuts for small firms. Growing the pie is the precondition for dividing it; one more person hired beats any transfer payment, and it does not require feeding a collection bureaucracy."
+   },
+   {
+    "t": "我会扩大育儿和住房补贴。0.49 的基尼系数说明问题不在蛋糕大小而在切块，直接压低底层家庭的生活成本，是见效最快的再分配。",
+    "t_en": "I would expand childcare and housing subsidies. A Gini of 0.49 says the problem is the slicing, not the size of the pie; directly cutting the cost of living for low-income households is the fastest-acting redistribution."
+   },
+   {
+    "t": "我会开征财富税，专款用于公共服务。让资产增值的部分承担与其体量相称的税负，再用这笔钱修学校医院，比向工薪层加税更对症。",
+    "t_en": "I would introduce a wealth tax earmarked for public services. Making asset gains carry a tax burden proportionate to their size, then spending it on schools and hospitals, targets the problem better than taxing paychecks."
+   },
+   {
+    "t": "我会选基本收入试点，选两个城市发三年，用数据说话。转移支付的争论吵了四十年都靠猜，一笔足够大的样本能把猜变成算。",
+    "t_en": "I would pick a basic-income pilot in two cities for three years and let the data speak. The argument over transfers has run on guesswork for forty years; a large enough sample turns guessing into arithmetic."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1054,
+  "scene": "你国遗产税最高档 40%，起征点十年未动，房价上涨让中产家庭开始触及起征线。财政部提出四个调整方向，房产中介协会的游说预算创了纪录。",
+  "scene_en": "Your country's top inheritance-tax rate is 40%, the threshold has not moved in a decade, and rising home prices are pulling middle-class estates across it. The finance ministry has four adjustment options on the table, and realtors' lobbying budgets just hit a record.",
+  "options": [
+   {
+    "t": "我会提高累进档距。代际传递的财富是基尼系数里最硬的一块，躺着继承的税负不该比加班挣来的轻。",
+    "t_en": "I would raise the top brackets. Inherited wealth is the hardest chunk in the Gini coefficient; money received lying down should not be taxed lighter than money earned at a desk."
+   },
+   {
+    "t": "我会废除遗产税。一笔资产在一生里已被征过至少一次税，死亡不应触发第二次；家庭内部传递是最诚实的资本配置。",
+    "t_en": "I would abolish the inheritance tax. An estate has already been taxed at least once during a lifetime; death should not trigger a second pass, and transfer within a family is the most honest allocation of capital there is."
+   },
+   {
+    "t": "我会把起征点指数化，税率维持。政策当年瞄准的是金字塔尖，不是被房价推上来的中产；随通胀调整是把门槛放回原位，不是减税。",
+    "t_en": "I would index the threshold and keep rates as they are. The policy was aimed at the pyramid’s tip, not at the middle class pushed up by housing prices; inflation-indexing restores the original gate, it is not a tax cut."
+   },
+   {
+    "t": "我会设教育捐赠抵扣：应税遗产捐给公立教育可全额抵扣。让每一笔大额遗产在税单和课桌之间做选择，比单纯收走更有效率。",
+    "t_en": "I would add a charitable deduction for public education: estates may deduct gifts to public schools in full. Letting every large estate choose between the tax bill and the classroom raises more than collection alone."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1092,
+  "scene": "某县将停用的港口土地出售给开发商，一次性获得的收入相当于全县两年的预算。议会有三个提案：把其中一部分作为等额现金分红发给每一位居民；用于扩建长期欠账的诊所和校车网络；或连续五年削减本县的小微企业税负以吸引雇主。公开听证会人满为患，这笔钱必须在本财政年度内定下用途。",
+  "scene_en": "A county sells decommissioned port land to a developer and receives a one-time windfall equal to two years of its entire budget. The council faces three proposals: distribute part of it as an equal cash dividend to every resident, spend it on expanding the underfunded clinic and school-bus network, or cut the county's small business levy for five years to attract employers. Public hearings draw overflow crowds, and the money must be committed within this fiscal year.",
+  "options": [
+   {
+    "t": "我支持等额现金分红。每个人对自己生活的优先级最清楚——有人要还债，有人要修屋顶，把钱交给各家自己支配，比让一个委员会替全县人猜需求更少出错，也最能直接帮到手头最紧的人。",
+    "t_en": "I support the equal cash dividend. Each person understands their own priorities best — some need to pay down debt, some need a new roof; leaving the money in residents' hands makes fewer assumptions than a committee guessing the county's needs, and it reaches the most hard-pressed directly."
+   },
+   {
+    "t": "我会投给诊所和校车。分红摊到每个人头上只够一个月伙食，但一间能做产检的诊所和能准点的校车，是往后十年每天都会用到的底子；公共服务的欠账不会因为等额发放而自己补上。",
+    "t_en": "I would vote for the clinic and school buses. A dividend thins out to a month of groceries per person, but a clinic that can handle prenatal visits and buses that run on time are a foundation used every day for the next decade; deferred public services do not repair themselves."
+   },
+   {
+    "t": "我会选择减税五年。本地小企业雇着全县最多的人，税负降下来之后扩招和加薪会自己发生；一次性分红花完就没了，而留在经营者口袋里的钱能持续生出新岗位。",
+    "t_en": "I would choose the five-year tax cut. Local small firms employ more people than anyone in the county, and hiring and raises tend to follow once the levy drops; a one-time dividend is spent and gone, while money left in others' pockets keeps producing new jobs."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1112,
+  "scene": "你所在的城市有一笔一次性预算结余，需要在两个面向儿童的方案之间做出选择：一是全民儿童津贴，凡有孩子的家庭无论收入高低一律发放；二是只面向低收入租房家庭的住房券，须经家计调查才能领取。全民方案的拥护者认为，家计调查会因表格繁琐、 stigma 压力和生活变动把本该受益的家庭筛掉，而人人都纳税，孩子们也都该受益。住房券方案的拥护者则认为，预算固定的情况下，把钱集中给那些房租超过收入三分之一的家庭，每一块钱能帮到最困难的人更多。议会将于下月表决。",
+  "scene_en": "Your city has a one-off budget surplus and must choose between two child-focused schemes: a universal child allowance paid to every family with children regardless of income, or housing vouchers restricted to low-income renters, distributed through a means test. The universal scheme's backers argue that means-tested programs shed eligible families through paperwork, stigma and changing circumstances, while everyone pays taxes and everyone's children should benefit. The voucher scheme's backers argue that with a fixed budget, concentrating the money on the families paying more than a third of their income in rent helps the most distressed far more per unit of money. The council will decide next month.",
+  "options": [
+   {
+    "t": "我会投给全民津贴。任何审核流程都会在边缘漏人，而漏掉的那些——打零工的、刚离婚的、不敢跟表格打交道的——往往本来就是最吃力的人。一笔发给所有人的钱不需要任何守门人。",
+    "t_en": "I will vote for the universal allowance. Every screening process has leaks at its edges, and the families that fall through — informal workers, newly separated parents, people who distrust forms — are usually the ones already struggling. A payment that reaches everyone needs no gatekeeper."
+   },
+   {
+    "t": "我会投给住房券。同样一笔钱摊给所有人，那个房租吃掉一半收入的家庭只能分到零头；我宁愿让少一些家庭真正脱离危机，也不愿所有家庭都拿到一笔不痛不痒的钱。为这个目标，审核手续是值得的。",
+    "t_en": "I will vote for the housing vouchers. The same budget spent on everyone leaves the family paying half its income in rent with pocket change, and I would rather a smaller number of households get out of crisis than every household get a token amount. The test is worth the paperwork."
+   },
+   {
+    "t": "我会提出一个混合方案：先保证一笔较小的全民津贴，剩余的钱集中用于房租负担最重家庭的住房补差，并直接调取税务记录为家庭自动登记，几乎不需要另行申请。",
+    "t_en": "I will propose a hybrid: a smaller universal payment funded first, with the remainder concentrated as housing top-ups for the highest rent burdens, using tax records to pre-enroll families so almost no separate application is needed."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1144,
+  "scene": "一份关于继承的税制提案进入辩论。现行制度对遗产几乎不征税，仅在转移时收取一笔固定的登记费。提案设置高额免征额，只对超过免征额的部分按阶梯征收，最高一档针对超过免征额二十倍以上的部分；同时允许分十年缴纳，并对以经营中的家族企业股权为主的遗产给出延期与折价。财政部测算，这项税收可覆盖本地基础教育支出的百分之六。反对意见集中两点：一是资产多为房产与股权，继承人可能被迫变卖以缴税，尤其是经营中的企业；二是实际征收依赖资产估值，而估值本身可以被安排。",
+  "scene_en": "A tax proposal on inheritance reaches debate. Today estates are barely taxed, with only a flat registration fee at transfer. The proposal sets a high exemption and taxes only the excess on a graduated scale, with the top band applying above twenty times the exemption; payment may be spread over ten years, and estates consisting mainly of shares in an operating family firm get deferral and a discount. The finance ministry estimates the yield would cover six percent of local basic-education spending. Objections centre on two points: assets are mostly property and shares, so heirs may be forced to sell to pay, particularly where a business is still operating; and collection depends on valuation, which can itself be arranged.",
+  "options": [
+   {
+    "t": "我会支持这项税。财富在代际之间全额传递，本身就会让起点越来越不平等；设了高免征额、允许十年分期，已经照顾到普通家庭与经营中的企业。",
+    "t_en": "I would support it. Wealth passing intact between generations is itself what makes starting points diverge; a high exemption plus ten-year instalments already accommodates ordinary households and operating businesses."
+   },
+   {
+    "t": "我会反对。继承人被迫卖掉正在经营的企业去缴税，损失的是岗位和整条供应链；而能安排估值的，永远是资产结构最复杂的那一批人。",
+    "t_en": "I would oppose it. Heirs forced to sell a running business to pay the tax lose jobs and a whole supply chain, while the ones able to arrange valuations are always those with the most complex holdings."
+   },
+   {
+    "t": "我会只对不动产征，并给经营者一条硬豁免：家族企业股权不计入应税遗产，但必须承诺五年内不裁员、不迁址，否则补缴并加计利息。",
+    "t_en": "I would tax property only, with a hard exemption for operators: shares in a family firm stay out of the taxable estate provided the firm commits to no layoffs and no relocation for five years, or the tax plus interest is clawed back."
+   },
+   {
+    "t": "我会先解决估值：建立公开的资产估值口径与第三方复核，让同一份遗产在税务与法院之间不出两个数，然后再决定税率，否则征到的只是估值差价。",
+    "t_en": "I would fix valuation first: publish a common valuation standard with independent review so the same estate does not carry two numbers between the tax office and the courts, and set rates after that — otherwise what is collected is just the gap between valuations."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1184,
+  "scene": "一份财政提案建议对净资产超过一千万的家庭每年征收百分之一的税，预计覆盖约一点二万户，筹得款项相当于全国基础教育预算的百分之六。财政部提醒，这类资产的七成是股权与房产，估值与征收都需要新的评估体系；税务顾问行业已经在向客户介绍迁居方案，邻国中有两国对这类资产不征税。支持者说这笔钱能补上乡村学校的教师缺口。",
+  "scene_en": "A finance proposal would levy one percent a year on household net worth above ten million, covering roughly twelve thousand households and raising the equivalent of six percent of the national schools budget. The treasury notes that seventy percent of such wealth is equity and property, so valuation and collection need a new assessment apparatus; tax advisers are already briefing clients on relocation, and two neighbouring countries levy nothing on such assets. Supporters say the money closes the rural teacher shortage.",
+  "options": [
+   {
+    "t": "我会支持这项税。同样的两个百分点，从一个亿万里拿走的是零头，从一个月薪五千的家庭里拿走的是房租；这笔钱能直接换成乡村学校的教师编制，收益和成本落在谁身上是清楚的。",
+    "t_en": "I'd support it. Two points taken from a hundred million is loose change, while two points taken from a household earning five thousand a month is the rent; the money converts directly into rural teaching posts, and who pays and who gains is clear."
+   },
+   {
+    "t": "我会反对，改从支出侧解决：把现有教育经费里重复的基建与行政层级压下来，加上对教师岗位的定向补贴。增设一种需要新评估体系的税，前五年收上来的钱往往还不够养那套评估机构。",
+    "t_en": "I'd oppose it and work the spending side instead: squeeze duplicated construction and administrative layers out of the existing education budget and target subsidies at teaching posts. A new tax requiring a new valuation apparatus often raises less in its first five years than the apparatus costs."
+   },
+   {
+    "t": "我会支持，但要配一条出境税并把评估口径定死：迁居前须结清未缴部分，股权按三年平均市值计算，房产按自评加抽查。没有这两条，收上来的会是最不容易搬走的那部分人的钱。",
+    "t_en": "I'd support it with an exit charge and a fixed valuation method: settle outstanding liability before relocating, value equity on a three-year average, assess property by self-declaration plus audit. Without those two, what gets collected is the money of those least able to move."
+   },
+   {
+    "t": "我会换个税种：对土地与地上建筑物的评估价值征税，取代一部分交易税。地价上涨主要来自周边的道路、地铁与学校，这部分增值由公共投入产生，按年征税比按资产总额征税更难规避，也更容易估值。",
+    "t_en": "I'd change the instrument: tax assessed land and building value annually, replacing part of the transaction tax. Land values rise mainly because of nearby roads, metro and schools, value created by public investment, and an annual levy on that is harder to avoid and easier to assess than a tax on total wealth."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1203,
+  "scene": "一个省完成了一项为期两年的基本收入试点：6000 户低收入家庭每月领取固定金额、不设工作要求。行政数据显示，领取者就业率下降 3 个百分点，集中在幼童父母和 58 岁以上人群；高血压急诊下降 12%；领取者子女的出勤率上升。财政部门现在必须决定：将试点扩展到 20 万户、占省级预算 0.4%；再试一年把数据做扎实；或者终止试点，把资金转投工作激励更明确的托育补贴。",
+  "scene_en": "A province has run a two-year guaranteed-income pilot: 6,000 low-income households received a fixed monthly transfer with no work requirement. Administrative data show employment among recipients fell by 3 percentage points, concentrated among parents of young children and adults over 58; emergency visits for hypertension declined 12%; school attendance among recipients' children rose. The finance ministry must now decide whether to extend and scale to 200,000 households at 0.4% of the provincial budget, run a third year to firm up the numbers, or end the pilot and redirect the funds to a childcare subsidy with a clearer work incentive.",
+  "options": [
+   {
+    "t": "我会扩展到 20 万户。就业下降的 3 个百分点集中在照护幼儿的人和临近退休的人身上，这与壮年劳动力退出不是一回事；高血压急诊少 12%，是在别的账本上省下的钱。",
+    "t_en": "I'd scale it to 200,000 households. A 3-point employment drop concentrated among people caring for infants or nearing retirement is not able-bodied workers leaving the labour force, and 12% fewer hypertension emergencies is a saving that shows up in other budgets."
+   },
+   {
+    "t": "我会再试一年。两年不足以把试点效应与后衰退时期的劳动力市场区分开；在长期激励效应未知的情况下扩到 20 万户，等于锁定一笔将来想缩、缩了就伤人的转移支付。",
+    "t_en": "I'd run the third year. Two years cannot separate the pilot's effects from the post-recession labour market, and scaling a programme whose long-run incentive effects are unknown risks locking in a transfer the province cannot later shrink without hardship."
+   },
+   {
+    "t": "我会终止试点、改办托育名额。这笔转移支付让日子好过些，但没有改变任何人的收入轨迹；一个托位能让家长接下原本放弃的那班岗，那是梯子，不是垫子。",
+    "t_en": "I'd end the pilot and fund childcare places instead. The transfer made life smoother but changed nobody's earnings trajectory; a nursery seat lets a parent take the shift they previously declined, which is a ladder rather than a cushion."
+   },
+   {
+    "t": "我会保留转移支付，但改为随收入递减，而不是越过门槛就归零。试点数据排除不掉的正是断崖效应——打一份零工就把整笔钱打没了；递减设计能直接检验这一点。",
+    "t_en": "I'd keep the transfer but taper it against earnings rather than ending it at a threshold. The cliff effect, where taking a part-time job costs the whole payment, is what the pilot data cannot rule out, and tapering is the design that tests it directly."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't take a side here; I don't know enough to judge."
+   }
+  ]
+ },
+ {
+  "id": 1233,
+  "scene": "遗产税二十年前被废止。一项提案拟对每位继承人一百万元以上的部分按 25% 征收，家族企业若在家族内继续经营五年可获减免。农业团体表示，地价涨得太高，一处六十公顷的农地早已越过门槛，而其年收入只有四万元；财政部则说，这项税收可筹到 GDP 的 0.6%，大致相当于它打算支持的儿童津贴的开支。",
+  "scene_en": "Inheritance tax was abolished twenty years ago. A proposal would reinstate it at 25% above one million per heir, with relief for a family business that stays in the family for five years. Farm groups say land values have risen so far that a 60-hectare holding crosses the threshold while generating an income of 40,000; the finance ministry says the tax would raise 0.6% of GDP, roughly the cost of the child benefit it would fund.",
+  "options": [
+   {
+    "t": "我会按这个门槛恢复征收。遗产是多数人一生中收到的最大一笔、且不需要为此做任何事就得到的钱；一百万元以上按 25% 征收，意味着第一个一百万——也就是一套房——不被触及。",
+    "t_en": "I'd reinstate it at that threshold. An inheritance is the one large sum most people receive without doing anything for it, and a 25% rate above a million leaves the first million, which is a house, untouched."
+   },
+   {
+    "t": "我会维持废止，改为在资产出售时就增值部分征税。在死亡这个时点征税，会迫使人卖掉正要传下去的那样东西；为了缴税而卖掉的农场，也就不再是可以被继承的农场了。",
+    "t_en": "I'd leave it abolished and tax the gain when the asset is sold instead. A tax charged at death forces the sale of the very thing being passed on, and a farm sold to pay the tax is a farm that no longer exists to be inherited."
+   },
+   {
+    "t": "我会恢复征收，但对经营性资产设递延：农场与家族企业在资产出售或企业关闭前不必缴税，按国债利率计息。税收只是晚一些到账，而继承人不必在办丧事的同一个月里卖掉一群牲畜。",
+    "t_en": "I'd reinstate it with a working-asset deferral: farms and family firms pay nothing until the asset is sold or the business closes, with interest accruing at the bond rate. The revenue arrives later, and no heir has to sell a herd in the same month as a funeral."
+   },
+   {
+    "t": "我会恢复征收，并把全部收入用于「儿童起始金」——每个孩子十八岁时领取一笔。这样对继承财富征的税，就变成了给那些什么也继承不到的人的启动资金。这项税能不能站住，取决于钱去了哪里看得见。",
+    "t_en": "I'd reinstate it and use the whole yield for a baby bond paid to every child at eighteen, so that the tax on inherited wealth funds a starting sum for people who will inherit nothing. Support for the tax depends on where the money visibly goes."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1267,
+  "scene": "某国遗产税对超过一百万的遗产按百分之三十征收，农场与家族企业可享减免。这项税收占总税收的百分之零点四。官员指出，其中一半税款来自九百份遗产，主要是城市房产；而减免条款庇护了十二处大型资产，它们在所有权转移时并不是农场。",
+  "scene_en": "An inheritance tax applies above 1 million at 30%, with relief for farms and family firms. It raises 0.4% of total tax revenue. Officials note that half the receipts come from 900 estates, mostly urban property, and that the relief has sheltered 12 large holdings that were not farms at the time of transfer.",
+  "options": [
+   {
+    "t": "我会把起征点降到五十万，并把这项收入定向用于托育学位。一半税款本来就出自 900 份遗产，这是一个很窄的税基在承担一个更宽的税基可以用更低税率承担的量。",
+    "t_en": "I'd cut the threshold to 500,000 and earmark the revenue for childcare places. Half the receipts already come from 900 estates, which is a narrow base paying a rate that a broader base could carry at a lower level."
+   },
+   {
+    "t": "我会取消遗产税，改为按年征收土地价值税，税率由地方定。只在死亡时征一次的税，奖励的是能提前二十年做安排的人；而做得了这种安排的人，通常就是请得起会计师的那位。",
+    "t_en": "I'd abolish it and replace it with an annual tax on land value, with the rate set locally. A tax charged once at death rewards whoever can plan twenty years ahead, and the planner is usually the person with the accountant."
+   },
+   {
+    "t": "我会保留遗产税，但取消「死亡时重置成本」的规定，让未实现的增值在继承时纳税。那 900 份遗产多半是从未出售的城市房产；在转移环节对增值征税，不必碰任何一家还在耕作的农场，就能把这个缺口堵上。",
+    "t_en": "I'd keep the tax but end the step-up in basis, so unrealised gains are taxed at death. The 900 estates are mostly urban property that was never sold; charging the gain at transfer closes the gap without touching a single working farm."
+   },
+   {
+    "t": "我会把起征点提高到三百万，同时用「实际耕作」标准收紧农场减免。这项减免是写给有人在地里干活的土地的；那十二处资产靠纸面上写着「农场」就用了它，一个有巡查的认定标准本来能拦住。",
+    "t_en": "I'd raise the threshold to 3 million and tighten the farm relief with an active-farming test. The relief was written for land someone works; twelve holdings used it because the paperwork said farm, and a test with inspectors would have caught that."
+   },
+   {
+    "t": "我觉得这是个假两难；真遇上，我会用别的办法处理。",
+    "t_en": "This feels like a false choice to me; if it came to it, I'd handle it another way."
+   }
+  ]
+ },
+ {
+  "id": 1268,
+  "scene": "某地区有居民两百万，提议向随机抽取的五千名成年人每月发放八百元、为期三年，资金来自把现行的住房补贴并入这笔给付。官员估算，现有住房补贴领取者中有百分之三十到手的钱会比现在少，因为住房补贴是按租金分档递减的。也就是说，这不是新增一笔钱，而是把原有补贴换了一种发法。",
+  "scene_en": "A region of 2 million proposes paying 800 a month to 5,000 randomly selected adults for three years, funded by folding the existing housing benefit into the payment. Officials estimate 30% of current housing-benefit recipients would receive less in cash than they do now, because that benefit is tapered by rent.",
+  "options": [
+   {
+    "t": "我会照设计原样执行，不附加条件。这项试点的意义就在于看钱不跟行为绑定时人们会怎么做；为了照顾那 30% 而加入递减，等于去回答另一个问题，而且每得到一个观察值要花更多钱。",
+    "t_en": "I'd run it as designed, unconditionally. The point of the test is to find out what people do when the money is not tied to a behaviour; tapering it to protect the 30% would answer a different question and cost more per observation."
+   },
+   {
+    "t": "我会保留住房补贴，改为对高租金地区加发补差。把一个随租金浮动的给付并成固定金额，等于把钱从贵区的租户转给便宜区的租户；这是一次没有人投过票的再分配。",
+    "t_en": "I'd keep the housing benefit and add a top-up for high-rent areas instead. Folding a rent-sensitive payment into a flat one transfers money from the tenants of expensive districts to the tenants of cheap ones, which is a redistribution nobody voted for."
+   },
+   {
+    "t": "我会改为测试负所得税：每挣一元、给付减少四角。固定金额不管这五千人挣多少都发一样多；递减的设计把资源对准收入分布的下端，在那一端取得同样效果的成本更低。",
+    "t_en": "I'd test a negative income tax instead: a payment that phases out at 40 cents per dollar earned. A flat amount goes to the same 5,000 whatever they earn; a taper targets the bottom of the distribution and costs less for the same effect at that end."
+   },
+   {
+    "t": "我会先在一个区试，扩不扩由测出来的结果决定，而且不论结果是否有利于这项方案都照原样公布。一场为期三年、却没有事先约定决策规则的全国试点，只是一个在等理由的项目。",
+    "t_en": "I'd run it in one district first and let the expansion be decided by measured results, published whether or not they favour the scheme. A three-year national pilot with no pre-committed decision rule is a programme waiting for a justification."
+   },
+   {
+    "t": "我真不介意，这不会改变我生活里的什么。",
+    "t_en": "I genuinely don't mind; this wouldn't change much in my life."
+   }
+  ]
+ },
+ {
+  "id": 1328,
+  "scene": "某地区年度可自由支配税收约120亿元。方案甲把其中10%、即12亿元按人头发放现金，覆盖100万居民，每人每年1200元，分两批发放且需完成社区登记，登记时核实居住年限，新迁入者满六个月才可领取，同一住址不重复申领，领取账户不可转让；方案乙把这12亿元用于把基础税率下调2个百分点，适用于所有工薪阶层且不追溯已缴税款，但预计六成减税收益落在收入前30%的人群。你更支持哪种分配方式？",
+  "scene_en": "A region has about 12 billion yuan of disposable tax revenue. Plan A would spend 10%, or 1.2 billion yuan, on per-person cash transfers covering 1 million residents at 1,200 yuan each per year, paid in two installments after community registration; registration checks length of residence, newcomers must have lived there six months, no duplicate claims per address, and accounts are non-transferable. Plan B would use the 1.2 billion yuan to cut the basic tax rate by 2 percentage points for all wage earners, with no retroactive refunds, but about 60% of the benefit would go to the top 30% of earners. Which distribution do you prefer?",
+  "options": [
+   {
+    "t": "我会支持按头发钱，因为1200元对100万人里的低收入家庭是实打实的生活缓冲，而减税六成流向了前30%，差距不会自动缩小。",
+    "t_en": "I would support the per-person payment, because 1,200 yuan is a real buffer for low-income families among 1 million residents, while 60% of the tax cut goes to the top 30% and the gap will not narrow on its own."
+   },
+   {
+    "t": "我会支持降税2个百分点，因为按头发12亿元会推高支出却不改变赚钱的激励，减税让前30%的人扩大投资，最终税基变大也能惠及公共服务。",
+    "t_en": "I would support the 2-point tax cut, because handing out 1.2 billion yuan raises spending without changing the incentive to earn, while tax cuts let the top 30% invest more and a larger tax base eventually supports public services."
+   },
+   {
+    "t": "我会把12亿元改成定向补贴给收入后40%的家庭，并设资产核查，因为100万人普遍发钱太散，集中给最需要的人每户能拿到更多。",
+    "t_en": "I would turn the 1.2 billion yuan into targeted support for the bottom 40% of households with asset checks, because paying all 1 million residents is too diffuse and concentrating on those most in need gives each household more."
+   },
+   {
+    "t": "我会把12亿元存进个人发展账户，由居民自己决定用于培训或医疗，不直接发现金也不减税，因为1200元一次性花掉难改变处境。",
+    "t_en": "I would put the 1.2 billion yuan into individual development accounts that residents decide to use for training or healthcare, neither handing out cash nor cutting taxes, because spending 1,200 yuan at once rarely changes a situation."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1358,
+  "scene": "某地区向低收入家庭发放食品券，每月人均价值一千元，只能买指定食品，覆盖约十万人，年预算十二亿元。新方案想改成等额现金，不加用途限制，由领取人自己安排；测算显示行政成本能从百分之八降到百分之三。反对意见说现金可能被拿去买烟酒，孩子反而吃得差；支持意见说一千元现金能用来交电费，缓解更要紧的缺口；新方案还要求领取人每季度报到一次，逾期未领视为放弃。你支持哪种发放方式？",
+  "scene_en": "A region gives low-income households food vouchers worth 1,000 a month per person, redeemable only for approved foods, covering about 100,000 people at an annual cost of 1.2 billion. A new plan would replace them with unrestricted cash of the same value, letting recipients decide; administrative costs would fall from eight percent to three. Opponents say cash might buy tobacco or alcohol and leave children worse fed; supporters say 1,000 in cash could pay an electricity bill, easing a more urgent gap. The new plan would also require a check-in once a quarter, with unclaimed benefits forfeited. Which delivery method do you favor?",
+  "options": [
+   {
+    "t": "我会支持改现金，因为行政成本从百分之八降到百分之三，省下的钱能让更多人受助。",
+    "t_en": "I would switch to cash, because administrative costs fall from eight percent to three percent and the savings can cover more people."
+   },
+   {
+    "t": "我会支持保留食品券，因为指定用途能保证钱花在吃的上，孩子的营养不该靠个人自觉。",
+    "t_en": "I would keep food vouchers, because restricted use ensures the money goes to food and children's nutrition should not depend on willpower."
+   },
+   {
+    "t": "我会支持现金但附加就业培训条件，因为给钱也要给条出去的路，不然容易长期依赖。",
+    "t_en": "I would allow cash but attach a job-training condition, because money needs a way out with it or dependence can set in."
+   },
+   {
+    "t": "我会主张取消发放、改为工资补贴，因为让工作付得起家用比争论钱怎么花更少争议。",
+    "t_en": "I would replace the benefit with a wage subsidy, because making work pay enough for a household is less contentious than arguing over how the money is spent."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ }
+]

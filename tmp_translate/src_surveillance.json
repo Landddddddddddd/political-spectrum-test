@@ -1,0 +1,1181 @@
+[
+ {
+  "id": 81,
+  "scene": "小区要装人脸识别门禁，支持者图安全方便、反对者嫌过度采集、也有人要明示同意或数据本地。这是便利与隐私的拉锯。",
+  "scene_en": "The community should be equipped with face recognition access control, the supporters should be safe and convenient, the opponents should not be over-collected, and some people should explicitly consent or local data. This is a pull saw for convenience and privacy.",
+  "options": [
+   {
+    "t": "支持，刷脸进出又快又安全，省得带卡。",
+    "t_en": "Support, brush your face in and out quickly and safely, saving you a card."
+   },
+   {
+    "t": "反对，刷脸就为开门太过度，刷卡照样能解决，不想被采脸。",
+    "t_en": "Objection, brushing your face is too much to open the door, swiping your card can still solve it, and you don't want to be picked up."
+   },
+   {
+    "t": "装可以，但得让我明示同意、说清数据怎么用，不能默认采集。",
+    "t_en": "It can be installed, but you must let me expressly consent and explain how to use the data, and you can't collect it by default."
+   },
+   {
+    "t": "数据存本地、不联网上传，既方便又把信息攥在自己小区手里。",
+    "t_en": "The data is stored locally and uploaded offline, which is convenient and holds the information in the hands of your own community."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "scene": "公司要给员工电脑装监控软件，说是防泄密，员工则觉得被窥视。这是管理需要与个人边界的冲突。",
+  "scene_en": "The company wants to install monitoring software on employees' computers, saying it is leak-proof, and employees feel spied on. This is a conflict between management needs and personal boundaries.",
+  "options": [
+   {
+    "t": "有必要，装监控防商业机密外泄，公司资产得护住。",
+    "t_en": "It is necessary to install monitoring to prevent the leakage of trade secrets, and the company's assets must be protected."
+   },
+   {
+    "t": "侵犯隐私、我反对，个人电脑上的事不该被公司全看穿。",
+    "t_en": "Violation of privacy, I object, things on the personal computer should not be seen by the company."
+   },
+   {
+    "t": "仅监控工作网络就好，私人浏览别管，划清工作与私域。",
+    "t_en": "Just monitor the work network, private browsing, and distinguish work from private domain."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "scene": "一种类似健康状态追踪的系统在特殊时期被启用，有人接受应急用、有人反对常态化。这是公共卫生与自由追踪的边界。",
+  "scene_en": "A system similar to health status tracking is enabled during special periods, with some accepting emergency use and others opposing normalization. This is the boundary between public health and freedom to trace.",
+  "options": [
+   {
+    "t": "应急时可启用、但要限时，特殊时期保公共安全可以理解。",
+    "t_en": "It can be activated in case of emergency, but it is time-limited, and it is understandable to protect public safety during special periods."
+   },
+   {
+    "t": "反对常态化，这种追踪不能变成日常永久监控。",
+    "t_en": "Opposed to normalization, this tracking cannot be turned into daily permanent monitoring."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "scene": "警方在街头随机查验路人手机，引发争议——要令状、安检可查、仅涉案查、拒查或配合，各有立场。这是执法权与隐私权的拉锯。",
+  "scene_en": "The police randomly checked passersby's mobile phones on the streets, causing controversy - they wanted a warrant, a security check, only involved in the investigation, refusal or cooperation, and each had their own position. This is a tug of war between law enforcement and privacy.",
+  "options": [
+   {
+    "t": "查手机须有搜查令，不能随随便便翻人家私人设备。",
+    "t_en": "You must have a search warrant to check your phone, and you can't casually access other people's personal devices."
+   },
+   {
+    "t": "安检场景下可以查，为公共安全让一步说得通。",
+    "t_en": "It can be checked under security inspection scenarios to make a step forward for public safety."
+   },
+   {
+    "t": "仅当涉案、有嫌疑时才查，随机查越界了。",
+    "t_en": "Only when involved and suspected, random investigation crossed the line."
+   },
+   {
+    "t": "我拒绝被查，除非对方出示合法手续，我的手机不随便给人看。",
+    "t_en": "I refuse to be checked, unless the other party shows the legal formalities, my mobile phone is not casually shown to people."
+   },
+   {
+    "t": "我配合、主动解锁加速通行，少耽误大家时间。",
+    "t_en": "I cooperated and proactively unlocked Accelerated Pass to save everyone's time."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "scene": "你担心家里的智能音箱一直在「听」，关于用不用、怎么用隐私有不同态度。这是便利与监听担忧的权衡。",
+  "scene_en": "You are worried that your smart speaker has been “listening” at home, and you have different attitudes about using it and how to use privacy. This is a trade-off between convenience and listening concerns.",
+  "options": [
+   {
+    "t": "我干脆不买不用，宁可少点方便也不让它潜在地录我。",
+    "t_en": "I would rather not buy it at all, I would rather be less convenient than let it potentially record me."
+   },
+   {
+    "t": "方便就接受，能语音控制家电、放音乐，划算。",
+    "t_en": "Convenient to accept, voice-controlled appliances, music, cost-effective."
+   },
+   {
+    "t": "我把麦克风关掉保隐私，不说话时不让它收音。",
+    "t_en": "I turn off the microphone for privacy and don't let it play when I don't speak."
+   },
+   {
+    "t": "指望厂商自律、管好录音，相信企业不会乱用。",
+    "t_en": "Expect the manufacturer to be self-disciplined and control the recording, and believe that the enterprise will not misuse it."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "scene": "政府拟建一个集中人口数据库以便治理，支持者说高效、反对者担心权力过大、数据集中风险。这是治理便利与权力约束的张力。",
+  "scene_en": "The government intends to build a centralized population database for governance, with supporters saying it is efficient, opponents worrying about too much power, and data concentration risks. This is the tension between the convenience of governance and the constraints of power.",
+  "options": [
+   {
+    "t": "应该建，数据集中了治理更精准高效，便民也省力。",
+    "t_en": "Should be built, the data collection is more accurate and efficient, convenient and labor-saving."
+   },
+   {
+    "t": "建可以，但权限必须严格限定、谁能动数据要锁死。",
+    "t_en": "Yes, but the permissions must be strictly limited, and who can move the data to be locked."
+   },
+   {
+    "t": "反对集中存储，太集中一旦泄露或滥用后果不堪设想，分散更稳。",
+    "t_en": "Oppose centralized storage, too centralized Once the consequences of leakage or abuse are unimaginable, it is more stable to disperse."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "scene": "城市街道要布多少摄像头争论起——全覆盖、仅重点区、禁公共监控、公开限时存或社区自管。这是公共安全与街头隐私的拉锯。",
+  "scene_en": "Arguments about how many cameras should be placed on city streets - full coverage, focus areas only, no public surveillance, open time-limited storage, or community self-management. This is a tug of war between public safety and street privacy.",
+  "options": [
+   {
+    "t": "全覆盖，街角都装上、犯罪没处藏，安全最大化。",
+    "t_en": "Fully covered, street corners are mounted, crime is not hidden, safety is maximized."
+   },
+   {
+    "t": "仅重点区域装，路口、车站这些要紧地方够用，别无死角扫。",
+    "t_en": "Only the key areas are equipped, and the intersections and stations are important places, so there are no dead corners to scan."
+   },
+   {
+    "t": "禁止公共监控，街头也该有不被盯着的自由。",
+    "t_en": "Public surveillance is forbidden, and the streets should be free from being watched."
+   },
+   {
+    "t": "装可以但要公开、并限时保存，让监控可被监督。",
+    "t_en": "It can be installed, but it should be public and kept for a limited time, so that monitoring can be supervised."
+   },
+   {
+    "t": "社区自己管本社区的摄像头，属地自决、别全交上去。",
+    "t_en": "The community takes care of its own cameras, and the territory is self-determined. Don't hand it over."
+   },
+   {
+    "t": "我无所谓，装不装都行。",
+    "t_en": "I don't care, I can pretend or not."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "scene": "你发现一个常用 APP 过度索取通讯录、定位等权限，给也不是不给也用不了。这是便利与授权的两难。",
+  "scene_en": "You find that a commonly used app over-requests for permissions such as address book and location, which is neither given nor used. This is a dilemma between convenience and empowerment.",
+  "options": [
+   {
+    "t": "我拒装、换功能类似的替代应用，不惯它过度索权的毛病。",
+    "t_en": "I refuse to install or replace an alternative application with a similar function, and I am not used to the problem of excessive claiming rights."
+   },
+   {
+    "t": "我勉强授权、将就用，功能离不开、忍一忍把权限给了。",
+    "t_en": "I reluctantly authorized and used it, the function was inseparable, and I gave the permission with patience."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "scene": "一家企业发生大规模用户数据泄露，关于责任谁负——重罚企业、用户自担、强制通报还是集体诉讼，争论起。这是数据安全问责的尺度。",
+  "scene_en": "A large-scale user data breach occurred at an enterprise, and there was an argument over who was responsible - the enterprise, the user's own responsibility, mandatory notification or class action lawsuit. This is the yardstick of data security accountability.",
+  "options": [
+   {
+    "t": "重罚企业，没看护好用户数据就得付出代价，以儆效尤。",
+    "t_en": "Heavy penalties are imposed on enterprises. If they do not take good care of user data, they will have to pay a price to follow suit."
+   },
+   {
+    "t": "用户自己多注意，平时少留信息、提高防范意识，风险自担一部分。",
+    "t_en": "Users pay more attention to themselves, usually leave less information, improve the awareness of prevention, and bear part of the risk."
+   },
+   {
+    "t": "强制通报，出事必须公开告知用户，不能偷偷捂着。",
+    "t_en": "Compulsory notification. The user must be publicly informed of the incident and must not cover it up secretly."
+   },
+   {
+    "t": "建集体诉讼机制，让受害用户抱团向企业索赔。",
+    "t_en": "Establish a class action mechanism to allow aggrieved users to file claims against businesses."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "scene": "关于是否保障网络匿名，有分歧——保障匿名、实名更清朗、还是分场景。这是表达自由与治理清朗的张力。",
+  "scene_en": "There are disagreements about whether to protect network anonymity - anonymity, cleaner real names, or different scenarios. This is a tension between freedom of expression and clean governance.",
+  "options": [
+   {
+    "t": "应保障匿名，人需要不被追踪地说真话的空间。",
+    "t_en": "Anonymity should be guaranteed, and people need space to speak the truth without being traced."
+   },
+   {
+    "t": "实名更清朗，露名了说话才负责任、少些谣言乱象。",
+    "t_en": "The real name is clearer, and it is only when you speak publicly that you are responsible and less rumored."
+   },
+   {
+    "t": "分场景，一般浏览可匿名、关键操作实名，折中处理。",
+    "t_en": "By scene, general browsing can be anonymous, key operation real name, compromise processing."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 331,
+  "scene": "小区要换装带人脸识别的门禁，称能防陌生人进楼。你方便了不少，也第一次意识到自己进出都被记录。",
+  "scene_en": "The community should be equipped with facial recognition access gates, which are said to prevent strangers from entering the building. You are very convenient, and for the first time you realize that your entrance and exit are recorded.",
+  "options": [
+   {
+    "t": "我支持，安全比那点记录重要。",
+    "t_en": "I support that safety is more important than that record."
+   },
+   {
+    "t": "我反对，人脸数据不该被随手采集。",
+    "t_en": "I object that face data should not be randomly collected."
+   },
+   {
+    "t": "我支持但要求数据本地存储不联网。",
+    "t_en": "I support but do not require data to be stored locally."
+   },
+   {
+    "t": "我支持刷卡替代，不必用人脸。",
+    "t_en": "I support swiping instead of using my face."
+   },
+   {
+    "t": "我要求物业承诺不向第三方提供数据。",
+    "t_en": "I request that the Property undertake not to provide data to third parties."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 332,
+  "scene": "公司想在办公电脑装行为监控，统计停留页面和按键频率，说是为了防泄密提效率。你觉得被盯着很不舒服。",
+  "scene_en": "The company wants to install behavior monitoring on the office computer, calculate the frequency of staying pages and keys, and say that it is to prevent leaks and improve efficiency. You feel uncomfortable being stared at.",
+  "options": [
+   {
+    "t": "我支持安装，公司资产就该可监管。",
+    "t_en": "I support the installation and the company's assets should be regulated."
+   },
+   {
+    "t": "我反对，这是对人的不信任。",
+    "t_en": "I object, it is distrust of people."
+   },
+   {
+    "t": "我支持只监控公司设备上的工作账号。",
+    "t_en": "I only support monitoring work accounts on company devices."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 333,
+  "scene": "长辈想给上小学的孩子配定位手表，说防走失。你担心孩子从小习惯被追踪，也理解老人是出于担心。",
+  "scene_en": "The elders wanted to equip the children in elementary school with positioning watches to prevent them from getting lost. You are worried about your child's habits being tracked from an early age and understand that the elderly are worried.",
+  "options": [
+   {
+    "t": "我给孩子戴，安全第一位。",
+    "t_en": "I wear it for my children, safety first."
+   },
+   {
+    "t": "我不给，教会他求助比追踪重要。",
+    "t_en": "I don't give, it's more important to teach him to ask for help than to trace."
+   },
+   {
+    "t": "我用只在放学时段开启的定位。",
+    "t_en": "I use positioning that is only turned on during school hours."
+   },
+   {
+    "t": "我和孩子商量，让他自己决定。",
+    "t_en": "I consult with the child and let him decide for himself."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 334,
+  "scene": "街道为降发案率拟在巷口加装更多摄像头，几乎无死角。居民对安全感和平安感评价两极。",
+  "scene_en": "The street is planning to install more cameras in the alleyway to reduce the incidence rate, and there are almost no dead corners. Residents rated the sense of safety and security as polar.",
+  "options": [
+   {
+    "t": "我支持多装，亮出来就少有人作恶。",
+    "t_en": "I support more outfits, and few people do evil when it comes out."
+   },
+   {
+    "t": "我反对过度覆盖，正常生活不该被拍遍。",
+    "t_en": "I am opposed to excessive coverage, and normal life should not be filmed all over."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 431,
+  "scene": "城市计划在所有主干道加装带实时人脸比对功能的摄像头，宣称可以显著提高找回失踪人口和破获盗窃案的效率。系统由一家外包公司运维。",
+  "scene_en": "The city plans to install cameras with real-time facial matching on all its main roads, claiming it would sharply improve the speed of finding missing persons and solving theft cases. The system would be operated and maintained by an outside contractor. Officials have not published how long the footage is kept or the rules under which the contractor's staff may query it, and the contract itself is not public.",
+  "options": [
+   {
+    "t": "我支持装，能更快找到失踪的人、抓到惯偷，这个交换我愿意做。",
+    "t_en": "I support installing them. Finding missing people faster and catching repeat thieves is a trade I'm willing to make."
+   },
+   {
+    "t": "我反对装，知道自己随时被认出来，人在街上的行为就会变形。",
+    "t_en": "I'm against it. Knowing you could be recognized at any moment changes how people behave in public."
+   },
+   {
+    "t": "我支持装，但每次调阅都必须经第三方审批并全程留痕、定期公开次数。",
+    "t_en": "I support installing them, but every query should need third-party approval, be logged end to end, and the number of queries published regularly."
+   },
+   {
+    "t": "我支持只保留录像供案发后回溯，坚决不开实时比对功能。",
+    "t_en": "I support keeping only the recordings for review after an incident has been reported, and firmly oppose switching on real-time matching at all."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 432,
+  "scene": "一家连锁超市用摄像头分析顾客在货架前的停留路径，结合会员卡推送个性化优惠券，据说能让常客每月省下不少钱。",
+  "scene_en": "A supermarket chain uses cameras to analyse how customers linger in front of shelves, then pushes personalised coupons through its loyalty card. Regulars are said to save a fair amount each month.",
+  "options": [
+   {
+    "t": "我会注销会员卡、结账走现金，我不想让自己的动线被拿去做模型。",
+    "t_en": "I would cancel the loyalty card and pay in cash. I do not want my route through the shop turned into a model."
+   },
+   {
+    "t": "我会继续用，换来的折扣是真金白银，我不介意被分析买菜习惯。",
+    "t_en": "I would keep using it. The discounts are real money, and I do not mind my grocery habits being analysed."
+   },
+   {
+    "t": "我认为应强制商家在门口显著告知，并提供一键退出且不影响价格的选项。",
+    "t_en": "I think shops should be required to post a prominent notice at the door and offer a one-click opt-out that does not affect prices."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 433,
+  "scene": "一位家长犹豫要不要在读初中的孩子手机上装管理软件，可以实时定位、查看聊天记录和限制应用。孩子明确表示反对。",
+  "scene_en": "A parent is torn over whether to install monitoring software on their middle-school child's phone. The app would show the child's location in real time, let the parent read chat histories and block selected apps. The child has said plainly that they do not want it. The parent is thinking about safety, and about the fact that the phone was bought so the child could be reached; the child is thinking about being watched by the person they live with.",
+  "options": [
+   {
+    "t": "我会装，未成年阶段安全排在隐私前面，等成年了自然放手。",
+    "t_en": "I would install it. While they are a minor, safety comes before privacy; once they are an adult I will let go."
+   },
+   {
+    "t": "我不会装，在监视里长大的人学不会自己判断风险。",
+    "t_en": "I would not install it. Someone who grows up under surveillance never learns to judge risk for themselves."
+   },
+   {
+    "t": "我会和孩子谈好只开定位、不看聊天内容，规则由两个人一起定。",
+    "t_en": "I would agree with my child to switch on location only and not read their messages, with the rules set by both of us."
+   },
+   {
+    "t": "我什么都不装，平时保持信任，真出问题再说。",
+    "t_en": "I would install nothing. Trust them day to day, and deal with a real problem only if one actually appears."
+   },
+   {
+    "t": "我会希望学校统一提供一套安全管理方案，家长各干各的反而混乱。",
+    "t_en": "I would want the school to provide one common safety scheme; parents each doing their own thing only creates confusion."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 434,
+  "scene": "小区新换的快递柜默认要求刷脸取件，输入取件码需要额外多点三步。物业说刷脸能减少冒领。",
+  "scene_en": "The parcel lockers newly installed in my compound default to unlocking by face scan. Entering a pickup code takes three extra taps. Building management says the face scan cuts down on parcels being collected by the wrong person, and that nearly everyone has switched over. My own face is now something I have to hand to a locker in order to collect a parcel I already paid to have delivered.",
+  "options": [
+   {
+    "t": "我会坚持用取件码，多点几下无所谓，生物特征我不愿意随便留。",
+    "t_en": "I'll stick with the pickup code. A few extra taps are fine; I'm not handing over biometric data just because it's convenient."
+   },
+   {
+    "t": "我会直接刷脸，快、准、不容易被别人拿走，没必要为此较劲。",
+    "t_en": "I'll just use the face scan. It's fast, accurate, and hard for someone else to take, and it's not worth picking a fight over."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 549,
+  "scene": "你所在的城市最近宣布将在所有公共交通工具上安装AI人脸识别摄像头，理由是打击犯罪和提高反恐效率。官方承诺只用于抓捕通缉犯，数据会严格保密。但隐私倡导者担心这会变成大规模监控，普通人的行踪会被记录和分析；也有市民说我没做坏事就不怕拍。你是一名每天乘地铁通勤的律师，对严格保密的承诺持保留态度。",
+  "scene_en": "Your city has announced that AI facial recognition cameras will be installed on all public transport, on the grounds of fighting crime and improving counterterrorism. Officials promise the system will only be used to catch wanted fugitives and that the data will be kept strictly confidential. Privacy advocates worry it amounts to mass surveillance, with ordinary people's movements recorded and analyzed. Some residents say they have nothing to hide if they have done nothing wrong. You are a lawyer who takes the subway to work every day, and you have your doubts about that promise of strict confidentiality.",
+  "options": [
+   {
+    "t": "我坚决反对在公共交通上安装人脸识别，隐私是基本权利，严格保密的承诺不可信，技术一旦部署就会被滥用，今天抓通缉犯明天就能追踪异见者。",
+    "t_en": "I firmly oppose facial recognition on public transport. Privacy is a basic right, and a promise of strict confidentiality is not credible. Once the technology is deployed it will be abused: today it catches fugitives, tomorrow it can track dissidents."
+   },
+   {
+    "t": "我支持安装，公共安全高于个人隐私，地铁人流密集是恐怖袭击和犯罪的高风险场所，AI监控能大大提高破案效率，保护的是所有人的安全。",
+    "t_en": "I support installing it. Public safety outweighs individual privacy. Crowded subways are high-risk places for terrorism and crime, and AI monitoring can sharply improve the rate at which cases are solved, which protects everyone's safety."
+   },
+   {
+    "t": "我支持安装，但要求独立机构监督数据使用，设置严格的调取审批程序，并且定期公布使用报告，让权力在阳光下运行。",
+    "t_en": "I support installing it, but with independent bodies overseeing how the data is used, strict approval procedures for access, and regular public reports on usage, so that power operates in the open."
+   },
+   {
+    "t": "我觉得与其全面监控，不如加强地铁的人工安检和巡逻，技术手段应该作为辅助而不是替代人力，减少对隐私的系统性侵犯。",
+    "t_en": "I think that instead of blanket monitoring, we should strengthen human security checks and patrols in the subway. Technology should assist rather than replace people, and that reduces the systematic intrusion on privacy."
+   },
+   {
+    "t": "我认为应该由市民公投决定，这种涉及所有人隐私的重大措施不应该由政府单方面推行，公众应该有知情权和决定权。",
+    "t_en": "I think this should be decided by a public referendum. A measure that affects everyone's privacy should not be pushed through by the government unilaterally; the public has a right to know and a right to decide."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 587,
+  "scene": "公安部门提请人大审议「智慧安防条例」草案：在全市公共交通枢纽、商圈和主要路口部署带人脸识别的智能摄像系统，官方测算称可比照相似城市降低约百分之二十的街面犯罪率，失踪人员的寻回时间也将大幅缩短。草案同时规定数据保存九十天、调取须经审批。听证会上，一位律师问了一个让全场安静的问题：「九十天后删除的是数据，还是我们知道自己被看过的记忆？」",
+  "scene_en": "The police department has submitted a draft smart security ordinance to the legislature: intelligent camera systems with facial recognition at public transport hubs, shopping districts and major junctions across the city. Official estimates say street crime could fall by about twenty percent, in line with similar cities, and missing persons would be found much faster. The draft also limits data retention to ninety days and requires approval for access. At the hearing, a lawyer asked a question that silenced the room: after ninety days, what gets deleted, the data or our memory of having been watched?",
+  "options": [
+   {
+    "t": "我会投票支持条例：百分之二十的犯罪率下降，意味着每年少几百起抢劫、少若干条人命，失踪儿童能早回家一天是一天。我的隐私观很朴素——守法的普通人，并没有那么多需要向街角摄像头隐瞒的东西。",
+    "t_en": "I would vote for the ordinance. A twenty percent fall in crime means hundreds fewer muggings a year, several lives saved, and missing children home a day sooner. My view of privacy is simple: an ordinary law-abiding person does not have that much to hide from a camera on the corner."
+   },
+   {
+    "t": "我会投票反对：人脸是改不了密码的生物特征，一旦泄露终身作废。今天为治安收集，明天就可能被用于别的名单——技术从不问自己将来的用途。宁可容忍一部分犯罪率，也要守住不被随手扫描的公共空间。",
+    "t_en": "I would vote against. A face is a biometric you cannot change, and once it leaks it is void for life. Collected for public order today, it can be used for other lists tomorrow; technology never asks what it will be used for later. I would rather tolerate some crime than give up public space where no one is scanned at random."
+   },
+   {
+    "t": "我会提出修正案：批准部署，但人脸识别默认关闭，仅在发生重案时经法官令临时开启；公共区域改用不识别身份的行为分析摄像头，并设立由普通市民抽签组成的数据监督团，每季度公开调取记录。",
+    "t_en": "I would move an amendment: approve deployment but keep facial recognition off by default, switched on temporarily only by judicial order after a serious crime; use behaviour-analysis cameras that do not identify people in public areas; and set up a data oversight panel drawn by lot from ordinary citizens, publishing access logs quarterly."
+   },
+   {
+    "t": "我会支持建设但反对生物特征库：用智能视频做交通治理、人流预警、跌倒检测都可以，一律不做人脸比对。城市需要的是更聪明的眼睛，不是更长久的记性——把「看得见」和「认得出」分开，安全与隐私并非只能二选一。",
+    "t_en": "I would support building the system but oppose any biometric database. Intelligent video for traffic management, crowd warnings and fall detection is fine, but no facial matching of any kind. A city needs sharper eyes, not a longer memory; separate seeing from recognising, and safety and privacy need not be either-or."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 588,
+  "scene": "一家软件公司在全员远程办公半年后，部署了「生产力分析套件」：随机截屏、键盘鼠标活动记录、应用使用时长报表，管理层可按人查看「专注度曲线」。公告称这是「中性的数据，不是监控」。资深工程师沈薇在全员会上发言：她的「专注度」低谷恰好是她写出最关键架构的时段——那段她在纸上画图。技术总监反问：不衡量，怎么管理？你也是与会者。",
+  "scene_en": "After half a year of full remote work, a software company has deployed a productivity analytics suite: random screenshots, keyboard and mouse activity logging, reports on time spent in each application, and a focus curve that managers can pull up per person. The announcement calls it neutral data, not surveillance. At the all-hands, a senior engineer named Shen Wei speaks: her lowest point on the focus curve is exactly when she wrote her most important architecture, the stretch she spent drawing diagrams on paper. The engineering director answers: if we do not measure it, how do we manage it? You are in the room too.",
+  "options": [
+   {
+    "t": "我会支持公司：办公设备和工时都是公司付的钱，衡量投入天经地义。远程办公模糊了边界，数据反而让评价回归客观——至少它不偏心，不像旧式管理靠谁在老板眼前晃。觉得不被信任的人，可以选回办公室或换个东家。",
+    "t_en": "I will support the company. The equipment and the working hours are both paid for by the company, and measuring input is entirely reasonable. Remote work blurred the boundaries, and the data actually push appraisal back towards objectivity; at least it is not partial, unlike the old style where it came down to who loitered near the boss. Anyone who feels distrusted can come back to the office or find another employer."
+   },
+   {
+    "t": "我会主张立法禁止侵入式监控：截屏与键盘记录的问题不在「是否公开数据」，而在人的尊严——劳动者不该在自家书房里被算法值勤。监管应明确负面清单：可以看结果，不许拍过程。",
+    "t_en": "I will argue for legislation banning intrusive monitoring. The problem with screenshots and keystroke logging is not whether the data are disclosed, but human dignity: a worker should not be clocked by an algorithm in their own study. Regulation should set out a clear negative list: you may look at results, you may not film the process."
+   },
+   {
+    "t": "我会建议公司换掉这套系统，改用产出对齐：每个季度定清交付目标，员工自选工作节奏，评价只看交付质量和协作反馈。沈薇的例子恰好说明，测量过程指标会系统性惩罚深度工作——管理该盯结果，不该盯屏幕。",
+    "t_en": "I will propose the company scrap the system and align on outputs instead: clear delivery goals each quarter, employees choosing their own working rhythm, and appraisal looking only at the quality of what is delivered and the feedback from collaborators. Shen Wei's case shows precisely that measuring process metrics systematically punishes deep work. Management should watch results, not screens."
+   },
+   {
+    "t": "我会主张把监控权交给劳动者自己协商：要不要用、用在哪、数据谁可见，写进集体协议而不是行政公告。同样一套系统，若由员工代表共同治理、数据仅聚合呈现，可以是改进工具；单方面强推，就只是权力的展览。",
+    "t_en": "I will argue that the right to monitor should be negotiated by the workers themselves: whether to use it, where, and who can see the data, written into a collective agreement rather than announced by management. The same system, jointly governed by employee representatives and reporting only aggregated data, could be a tool for improvement; imposed unilaterally, it is nothing but an exhibition of power."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 639,
+  "scene": "最近半年，你们市发生四起老人走失，其中两位是在深夜被找到的。警方正式申请：要求网约车与共享单车平台开放实时行程数据的查询接口，用于紧急定位走失人员，承诺只在报警后启用、逐案留痕。两家平台表示可依法配合，但希望有一部明确授权规范和期限；本地一家数码权益团体则指出，接口一旦建成，它的用途不会由今天承诺它的人决定。你参与起草这部地方规范。",
+  "scene_en": "In the past six months four elderly people have gone missing in your city, and two of them were found late at night. The police have formally applied for ride-hailing and shared-bicycle platforms to open a query interface on real-time trip data, to be used for emergency location of missing people, with a commitment to activate it only after a report is filed and to log every case. Both platforms say they will cooperate in accordance with the law, but want a clear authorisation standard and a time limit. A local digital rights group points out that once the interface exists, its uses will not be decided by the people who promised them today. You are helping draft the local regulation.",
+  "options": [
+   {
+    "t": "我会支持建接口，但把约束写死：限报警后启用、须经一名以上警官审批、事后向被查询人本人发出告知、数据九十天销毁。定位老人的效率是真的；正因为是真的，才更需要一个可被审计的形式。",
+    "t_en": "I will support building the interface, with the constraints nailed down: activated only after a report is filed, requiring approval from at least one officer, a notice sent to the person queried afterwards, and the data destroyed after ninety days. The speed of locating a missing old person is real, and precisely because it is real it needs a form that can be audited."
+   },
+   {
+    "t": "我会反对建立任何常态化接口。每一次只用于紧急情形的承诺，最后都变成了例行查询。四起走失当然沉重，但一个能实时定位全城行踪的系统，一旦被别的目的动用，没有人能替你反对。",
+    "t_en": "I will oppose any standing interface. Every promise that it will be used only in emergencies ends up as routine querying. Four missing people is genuinely grave, but once a system that can locate anyone in the city in real time is used for other purposes, there will be nobody to object on your behalf."
+   },
+   {
+    "t": "我会主张不由平台建常设接口：由警方指挥中心作为唯一窗口，平台只对单个已立案请求作一次性回复。差别不在技术上，而在设施由谁持有——随时能查和逐案申请，完全不是一回事。",
+    "t_en": "I will argue the interface should not be built and held by the platforms: the police command centre should be the single window, and the platforms reply once, case by case, to an individual request that has already been opened as a case. The difference is not technical but about who holds the facility. Being able to look at any time and applying case by case are completely different things."
+   },
+   {
+    "t": "我会先要求做一次公开听证，把四起案例的响应时间线全部还原，看真正的瓶颈是缺数据，还是报警后头两小时没人出动。如果瓶颈不在数据上，建接口只是为了显得在做事。",
+    "t_en": "I will first ask for a public hearing that reconstructs the response timeline of all four cases, to see whether the real bottleneck was a lack of data or the fact that nobody was dispatched in the first two hours after the report. If the bottleneck is not the data, building the interface is only a way of looking busy."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 691,
+  "scene": "你所在的互联网公司宣布要在开敞办公区安装带拾音功能的智能摄像头，说是为了「安全与效率分析」。同事担心私下的闲聊、吐槽甚至就医话题都会被系统转写记录。管理层强调这是合规授权范围内的行为，并出示了员工手册里的同意条款，你怎么看这件事？",
+  "scene_en": "The internet company you work for has announced that it will install smart cameras with audio recording in the open-plan office, saying it is for security and efficiency analysis. Colleagues worry that private conversations, complaints, even talk about medical appointments will all be transcribed and recorded by the system. Management stresses that this falls within the scope of lawful authorization and points to the consent clause in the employee handbook. What do you make of it?",
+  "options": [
+   {
+    "t": "公司场地装监控是管理方的正当权力，只要提前告知、不对外泄露，用技术提升效率和安全本就无可厚非，员工应当配合并信任制度。",
+    "t_en": "Installing cameras on company premises is the management's legitimate prerogative; as long as staff are informed and data isn't leaked, using tech to boost efficiency and safety is fair, and employees should cooperate and trust the system."
+   },
+   {
+    "t": "我坚决反对，办公区也是私人表达空间，偷偷转写对话侵犯基本隐私，应当立法严格限制雇主的监控边界，不能让同意条款变成空白支票。",
+    "t_en": "I firmly oppose this; the office is also a space for private expression, and covertly transcribing conversations violates basic privacy. Law should tightly limit employers' surveillance powers, not let consent clauses become blank checks."
+   },
+   {
+    "t": "与其一刀切禁止，不如让工会和员工代表跟公司谈判，明确哪些数据可采集、谁能看、保留多久，用集体约定来框住它，比个人硬扛更稳。",
+    "t_en": "Rather than an outright ban, let the union and employee reps negotiate with the company on what data may be collected, who can view it, and for how long—use a collective agreement to bound it, steadier than going alone."
+   },
+   {
+    "t": "我无所谓，自己平时少在工位聊私事就行，靠个人注意避开风险比指望制度保护更现实，懒得为这种事跟公司闹得不愉快伤和气。",
+    "t_en": "I don't mind; I'll just avoid personal talk at my desk. Relying on personal caution to dodge risk is more realistic than counting on institutional protection, and I won't sour relations with the company over it."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 692,
+  "scene": "市教委计划在全市中小学试点「情绪识别系统」，通过教室摄像头分析学生上课是否专注、有无焦虑。家长群里有人支持能早发现心理问题，也有人担心孩子从小活在被算法打分的环境里、丧失舒展成长的余地，作为学生家长你的态度是？",
+  "scene_en": "The municipal education commission plans to pilot an emotion recognition system in primary and secondary schools, using classroom cameras to analyse whether pupils are paying attention and whether they are anxious. Some parents in the class chat support it, saying psychological problems can be caught early; others fear their children will grow up in an environment where an algorithm grades them and there is no room to grow at ease. As a pupil's parent, what is your position?",
+  "options": [
+   {
+    "t": "支持，教育主管部门有权用新技术守护学生心理健康，能早干预总比等问题严重了才发现好，何况数据只在校园内闭环使用又不出门。",
+    "t_en": "I support it; education authorities have the right to use new tech to safeguard students' mental health, and early intervention beats discovering problems only when severe, especially since data stays on-campus."
+   },
+   {
+    "t": "反对，用算法给孩子的情绪贴标签会扼杀天性，校园该保留不被监视的自由成长空间，否则童年都活在被打分的焦虑里太残忍。",
+    "t_en": "I oppose it; labeling children's emotions with algorithms crushes their nature, and schools should preserve a free space to grow without constant surveillance, or childhood becomes anxious score-watching."
+   },
+   {
+    "t": "可以用，但必须由家长委员会共同决定使用范围，并把数据所有权和删除权牢牢握在家庭手里，学校只是受托处理而非随意调阅。",
+    "t_en": "It may be used, but the parents' committee must jointly decide its scope, and data ownership and deletion rights must stay firmly in the family's hands; the school only processes, not browses freely."
+   },
+   {
+    "t": "我无所谓，技术本身中性关键看怎么用，我更愿意相信厂家的隐私设计和本地化处理，只要孩子成绩不掉、情绪不崩，不把它想得太坏。",
+    "t_en": "I don't care; the tech is neutral and it's about use. I'd rather trust the vendor's privacy design and on-device processing; as long as grades hold and mood is fine, I won't assume the worst."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 693,
+  "scene": "小区物业引入「人脸识别门禁+行为轨迹分析」，能自动标记哪些住户深夜频繁出入、是否与可疑人员同行。民警说有助于反诈和防盗，部分老人却觉得每天被系统「盯着」不舒服，连下楼遛弯都像被盘问，你作为住户怎么选？",
+  "scene_en": "The property manager has brought in facial recognition at the entrance together with movement-pattern analysis, which can automatically flag which residents come and go late at night and whether they are accompanied by anyone suspicious. The police say it helps prevent fraud and theft. Some older residents find it uncomfortable to be watched by a system every day, as if even a walk downstairs were an interrogation. As a resident, what do you choose?",
+  "options": [
+   {
+    "t": "支持，公安与物业联动用科技防盗反诈，是为了全体住户的安全，个人那点不习惯可以克服，毕竟谁都不想自家被盗或被骗走养老钱。",
+    "t_en": "I support it; police and property using tech against theft and fraud serves everyone's safety, and individual discomfort is something one can live with—no one wants to be robbed or scammed."
+   },
+   {
+    "t": "反对，把正常居民的行为轨迹拿去做画像，是把守法公民当嫌疑人，过度安防侵蚀了日常自由，老人遛个弯都要被系统评判太荒唐。",
+    "t_en": "I oppose it; profiling law-abiding residents' movements treats innocent citizens as suspects, and excessive security erodes everyday freedom—absurd that an elder's walk gets judged by a system."
+   },
+   {
+    "t": "安全重要，但轨迹数据必须本地存储、定期销毁，且由业主代表大会监督用途，不能交给第三方随意调阅，更不能拿去给商家做精准推销。",
+    "t_en": "Safety matters, but trajectory data must be stored locally and purged periodically, with the owners' congress overseeing its use—not handed to third parties or used by merchants for targeted ads."
+   },
+   {
+    "t": "我图省事，刷脸进门确实方便不用带卡，隐私的事我懒得深究，只要别出大乱子、别把我的行踪卖给别人就成。",
+    "t_en": "I value convenience; face-entry is handy and card-free, and I can't be bothered to dig into privacy as long as nothing goes wrong and my whereabouts aren't sold."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 694,
+  "scene": "一款热门健身App请求永久读取你的GPS定位、通讯录和健康数据，声称用于「个性化推荐和社交匹配」。卸载重装后你会发现它仍在调用后台位置。作为用户，你打算怎么处理这种偷偷摸摸滥用权限的事？，在出行便利与个人行踪暴露之间，你究竟站哪一边？",
+  "scene_en": "A popular fitness app asks for permanent access to your GPS location, contacts and health data, claiming it is for personalized recommendations and social matching. After you uninstall and reinstall it, you find it is still calling your location in the background. As a user, how do you plan to deal with this kind of quiet abuse of permissions? When it comes down to convenience on the move versus exposing your movements, which side are you actually on?",
+  "options": [
+   {
+    "t": "该管的是监管，要求平台默认最小授权、违规重罚，但我自己还是会为了功能便利授权，毕竟方便最重要，天天盯着权限太累心。",
+    "t_en": "Regulators should step in—default to minimal permissions and heavily fine violations—but I'll still grant access for convenience; ease matters most, and policing permissions daily is exhausting."
+   },
+   {
+    "t": "立刻卸载并举报，企业无权在后台偷跑定位，用户主权必须靠拒绝滥用产品的行动来捍卫，否则今天让一步明天就被看得精光。",
+    "t_en": "I'll uninstall and report it immediately; a company has no right to stealthily track location, and user sovereignty must be defended by refusing abusive products—give an inch today and you're fully exposed tomorrow."
+   },
+   {
+    "t": "可以授权但要在社区里推动成立用户联盟，集体向厂商索要数据清单和一键撤回权，用抱团增加议价力，让小用户也有说话的份。",
+    "t_en": "I can grant access, but I'd push to form a user alliance to collectively demand a data inventory and one-click withdrawal, pooling clout so small users also get a voice."
+   },
+   {
+    "t": "我无所谓，反正也没什么见不得人的，大数据描摹我也就图个推荐准些，没空跟它较劲，关了通知眼不见心不烦便是。",
+    "t_en": "I don't care; I've nothing to hide, and if big data profiles me it just makes recommendations more accurate. I've no time to fight it—mute the notifications and move on."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 695,
+  "scene": "地铁拟上线「客流密度预测」系统，用手机信令和闸机数据实时推算每节车厢拥挤度并推送给乘客。支持者说能分散人流、减少踩踏，质疑者担心这等于全民被持续追踪行踪、连常去谁家都暴露，你支持吗？，面对这种既想要方便又怕被盯死的两难，你会怎么表态？",
+  "scene_en": "The metro plans to launch a passenger density forecast system, using mobile signalling and gate data to estimate in real time how crowded each carriage is and push it to passengers. Supporters say it spreads the flow and reduces the risk of a crush; sceptics say it amounts to continuous tracking of everyone's movements, exposing even whose home you visit often. Do you support it? Faced with this dilemma of wanting convenience while dreading being watched, how would you take a stand?",
+  "options": [
+   {
+    "t": "支持，公共交通本就是公共空间，用 aggregate 数据疏导客流、保障安全是公用事业的正当职责，总比高峰期挤成照片强得多。",
+    "t_en": "I support it; public transit is a public space, and using aggregate data to route crowds and ensure safety is a proper duty of the public utility—far better than rush-hour crush."
+   },
+   {
+    "t": "反对，信令级追踪能还原个人全天轨迹，这种颗粒度的监控必须限于重大紧急状态，不能常态化，否则通勤自由成了被登记的账本。",
+    "t_en": "I oppose it; signaling-level tracking can reconstruct a person's whole-day path, and such granular monitoring must be reserved for major emergencies, not normalized—or commutes become a logged ledger."
+   },
+   {
+    "t": "可以做，但数据必须匿名聚合、不出站级精度，并由市人大听取专项报告，让公众参与规则制定，别让地铁公司自己说了算。",
+    "t_en": "It can be done, but data must be anonymized and aggregated no finer than station level, with the municipal legislature receiving reports so the public helps set rules, not the metro alone."
+   },
+   {
+    "t": "我盼着它能准点告诉我哪节车厢空，至于背后怎么算的我不关心，好用就行，省得天天挤在门口被门夹还迟到扣钱。",
+    "t_en": "I just hope it tells me accurately which car is empty; I don't care how it computes that behind the scenes—as long as it works and saves me from being crushed and late."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 821,
+  "scene": "某市交通运营方正就一项请求进行表决：是否允许警方在调查疑似逃票时查询乘客的乘车卡出行记录。运营方认为，可核验的出行轨迹能让执法人员快速确认身份，减少拥挤站台上的当面冲突。乘客代表则反驳，一个月的进出站数据能还原某人去诊所的就诊行程、参加工会集会的记录，以及晚上常住在哪个街区；若不设逐案令状就开放这类数据，日常出行就等于被做成了可检索的档案。你是交通董事会成员，须就该请求是否批准以及设何种限制投票。",
+  "scene_en": "A city transit authority is weighing a request to let police query fare-card travel records when investigating suspected fare evasion. Officials argue that having verifiable travel history would let officers confirm identities quickly and cut down confrontations on crowded platforms. Riders' representatives counter that a month of tap-in and tap-out data reveals commutes to a clinic, attendance at union meetings, and which neighborhood someone sleeps in, and that any access without an individual warrant turns everyday movement into a searchable dossier. As a member of the transit board, you must vote on whether this access is granted and under what limits.",
+  "options": [
+   {
+    "t": "我会支持在逐案司法令状批准后才开放查询；票务记录由此纳入熟悉的证据链条，乘客也不必听任某位执法人员凭直觉决定翻阅谁的出行记录。",
+    "t_en": "I would grant access only against a case-specific judicial order; fare records then travel through a familiar evidentiary chain, and riders are not left to an officer's hunch about whose commute is worth pulling."
+   },
+   {
+    "t": "我会拒绝常态化调取，把查询限定在严重紧急例外；批量出行记录能精细地拼出一个人的生活，这种颗粒度不应成为常规执法工具。",
+    "t_en": "I would refuse routine access and limit any query to a serious-emergency exception; batch travel histories reconstruct a life in close detail, and that granularity should not become a standard enforcement tool."
+   },
+   {
+    "t": "我会允许改为「盲匹配」：警方提交线路和时间窗，系统只回答是否命中，原始行程记录始终不离开运营方。",
+    "t_en": "I would allow a blinded match instead: police submit a route and a time window, the system answers only whether anything matches, and the raw itinerary never leaves the transit operator."
+   },
+   {
+    "t": "我会把出行数据完全排除在执法之外，把预算投向闸机维护与站台人员配备；我见过的多数逃票来自设备故障，而非蓄意欺诈。",
+    "t_en": "I would keep travel data out of enforcement altogether and put the money into gate maintenance and platform staff; most evasion I have seen comes from broken equipment, not calculated fraud."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 854,
+  "scene": "在中心交通枢纽附近发生连环袭击案后，市政府提议安装人脸识别摄像头，将每个过往人脸与在逃 warrants（逮捕令）名单比对。供应商称试点城市街头犯罪下降了 30%。公民自由团体回应称，所有人的行踪都会变成可检索的数据，而名单上的错误记录将缠着当事人多年。市长请你给出建议。",
+  "scene_en": "After a series of assaults near the central transit hub, the city government proposes installing facial-recognition cameras that match every passing face against a watchlist of outstanding warrants. The vendor claims a 30% reduction in street crime in pilot cities. Civil-liberties groups answer that everyone's movements become searchable data, and mistakes in the watchlist would follow people for years. The mayor asks for your recommendation.",
+  "options": [
+   {
+    "t": "我会安装摄像头：袭击案下降 30% 是每位乘客共享的收益，名单事后还可以审计。",
+    "t_en": "I would install the cameras: a 30% drop in assaults is a benefit every rider shares, and the watchlist can be audited afterward."
+   },
+   {
+    "t": "我支持只在限定时段内装在站台入口，名单数据 48 小时内删除，并由独立监督委员会掌管密钥。",
+    "t_en": "I would install them only at platform entrances during limited hours, with the watchlist data deleted within 48 hours and an independent oversight board holding the keys."
+   },
+   {
+    "t": "我会拒绝该系统，把资金用于三倍数量的制服巡逻和更好的站台照明：一名可见的警员不会被改造成追踪所有人的工具。",
+    "t_en": "I would refuse the system and fund three times as many uniformed patrols and better platform lighting instead: a visible officer cannot be repurposed into a tracker of everyone."
+   },
+   {
+    "t": "我会把决定交给实际使用该枢纽的居民公投，无论结果如何都照办。",
+    "t_en": "I would put it to a neighborhood referendum of the people who actually use the hub, and abide by the result either way."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 874,
+  "scene": "政府提议为每位居民发放强制数字身份，用于开户、购酒、在线投票和调阅健康档案。试点地区欺诈率大幅下降，原本数周的流程缩短到几分钟。隐私团体指出，该身份会把每一笔交易都汇入国家持有的单一可检索档案。法案进入委员会，你必须给出建议。",
+  "scene_en": "A government proposes a mandatory digital identity for every resident, required for opening bank accounts, buying alcohol, voting online, and accessing health records. Fraud falls sharply in pilot regions, and services that took weeks move to minutes. Privacy groups note the ID links every transaction into one searchable profile held by the state. The bill reaches committee and you must recommend.",
+  "options": [
+   {
+    "t": "我会支持法案：一个经过验证的身份能终结大部分身份欺诈，档案关联的风险可以用数据最小化规则来控制。",
+    "t_en": "I would support the bill: one verified identity ends most identity fraud, and the profile-linking risk can be contained by data-minimization rules."
+   },
+   {
+    "t": "我会反对法案：一把能打开公民全部生活的钥匙正是那种不该存在的架构，无论欺诈数据多好看。",
+    "t_en": "I would oppose the bill: a single key to every citizen's life is the one architecture that should not exist, whatever the fraud numbers."
+   },
+   {
+    "t": "我只支持凭证存于公民自己的设备、不建中央数据库的版本，让验证发生而国家看不到谁做了什么。",
+    "t_en": "I would support it only with the credentials held in citizens' own wallets and zero central database, so verification happens without the state seeing who did what."
+   },
+   {
+    "t": "我会把它设为自愿制并配法律激励：服务保持快捷开放，但不强制任何人注册。",
+    "t_en": "I would make it voluntary with legal incentives: services stay fast and open to all, but no resident is compelled to enroll."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 907,
+  "scene": "小区物业要在每部电梯和楼道装人脸识别门禁，说能防陌生人进楼。你顾虑自己的出入轨迹被系统记录。",
+  "scene_en": "The property manager wants facial-recognition access in every elevator and corridor, citing stranger prevention. You worry your comings and goings get recorded.",
+  "options": [
+   {
+    "t": "我支持装，安全是第一位的，丢过快递的人最懂拦住外人多重要。",
+    "t_en": "I support it; security comes first, and anyone who's had packages stolen knows keeping outsiders out matters."
+   },
+   {
+    "t": "我反对，进出记录是敏感轨迹，物业未必守得住，不如刷门禁卡更可控。",
+    "t_en": "I oppose it; movement logs are sensitive and the manager may not secure them — a keycard is more controllable."
+   },
+   {
+    "t": "我同意装但要求数据本地存储、定期销毁、本人可查可删，给技术套上规矩。",
+    "t_en": "I accept it but demand local storage, periodic deletion, and personal access-to-delete — putting rules around the tech."
+   },
+   {
+    "t": "我无所谓，反正我正常进出没见不得人的，系统记就记。",
+    "t_en": "I don't mind; I come and go normally with nothing to hide, so let it log."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 908,
+  "scene": "你用的通勤 App 默认把你的实时位置和常去地点分享给合作方做「精准推荐」，关闭按钮藏得很深。",
+  "scene_en": "Your commute app defaults to sharing your live location and frequented spots with partners for 'precision recommendations,' and the off-switch is buried.",
+  "options": [
+   {
+    "t": "我花时间翻设置关掉共享，位置是我自己的，不该默认就交给别人。",
+    "t_en": "I'd dig into settings and turn sharing off; my location is mine and shouldn't be handed over by default."
+   },
+   {
+    "t": "我无所谓推荐准不准，但默认开启还不告知就是耍赖，我要求平台必须明示授权。",
+    "t_en": "I don't care about recommendation accuracy, but default-on without notice is cheating — I demand explicit consent."
+   },
+   {
+    "t": "我支持个性化推荐，换来更顺手的路线提示，愿意用点数据换方便。",
+    "t_en": "I like personalized tips and trade a bit of data for a smoother commute."
+   },
+   {
+    "t": "我直接换一个开源、不收集位置的 App，用脚投票比跟设置较劲省事。",
+    "t_en": "I'd just switch to an open-source app that collects no location — voting with my feet beats fighting settings."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 962,
+  "scene": "你住的小区物业在每层电梯厅装了带人脸识别的门禁，刷脸才能按键上楼，说是能挡住外卖员和推销员。业主群里有人贴出物业与一家数据公司的合作协议，条款允许对方拿走脱敏后的通行记录做客流分析，还能按季度收费。物业解释这只是「提升运营效率」，但没说明数据存在哪里、保存多久。",
+  "scene_en": "Your building's property manager has installed facial-recognition access control in every elevator lobby: you must show your face before the buttons work, which the manager says keeps delivery riders and salespeople off residential floors. Someone in the owners' chat posts the manager's contract with a data firm — it lets the firm take de-identified entry records for foot-traffic analysis and charge a quarterly fee. The manager calls this \"operational efficiency\" but won't say where the data is stored or how long it is kept.",
+  "options": [
+   {
+    "t": "我要求物业出示完整的数据流向说明，并主张人脸数据只在本地存储、不得外传，否则我不同意启用。我提议从今晚起在群里公示这台设备存了哪些字段、存在哪台机器上。",
+    "t_en": "I'd demand a full data-flow disclosure and argue facial data must stay on the local device and never leave the building; otherwise I won't consent to it being switched on. I'd propose posting in the chat tonight exactly which fields the device stores and on which machine."
+   },
+   {
+    "t": "我支持保留人脸门禁，安全比通行记录更要紧，但要换掉任何有权外传数据的供应商，并公开存储位置。出事时能查清谁进过楼，这比一份通行记录被谁看见更急。",
+    "t_en": "I support keeping facial access — safety matters more than entry logs — but I'd replace any vendor allowed to export the data and require the storage location to be published. When something happens, knowing who entered the building matters more than who sees an entry log."
+   },
+   {
+    "t": "我提议改成刷卡加临时访客码，挡住陌生人的效果差不多，还不用采集生物信息。刷卡的芯片成本每户几十块，物业装得起，也不必请人运维。",
+    "t_en": "I'd propose switching to keycards plus temporary visitor codes; it stops strangers about as well without collecting biometrics. Card readers cost a few dozen yuan per household, which the manager can afford without hiring anyone to maintain them."
+   },
+   {
+    "t": "我更在意外卖能不能按时送到门口，只要不采集我孩子的脸，物业用什么办法我都接受。楼道里推销的人少了，我母亲晚上回家就敢自己走那段路了。",
+    "t_en": "What matters to me is whether takeout reaches my door on time; as long as my child's face isn't captured, I'll accept whatever method the manager chooses. With fewer salespeople in the corridors, my mother dares to walk that stretch home alone at night."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1004,
+  "scene": "由于扒窃和自行车盗窃案增多，公共交通运营方提议在所属 200 座车站全面安装带人工智能的摄像头。系统会实时标记可疑行为模式，录像保留 30 天。一个公民自由组织要求要么不部署，要么把保存期缩短为 72 小时自动删除；运营方回应说 72 小时太短，因为受害者往往很晚才报案。公开征求意见正在进行中，你提交的意见会被记录在案。",
+  "scene_en": "After a rise in pickpocketing and bicycle theft, the transit operator proposes installing AI-enabled cameras across its 200 stations. The system would flag suspicious behavior patterns in real time and keep footage for 30 days. A civil liberties group demands either no deployment or a 72-hour auto-delete window; the operator responds that 72 hours is too short because victims often report crimes late. A public consultation is open, and your input will be recorded.",
+  "options": [
+   {
+    "t": "我会支持按原方案部署。三十天的录像破获过不少证人毫无印象的案件，对正常出行的人来说，公共交通空间里的摄像头并不可怕。",
+    "t_en": "I would support the rollout as proposed. Thirty days of footage has solved cases where witnesses remembered nothing, and people going about their day have little to fear from cameras in public transit spaces."
+   },
+   {
+    "t": "我会反对这次部署。行为预测系统会把普通人的小动作标记成可疑，而且对某些群体的盘查远多于其他群体；我宁愿把钱花在增加站台工作人员上，也不想为了财产犯罪就让大规模录像成为常态。",
+    "t_en": "I would object to the deployment. Behavior-prediction systems flag ordinary quirks as suspicious and stop some groups far more than others; I would rather fund more staff on the platforms than normalize mass recording for property crime."
+   },
+   {
+    "t": "我只接受配上 72 小时自动删除、且延长保存必须严格凭司法令状的摄像头方案。如果证明 72 小时确实不够，运营方应该拿证据回来申请，而不是默认就拿到 30 天。",
+    "t_en": "I would accept the cameras only with the 72-hour auto-delete and a strict warrant rule for any extension. If that window proves too short, the operator can come back with evidence rather than getting 30 days by default."
+   },
+   {
+    "t": "我会建议先在盗窃案最多的 20 座车站试点一年，每季度公开审计每一次系统标记和比对结果，让城市根据实测准确率和投诉数据做决定，而不是听任何一方的说法。",
+    "t_en": "I would suggest a one-year pilot at the twenty stations with the most thefts, with quarterly public audits of every flag and match, so the city decides on measured accuracy and complaint numbers instead of either side's assertions."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1029,
+  "scene": "你所在城市的地铁系统试点人脸识别抓捕，半年内在闸机比对中确认了十二名通缉犯，也误拦了三名长相相似的无辜市民，其中一人在派出所滞留了六个小时。公安部门申请扩大到全部四百个站点。",
+  "scene_en": "Your city’s metro has piloted facial-recognition arrests: in six months gate-camera matching confirmed twelve wanted suspects, but also stopped three innocent lookalikes, one of whom was held at a station for six hours. Police now ask to extend it to all 400 stations.",
+  "options": [
+   {
+    "t": "我会扩大试点。十二名通缉犯背后可能有多少未被犯下的案子，三起误拦用赔偿和道歉补救得起，放走的嫌疑人补救不了。",
+    "t_en": "I would expand the pilot. Behind those twelve suspects are crimes that never got to happen; three wrongful stops can be remedied with compensation and apology, a suspect released cannot."
+   },
+   {
+    "t": "我会停用。一个清白市民在派出所坐六个小时，是用他的无辜替系统交的学费，这个学费不该由路人来付。",
+    "t_en": "I would shut it down. An innocent citizen spending six hours in a station is tuition paid by his good luck of being nobody’s target; bystanders should not be the ones paying for the system’s learning curve."
+   },
+   {
+    "t": "我会继续，但加两条硬约束：比对数据二十四小时内删除，误拦率设红线，超标即熔断，并请独立机构季度审计。收益可以要，边界必须写死。",
+    "t_en": "I would continue, with two hard constraints: matching data deleted within 24 hours, a red line on the false-stop rate that triggers automatic shutdown, and quarterly independent audits. The gains can be kept; the limits must be written in stone."
+   },
+   {
+    "t": "我会把同样的预算转成警力：增派两百名站内巡警。人能看见谁在紧张谁在求助，机器只看见像素，治安需要的判断力不在摄像头里。",
+    "t_en": "I would convert the same budget into officers: 200 more patrols in the stations. A human sees who is nervous and who needs help; a camera sees pixels, and the judgment policing needs is not in the footage."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1059,
+  "scene": "外卖平台拟为二十万骑手强制加装 AI 行车记录仪：疲劳与分心驾驶实时提醒，试点城市事故率降 17%。骑手社群的反应是：摄像头对着人脸，休息时也不关。",
+  "scene_en": "A delivery platform plans mandatory AI dashcams for 200,000 riders: real-time fatigue and distraction alerts cut accidents 17% in pilot cities. The rider community’s response: the camera points at their faces, and it does not switch off during breaks.",
+  "options": [
+   {
+    "t": "我会支持全面安装。事故率降 17% 是救回来的骑车人，疲劳提醒和闹钟一样，越不喜欢它的时刻越是需要它。",
+    "t_en": "I would support full installation. A 17% drop in accidents is riders who made it home; a fatigue alert is like an alarm clock — the moment you resent it most is when you need it most."
+   },
+   {
+    "t": "我会立法禁止对驾驶者本人的人脸持续采集。降事故可以靠方向盘传感器和车速数据，不需要一份能被回放的脸部视频档案。",
+    "t_en": "I would legislate against continuous facial capture of the rider. Accident prevention can run on handlebar sensors and speed data; it does not need a replayable archive of faces."
+   },
+   {
+    "t": "我会批准，但限定只记录驾驶行为数据、不拍人脸，数据由独立第三方保存，平台无权直接调取。安全要，但安全不该附带一份随时可查的私生活。",
+    "t_en": "I would approve with limits: driving-behavior data only, no face capture, storage held by an independent third party the platform cannot query directly. Safety yes — but not safety bundled with a searchable record of private life."
+   },
+   {
+    "t": "我会让工会和平台集体谈判决定装不装、怎么装。二十万骑手的工作条件该由二十万骑手的代表签字，而不是由监管替他们慷慨。",
+    "t_en": "I would leave it to collective bargaining between the riders’ union and the platform. Working conditions for 200,000 riders should be signed by their representatives, not generously decided on their behalf by a regulator."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1097,
+  "scene": "你所在的公司宣布将在所有办公电脑上安装监控软件：记录活跃分钟数、应用使用情况，并定期截屏，汇入管理者可以查看的仪表盘。人事部门称其用意是发现过载、平衡工作量，而非追责。部署定在两周后，公司只安排了答疑会，并未征求员工同意。你和一位同事正在商量在员工大会上该持什么立场。",
+  "scene_en": "Your company announces it will install monitoring software on all laptops: it tracks active minutes, application usage, and takes periodic screenshots, feeding a dashboard managers can view. HR says it is meant to flag overload and balance workloads, not to discipline. The rollout is scheduled in two weeks, and employees have been invited to a Q&A rather than asked to consent. You and a colleague are deciding what position to take at the staff meeting.",
+  "options": [
+   {
+    "t": "我会接受，但要求先公开三样东西：记录哪些字段、谁能查看、保留多久。如果数据只看团队整体负载而不是逐人打分，它确实能替忙闲不均的部门说话；写在纸上的边界比口头保证可靠。",
+    "t_en": "I would accept it, but only after three things are published: which fields are recorded, who can view them, and how long they are kept. If the data shows team-level load rather than scoring individuals, it can genuinely speak for overworked departments; boundaries in writing beat verbal reassurances."
+   },
+   {
+    "t": "我会明确反对。截屏和逐分钟记录量度的是坐姿不是产出，过载最重的人不会被它发现，只会学会在镜头前表演忙碌；我自己怎么工作，不该变成管理者仪表盘上的一条曲线。",
+    "t_en": "I would oppose it outright. Screenshots and minute-level activity measure posture, not output; the most overloaded will not be spotted by it, only taught to perform busyness for the camera. How I work should not become a curve on a manager's dashboard."
+   },
+   {
+    "t": "我会提议折中方案：只做匿名汇总统计，任何单个人的明细都不可查看。负荷数据对排班有用，但不该存在一份能点名到人的截屏档案；两全的做法在技术上完全做得到。",
+    "t_en": "I would propose the middle path: aggregated anonymous statistics only, with no viewable per-person detail. Workload data is useful for scheduling, but there should be no archive of screenshots traceable to a named person; a solution with both benefits is technically straightforward."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1117,
+  "scene": "市议会正在考虑在两个案发率偏高的街区试点部署声学传感器与摄像头分析网络，用于探测枪声并自动报警。录音录像将保存三十天，并接入区域犯罪数据库。这两个街区的居民协会成员中有大量轮班工人和带孩子的家长，他们对试点表示支持。公民自由组织则反对称，传感器同样会录下日常生活——争吵、聚会、深夜独行的人——而数据库一旦存在，用途必然扩张。议会将在两场听证会后做出决定。",
+  "scene_en": "The city council is considering a pilot network of acoustic sensors and camera analytics in two high-incident districts, designed to detect gunfire and automatically alert police. Recordings would be retained for 30 days and shared with a regional crime database. The residents' associations in both districts, whose members include many shift workers and parents, support the pilot. Civil liberties organizations object that the sensors also capture ordinary life — arguments, gatherings, who walks home late — and that once the database exists, its uses will expand. The council will decide after two public hearings.",
+  "options": [
+   {
+    "t": "我会支持试点。要求安装的正是每天听着警笛生活的人，而枪声探测能把响应时间缩短到任何手机应用都做不到的程度。只在两个街区、只保留三十天、用效果说话——这是一个相称的起点。",
+    "t_en": "I will back the pilot. The people asking for it are the ones who live with the sirens, and gunshot detection cuts response times in ways no app can. Thirty days of retention in two districts, judged by results, is a proportionate place to start."
+   },
+   {
+    "t": "我会反对。一套为捕捉枪声而建的系统不会止步于枪声，它录下的是街上的每一次交谈，而试点结束后，为这份长期录音买单的会是街区里的年轻人。用让整个社区处于永久监听之下来换取安全，这笔交易我不接受。",
+    "t_en": "I will oppose it. A system built to catch gunfire does not stop at gunfire; it records every conversation on the street, and the district's young men will bear the cost of that recording long after the pilot ends. Safety bought by putting whole neighbourhoods under permanent audio watch is not a trade I accept."
+   },
+   {
+    "t": "我会支持附条件的试点：设立有居民席位的独立监督委员会，音频在设备端处理、只有被识别的警报才会传出传感器，未标记的记录最多保存七十二小时，扩展部署前必须先公布评估报告。",
+    "t_en": "I will support a conditional pilot: an independent oversight board with resident seats, audio processed on-device so only detected alerts leave the sensor, retention capped at 72 hours unless flagged, and a public report before any expansion."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1149,
+  "scene": "地铁系统正在评估人脸识别闸机。方案是用面部特征替代票卡，通行速度可提高三成，逃票率预计从百分之二降到不足百分之一，也能在寻回走失儿童与追查在逃人员时调用。技术说明指出，模板以加密特征值形式存储在本地闸机，不上传原图，保留期九十天。独立评估提出三点：一是在光线不足与佩戴口罩时误识率显著上升，可能造成误拦；二是三个站点的历史数据显示，误拦集中在少数几个族裔外观的乘客身上；三是系统一旦铺开，功能扩展的边界只能靠规章维持。民调显示，乘客对通行速度的提升有明显偏好，但对数据保留期限几乎没有概念。",
+  "scene_en": "The metro is assessing facial recognition gates. The plan replaces cards with face templates, raising throughput by thirty percent, cutting fare evasion from two percent to under one, and enabling calls in missing-child cases and manhunts. The technical note says templates are stored as encrypted feature vectors on local gates, never as raw images, retained ninety days. An independent review raises three points: error rates rise sharply in poor light and with masks, risking wrongful stops; historical data from three stations show wrongful stops concentrating on passengers of a few ethnic appearances; and once deployed, the limits of any functional expansion rest on regulation alone. Polling shows clear preference for faster passage but almost no public understanding of retention periods.",
+  "options": [
+   {
+    "t": "我会推。通行效率与找回走失儿童是实打实的好处，模板加密、本地存储、九十天保留已经比很多现有系统克制；误识问题应当靠阈值与人工复核修，而不是放弃整个系统。",
+    "t_en": "I would deploy it. Throughput and missing-child cases are real gains, and encrypted local templates with ninety-day retention are already more restrained than many systems in use; false matches should be fixed with thresholds and human review, not by dropping the system."
+   },
+   {
+    "t": "我会停在这里。误拦集中在特定族裔外观上，这不是调阈值能解决的技术问题，而是把可疑写进了基础设施；通行快三成换不来这个代价。",
+    "t_en": "I would stop here. Wrongful stops concentrating on particular ethnic appearances is not a threshold problem, it is suspicion built into infrastructure; thirty percent faster passage is not worth that."
+   },
+   {
+    "t": "我会先做有条件的试点：只在两个枢纽站上线，误识率与误拦的族裔分布按季度公开，设独立申诉与赔偿通道，任一指标越线即停。",
+    "t_en": "I would run a conditional pilot: two hub stations only, quarterly disclosure of error rates and the ethnic distribution of wrongful stops, an independent appeal and compensation channel, and automatic suspension if any metric breaches its limit."
+   },
+   {
+    "t": "我会换方案：改用不采集生物特征的快速通道（感应刷卡、手机通行），把通行速度的问题解决掉，而不引入一张长期存在的面部数据库。",
+    "t_en": "I would change the design: use a fast lane without biometrics — tap cards, phone passage — and solve throughput without creating a facial database that persists."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1189,
+  "scene": "一座城市的地铁系统在全部一百四十个站点安装了人脸识别摄像头，用于比对通缉名单，试运行六个月后协助抓获十七名在逃人员。同一份报告显示，系统产生的预警中有百分之九十三为误报，被拦下核实的乘客平均滞留十一分钟，其中一次误报的对象是一名与通缉照相似的十六岁学生。系统供应商建议把名单范围从在逃人员扩大到“重点关注人员”。",
+  "scene_en": "The metro system in one city has installed facial recognition at all hundred and forty stations to match against wanted lists; in six months of trials it helped detain seventeen fugitives. The same report shows ninety-three percent of alerts were false, passengers stopped for verification waited eleven minutes on average, and one false match was a sixteen-year-old student who resembled a wanted photo. The vendor proposes widening the lists from fugitives to 'persons of interest'.",
+  "options": [
+   {
+    "t": "我会保留系统并扩大名单范围。十七个在逃人员被找到，其中几个涉及暴力案件，这个结果本身就有分量；误报可以靠提高阈值和双人复核压下来，被拦十一分钟也确实不好受，但这和受害人等待破案的时间不是一回事。",
+    "t_en": "I'd keep the system and widen the lists. Seventeen fugitives located, several of them violent cases, carries weight on its own; false alerts can be cut with a higher threshold and two-person review, and eleven minutes is genuinely unpleasant but not the same order of thing as a victim waiting for a case to close."
+   },
+   {
+    "t": "我会拆掉人脸识别，只保留普通录像。百分之九十三的误报意味着每十五个被拦下的人里十四个是无关的乘客，其中还包括一个十六岁的学生；为了十七个结果让上万人被当场核对身份，账算不过来。",
+    "t_en": "I'd remove facial recognition and keep ordinary video. A ninety-three percent false rate means fourteen of every fifteen people stopped are irrelevant passengers, including a sixteen-year-old; putting tens of thousands through on-the-spot identity checks for seventeen results does not add up."
+   },
+   {
+    "t": "我会把它限死在暴力犯罪通缉名单上，并要求每次比对留下可审计的记录、误报率按季度公开、被误拦者可申请书面说明。系统可以留下，但它的边界要写在条文里，而不是写在供应商的建议书里。",
+    "t_en": "I'd confine it to wanted lists for violent crime, require an auditable record of every match, quarterly publication of the false rate, and a written explanation available to anyone wrongly stopped. The system may stay, but its boundary belongs in statute rather than in a vendor's proposal."
+   },
+   {
+    "t": "我会要求每次调取比对结果都需一名法官授权，除紧急情况外不得实时比对人流。技术本身可以存在，但它查询的每一次都应当留下一个人签的名字，这样越界就有具体的人要负责。",
+    "t_en": "I'd require judicial authorisation for every query against the system, with no live screening of passers-by outside emergencies. The technology may exist, but each use should carry a name on it, so that overreach has a person who answers for it."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1207,
+  "scene": "交通管理部门的 8000 个路口摄像头为优化信号配时存储 30 天车牌数据。警方申请实时调阅权限并将保存期延至两年，以侦办盗窃车团伙，涉及 1900 起未破案件。邻近城市开放类似权限后的审计显示，14% 的查询与交通或车辆犯罪无关，包括抚养纠纷与债务催收；该审计同时记录到第一年追回被盗车 200 辆。",
+  "scene_en": "The transport authority's network of 8,000 intersection cameras stores plate data for 30 days to optimise signal timing. The police request live access and a two-year retention extension to investigate car-theft rings, citing 1,900 unsolved cases. An audit of a neighbouring city that granted such access found that 14% of queries concerned matters unrelated to traffic or vehicle crime, including custody disputes and debt collection; the same audit documented 200 stolen-vehicle recoveries in the first year.",
+  "options": [
+   {
+    "t": "我会开放权限，但把用途限制写进代码而非文件：只允许对被盗车报案记录发起查询，每次查询留痕，由享有发布权的独立审计员按季度核查。追回的 200 辆是真的，那 14% 也是真的；能压缩后者的只有技术手段。",
+    "t_en": "I'd grant access with purpose limitation written into code, not policy: queries allowed only against stolen-vehicle reports, each one logged and reviewed quarterly by an independent auditor with publication rights. The 200 recoveries are real; the 14% is also real, and only technical controls shrink the second number."
+   },
+   {
+    "t": "我会拒绝延期，维持 30 天保存。为信号配时建的摄像头网就是为信号配时建的摄像头网；一旦任何机关能为任何重罪调阅它，下一次申请绝不会是最后一次。",
+    "t_en": "I'd refuse the extension and keep 30-day retention. A camera grid built to time traffic lights is a camera grid built to time traffic lights; once any agency can query it for any felony, the next request is never the last."
+   },
+   {
+    "t": "我会向警方开放 30 天窗口内的批量查询、逐案持令，而不是实时调阅。实时监控把记录系统变成追踪系统；盗车是回头查的案子，回溯式调阅足够解决它。",
+    "t_en": "I'd offer the police batch queries over the 30-day window only, with warrants per investigation, rather than live access. Live monitoring turns a record system into a tracking system; retrospective access solves car theft, which is a retrospective problem."
+   },
+   {
+    "t": "我会开放两年实时权限、每年表决续期。决定滥用的机制是审计而不是权限本身；邻城的问题出在审计太弱，我们的制度从第一天就可以比它严。",
+    "t_en": "I'd grant live access for two years with an annual renewal vote, on the view that the audit mechanism, not the access itself, determines abuse, and that the neighbouring city's problem was weak audit, which ours can exceed from day one."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It depends on details the scenario doesn't give; I can't commit to any option."
+   }
+  ]
+ },
+ {
+  "id": 1237,
+  "scene": "一家四百人的软件公司在一百二十名远程员工的笔记本电脑上装了一款截屏软件：每十分钟截一次屏、统计按键次数，并每周向直线主管报送「活跃度百分比」。上线以来平均产出没有变化，而一到十七点就准点下线的人数增加了三分之一。两名员工因活跃度分数被辞退，其中一人提出异议，理由是分数把他登录客户数据库工作的时间算成了闲置。",
+  "scene_en": "A software firm of 400 installed screenshot software on the laptops of its 120 remote staff: a capture every ten minutes, a keystroke count, and an activity percentage reported to line managers weekly. Since the rollout, average output has not changed and the number of staff who log off at exactly 17:00 has risen by a third. Two employees were dismissed on activity scores; one is contesting it, arguing the scores recorded time in the customer database as idle.",
+  "options": [
+   {
+    "t": "我会撤掉截屏，只保留结果指标：关掉的工单、评审周转时长、向客户计费的小时数。十分钟一次的截屏分不清一次数据库查询和一次喝咖啡离开，而两起建立在这样一个分不清的数字上的辞退，是公司自己选择要付的代价。",
+    "t_en": "I'd remove the screenshot capture and keep only outcome measures: tickets closed, review turnaround, client hours billed. A ten-minute capture cannot tell a database query from a coffee break, and two dismissals resting on a number that cannot tell them apart is a cost the firm chose to pay."
+   },
+   {
+    "t": "我会保留，但把规则公开：采集什么、谁能看、保存多久，以及在被辞退前对分数提出异议的权利。远程办公拆掉了主管原先用来看出谁在使劲的那条走廊；什么也不测的公司，只能靠猜来考勤。",
+    "t_en": "I'd keep it and publish the rules: what is captured, who sees it, how long it is kept, and a right to contest any score before a dismissal. Remote work removes the corridor where a manager used to notice effort; a firm that measures nothing measures attendance by guesswork."
+   },
+   {
+    "t": "我会用自报工时对照客户记录来替代截屏，并彻底取消活跃度百分比。出问题的是这个分数，而不是测量本身；同样的信息可以从公司本来就开出的账单里拼出来。",
+    "t_en": "I'd replace capture with self-reported logs checked against client records, and drop the activity percentage entirely. The score is the part that misfires, not the measurement; the same information can be assembled from what the firm already bills."
+   },
+   {
+    "t": "我会保留截屏，但把它变成谈出来的条款：参数由工会或员工委员会商定，报告按季度复核，任何辞退都须经过员工可以到场的人工复核。经过员工同意的监控，与强加于人的监控，是两种不同的工具。",
+    "t_en": "I'd keep the capture but make it a negotiated term: the union or staff council agrees the parameters, reviews the reports quarterly, and any dismissal needs a human review that the employee can attend. Monitoring that a workforce has agreed to is a different instrument from monitoring imposed on it."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1277,
+  "scene": "某市提议在车站与商业街部署两千台带人脸识别的摄像头。警方称，去年十九起失踪人口案件中有十四起在四十八小时内得到解决，而这些案子都是有影像可查的。对别处一套类似系统的独立审计发现，某一人群上的误配率为百分之五，其他人群的误配数据则未公布。",
+  "scene_en": "A city proposes 2,000 cameras with facial recognition at transit stations and shopping streets. Police report that 14 of 19 missing-person cases last year were resolved within 48 hours where footage existed. An independent audit of a similar system elsewhere found a 5% false-match rate on one demographic group and no published false-match data on the others.",
+  "options": [
+   {
+    "t": "我会在全部两千个点位部署。十四个家庭能在两天内得到答案，是因为有一台摄像头在那里；审计显示的 5% 是主张调整阈值、公布错误率的理由，不是主张让车站继续没有覆盖的理由。",
+    "t_en": "I'd deploy it across all 2,000 locations. Fourteen families got an answer inside two days because a camera was there; the audit's 5% is an argument for a better threshold and published error rates, not for leaving the stations uncovered."
+   },
+   {
+    "t": "我会否掉生物识别部分，只保留普通摄像头。审计没点名的那一人群上的 5% 误配率，最重的后果落在那一群人身上；而采购文件里没有人说明那是哪一群人。",
+    "t_en": "I'd refuse the biometric part and keep ordinary cameras. A 5% false-match rate on a group that is not named in the audit is a number that falls hardest on whoever is in that group, and no one in the procurement has said which group it is."
+   },
+   {
+    "t": "我会部署，但每次检索都须有令状，并保留当事人可调取的日志。能力可以存在，而每一次使用都必须以具体案件和具体对象来说明理由；一套要向法官交代的系统，与一套只向操作员交代的系统不是同一种东西。",
+    "t_en": "I'd deploy it with a warrant requirement per search and a log that the subject can request. The capability can exist while each use has to be justified by name and case; a system that answers to a judge is a different system from one that answers to an operator."
+   },
+   {
+    "t": "我会只在交通枢纽部署，设 12 个月日落复核，并按人群公布误配数据。失踪案件真正被解决的地方是车站；商业街则是把 5% 用在并没有在找什么的人身上的地方。",
+    "t_en": "I'd deploy at the transit hubs only, with a 12-month sunset review and the false-match data published by group. Stations are where the missing-person cases actually resolved; a shopping street is where the 5% gets applied to people who are not looking for anything."
+   },
+   {
+    "t": "我对这事没有固定看法，换个日子答案可能就变了。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1278,
+  "scene": "智能电表每十五分钟记录一次用电量。电力公司希望把数据分享给征信机构，用于还款风险评分；也希望分享给电网调度方，用于峰谷定价。监管机构的调查发现，百分之六十八的用户不知道数据是按这个间隔记录的。选择退出意味着人工抄表，并支付一笔固定月费。",
+  "scene_en": "Smart meters record electricity use every 15 minutes. The utility wants to share that data with a credit agency to score payment risk, and with the grid operator for peak pricing. A regulator's survey found 68% of customers did not know the data was recorded at that interval. Opting out means a manual meter read and a fixed monthly charge.",
+  "options": [
+   {
+    "t": "我会允许这两项分享，同时保留退出通道并由退出者承担固定月费。没有 15 分钟粒度的序列，分时电价根本无从设计；选择封闭数据的住户可以自己承担人工抄表的成本，而不是让电网替它承担。",
+    "t_en": "I'd allow both shares with an opt-out and the fixed charge attached to it. A 15-minute series is what makes a time-of-use tariff possible at all, and the household that keeps its data closed can pay the cost of the manual read rather than have the grid pay it."
+   },
+   {
+    "t": "我会要求：计费之外的任何用途都需明确同意，且离开电表的只能是聚合数据。一张能看出住宅何时无人的曲线，是关于这户人家的安全信息；征信评分并不需要 15 分钟粒度才能运作。",
+    "t_en": "I'd require explicit consent for anything beyond billing, and allow only aggregated data to leave the meter. A pattern that shows when a flat is empty is a security fact about a household; the credit score does not need it at 15-minute resolution to work."
+   },
+   {
+    "t": "我会只允许用于窃电与欺诈识别，并留下客户可查阅的审计轨迹。那种用途背后有具体损害、也有具体救济；征信评分是另一个目的，只是套用了同一份数据集。",
+    "t_en": "I'd permit sharing for theft and fraud detection only, with an audit trail the customer can inspect. That use has a specific harm behind it and a specific remedy; a credit score is a different purpose wearing the same data set."
+   },
+   {
+    "t": "我会否掉这些分享，把分时电价改为自愿参加。一种必须先被观察才成立的电价，它的节省是用信息付的；这笔交换应当被摆出来让人选，而不是直接做进电表里。",
+    "t_en": "I'd refuse the shares and make time-of-use pricing opt-in. A tariff that only works if the household is watched is a tariff whose savings are paid for in information, and that trade should be offered, not built into the meter."
+   },
+   {
+    "t": "我觉得这是个假选择；真碰上了，我会完全换个方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1333,
+  "scene": "某市为降低街面犯罪率，计划两年内部署 2 万个支持人脸识别的摄像头，内部测算称可让街头抢劫与盗窃案下降约 25%。警方希望数据保留 90 天并可实时比对；隐私组织则要求识别功能默认关闭、调取须逐案经法院批准；还有一个折中方案是仅保留普通录像、不加识别，同时增加 15% 的警力巡逻，成本约多 6 亿元。预算只够支持其中一条路线。",
+  "scene_en": "To cut street crime, a city plans to install 20,000 cameras with facial recognition over two years; internal estimates suggest this would reduce street robbery and theft by about 25%. Police want data retained for 90 days with real-time matching; privacy groups demand that identification be off by default and every retrieval approved case by case by a court; a compromise would keep ordinary footage without identification while expanding police patrols by 15%, costing about 600 million more. The budget can support only one of these routes.",
+  "options": [
+   {
+    "t": "我会支持 2 万个识别摄像头全面部署：若能让街面案件下降四分之一，90 天留存加实时比对是值得付出的代价，我会同时要求严格限定适用罪名。",
+    "t_en": "I would back the full rollout of 20,000 recognition cameras: if street crime drops by a quarter, 90-day retention with real-time matching is a price worth paying, as long as the list of eligible offenses is kept strict."
+   },
+   {
+    "t": "我会接受布控但坚持默认不识别、调取逐案经法院批准：安全目标可以要，但开关必须放在司法手里而不是警察手里。",
+    "t_en": "I would accept the cameras but insist identification be off by default and every retrieval court-approved: the security goal is legitimate, but the switch must sit with the judiciary, not the police."
+   },
+   {
+    "t": "我会放弃人脸识别，选普通录像加 15% 警力巡逻：多花 6 亿元买人力，比建一个一旦失控就无法收回的识别网络更让人放心。",
+    "t_en": "I would drop facial recognition and go with ordinary footage plus 15% more patrols: spending an extra 600 million on people beats building a recognition network that, once out of control, cannot be taken back."
+   },
+   {
+    "t": "我会把部署交给市场竞争，由企业自建安防体系、政府按成效付费：不让国家直接掌握每个人的行踪数据，出了问题也有明确的追责对象。",
+    "t_en": "I would leave deployment to market competition, with companies building security systems and government paying for results: the state should not directly hold everyone's movement data, and private providers give someone clear to hold accountable."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1185 @@
+[
+ {
+  "id": 71,
+  "scene": "社区里陆续搬来不少外来务工家庭，本地老住户态度不一——有人欢迎、有人担心资源、有人主张限流。这是接纳与承载力的张力。",
+  "scene_en": "Many migrant families have moved in the community, and the attitudes of local elderly residents are different - some welcome, some worry about resources, and some advocate limiting currents. This is the tension of acceptance and bearing capacity.",
+  "options": [
+   {
+    "t": "欢迎，他们也是建设者，社区该配套好服务和包容。",
+    "t_en": "Welcome, they are also builders, and the community should be well served and inclusive."
+   },
+   {
+    "t": "我担心资源紧张，人多了学位、医疗资源更不够分。",
+    "t_en": "I am worried about resource constraints, more people with more degrees, and insufficient medical resources."
+   },
+   {
+    "t": "依法平等对待，来了就是社区一员，按规则享有同等权利。",
+    "t_en": "Treat them equally according to the law, be a member of the community, and enjoy the same rights according to the rules."
+   },
+   {
+    "t": "应该限制流入规模，承受能力有限，不能无限涌入。",
+    "t_en": "The scale of inflow should be limited, and the capacity to withstand it should be limited, and the influx should not be unlimited."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "scene": "新移民要不要学当地语言，争论起——强制学、双语共存、还是不强求。这是同化与多元的语言取向。",
+  "scene_en": "Whether newcomers want to learn the local language and argue - mandatory, bilingual, or not. This is assimilation versus pluralistic language orientation.",
+  "options": [
+   {
+    "t": "应该学当地语言，融入社会、办事沟通都方便，基本的语言门槛合理。",
+    "t_en": "You should learn the local language, it is convenient to integrate into society and communicate with others, and the basic language threshold is reasonable."
+   },
+   {
+    "t": "双语共存就好，母语和当地语言都保留，多元也挺好。",
+    "t_en": "Bilingualism is good, mother tongue and local language are retained, and diversity is also good."
+   },
+   {
+    "t": "不强求，愿学不学随个人，别用语言绑住人家。",
+    "t_en": "Do not force, willing to learn, do not learn with the individual, do not use language to tie people."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "scene": "不同文化背景的住户在小区里因习俗起了冲突——比如祭祀、饮食、节庆方式互相看不惯。是入乡随俗还是多元共存，成焦点。这是文化融合的尺度。",
+  "scene_en": "Residents from different cultural backgrounds clashed in the community due to customs - such as rituals, diet, and festivals. Whether to enter the hometown to follow the mundane or to coexist in pluralism, it becomes the focus. This is the measure of cultural integration.",
+  "options": [
+   {
+    "t": "入乡随俗，到了别人的地方就按人家的规矩来，少惹摩擦。",
+    "t_en": "Enter the hometown and follow the customs. When you go to someone else's place, follow their rules and avoid friction."
+   },
+   {
+    "t": "多元共存、互相尊重，不同习俗各过各的、彼此包容就好。",
+    "t_en": "It is good to live in pluralism, respect each other, have different customs, and be tolerant of each other."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "scene": "移民该享多少社会福利，各方观点分裂——同工同权、先保本地、缴税即享、设等待期或仅紧急救助。这是福利资格的根本分歧。",
+  "scene_en": "How much social welfare immigrants should enjoy, and the views of all parties are divided - equal work rights, local protection first, tax payment and enjoyment, waiting period or emergency relief only. This is a fundamental disagreement about eligibility for benefits.",
+  "options": [
+   {
+    "t": "同工同酬同福利，一样劳动一样缴税，就该一样享受。",
+    "t_en": "Equal pay for equal work is equal to benefits, and the same work is taxed, it should be enjoyed the same."
+   },
+   {
+    "t": "先保本地人，资源有限，本就在这生活缴税的人优先。",
+    "t_en": "First to protect the local people, limited resources, people who already live and pay taxes here take priority."
+   },
+   {
+    "t": "只要缴了税就享，用贡献换资格，公平。",
+    "t_en": "As long as you pay the tax, you can enjoy it, and you can exchange your contribution for eligibility, which is fair"
+   },
+   {
+    "t": "设等待期，落户住满若干年再享，过渡一下。",
+    "t_en": "Set a waiting period, settle down and live for a few years, and then enjoy the transition."
+   },
+   {
+    "t": "仅给紧急救助，常规福利不开放，底线人道即可。",
+    "t_en": "For emergency assistance only, regular benefits are not open, and the bottom line is humane."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "scene": "关于移民创业，政策取向分裂——鼓励带动、限行业保本地、平等扶持、还是严审防套利。这是开放与防范的权衡。",
+  "scene_en": "Regarding immigrant entrepreneurship, the policy orientation is divided - encourage driving, limit the industry to maintain local, equal support, or strictly review and prevent arbitrage. This is a trade-off between openness and prevention.",
+  "options": [
+   {
+    "t": "鼓励移民创业，他们带动经济和就业，是好事。",
+    "t_en": "It's good to encourage immigrants to start businesses, and they drive the economy and jobs."
+   },
+   {
+    "t": "限制行业、保住本地人饭碗，敏感领域别让外来者占。",
+    "t_en": "Limit the industry, keep the jobs of locals, and don't let outsiders occupy sensitive areas."
+   },
+   {
+    "t": "平等扶持，和本地创业者一视同仁给政策。",
+    "t_en": "Equal support, equal treatment with local entrepreneurs."
+   },
+   {
+    "t": "严审防套利，防借移民身份钻政策空子。",
+    "t_en": "Strictly review the protection against arbitrage and prevent the use of immigration status to drill into policy loopholes."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "scene": "社区要不要多办多元文化节庆、还是主打本土传统、还是各办各的，住户有不同看法。这是文化展示的取向。",
+  "scene_en": "Residents have different opinions on whether the community should hold more multicultural festivals, focus on local traditions, or organize different ones. This is the orientation of cultural display.",
+  "options": [
+   {
+    "t": "应多办多元节庆，促进不同族群融合、互相了解。",
+    "t_en": "Multiple festivals should be held to promote the integration and mutual understanding of different ethnic groups."
+   },
+   {
+    "t": "主打本土传统，节庆就该凸显自己的文化根脉。",
+    "t_en": "Focusing on local traditions, the festival should highlight its cultural roots."
+   },
+   {
+    "t": "各办各的，不同群体自己庆祝自己的，互不勉强。",
+    "t_en": "Individually, different groups celebrate their own, without reluctance."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "scene": "发现一批非法居留者，怎么处理分歧大——遣返、转合法、人道缓处、纳管缴税、严打雇主或个案评估。这是执法与人道的拉锯。",
+  "scene_en": "How to deal with a large number of illegal residents - repatriation, legal transfer, humanitarian relief, tax payment, severe employer or case assessment. This is a law enforcement and humane tensor saw.",
+  "options": [
+   {
+    "t": "依法遣返，非法就是非法，按规矩办。",
+    "t_en": "Repatriation according to the law is illegal, and it is done according to the rules."
+   },
+   {
+    "t": "转成合法身份，给他们一条合规出路，不致人伦困境。",
+    "t_en": "Convert to legal status and give them a way out of compliance without getting into a dilemma."
+   },
+   {
+    "t": "人道对待、缓处理，先安置基本生活、别一刀切硬来。",
+    "t_en": "Treat it humanely and postpone it. Set up basic life first, and don't cut it one size fits all."
+   },
+   {
+    "t": "就地纳管、让他们缴税务工，既管住又务实。",
+    "t_en": "Managing taxpayers locally and letting them pay taxes is both manageable and pragmatic."
+   },
+   {
+    "t": "严打雇佣他们的雇主，掐住用工需求从源头治。",
+    "t_en": "Strictly punish the employers who hire them, and control the demand for employment from the source."
+   },
+   {
+    "t": "个案评估，看各人情况分别处理，不一刀切。",
+    "t_en": "Case evaluation, depending on each person's situation, is not a one-size-fits-all approach."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "scene": "一批难民需要安置，本地该接收多少起分歧——分摊接收还是量力而行少接收。这是国际人道与本地承载的张力。",
+  "scene_en": "A group of refugees needs to be resettled, and how many differences should be accepted locally - sharing the reception or doing less. This is the international humanitarian and locally born tension.",
+  "options": [
+   {
+    "t": "应分摊接收，人道责任大家担，不能都推给别人。",
+    "t_en": "It should be shared and accepted, and the responsibility for humanity should be borne by everyone, not all of which should be pushed to others."
+   },
+   {
+    "t": "量力而行、少接收些，自己家底有限，先顾好本地再说。",
+    "t_en": "Do your best and receive less. Your home base is limited. Take care of the local area first."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "scene": "移民子女怎么入学，方案各异——全纳公办、另设过渡校、语言班先行、还是自费国际校。这是教育包容与区隔的权衡。",
+  "scene_en": "How immigrant children get into school varies from all-inclusive public schools to transitional schools, language classes first, and self-funded international schools. This is a trade-off between educational inclusion and segregation.",
+  "options": [
+   {
+    "t": "全纳入公办学校，和本地孩子同校同读，最平等。",
+    "t_en": "All are included in public schools, and local children go to school together, which is the most equal."
+   },
+   {
+    "t": "另设过渡校，先集中适应再融入，管理上更顺。",
+    "t_en": "Another transitional school is set up, which is centrally adapted and integrated first, and is more smooth in management."
+   },
+   {
+    "t": "语言班先行，把语言关过了再进普通班，跟得上。",
+    "t_en": "The language class went first, closed the language before entering the ordinary class, and kept up with it."
+   },
+   {
+    "t": "自费上国际校，家庭有条件的自己选，不占公共名额。",
+    "t_en": "Attending an international school at your own expense, the family can choose on their own terms and does not occupy a public quota."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "scene": "入籍归化要不要考试、考什么，有分歧——考常识语言、加价值观测试、还是简化流程。这是同化门槛的尺度。",
+  "scene_en": "Naturalization is whether to take an exam, what to take, and there are differences - whether to take a common sense language, add a values test, or simplify the process. This is the measure of the assimilation threshold.",
+  "options": [
+   {
+    "t": "考基本常识和当地语言就行，证明能正常生活即可。",
+    "t_en": "Just take the basic knowledge and the local language to prove that you can live a normal life."
+   },
+   {
+    "t": "加价值观测试，认同基本价值才给身份，筛得更严。",
+    "t_en": "Add a value test to identify with basic values to give identity and screen more strictly."
+   },
+   {
+    "t": "简化流程，降低门槛让归化更顺畅，包容为上。",
+    "t_en": "Simplify the process, lower the barrier, and make naturalization smoother and more inclusive."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 328,
+  "scene": "小区新搬来几户外地来的租户，口音和习惯不同，电梯里偶有尴尬。有人在群里说要多包容，有人担心生活习惯冲突。",
+  "scene_en": "The neighborhood has newly moved in several out-of-town tenants. The accent and habits are different, and there are occasional embarrassments in the elevator. Some people talk about tolerance in the crowd, and some worry about conflicting habits.",
+  "options": [
+   {
+    "t": "我主动打招呼并介绍周边，帮他们落脚。",
+    "t_en": "I took the initiative to say hello and introduce the surrounding area to help them settle down."
+   },
+   {
+    "t": "我保持礼貌距离，各过各的就好。",
+    "t_en": "I keep a polite distance, just pass each one."
+   },
+   {
+    "t": "我组织邻里茶话会促进互相了解。",
+    "t_en": "I organize neighborhood tea talks to promote mutual understanding."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 329,
+  "scene": "社区服务中心准备在指示牌上加注多种语言，方便新来的租户。有老住户觉得没必要、浪费钱。",
+  "scene_en": "Community Service Centers are ready to add multiple languages to their signage to make it easier for new tenants to arrive. There are old residents who feel that it is unnecessary and a waste of money.",
+  "options": [
+   {
+    "t": "我支持多语标识，友好环境靠细节。",
+    "t_en": "I support multilingual logo, friendly environment depends on details."
+   },
+   {
+    "t": "我反对，本地标识就够了。",
+    "t_en": "I object, the local logo will suffice."
+   },
+   {
+    "t": "我建议先做常用语种，按需扩展。",
+    "t_en": "I recommend starting with your preferred language and expanding it as needed."
+   },
+   {
+    "t": "我主张用图标代替文字，谁都看得懂。",
+    "t_en": "I advocate replacing words with icons, which everyone can understand."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 330,
+  "scene": "社区要办年度邻里节，有人建议加入新搬来住户家乡的节日元素，也有人希望只保留本地传统节目。",
+  "scene_en": "The community is hosting an annual Neighborhood Festival, with some suggesting festive elements for newly relocated residents and others wanting to keep only traditional local programming.",
+  "options": [
+   {
+    "t": "我支持包容庆祝，多元才热闹。",
+    "t_en": "I support inclusive celebration, and diversity is lively."
+   },
+   {
+    "t": "我倾向守住本地传统，别搞得太杂。",
+    "t_en": "I tend to keep local traditions and don't mess around too much."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 428,
+  "scene": "一座虚构城市近年涌入大量外来务工家庭，其子女入学需求让公立学位极度紧张。本地家庭担心自己孩子被挤掉，外来家庭担心孩子失学。",
+  "scene_en": "A fictional city has taken in a large number of migrant worker families in recent years, and the demand for their children's schooling has stretched public school places to the limit. Local families worry their own children will be squeezed out; migrant families worry their children will be left with nothing. The district has to settle on an admissions rule before the next school year, and every option on the table makes somebody feel they are being pushed to the back of the line.",
+  "options": [
+   {
+    "t": "我支持按在本地居住年限排序录取，先来后到是最不容易被操纵的规则。",
+    "t_en": "I support sorting admissions by how long a family has lived here. First come, first served is the rule least easy to manipulate."
+   },
+   {
+    "t": "我支持一视同仁公开摇号，孩子不该替父母的迁移决定买单。",
+    "t_en": "I support one open lottery with everyone treated the same. Children should not have to pay for their parents' decision to move."
+   },
+   {
+    "t": "我支持立刻扩建学校并由全市财政承担，问题出在供给不足而不是谁该让位。",
+    "t_en": "I support building schools right away and funding them out of the whole city's budget. The problem is a shortage of places, not a question of who should step aside."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 429,
+  "scene": "一批新搬来的居民在社区里保持着自己的饮食习惯和节庆方式，有时在公共院子里办活动。老住户中有人觉得热闹有趣，有人觉得被打扰。",
+  "scene_en": "A group of newly arrived residents keep their own food habits and festivals, and sometimes hold events in the shared courtyard. Some long-time residents find it lively and interesting; others feel intruded upon.",
+  "options": [
+   {
+    "t": "我会去参加他们的节庆，社区里多几种过日子的方式是好事。",
+    "t_en": "I would join their festival. A neighbourhood with several ways of living is a good thing."
+   },
+   {
+    "t": "我觉得应该入乡随俗，公共场合的活动还是按原有习惯来更省事。",
+    "t_en": "I think incomers should follow local custom. Events in shared spaces are less troublesome if they stick to the existing habits."
+   },
+   {
+    "t": "我觉得各过各的就行，只要不影响我，谁怎么生活都不关我的事。",
+    "t_en": "I think everyone should just get on with their own life. As long as it does not affect me, how others live is none of my business."
+   },
+   {
+    "t": "我会张罗一次两边一起做饭的邻里聚餐，先认识人再谈规矩。",
+    "t_en": "I would organise a neighbourhood dinner where both sides cook together. Get to know people first, then talk about rules."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 430,
+  "scene": "城市交通系统在讨论公共标识是否加注第二种常用语言。加注能方便相当一部分居住者，但会增加成本，也有人担心削弱共同语言的地位。",
+  "scene_en": "The city's transport system is debating whether public signs should carry a second, widely spoken language alongside the main one. Adding it would make the network far easier to use for a substantial share of the people who actually live here, and it costs money to print, replace and maintain. Some argue that the extra line would gradually weaken the standing of the common language that holds the city together.",
+  "options": [
+   {
+    "t": "我支持加注，标识存在的意义就是让所有真实生活在这里的人看懂。",
+    "t_en": "I support adding it. The whole point of a sign is that everyone who really lives here can read it."
+   },
+   {
+    "t": "我反对加注，统一的公共语言是共同体最基础的黏合剂。",
+    "t_en": "I oppose adding it. One shared public language is the most basic thing holding a community together."
+   },
+   {
+    "t": "我支持只在实际使用人口比例高的片区加注，按需求决定而不是一刀切。",
+    "t_en": "I support adding it only in districts where a high share of residents actually use that language, decided by need rather than by one blanket rule."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 502,
+  "scene": "你居住的城市近五年接纳了大量来自不同文化背景的移民。市政府计划在市中心建立一座多元文化博物馆，展示各族裔的历史与贡献，但一部分长期居民认为公共资源应首先服务于本土文化，担心这会稀释城市的传统身份认同。社区论坛上双方争论激烈，主持人邀请你发言。",
+  "scene_en": "Over the past five years your city has taken in a large number of immigrants from very different cultural backgrounds. The city government plans to build a museum of cultural diversity in the centre of town, presenting the history and the contribution of each community. Some long-standing residents think public money should serve the native culture first, and worry that the museum will dilute the city's traditional identity. At a packed community forum the two sides are going at each other, and the chair invites you to speak.",
+  "options": [
+   {
+    "t": "我会全力支持博物馆项目，文化多样性是城市的财富，了解不同背景能促进社会包容与和谐。",
+    "t_en": "I will back the museum wholeheartedly. Cultural diversity is a city's wealth, and understanding different backgrounds is what builds tolerance and social harmony."
+   },
+   {
+    "t": "我会反对这个项目，认为城市应该先修缮本土历史博物馆，移民应主动融入而非被特别展示。",
+    "t_en": "I will oppose the project. The city should restore its own history museum first; immigrants should take the initiative to fit in, not be put on special display."
+   },
+   {
+    "t": "我会建议博物馆采用对比叙事，同时展示本土文化与移民文化的互动历程，强调共同而非差异。",
+    "t_en": "I will propose that the museum tell the story through contrast, showing how the native culture and immigrant cultures have shaped each other, stressing what is shared rather than what is different."
+   },
+   {
+    "t": "我会主张把资金用于语言融合课程和职业培训，让移民真正融入社会，而不是建象征性建筑。",
+    "t_en": "I will argue that the money should go to language integration courses and vocational training so that immigrants actually settle into society, rather than to a symbolic building."
+   },
+   {
+    "t": "我认为这应由民间筹款而非政府出资，文化表达不应占用纳税人资金。",
+    "t_en": "I think this should be funded by private donation rather than by government. Cultural expression should not be paid for out of taxpayers' money."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 522,
+  "scene": "你居住的城市近五年涌入大量外来务工者，他们聚集在城郊一片旧工业区，逐渐形成了一条充满异乡风味的街道——餐馆、杂货店、宗教场所林立。本地居民中有人抱怨治安变差、公共服务压力增大，要求限制外来人口；也有人认为这条街道给城市带来了活力和消费，应该包容多元。市政府正在征集意见，决定是否将这片区域纳入正式的社区规划。",
+  "scene_en": "In the past five years a large number of migrant workers have moved into the city where you live, gathering in an old industrial district on the outskirts. A street has grown up there full of flavors from elsewhere: restaurants, grocery stores and places of worship side by side. Some local residents complain that safety has worsened and public services are strained, and want migration restricted. Others say the street has brought energy and spending to the city and that diversity should be embraced. The city government is collecting opinions on whether to bring the area into the formal community plan.",
+  "options": [
+   {
+    "t": "我会支持把这片区域纳入正式规划，给他们合法的社区地位，文化多样性是城市的财富，排外只会让我们更封闭。",
+    "t_en": "I would support bringing the area into the formal plan and giving it legal community status. Cultural diversity is an asset to a city; excluding outsiders only makes us more closed."
+   },
+   {
+    "t": "我认为应该先评估公共服务承载力，再设定准入门槛，不能让城市资源被无限稀释，有序接纳比完全开放更负责任。",
+    "t_en": "I think we should first assess how much public service capacity there is, then set admission thresholds. City resources can't be diluted indefinitely; orderly intake is more responsible than full openness."
+   },
+   {
+    "t": "我倾向于尊重他们自发的社区自治，由移民群体自己推选代表与市政府协商，减少自上而下的强制规划，保留多元并存的空间。",
+    "t_en": "I lean toward respecting the self-organized community they have built, letting the migrant groups elect their own representatives to negotiate with the city, reducing top-down planning and keeping room for diversity to coexist."
+   },
+   {
+    "t": "我觉得这条街的存在本身就是对本地文化的侵蚀，我会主张恢复原有社区风貌，限制异域商业招牌和宗教标识的过度扩张。",
+    "t_en": "I think the existence of this street is itself an erosion of local culture. I would argue for restoring the original character of the neighborhood and limiting the spread of foreign shop signs and religious symbols."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 548,
+  "scene": "你所在的城市近年来接收了一批来自战乱地区的难民，政府为他们提供了临时住房和基础福利。现在两年过去了，部分难民已经找到工作融入社区，但也有一些因语言障碍和文化差异难以就业，靠福利生活。本地一些居民开始在社交媒体上抱怨我们的税收养外国人，要求政府停止接收新难民并缩减现有福利。而你所在社区恰好有几户难民家庭，他们的孩子和你孩子在同一所学校。",
+  "scene_en": "Over the past two years your city has taken in a group of refugees from a war zone, and the government has provided temporary housing and basic benefits. Two years on, some have found work and settled into the community, while others remain unemployed because of language barriers and cultural differences and are living on benefits. Some local residents have started complaining on social media that our taxes are supporting foreigners, and are calling on the government to stop taking new arrivals and to cut the benefits that already exist. A few refugee families happen to live on your street, and their children go to the same school as yours.",
+  "options": [
+   {
+    "t": "我支持继续接收难民并加大融入支持，这些人逃离了战争，我们有道德义务帮助他们，长远来看多元文化也能让社会更丰富，不能因短期的经济成本就关闭大门。",
+    "t_en": "I support continuing to take in refugees and increasing integration support. These people fled a war, and we have a moral duty to help. In the long run a mix of cultures makes a society richer too, and we should not shut the door because of a short-term economic cost."
+   },
+   {
+    "t": "我反对继续接收，政府的职责是先保障本国公民的福利，资源有限的情况下应该优先帮助本地人，而不是把负担转嫁给纳税人。",
+    "t_en": "I oppose taking in any more. The government's duty is to look after its own citizens first, and with limited resources local people should come first, rather than having the burden passed to taxpayers."
+   },
+   {
+    "t": "我觉得可以接收，但要有条件难民必须参加语言培训和就业辅导，福利限期发放，逐步从救济转向自立，授人以渔比单纯发钱好。",
+    "t_en": "I think we can take them, but with conditions: refugees must attend language training and job coaching, benefits are time-limited, and support gradually shifts from relief to self-reliance. Teaching someone to fish beats simply handing out money."
+   },
+   {
+    "t": "我认为应该让民间慈善机构和宗教团体来承担主要的救助工作，政府只做最基本的协调，而不是用强制税收来支持，让愿意帮助的人自愿出力。",
+    "t_en": "I think charities and religious groups should carry most of the relief work, with government doing only the basic coordination, rather than funding it through compulsory taxation. Let those who want to help give their help voluntarily."
+   },
+   {
+    "t": "我主张更严格的筛选机制，只接收那些有技能、能快速就业的难民，同时把家庭团聚和技术移民名额向本地劳动力市场需求挂钩。",
+    "t_en": "I argue for a stricter screening system: take only refugees with skills who can find work quickly, and tie family reunification and skilled migration places to what the local labour market actually needs."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 585,
+  "scene": "果品出口大县连续三年遭遇采摘季用工荒，本地年轻人几乎无人应聘，果园主联合会提议引入季节性外劳计划：六个月工签、不设定居通道、由劳务公司统一管理。人权组织随即指出，此类计划容易催生「绑定雇主」的二等劳工——不敢投诉、不敢受伤、到期必须离境；果农则反问：完整开放定居，本县的教育和医疗容量根本接不住。县里的咨询会议轮到你发言。",
+  "scene_en": "For three years running, the big fruit-exporting county has faced a labour shortage at harvest. Almost no local young people apply, so the growers' association has proposed a seasonal foreign worker scheme: six-month work visas, no route to settlement, managed centrally by labour contractors. Human rights groups point out that schemes of this kind readily produce bonded second-class labour: afraid to complain, afraid to report an injury, required to leave when the visa expires. The growers answer that fully opening settlement is something the county's schools and clinics simply cannot absorb. The county consultation meeting reaches your turn to speak.",
+  "options": [
+   {
+    "t": "我会支持季节性计划，但必须写入三项底线：劳动者可自由更换雇主、享有与本地同工同酬的最低工资、投诉渠道独立于劳务公司。没有定居承诺也可以是有尊严的短期劳动，关键是别让「临时」成为克扣的通行证。",
+    "t_en": "I will support the seasonal scheme, but with three bottom lines written into it: workers can change employer freely, they are paid the same minimum wage as local workers for the same job, and complaints go through a channel independent of the contractor. Short-term work without a promise of settlement can still be dignified; the point is not to let temporary become a licence for docking pay."
+   },
+   {
+    "t": "我会支持引入并直接给定居路径：采摘工干满两个季节、无违法记录即可申请长期居留。既要人家的劳动又永远不让人家属于这里，才是问题的根源；一个社区消化不了，可以分年度配额，但不能制度化地生产过客。",
+    "t_en": "I will support bringing them in and giving them a direct route to settlement: two seasons of picking with no record of violations and they can apply for long-term residence. Taking people's labour while never letting them belong is the root of the problem. If one community cannot absorb everyone, use annual quotas, but do not institutionalise the production of people who are only ever passing through."
+   },
+   {
+    "t": "我会反对引入外劳：用工荒的真正原因是工资太低、本地人才不愿意干，抬高工价、投资采摘机械才是正路。用便宜的临时劳动力把结构性问题掩盖起来，果农永远没有动力改进，低薪陷阱也会锁死更多人。",
+    "t_en": "I will oppose bringing in foreign labour. The real cause of the shortage is that wages are too low for local people to want the work; raising pay and investing in picking machinery is the right road. Papering over a structural problem with cheap temporary labour means growers never have a reason to improve, and the low-wage trap locks in even more people."
+   },
+   {
+    "t": "我会主张先把本地的闲置劳动力盘活：邻县山区有大量季节性待业人口，跨境引入之前，应先建立县域间的劳务调度、通勤班车和工资保证金制度。本地的失业者先有活干，缺口再谈外部引入，顺序不能反。",
+    "t_en": "I will argue for mobilising the idle local labour first. There are large seasonal unemployed populations in the mountain townships of the neighbouring county, and before crossing a border we should set up inter-county labour dispatch, commuter buses and a wage guarantee fund. Local unemployed people get work first, and only then do we talk about bringing people in from outside; the order cannot be reversed."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 586,
+  "scene": "河东区三十年来形成了讲科尔瓦语的移民聚居区：区里有自己的学校、诊所、超市和两份语报纸，老一代几乎不需要主流语言也能生活无碍。区教育局的督导报告指出，约四成移民子女的通用语水平达不到学龄标准，初中毕业后出路狭窄；而语社区的长者则在座谈会上说，语言是他们「在这座城市没有沉底的最后一块木板」。市里委托你所在的调研组给出方案。",
+  "scene_en": "Over thirty years, Hedong District has become a migrant neighborhood of Korva speakers, with its own schools, clinic, supermarket and two newspapers in the language. The older generation can get through life with almost no need for the majority language. A school inspection report found that about forty percent of migrant children fall below grade level in the common language, and that their options after middle school are narrow. Meanwhile, elders in the language community said at a roundtable that the language is the last plank keeping them from sinking in this city. The city has asked the study group you are on for a proposal.",
+  "options": [
+   {
+    "t": "我会建议在学前与小学阶段推行通用语强化计划，配套家访和母语衔接课：公共教育的基本职责，是让每个孩子长大后在整座城市都有选择权。母语可以在家、在社区、在周末学堂延续，但学校必须把通用语教会。",
+    "t_en": "I would recommend an intensive common-language program in preschool and primary school, together with home visits and bridging classes in the mother tongue. The basic duty of public education is to give every child real choices across the whole city when they grow up. The mother tongue can continue at home, in the community and in weekend schools, but the school must teach the common language."
+   },
+   {
+    "t": "我会反对一切强制：社区用三十年建起自己的学校、报纸和生活网络，这是自组织的成就，不是问题。要做的反而是支持双语学校升格、把科尔瓦语纳入本市的选修体系——让想学的人有课上，而不是让所有人必须同化。",
+    "t_en": "I would oppose anything mandatory. The community spent thirty years building its own schools, newspapers and networks. That is an achievement of self-organization, not a problem. What should be done is the opposite: support the bilingual schools in upgrading and add Korva to the city's elective curriculum, so that people who want to learn it can, rather than requiring everyone to assimilate."
+   },
+   {
+    "t": "我会主张双向的融合方案：一边给移民子女免费的通用语课程，一边把科尔瓦语和文化史开进本地学校当选修。问题不在谁说哪种语言，而在这座城市始终把「融合」理解为单向的归顺。",
+    "t_en": "I would argue for a two-way integration plan: free common-language classes for migrant children on one side, and Korva language and cultural history as electives in local schools on the other. The problem is not who speaks which language. The problem is that this city has always understood integration as one-way submission."
+   },
+   {
+    "t": "我会建议先解决结构问题：督导报告里的四成数字，和这个区的贫困率、家长工作时长高度重合。语言只是症状——先给夜班家长的孩子提供课后托管和免费辅导，比任何语言政策都更能改变下一代的出路。",
+    "t_en": "I would suggest tackling the structural problem first. That forty percent figure overlaps heavily with the district's poverty rate and with how many hours parents work. Language is only a symptom. Giving the children of night-shift parents after-school care and free tutoring would change the next generation's prospects more than any language policy."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 638,
+  "scene": "你所在的边境小镇十年走了三成人口，中心小学今年只剩四十一名学生，县教育局的撤并函压在镇长桌上——并到六十公里外的寄宿学校，每周五才回家。这时有人提案：接收一批愿意长期务农的外来家庭落户，用闲置公房安顿，孩子入学正好把生源补足。商贸市场的摊主多数支持，几位老人反复问同一句话：人来了之后，镇上的节、山上的老庙、合唱队那首方言歌，还唱吗。你是镇议会成员。",
+  "scene_en": "Your border township has lost thirty percent of its population in ten years. The central primary school is down to forty-one pupils this year, and the county education bureau's consolidation letter is sitting on the mayor's desk: merge into a boarding school sixty kilometres away, home only on Fridays. Then someone proposes inviting a group of outside families willing to farm long term to settle, housing them in vacant public flats, with their children filling the school roll. Most stallholders in the market support it. A few of the elderly keep asking the same question: once these people come, will the town festival, the old shrine on the hill, and that dialect song the choir sings still be sung? You are a member of the town council.",
+  "options": [
+   {
+    "t": "我会支持接收。一所四十一个孩子的学校撑不下去，而那批人在等我们答复——这不是一道关于文化的选择题，是两个都真实的困境同时摆在桌上。先让学校活下来，文化靠的是活着的镇。",
+    "t_en": "I would support taking them in. A school with forty-one children cannot stay open, and those people are waiting for our answer. This is not a multiple-choice question about culture; it is two real dilemmas on the table at once. Let the school live first, because culture depends on a living town."
+   },
+   {
+    "t": "我会支持，但条件要先谈死：落户家庭的孩子必须入学本地学校，青壮年入生产合作社，同时由镇里出资把方言和本地节俗做成全校必修的乡土课。文化不是靠把人挡在镇外守住的，是靠把它教给所有孩子守住的。",
+    "t_en": "I would support it, but the conditions must be nailed down first: the children of settling families must enrol in the local school, the adults must join the production cooperative, and the town must fund a local studies course on the dialect and local festivals that is compulsory for the whole school. Culture is not defended by keeping people outside the town; it is defended by teaching it to every child."
+   },
+   {
+    "t": "我会反对这个方案。把人口流失改写成接收方案，回避了真问题：年轻人为什么走、产业为什么留不住。这批人安顿好之后，十年后照样会走——除非我们肯修那条路和那座冷库。",
+    "t_en": "I would oppose this plan. Rewriting population loss as a resettlement plan dodges the real questions: why young people leave and why industry will not stay. Once these people are settled, in ten years they will leave too, unless we are willing to fix that road and that cold store."
+   },
+   {
+    "t": "我会主张先做小规模试点：限定十五户，配一名家校联络员，两年后评议再决定扩不扩。宏大的方案在纸面上总能赢，具体到星期一早晨谁在校门口招呼谁，只能用小规模先试出来。",
+    "t_en": "I would argue for a small pilot first: fifteen households, one home-school liaison officer, a review after two years before deciding whether to expand. Grand plans always win on paper; who greets whom at the school gate on Monday morning can only be worked out at small scale."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 686,
+  "scene": "沿海城市外来务工者越来越多，户籍附带的医疗、子女教育等福利是否该全面放开，引发本地与外来群体的激烈讨论。一方要平等，一方怕公共资源被挤占。这是「开放包容」与「本地优先」的拉锯。，两种诉求都有人撑腰，协调起来格外费劲。",
+  "scene_en": "Migrant workers keep arriving in the coastal city, and whether the welfare tied to household registration, such as healthcare and children's schooling, should be opened up across the board has set off a fierce argument between locals and newcomers. One side wants equality; the other fears public resources will be overrun. This is the tug-of-war between openness and local priority, and each claim has its backers, which is exactly why reconciling them is so hard.",
+  "options": [
+   {
+    "t": "我支持全面放开，外来者也是城市建设者，该平等享福利，不该分三六九等。，权衡之下也只能这么选。",
+    "t_en": "Open it fully. Migrants built the city too; they deserve equal benefits, not a caste system."
+   },
+   {
+    "t": "我主张渐进放开，资源就这么多，一步到位会挤兑本地人，得有序来。，说到底还是更合我的脾气。",
+    "t_en": "Open gradually. Resources are limited; all-at-once crowds out locals — it must be orderly."
+   },
+   {
+    "t": "我倾向积分落户，按居住年限和贡献排队，透明可预期、谁都不吃亏。，照这个思路走最省心。",
+    "t_en": "Points-based hukou by years resided and contribution — transparent, predictable, fair to all."
+   },
+   {
+    "t": "我主张把尺度交给地方自定，各市情况不同，不宜全国一把尺。，于情于理我都站这边。，这最贴合我一贯的想法。",
+    "t_en": "Let localities set the scale; cities differ, so one national ruler fits none well."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 687,
+  "scene": "社区里清真餐馆和异国风味店越开越多，邻里对气味、宰杀规范和营业时间看法不一。有人呼吁统一管理保卫生，有人主张包容多元、不必多管。这是「规范管理」与「文化包容」的取舍。，不同居民各有各的难处，最后怎么平衡仍没有标准答案。",
+  "scene_en": "More and more halal restaurants and foreign-flavour shops are opening in the neighbourhood, and residents disagree about smells, slaughtering practices and opening hours. Some call for unified management to protect hygiene; others say a diverse neighbourhood should be tolerant and not meddle. It is a trade-off between regulation and cultural accommodation, and the practical questions of noise and smell keep getting tangled up with questions of belonging.",
+  "options": [
+   {
+    "t": "我支持规范管理，餐饮卫生和噪音有统一标准，对谁都公平、也保环境。，这最贴合我一贯的想法。",
+    "t_en": "Regulate uniformly — hygiene and noise standards fair to all and protective of the environment."
+   },
+   {
+    "t": "我反对多加管束，多元风味是城市活力，只要合法就不必拿规矩去同化。，我觉得这样最说得通。",
+    "t_en": "Oppose extra rules. Diverse food is the city's vitality; if legal, don't assimilate it by regulation."
+   },
+   {
+    "t": "我主张由餐饮行业自律定标准、互相监督，比政府硬管更接地气。，毕竟现实里只能两害相权。",
+    "t_en": "Let the food industry self-regulate and monitor itself — more grounded than hard government rules."
+   },
+   {
+    "t": "我倾向邻里坐下来协商营业时间和气味处理，情面商量比通报罚单暖。，这是我更认可的出路。",
+    "t_en": "Neighbors sit down to agree on hours and odors; talking it over beats notices and fines."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 688,
+  "scene": "移民后代的子女教育引发讨论：是否应强制他们上母语与祖籍文化课，以保文化根脉；还是让他们自愿融入主流、少加负担。长辈盼传承，孩子嫌额外补课。这是「文化根脉」与「自然融入」的张力。，支持和反对的声音都不少，社区内部一时难以形成共识。",
+  "scene_en": "The schooling of the children of immigrants is under discussion: should they be required to take classes in the mother tongue and ancestral culture in order to preserve their cultural roots, or should they be left to integrate into the mainstream voluntarily, without an extra burden. The elders want the heritage passed on; the children resent the extra classes. This is the tension between cultural roots and natural integration. There are plenty of voices on both sides, and the community cannot form a consensus for now.",
+  "options": [
+   {
+    "t": "我支持强制母语文化课，根不能丢，懂来路的孩子才有稳固的身份认同。，权衡之下也只能这么选。",
+    "t_en": "Mandate heritage-language classes. Roots shouldn't be lost; knowing origins grounds identity."
+   },
+   {
+    "t": "我反对强制，孩子生于此地就该自然融入主流，额外补课是负担、易生隔阂。，说到底还是更合我的脾气。",
+    "t_en": "Oppose mandates. Born here, they should blend in naturally; extra classes burden and divide."
+   },
+   {
+    "t": "我主张学校开成选修，愿学者学、不愿不强求，尊重每个家庭的节奏。，照这个思路走最省心。",
+    "t_en": "Offer it as an elective at school — learners opt in, none forced; respect each family's pace."
+   },
+   {
+    "t": "我认为学不学由家庭自决，父母最清楚孩子需要什么文化传承。，于情于理我都站这边。，这最贴合我一贯的想法。",
+    "t_en": "Let families decide. Parents best know what cultural continuity their child needs."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 689,
+  "scene": "边境出现无证越境者涌入，警方资源紧张。强硬派要求一律遣返护主权，人道派主张个案评估、给真正受迫者庇护。这是「边境主权」与「人道庇护」之间的冲突。，各方都拿得出道理，真要落定却谁也说服不了谁。，利弊明摆在面前，怎样取舍成了绕不开的现实难题。",
+  "scene_en": "Undocumented border crossers are arriving in numbers and police resources are stretched. The hardliners demand that all be returned to protect sovereignty; the humanitarians argue for case-by-case assessment and protection for those genuinely persecuted. This is the conflict between border sovereignty and humanitarian asylum. Everyone can make a case, yet once it comes to actually deciding, no one can convince anyone else, and with the pros and cons laid out plainly, how to weigh them has become an unavoidable practical problem.",
+  "options": [
+   {
+    "t": "我支持一律遣返，国境线是主权底线，不该谁想进就进、乱了秩序。，这最贴合我一贯的想法。",
+    "t_en": "Deport all. Borders are sovereign bottom lines; no one enters at will and disrupts order."
+   },
+   {
+    "t": "我反对一刀切，受迫害的该给庇护，个案甄别才有人道，不能全当违法者。，我觉得这样最说得通。",
+    "t_en": "Oppose blanket deportation. The persecuted deserve asylum; case-by-case review is humane."
+   },
+   {
+    "t": "我主张扩合法入境配额与通道，让人有序进来，而不是堵不住再忙着遣。，毕竟现实里只能两害相权。",
+    "t_en": "Expand legal quotas and channels so entry is orderly, instead of plugging leaks then deporting."
+   },
+   {
+    "t": "我倾向边境城市就地设收容、由地方自治安置，中央和地方分担。，这是我更认可的出路。",
+    "t_en": "Border cities set up local shelters with autonomous placement; central and local share the load."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 690,
+  "scene": "引进的外语影视剧在播出时，是否该强制译制成当地方言版本引发讨论。支持者说护方言、接地气，反对者说标准语更通用、没必要另搞一套。这是「方言文化」与「通用标准」的取舍。，利弊明摆在面前，怎样取舍成了绕不开的现实难题。",
+  "scene_en": "There is a debate over whether imported foreign-language films and series should be required to have a version dubbed into the local dialect. Supporters say it protects the dialect and feels closer to home; opponents say the standard language is more widely understood and there is no need to produce a separate version. It is a trade-off between dialect culture and a common standard, and the cost of either choice is paid by a different group of viewers.",
+  "options": [
+   {
+    "t": "我支持方言译制，乡音是文化根，本地人听着亲切，也能帮方言活下去。，权衡之下也只能这么选。",
+    "t_en": "Dialect dubbing — local speech is cultural roots; it feels warm to locals and keeps dialects alive."
+   },
+   {
+    "t": "我反对强制方言，标准语全国通用、沟通成本最低，没必要为剧另起炉灶。，说到底还是更合我的脾气。",
+    "t_en": "Oppose forced dialect. Standard speech is nationwide and lowest-cost; no need to reinvent per show."
+   },
+   {
+    "t": "我倾向平台自己选，市场决定配不配方言，观众用播放量投票。，照这个思路走最省心。，于情于理我都站这边。",
+    "t_en": "Let platforms choose; the market decides on dialect dubs, viewers vote with view counts."
+   },
+   {
+    "t": "我主张政府补贴方言内容，保全非遗语言，但不强制所有剧都配。，于情于理我都站这边。",
+    "t_en": "Government subsidizes dialect content to preserve intangible heritage, but doesn't force it on every show."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 828,
+  "scene": "某中型城市的雇主协会请求议会支持扩大季节性工作签证，理由是作物无人采收、照护班次空置、餐厅中午就歇业。工会联合会反对，指出恰恰是这些行业的工资连年停滞，而租房市场中新来者会争夺同一批房源。移民权益团体警告，与单一雇主绑定的劳工若不放弃身份就无法举报虐待。桌上摆着四个互斥方案，议会需要你的推荐。",
+  "scene_en": "A mid-sized city's employer association has asked the council to back an expansion of seasonal work visas, pointing to unharvested crops, unfilled care shifts, and kitchens closing at midday. A union federation opposes it, citing years of flat wages in exactly those sectors and a rental market where newcomers compete for the same units. Migrant-advocacy groups warn that a worker tied to a single employer cannot report abuse without losing status. Four mutually exclusive proposals are on the table, and the council wants your recommendation.",
+  "options": [
+   {
+    "t": "我支持在绑定工资下限与可携带签证的前提下扩大；如果一名劳工能离开虐待他的雇主而不必离境，这些工作场所的力量对比会发生巡查从未达成的改变。",
+    "t_en": "I would expand visas with a binding wage floor and portable permits; if a worker can leave an abusive employer without leaving the country, the balance on those worksites shifts in a way that inspection visits never manage."
+   },
+   {
+    "t": "我会反对扩大；向薪酬多年未动的行业追加劳动力供给，会影响已经在做这些班次的人的议价地位，其中也包括早些年到来的移民。",
+    "t_en": "I would oppose expansion; adding labour supply to sectors whose pay has not moved in years affects the bargaining position of the people already working those shifts, among them migrants who arrived earlier."
+   },
+   {
+    "t": "我只在同时提供永居路径的前提下支持扩大；现行安排让人进来干一季就轮换出去，然后把刚学会语言、熟悉了手艺的人送走。",
+    "t_en": "I would back expansion only alongside a route to permanent residence; the current arrangement rotates people through for a season and then sends away whoever has learned the language and the job."
+   },
+   {
+    "t": "我支持在征收雇主专项附加、用于住房与语言课程的前提下扩大；如果一家公司的人手配置依赖那些付不起本地租金的劳工，这笔成本就该计入公司账。",
+    "t_en": "I would support expansion with a mandatory employer levy funding housing and language classes; if a firm's staffing model depends on workers who cannot afford local rent, that cost belongs in the firm's accounts."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 845,
+  "scene": "某市为新来者开设语言与公民常识课程已有八年。一份评估发现出勤率很高，但参与者两年后的就业结果与未参加者没有差别。现有三种改版方案：把结业设为居留许可续期的条件；用配套兼职语言教学的岗位实习取代课堂；或者关停课程，把经费改投诊所与学校的口译服务。课程提供方警告，第一种方案会把最缺乏信心的学习者整个挤出体系。",
+  "scene_en": "A city has run a language and civics programme for new arrivals for eight years. An evaluation finds attendance is high but that participants' employment outcomes two years later are no different from those who did not attend. Three redesigns are proposed: make completion a condition for renewing a residence permit; replace classes with workplace placements paired with part-time language teaching; or close the programme and fund interpretation in clinics and schools instead. Providers warn the first option would push the least confident learners out of the system entirely.",
+  "options": [
+   {
+    "t": "我会把结业设为续期条件：出勤率高却两年无变化，说明课堂没有触达真正需要它的人。",
+    "t_en": "I would make completion a condition for permit renewal; two years of high attendance with no change in outcomes means the classroom is not reaching the people who need it."
+   },
+   {
+    "t": "我会用岗位实习加兼职语言教学取代课堂：能改变就业结果的技能是在工作中使用的，也就在那里学会。",
+    "t_en": "I would replace classes with workplace placements plus part-time language teaching; the skill that moves employment outcomes is used at work, and it is learned there."
+   },
+   {
+    "t": "我会关停课程、把经费投向诊所与学校口译：语言真正卡住人的地方是问诊或家长会，而不是教室。",
+    "t_en": "I would close the programme and fund interpretation in clinics and schools; the point where language actually blocks someone is a consultation or a parent meeting, not a classroom."
+   },
+   {
+    "t": "我会保持课程自愿并让参与者自选方向：没有被要求也来上课的人，也正是能读完的人。",
+    "t_en": "I would keep classes voluntary and let participants choose among tracks; the people who show up without being required are also the ones who finish."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 905,
+  "scene": "你所在城市近年来了不少讲不同语言的新居民，子女进同一所小学。有家长提议 classrooms 全用本地语言、禁止课间说母语。",
+  "scene_en": "Your city has welcomed many new residents who speak other languages, and their children share the school. Some parents propose using only the local language in class and banning native tongues at recess.",
+  "options": [
+   {
+    "t": "我反对禁母语，课间说什么是个人的事，硬禁反而让孩子自卑、和家长断了线。",
+    "t_en": "I oppose banning native tongues; recess speech is personal and a hard ban only shames kids and cuts them from family."
+   },
+   {
+    "t": "我支持课堂用本地语言保证教学，但课间随他们，规矩只管上课那块。",
+    "t_en": "I support the local language in class for teaching, but recess is theirs — rules cover class time only."
+   },
+   {
+    "t": "我主张加双语助教和语言互换小组，本地孩子也学一点对方的语，互相靠近。",
+    "t_en": "I propose bilingual aides and language-exchange groups where locals learn a bit of the other tongue too — mutual approach."
+   },
+   {
+    "t": "我无所谓学校定什么规，反正我家孩子本地语没问题，别的影响不到我。",
+    "t_en": "I don't care what rule they set; my child speaks the local language fine, so it won't affect us."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 906,
+  "scene": "镇上要办一年一度的文化节，新来的群体希望加一个自己的传统展示摊位，有人担心冲淡「本地特色」。",
+  "scene_en": "The town's annual culture festival may add a booth for a newly arrived group's tradition; some worry it dilutes the 'local character.'",
+  "options": [
+   {
+    "t": "我欢迎加摊位，镇子本来就是人聚起来的，多一种展示才热闹。",
+    "t_en": "I welcome the booth; the town was built by people gathering, and one more display makes it livelier."
+   },
+   {
+    "t": "我更想守住本地特色，传统摊位放一块、新摊位另划区，各美其美。",
+    "t_en": "I'd rather preserve local character — keep traditional booths together and give new ones their own zone, each its own."
+   },
+   {
+    "t": "我建议让新老群体合办一个「邻里共做一道菜」环节，借着吃互相认识。",
+    "t_en": "I suggest a joint 'neighbors cook one dish together' session so they meet over food."
+   },
+   {
+    "t": "我一般不过这种节，去不去都行，摊位加不加跟我关系不大。",
+    "t_en": "I usually skip such festivals; whether the booth is added hardly matters to me."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 961,
+  "scene": "你住的老城区这两年搬进了十几户外来移民家庭，孩子在同一所小学读书。社区活动中心原本只在工作日晚间开放，最近这几家人向街道申请周六上午开一场母语读书会，让孩子们别把母语丢了。中心只有一名兼职管理员，周六上午原先是老居民的书法班，占着唯一的多功能厅，两边都改不了时间。",
+  "scene_en": "Over the past two years a dozen immigrant families have moved into your old downtown block, and their children attend the same primary school. The community center used to open only on weekday evenings; these families have now asked the neighborhood office for Saturday mornings so the children can hold a reading circle in their mother tongue and not lose it. The center has one part-time manager, and Saturday morning is already taken by the long-standing residents' calligraphy class in the only multipurpose room. Neither side can shift its time.",
+  "options": [
+   {
+    "t": "我会支持周六上午开放给读书会，书法班挪到同日下午就行，两边都能用上这间厅。读书会一次两小时，书法班下午本来就空着，多跑一趟不算什么。",
+    "t_en": "I'd support opening Saturday morning to the reading circle and moving calligraphy to that afternoon, so both groups keep the room. The circle only needs two hours, and the afternoon slot is free anyway."
+   },
+   {
+    "t": "我倾向先保证老居民用了十年的固定时段，新来的家庭可以排到工作日晚上的空档。书法班十年没断过，排班一乱，老人家很可能就不来了。",
+    "t_en": "I'd rather protect the slot the established residents have used for ten years; the new families could take a free weekday evening. The class has run for ten years without a break; once the schedule shifts, the older members may simply stop coming."
+   },
+   {
+    "t": "我提议两家各出一部分钱合聘第二个管理员，周末延长开放，谁也不用让出时段。我算过，一个管理员一个月的工资，两家均摊到每户不过几十块钱。",
+    "t_en": "I'd suggest both groups chip in to co-fund a second manager so the weekend can extend without either side giving up its slot. By my count, a second manager costs each household only a few dozen yuan a month."
+   },
+   {
+    "t": "我想先问清这几家人打算长期办还是只办几期，再决定要不要动原有的排班表。孩子学母语是长期的事，办两期就停，还不如一开始就别占排班。",
+    "t_en": "I'd first ask whether these families plan a long-running program or just a few sessions before touching the existing schedule. Learning a mother tongue takes years; two sessions and then a stop would waste the schedule change entirely."
+   },
+   {
+    "t": "我觉得中心本来就该优先照顾缴费多年的老会员，新需求可以等下一轮预算再谈。中心的器材和场地都是老会员这几年一点一点凑出来的。",
+    "t_en": "I think the center should prioritize members who have paid dues for years; new requests can wait for the next budget round. The center's equipment and space were built up by the older members piece by piece over the years."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1001,
+  "scene": "我们镇的议会在重新设计老城区的街道指示牌。过去十年里，约有三分之一的居民来自海外，议会同时收到了两份请愿：一份要求在本地语言的地名下方加注第二语言，另一份要求路牌保持原样。还有一个折中方案：只在一小部分街道上加注较小的第二语言文字，前提是该街道四分之一的商户联名同意。预算只够实施其中一种方案，表决就定在下个月的会议上。作为每天都要走这些街道的居民，你会支持哪一种？",
+  "scene_en": "Our town council is redesigning the street signs in the old district. Over the past decade, about a third of residents have arrived from abroad, and the council has received petitions both for adding a second language under the local-language place names and for keeping the signs exactly as they are. A compromise proposal would add smaller second-language text only on streets where a quarter of shop owners sign on. The budget covers only one approach, and the vote is at next month's meeting. As a resident who walks these streets daily, which would you support?",
+  "options": [
+   {
+    "t": "我会投票支持在整个老城区都加注第二语言。新来的居民看到和自己语言相通的路牌，找路会容易得多，而且双语路牌能让人们感到这个镇欢迎他们留下来、扎下根。",
+    "t_en": "I would vote to add the second-language text across the whole old district. Newcomers navigate more easily when signs speak to them, and visible multilingualism signals that the town expects people to stay and put down roots."
+   },
+   {
+    "t": "我会投票支持路牌只用本地语言。地名是小镇共同历史的一部分，一条街一条街地替换，会慢慢消解大家共同学过的那套地名参照；新来的居民可以像更早的移民一样，把本地语言学会。",
+    "t_en": "I would vote to keep the signs in the local language only. Place names are part of the town's shared history, and swapping them street by street erodes a common reference that everyone learned; newcomers can pick up the local language the way earlier arrivals did."
+   },
+   {
+    "t": "我会支持按四分之一商户联署门槛的折中方案。预算花在确实有需求的地段，不给从未提出要求的街道强加改变，同时人口集中的社区也能得到看得见的认可。",
+    "t_en": "I would back the quarter-threshold compromise. It spends the budget where demand is real, avoids a town-wide decision imposed on streets that never asked for it, and still gives the concentrated communities visible recognition."
+   },
+   {
+    "t": "我会提议用同一笔预算，把固定路牌换成行人可自行切换显示语言的电子路牌。这样一来，实体路牌本身不偏向任何一种语言，选择权留在每个看牌的人手里。",
+    "t_en": "I would propose replacing the static signs with displays that let pedestrians switch languages, funded by the same budget. Then no language is privileged on the physical sign, and the choice stays with each reader."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1020,
+  "scene": "一座 20 万人口的城市两年间接纳了 9000 名新来者，多为劳动年龄人口；学校系统中在家极少或不说本地语言的学生已达 1400 名。市议会正在三个方案中选择：先设两年集中的接收班做语言强化再进入普通班；立即进入普通班并为每个受影响的班级配一名助教；或要求新来者通过语言考试才能获得长期居留许可。雇主说他们需要这些工人；新来者子女的家长则在分开教学究竟是有帮助还是造成隔离上分歧明显。",
+  "scene_en": "A city of 200,000 has received 9,000 newcomers in two years, most of working age, and its school system now enrolls 1,400 students who speak the local language at home rarely or not at all. The council is choosing among: a two-year intensive language program in separate reception classes before mainstreaming; immediate mainstreaming with a classroom aide in every affected class; or a requirement that newcomers pass a language test before receiving a long-term residence permit. Employers say they need the workers; parents of newcomer children are split on whether separate classes help or isolate.",
+  "options": [
+   {
+    "t": "我会办两年接收班。第一年跟不上课的学生，之后每学期都会拉得更远；先把语言学两年，等他们进普通班时，那个教室才是他们真能用得上的。",
+    "t_en": "I would run the two-year reception classes. A student who cannot follow the lesson in year one falls further behind every term; two years of language first means the mainstream classroom is something they can actually use when they get there."
+   },
+   {
+    "t": "我会让新来者立即进普通班，并给每个受影响的班级配助教。孩子从别的孩子那里学语言，比从练习册上快；分开上课意味着本该成为朋友的同龄邻居要晚一年才认识，甚至一直不认识。",
+    "t_en": "I would mainstream immediately with an aide in every affected class. Children pick up a language from other children faster than from a worksheet, and separate classes mean the neighborhood kids who would be their friends meet them a year later, if at all."
+   },
+   {
+    "t": "我会要求语言考试作为长期居留的前提。一张几十年的居留许可，应当附带不必靠翻译就能和医生、房东、学校说话的能力；把这道门槛放在许可之前，而不是之后。",
+    "t_en": "I would require the language test for long-term residence. A permit that lasts decades should come with the ability to talk to a doctor, a landlord and a school without an interpreter, and the test sets that bar before the permit rather than after."
+   },
+   {
+    "t": "我会为成人出资办接收班、为孩子配班级助教，居留规则则不动。成人学语言是为了工作，可以晚上去学；孩子学语言是为了交朋友，在操场上就会了，两个群体需要的答案不一样。",
+    "t_en": "I would fund the reception classes for adults and the classroom aides for children, and leave the residence rules alone. Adults need language for work and can study it in the evening; children need it for friendship and pick it up in the playground, so the two groups need different answers."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1028,
+  "scene": "你所在的地区医院缺口四百名护士，从海外招人后，患者投诉集中在沟通障碍：用药说明听不懂、疼痛描述被误判。护理部提出三个方向，预算只够选一个。",
+  "scene_en": "Your regional hospital is short 400 nurses and has recruited from overseas; patient complaints center on communication — medication instructions not understood, pain descriptions misread. Nursing leadership proposes three directions, and the budget covers only one.",
+  "options": [
+   {
+    "t": "我会设上岗语言考试，不过线不发执照。病人把身体交给护士，靠的是一句话能被听懂，这道门槛应该排在病房之前。",
+    "t_en": "I would set a language exam before licensure; no pass, no license. Patients hand their bodies to nurses on the strength of a sentence being understood, and that bar belongs before the ward."
+   },
+   {
+    "t": "我会出资在职语言培训，并在各病区配翻译支持。四百名护士已经招到了，卡住他们上岗解决不了人手缺口，只会把缺口变成等待。",
+    "t_en": "I would fund on-the-job language training with interpretation support in every ward. The 400 nurses are already recruited; blocking them from duty does not fill the shortage, it just turns the shortage into a waiting list."
+   },
+   {
+    "t": "我会不加附加条件。病房里用到的护理词汇几个月就能上手；而这四百名护士每多等一个月，病区就多空一个月——护理质量取决于培训与督导，不取决于入职时的口音。",
+    "t_en": "I would add no language condition. The vocabulary a nurse needs on a ward comes in a few months, and every month these four hundred wait is another month the ward runs short; care quality turns on training and supervision, not on accent at hiring."
+   },
+   {
+    "t": "我会把这笔预算转投本地护理专业的奖学金和岗位薪资。海外招聘补的是眼前这几个月的排班，本地培养补的是十年后的供给；这样一来，语言磨合期的成本也不会落在患者身上。",
+    "t_en": "I would move this budget into scholarships and pay for local nursing training. Overseas recruitment fills the rota for the next few months; local training fills the supply ten years out, and the cost of a language adjustment period then does not land on patients."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1058,
+  "scene": "你所在城市小学有 9% 学生的家庭语言不是本地官方语言。市教育局讨论是否开设移民母语选修课：教育学界称母语能力与第二语言学习正相关，财政测算年增支八百万。",
+  "scene_en": "In your city, 9% of primary students speak a home language other than the official one. The education bureau debates optional heritage-language classes: education research links mother-tongue proficiency to second-language learning, while the finance office counts an extra 8 million a year.",
+  "options": [
+   {
+    "t": "我会开设选修课。母语不是障碍是脚手架，第一语言学得扎实的孩子第二语言才学得快，八百万买的是语言学里最便宜的杠杆。",
+    "t_en": "I would offer the classes. The mother tongue is not a barrier but scaffolding; a child grounded in the first language acquires the second faster, and 8 million is the cheapest lever linguistics has to offer."
+   },
+   {
+    "t": "我会把资源集中到官方语言强化，母语交给家庭。学校要保证的是每个孩子离开校门时能在这座城市谋生，八百万花在刀刃上就是语言强化班。",
+    "t_en": "I would concentrate resources on intensive official-language instruction and leave heritage languages to families. What the school owes every child is the ability to earn a living in this city at graduation; the 8 million belongs in the intensive classes."
+   },
+   {
+    "t": "我会用双语公共标识和政务翻译替代课堂。语言存续的主场在街道和市场，不在每周两节的选修课；让公共空间承认这些语言，成本只有课堂的十分之一。",
+    "t_en": "I would use bilingual public signage and government-translation services instead of classrooms. Languages live on streets and in markets, not in two elective periods a week; letting public space recognize them costs a tenth of the classes."
+   },
+   {
+    "t": "我会不设公共投入，由社区自办周末语言班，教育局提供免费场地。社区教自己的语言比教育局教得更用心，政府该做的是不收房租。",
+    "t_en": "I would put in no public funding and let communities run weekend language classes, with the bureau providing free venues. A community teaches its own language with more devotion than any bureau; the state’s job is waiving the rent."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1096,
+  "scene": "一座小镇唯一的学校因入学人数跌破三十人而面临关停，主街一半的铺面空置。安置机构提议在五年内安置两百户新来家庭：学校得以保留、商铺有人接手，条件是镇里提供接待服务和语言课程。镇民大会上，老住户分成两派——一派怀念校园里重新有孩子的日子，另一派担心镇子的公共服务会被改变得比它能消化的更快。",
+  "scene_en": "A small town's only school was slated for closure after enrollment fell below thirty students, and half the shops on the main street stand empty. A resettlement agency proposes housing 200 newcomer families over five years, which would keep the school open and fill the storefronts, provided the town supplies reception services and language classes. At the town meeting, long-time residents split between those who miss having children in the schoolyard and those who worry the town's services will change faster than it can absorb.",
+  "options": [
+   {
+    "t": "我支持接收。学校关了，镇上就只剩老人，十年后连超市都会撤走；两百户家庭带来的不只是学生，还有面包店、工地和人气，配套的语言课是镇子本来就欠的一笔投入。",
+    "t_en": "I support receiving them. Once the school closes, only the elderly remain, and in ten years even the supermarket leaves; two hundred families bring students, yes, but also a bakery, construction crews, and street life, and the language classes are an investment the town has owed for a while."
+   },
+   {
+    "t": "我支持接收，但规模减半、节奏放慢。学校保住了，镇里的接待能力也不至于被一夜打穿；先来的一百户安顿好、就业和课程跑顺了，再谈下一批，对双方都更稳妥。",
+    "t_en": "I support receiving them, but at half the scale and a slower pace. The school survives while the town's reception capacity is not pierced overnight; settle the first hundred families, get jobs and classes running, and only then talk about the next batch — steadier for everyone involved."
+   },
+   {
+    "t": "我会先问镇民自己。学校要不要留、镇子要变成什么样，这是长期住在这里的人的生活；安置协议签不签，应该由本镇居民投票决定，而不是由外来的机构和县里替我们定。",
+    "t_en": "I would first ask the town itself. Whether the school stays and what the town becomes is the life of the people who have lived here longest; whether to sign the resettlement agreement should be decided by a vote of local residents, not settled for us by an outside agency and the county."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1116,
+  "scene": "全国安置计划提议在三年内向你所在的四万人小镇迁移三百户难民家庭。镇上学生人数已减少四分之一，多栋公寓楼空置。议会须就一份安置配套方案表决：语言课程、学校学位与住房分配。支持者表示，这些家庭能填满空置的教室并缓解本地护理行业的用工短缺；包括部分老居民在内的反对者则指出，镇上的诊所预约已排到十八个月之后，而且联邦政府把家庭安置到这里，看中的是房租便宜，而不是配套支持到位。",
+  "scene_en": "A national resettlement program proposes relocating 300 refugee families over three years to your town of 40,000, where the school roll has fallen by a quarter and several apartment blocks stand empty. The council must vote on a welcome package: language classes, school places and housing allocation. Supporters say the families would fill empty classrooms and staff shortages in local care work. Opponents, including some long-time residents, say the town's medical clinic already has an eighteen-month waiting list and that the national government is placing families where housing is cheap, not where support exists.",
+  "options": [
+   {
+    "t": "我会投赞成票，并主张争取更大的份额。小镇这些年最直观的变化就是人越来越少，而随每个家庭一同拨付的经费——给教师、翻译、诊所的——是本地公共服务十年来见到的第一笔新钱。排队问题完全可以在安置规划里解决。",
+    "t_en": "I will vote yes and argue we should ask for a larger share. The town's decline is a people shortage, and the national funds attached to each family — for teachers, interpreters, clinics — are the first new money our services have seen in a decade. Arrival planning can fix the waiting lists."
+   },
+   {
+    "t": "现阶段我会投反对票。在家庭抵达之前先把服务配套到位，这个要求并不过分——诊所的等候名单对现在的居民来说已经有十八个月。我会提议，等联邦政府出资聘到第二名医生、空置公寓真正具备入住条件之后，再接受安置。",
+    "t_en": "I will vote no for now. It is fair to ask that services be sized before arrivals, and the clinic waiting list is already eighteen months for the people who live here today. I will propose accepting families only after the national government funds a second doctor and the empty blocks are actually habitable."
+   },
+   {
+    "t": "我会提议一个分阶段的赞成方案：第一年先接收一半家庭，其余名额取决于公开指标——诊所等候时间、学校容量、住房可用性——每六个月与居民共同评议一次。",
+    "t_en": "I will propose a staged yes: half the families in year one, with the rest contingent on published metrics — clinic wait times, school capacity, housing readiness — reviewed openly each six months with residents."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1148,
+  "scene": "入籍的语言要求被重新讨论。现行规定要求通过中级口语与听力测试，费用由申请人自付，一次不过可重考，重考费另计。统计显示，通过率为七成八，未通过者中六成是五十岁以上、以家庭团聚身份申请的人；他们多数在当地已居住十年以上，日常用家庭语言与同乡往来，但与公共服务打交道时需要子女陪同。提案把测试降为初级水平、把考试费纳入公共财政，并同时要求新设免费的社区语言课程、报名优先给测试未通过者。反对者指出，语言能力直接影响就业与参与公共生活，降低门槛等于放弃融入；支持者认为，把年龄与学习条件不同的人用同一把尺子筛，筛掉的是意愿而不是能力。",
+  "scene_en": "Language requirements for naturalisation are under review. Current rules require an intermediate speaking and listening test, paid for by the applicant, resittable at extra cost. The pass rate is seventy-eight percent; among those who fail, sixty percent are over fifty and applying through family reunification — most have lived here over a decade, use the home language daily with people from the same background, and need a child to interpret at public offices. The proposal lowers the test to beginner level, moves the fee onto public funds, and pairs this with free community courses with priority for those who failed. Opponents say language ability drives employment and public participation, so lowering the bar abandons integration; supporters say one yardstick applied to people of different ages and learning conditions screens out willingness, not ability.",
+  "options": [
+   {
+    "t": "我会维持中级要求。语言是参与公共生活的前提，把标准降下来，最后承担代价的还是这些家庭：找工作、看病、办手续永远要靠别人。",
+    "t_en": "I would keep the intermediate level. Language is the precondition for public life, and lowering it leaves those families carrying the cost: jobs, clinics and paperwork forever depend on someone else."
+   },
+   {
+    "t": "我会支持降为初级并免费。用同一把尺子筛年龄与学习条件完全不同的人，筛掉的是意愿而不是能力；免费课程加优先报名，才是真的在帮人过线。",
+    "t_en": "I would support beginner level and public funding. One yardstick applied across very different ages and learning conditions screens out willingness, not ability; free courses with priority enrolment are what actually help people pass."
+   },
+   {
+    "t": "我会保留中级但改支付与准备方式：考试费由公共财政承担、允许无限次重考，同时把课程与测试绑定，上课出勤达标即可豁免部分测试内容。",
+    "t_en": "I would keep intermediate but change payment and preparation: public funding for the test, unlimited retakes, and courses tied to assessment so satisfactory attendance exempts part of the exam."
+   },
+   {
+    "t": "我会按用途分开：入籍只要初级，涉及执业资格、公职与驾驶等特定场景另设专业语言要求，把语言门槛放在真正需要它的地方。",
+    "t_en": "I would separate by purpose: beginner level for citizenship, with separate professional language requirements for licensed work, public office and driving — putting the bar where language actually matters."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1188,
+  "scene": "一个国家的永久居留申请目前要求通过语言考试（相当于基础会话水平）。内政部提案把门槛提高到中级，并要求提交一份“社会融入证明”，包括参加社区活动、志愿服务或职业培训的记录。数据显示，现行门槛下通过率为八成七，未通过者中有六成是五十岁以上的家庭团聚申请人，多数是随子女迁来的老人；而中级水平大致对应能读报并处理公务信件。",
+  "scene_en": "Permanent residence currently requires passing a language test at basic conversational level. The interior ministry proposes raising it to intermediate and adding proof of social integration: records of community activity, volunteering or vocational training. Data show an eighty-seven percent pass rate at the current level; six in ten of those who fail are family-reunion applicants over fifty, mostly parents who came to join their children. Intermediate roughly corresponds to reading a newspaper and handling official correspondence.",
+  "options": [
+   {
+    "t": "我会提高门槛。语言能力决定了新居民能不能自己看病、签合同、看懂孩子的成绩单；一个听不懂柜台在说什么的人，日常里所有的交涉都得靠别人代办，这份依赖最后会落在家里的年轻人身上。",
+    "t_en": "I'd raise the bar. Language decides whether a new resident can see a doctor, sign a contract or read a child's report card alone; someone who cannot follow what the counter is saying has every daily negotiation handled by somebody else, and that dependence lands on the younger members of the household."
+   },
+   {
+    "t": "我会维持现行门槛，把省下的考试经费转成免费语言课与夜间班，并在社区中心配翻译。门槛提高一档，卡住的往往是那些已经在照顾孙辈、没有时间上课的人；把课送到他们楼下，比把考试变难更能让人学会语言。",
+    "t_en": "I'd keep the current level and turn the testing money into free language classes, evening sessions and interpreters at community centres. Raising the bar mostly blocks people already minding grandchildren with no time for a course; bringing classes to their building teaches the language better than making the exam harder."
+   },
+   {
+    "t": "我会取消语言门槛，改为入境后按需要提供课程。能否长期居留应该看他有没有稳定住所、有没有违法记录、有没有缴费，而不是看他的语法；把语言当作准入条件，实际上是在筛年龄与受教育程度。",
+    "t_en": "I'd drop the language requirement and provide classes after arrival as needed. Long-term residence should turn on stable housing, no criminal record and contributions paid, not on grammar; using language as an entry condition effectively screens for age and schooling."
+   },
+   {
+    "t": "我会提高门槛，但给三类人豁免：六十岁以上、有医疗诊断的、以及需要照护未成年子女者，并允许用参加课程的小时数替代考试。要求可以定得高，执行要留出几条能走通的路。",
+    "t_en": "I'd raise the bar with three exemptions — over sixty, documented medical conditions, and those caring for minor children — and allow class hours to substitute for the exam. Set the expectation high and leave several routes that actually work."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1206,
+  "scene": "一座城市的成人教育系统向新抵埠者提供免费语言课，但工业区热门晚班课有 40% 名额空缺，郊区班级却要排两年队。市政提案拟按每名雇员每学期 300 元补贴雇主，让工人脱产上白天的课。工业区的移民工人多轮班作业，说晚课与必需的加班冲突；雇主则说生产线每周缺人四小时是真金白银。部分议员转而提议提高永居的语言门槛，认为义务会催生需求。",
+  "scene_en": "A city's adult-education system offers free language courses to new arrivals, but 40% of seats in popular evening classes go unfilled in industrial districts while suburban classes have two-year waits. A council proposal would pay employers 300 per employee per term to release workers for daytime classes. Immigrant workers in the industrial districts, many on rotating shifts, say evening classes conflict with the overtime they need; employers say losing a worker for four hours a week on the line is real money. Some councillors propose instead raising the language requirement for permanent residence, arguing that demand follows obligation.",
+  "options": [
+   {
+    "t": "我会采纳雇主放行补贴方案。这里的问题出在时间表，不在意愿——晚班空着、白班排队；钱付给掌握排班权的一方，是对症的修法。",
+    "t_en": "I'd fund the employer release scheme. The evidence here is about scheduling, not motivation: evening seats stand empty while daytime seats have queues, and paying the party that controls the roster is the direct fix."
+   },
+   {
+    "t": "我会改为提高永居语言要求。补贴治的是症状；一个统一的要求给每位新抵埠者同一目标、同一理由去自己安排时间，不必由城市出钱请雇主做合同本就允许的事。",
+    "t_en": "I'd raise the language requirement for residence instead. Subsidies treat the symptom; a uniform requirement gives every newcomer the same target and the same reason to arrange their own hours around it, without the city paying employers to do what their contracts already allow."
+   },
+   {
+    "t": "我会开办由工会在厂区组织的周末班与换班对齐课程，成本与雇主方案相当。开在厂门口、下课后就上的课，才能覆盖固定课表系统性地漏掉的那批工人。",
+    "t_en": "I'd open weekend and shift-aligned classes run by the unions inside the plants, at the same cost as the employer scheme. Classes at the gate, right after the shift, reach the workers that timetabled courses systematically miss."
+   },
+   {
+    "t": "我会两边都小幅做：两年期的放行补贴，加五年后生效、提前公布的语言门槛上调——让近期的成本落在预算上，长期的预期均匀落在每个人身上。",
+    "t_en": "I'd do both modestly: a small release subsidy for two years, and a staged, announced increase in the language requirement taking effect in five years, so the near-term cost falls on the budget and the long-run expectation falls on everyone evenly."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; every direction feels a bit off to me."
+   }
+  ]
+ },
+ {
+  "id": 1236,
+  "scene": "现行入籍要求听说达到 A2 水平。一项提案拟对六十五岁以下的申请人提高到 B1，理由是 B1 才够读懂一份租约、听懂医嘱、通过驾照理论考试。安置事务委员会则报告，在六个最大城市中的四个，B1 课程要排队两年；而以家庭团聚身份入境、年过五十五岁的申请人，通过率只有平均水平的约三分之一。",
+  "scene_en": "Citizenship currently requires listening and speaking at A2. A proposal would raise it to B1 for applicants under 65, on the argument that B1 is what a person needs to read a lease, follow a doctor's instructions and pass a driving theory test. Settlement councils report that B1 classes have a two-year wait in four of the six largest cities, and that applicants over 55 who arrived as family reunification fail at three times the average rate.",
+  "options": [
+   {
+    "t": "我会提高到 B1，同时把课程配套上：到 B1 的免费课程、夜间与周末班次、考试费免除。语言要求是一道门；一道背后没有教室的门，等于把钥匙交给请得起私教的人。",
+    "t_en": "I'd raise it to B1 and fund classes to match: free tuition to B1, evening and weekend sittings, and the test fee waived. A language requirement is a door; a requirement with no classroom behind it is a door with the key held by whoever can afford a private tutor."
+   },
+   {
+    "t": "我会维持 A2。B1 测出的更多是受过多少年学校教育，而不是在这里生活的能力；一位五十八岁入境、在这里养大三个孩子、读得慢一些的女性，并不比二十四岁参加考试的大学毕业生更不像公民。",
+    "t_en": "I'd keep A2. B1 measures years of schooling more than it measures the ability to live here, and a woman who arrived at 58, raised three children here and reads slowly is not less of a citizen than a graduate who took the test at 24."
+   },
+   {
+    "t": "我会把 A2 保留为法定门槛，另加一场入籍面谈替代更高的考试：由受过训练的评估员用申请人觉得舒服的语言，问二十分钟关于权利、义务与地方制度的内容。公民需要知道的是这个国家怎么运转，语法测试测不到这一点。",
+    "t_en": "I'd keep A2 as the legal bar and add a civic interview in place of the higher test: twenty minutes with a trained assessor on rights, duties and local institutions, in whatever language the applicant is comfortable with. What a citizen needs is to know how the country works, which a grammar test does not measure."
+   },
+   {
+    "t": "我会提高到 B1，但对入境时已满五十五岁者、以及持永久居留满十五年者予以豁免。要求的严宽应当按它想衡量的东西来分层；一个在这里生活了半辈子工作年限的人，已经由这些年头考过一遍了。",
+    "t_en": "I'd raise it to B1 but exempt anyone over 55 at arrival and anyone who has held permanent residence for fifteen years. Requirements should sort by what they are meant to measure, and a person who has lived here half a working life has already been tested by the years."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1275,
+  "scene": "永久居留将要求语言水平证书与公民常识考试。现有申请人中约百分之四十在未做准备的情况下模考不通过；免费的 120 小时课程确实存在，但五个地区中有三个要排队六个月。养老照护行业的雇主说，员工没法为了换一份工作先等上半年拿证。",
+  "scene_en": "Permanent residence would require a B1 language certificate and a civics test. About 40% of current applicants fail a mock B1 without preparation; a free 120-hour course exists but has a six-month waiting list in three of five regions. Employers in elder care say staff cannot wait six months for a certificate before changing jobs.",
+  "options": [
+   {
+    "t": "我会两项都要求，并把排队问题当作首先要解决的。能读懂租约和工作场所安全告示的语言水平，是在这里生活的条件，不是手续；而 40% 模考不通过，说明课程供给不足。",
+    "t_en": "I'd require both, and treat the waiting list as the first thing to fix. A language level that lets someone read a lease and a workplace safety notice is a condition of living here, not a formality, and 40% failing a mock exam says the course supply is short."
+   },
+   {
+    "t": "我会取消这两项要求，把钱投到课程上直到排队归零。证书考的是队伍的长短，不是语言；用来支付考务的那笔钱，大约能买四千个课程名额。",
+    "t_en": "I'd drop both requirements and fund the courses until the wait is zero. A certificate tests the queue, not the language; the same money that pays for exam administration buys about four thousand course places."
+   },
+   {
+    "t": "我会要求这两项，但 65 岁以上豁免，并把免费备考包含在申请费里。六十八岁来投奔孙辈的人到不了 B1；一条把他们卡住的规则，主要产出是一批住在这里却没有身份的人。",
+    "t_en": "I'd require them with an exemption over 65 and free preparation included in the fee. Someone who arrived at 68 to join their grandchildren is not going to reach B1, and a rule that fails them mostly produces a category of people living here without status."
+   },
+   {
+    "t": "我会把这两项要求挂在入籍上，居留仍按工作或家庭关系办理。语言水平在入籍这一环才有实际作用；让居留许可取决于一场考试，等于在无意中用工荒来制定移民政策。",
+    "t_en": "I'd attach the requirements to citizenship and leave residence on a work or family basis. Citizenship is where a language level carries a function; a residence permit that depends on an exam turns a labour shortage into an immigration policy by accident."
+   },
+   {
+    "t": "能弃权我就弃权——这个问法逼我拿出一个我并不真有的立场。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1276,
+  "scene": "某区 38% 的居民在国外出生。一项地方法规将要求所有店铺招牌都含国家语言，且字号不小于其他文字的 60%。巡查在 90 天通知期后开罚 400 元。商会称重做一块招牌平均要一千二百元；提案方引用一项调查：50 岁以上居民中有 61% 读不懂自家街上的四块招牌中的三块。",
+  "scene_en": "In a district where 38% of residents were born abroad, a bylaw would require every shop sign to include the national language in characters at least 60% the size of any other script. Inspectors would issue a 400 fine after a 90-day notice. Business associations say reprinting a sign costs 1,200 on average; sponsors cite a survey in which 61% of residents over 50 could not read three of the four signs on their own street.",
+  "options": [
+   {
+    "t": "我会通过，并保留 90 天通知期。一条街上有三分之一的年长居民读不懂店面，这条街就存在一张「读不懂的地图」；按比例定字号，是能解决它而又侵入性最小的做法。",
+    "t_en": "I'd pass it with the 90-day notice. A street where a third of the older residents cannot read the shopfronts is a street with a mapping problem, and a proportional size rule is the least intrusive version that fixes it."
+   },
+   {
+    "t": "我会完全撤回这项法规。招牌跟着客人走；一家挂上邻居读不懂的文字的店，回应的是法规看不见的需求；而罚款落在的，是这条街上最小的那些生意上。",
+    "t_en": "I'd drop the bylaw entirely. Signs follow customers, and a shop that puts up a script its neighbours cannot read is answering a demand that the bylaw cannot see; the fine lands on the smallest businesses on the street."
+   },
+   {
+    "t": "我会把要求限定在餐饮与医疗场所。这两处是「看错招牌」会变成安全问题而不是不便的地方；一家药店和一家理发店不是同一种情况。",
+    "t_en": "I'd limit the requirement to food and health premises. Those are the two places where a misread sign becomes a safety question rather than an inconvenience, and a pharmacy is a different case from a hairdresser."
+   },
+   {
+    "t": "我会用一个出资的翻译服务替代强制规定：共用一组招牌制作与翻译人员，第一块招牌免费，使用者的店铺挂一个自愿标识。说服比罚款能让第二种文字出现在更多门面上。",
+    "t_en": "I'd replace the mandate with a funded translation service: a shared pool of sign-makers and translators, free for the first sign, and a voluntary badge for shops that use it. Persuasion gets a second language onto more fronts than a fine does."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去解决。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1332,
+  "scene": "某城市外来居民占常住人口 18%，其中约三分之一母语与本地主流语言不同。市议会正讨论一套融合政策：为公共部门增设双语服务并每年拨出 5000 万元用于移民社群文化活动；同时有议员提议，外来居民须居住满五年、通过语言考试并缴纳社保满 36 个月，才能申请长期居留与福利资格；还有方案主张按技能与纳税积分设快速通道。财政测算显示各方案年成本相差可达 3 倍，而本地服务业 40% 的岗位由外来居民承担。",
+  "scene_en": "Immigrants make up 18% of a city's population, and about one third of them speak a native language different from the mainstream local one. The city council is debating an integration package: adding bilingual services in the public sector with an annual budget of 50 million for immigrant community cultural activities; another proposal would require five years of residence, a language exam and 36 months of social insurance contributions before granting long-term residency and welfare eligibility; a third option offers a fast track based on skills and tax points. Fiscal estimates show annual costs differing by up to three times, while immigrants fill 40% of local service jobs.",
+  "options": [
+   {
+    "t": "我会支持居住满五年、语言考试加社保 36 个月的门槛：长期福利应对长期贡献者开放，加入社区理应先证明愿意承担共同义务。",
+    "t_en": "I would support the threshold of five years' residence, a language exam and 36 months of social insurance: long-term benefits should go to long-term contributors, and joining a community should start with proving willingness to share its obligations."
+   },
+   {
+    "t": "我会每年拨 5000 万元做双语服务和社群文化经费：让新来者保有自己的语言不等于拒绝融入，被接纳的人反而更快愿意扎根。",
+    "t_en": "I would budget 50 million a year for bilingual services and community cultural programs: letting newcomers keep their language is not refusing integration; people who feel accepted put down roots faster."
+   },
+   {
+    "t": "我会按技能与纳税设积分快速通道：服务业 40% 的岗位本来就靠外来劳动力，按贡献排序既补缺口又给出清晰的上升规则。",
+    "t_en": "I would set up a points-based fast track by skills and tax contributions: with immigrants already filling 40% of service jobs, ranking by contribution both fills the gap and gives everyone a clear ladder upward."
+   },
+   {
+    "t": "我会收紧总量，把住房、学校和医疗资源先向本地低收入居民倾斜：外来居民可以有序进入，但不能让本地弱势群体在排队中永远靠后。",
+    "t_en": "I would cap overall numbers and prioritize housing, schools and healthcare for low-income local residents: newcomers can enter in an orderly way, but the locally disadvantaged should not stay at the back of every queue."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ }
+]

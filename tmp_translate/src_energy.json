@@ -1,0 +1,1197 @@
+[
+ {
+  "id": 261,
+  "scene": "沿海要建核电站补电力，居民怕泄漏、环保者赞低碳。张力在：清洁能源还是安全风险。",
+  "scene_en": "Coastal nuclear power plants should be built to replenish electricity, and residents are afraid of leaks and environmentalists praise low-carbon. Tension in: Clean energy or safety risk.",
+  "options": [
+   {
+    "t": "我认为核电是低碳大头，气候账上划算，技术成熟就该建，替掉煤电。",
+    "t_en": "I think nuclear power is a low-carbon big head, and it is cost-effective on the climate bill. If the technology matures, it should be built to replace coal power."
+   },
+   {
+    "t": "我怕一旦出事殃及几代人，宁可慢点、用别的，安全比碳排更要紧。",
+    "t_en": "I am afraid that if something happens to a few generations, I would rather slow down and use something else. Safety is more important than carbon emissions."
+   },
+   {
+    "t": "我主张现有场址延寿、不再新开地址，人口密集处尤其慎重。",
+    "t_en": "I advocate extending the life of existing sites and no longer opening new addresses, especially in densely populated areas."
+   },
+   {
+    "t": "我倾向一址一评，地质、疏散、应急都过关才批，不盲目也不死拒。",
+    "t_en": "I tend to comment on one site at a time. Geology, evacuation, and emergency response are all approved only after passing the customs, and they are not blinded or rejected."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 262,
+  "scene": "风电光伏靠补贴活，财政想退坡引争议。张力在：扶持新兴还是市场竞价。",
+  "scene_en": "Wind power and photovoltaics rely on subsidies to survive, and the financial desire to retreat from the slope is controversial. The tension is in: supporting emerging or market bidding.",
+  "options": [
+   {
+    "t": "我认为绿电还在婴儿期，补贴拉着它长大，环境账长远看值。",
+    "t_en": "I think green electricity is still in its infancy, subsidies have grown up with it, and the long-term value of environmental accounts."
+   },
+   {
+    "t": "我倾向让绿电进场竞价，能便宜就留、不能就出，别永远靠喂奶。",
+    "t_en": "I tend to let green electricity into the market bidding, can be cheap to stay, can not go out, do not always rely on breastfeeding."
+   },
+   {
+    "t": "我主张设时间表慢慢退，逼行业降本，也别一下抽干把厂子搞垮。",
+    "t_en": "I advocate setting a timetable to slowly retreat, forcing the industry to reduce costs, and don't drain the factory."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 263,
+  "scene": "电网要不要拆分引入民营，议论纷纷。张力在：统管公益还是市场化效率。",
+  "scene_en": "Whether the power grid should be split and introduced into the private sector has been discussed. The tension is in: controlling public welfare or market-oriented efficiency.",
+  "options": [
+   {
+    "t": "我认为电网是命脉，国有统管才稳，不能交给资本逐利乱来。",
+    "t_en": "I think the power grid is the lifeblood, the state-owned centralized management is stable, and it cannot be handed over to capital for profit."
+   },
+   {
+    "t": "我支持引入竞争和民营，打破一家独大，效率和价格都能好。",
+    "t_en": "I support the introduction of competition and the private sector, breaking the family apart, efficiency and price can be good."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 264,
+  "scene": "城市定禁售燃油车时间表，车主和车企反应不一。张力在：环保强制还是过渡自由。",
+  "scene_en": "The city has set a timetable for banning fuel vehicles, and car owners and car companies have reacted differently. The tension is in: environmental compulsion or transition freedom.",
+  "options": [
+   {
+    "t": "我支持定个年限停售燃油车，给明确预期，转型才推得动。",
+    "t_en": "I support the suspension of sales of fuel vehicles for a set period of time, and give clear expectations before the transformation is pushed forward."
+   },
+   {
+    "t": "我认为让电动车自己卷赢就行，强禁反而伤刚买油车的人。",
+    "t_en": "I think it's ok to let the electric car win on its own, forcing a ban on people who have just bought a gasoline car."
+   },
+   {
+    "t": "我主张发补贴鼓励以旧换新，老百姓少掏、减排也快，两头甜。",
+    "t_en": "I advocate issuing subsidies to encourage exchanging the old for the new. The common people pay less and reduce emissions quickly, and the two ends are sweet."
+   },
+   {
+    "t": "我倾向别下死命令，愿换换、不愿换开到报废，个人节奏自己定。",
+    "t_en": "I tend not to give dead orders, willing to change, unwilling to change to scrap, personal rhythm."
+   },
+   {
+    "t": "我支持对油车收碳税，用价格慢慢引导，比禁令柔和。",
+    "t_en": "I support a carbon tax on gasoline cars, guided slowly by price, softer than a ban."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 265,
+  "scene": "一笔基建款，投生态工程还是投产业园，吵不完。张力在：生态、增长还是民生。",
+  "scene_en": "An infrastructure fund, investment in ecological projects or investment in industrial parks, endless noise. The tension is in: ecology, growth or people's livelihood.",
+  "options": [
+   {
+    "t": "我认为先投绿地、治污、海绵城市，环境好了人才能住。",
+    "t_en": "I think that people can live only if the environment is good by investing in green space, pollution control, and sponge city first."
+   },
+   {
+    "t": "我倾向投产业园和交通，先把经济和就业拉起来，钱包鼓了再说别的。",
+    "t_en": "I tend to invest in industrial parks and transportation, pulling up the economy and employment first, and the wallet is bulging before saying anything else."
+   },
+   {
+    "t": "我主张补学校、医院、老旧小区这些短板，老百姓天天用得着。",
+    "t_en": "I advocate making up for the shortcomings of schools, hospitals, and old neighborhoods, which are used by ordinary people every day."
+   },
+   {
+    "t": "我觉得三者都得沾，单押一边都偏，分配匀一点最稳。",
+    "t_en": "I think that all three have to be dipped in. Single presses are biased on one side, and it is most stable to distribute them evenly."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 266,
+  "scene": "冬天燃气涨价，要不要管制引议。张力在：民生保供还是市场价。",
+  "scene_en": "If the price of gas rises in winter, should it be regulated? Tension in: People's livelihood insurance supply or market price.",
+  "options": [
+   {
+    "t": "我认为基础能源得管制，老人穷人扛不住暴涨，民生不能随波逐流。",
+    "t_en": "I believe that basic energy must be regulated, the elderly and poor cannot withstand the soaring price, and the people's livelihood cannot go with the flow."
+   },
+   {
+    "t": "我倾向价格随供需走，信号对了才省得浪费，补贴不如用在刀刃。",
+    "t_en": "I tend to go with the supply and demand, the signal is right to save waste, subsidies are better used on the blade."
+   },
+   {
+    "t": "我主张用多少、什么价分档，基本用量便宜、浪费的贵，公平又节能。",
+    "t_en": "I advocate how much and what price to use, the basic amount is cheap, wasteful and expensive, fair and energy-saving."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 267,
+  "scene": "偏远村没光纤，运营商嫌亏不肯拉。张力在：普遍服务还是市场覆盖。",
+  "scene_en": "There was no optical fiber in the remote villages, and the operators were reluctant to pull back. The tension is: universal service or market coverage.",
+  "options": [
+   {
+    "t": "我认为网络是基础设施，政府得托底让村村通，不能留数字鸿沟。",
+    "t_en": "I think that the Internet is the infrastructure, and the government has to let the villages connect without leaving a digital divide."
+   },
+   {
+    "t": "我倾向让运营商按收益自己铺，亏的地方它不来，市场说了算。",
+    "t_en": "I tend to let the operator shop according to the revenue. Where it loses money, it does not come, and the market is in control."
+   },
+   {
+    "t": "我主张城乡差异大的农村由政府专项兜底，城市交给市场。",
+    "t_en": "I advocate that the rural areas with large differences between urban and rural areas should be specially backed by the government, and the cities should be handed over to the market."
+   },
+   {
+    "t": "我支持政府补贴、企业出网，PPP 模式分摊，谁也别全扛。",
+    "t_en": "I support government subsidies, enterprise out of the net, PPP mode sharing, who do not bear all."
+   },
+   {
+    "t": "我认为愿用卫星或自购设备的自己装，不强求统一覆盖。",
+    "t_en": "I think that I am willing to use the satellite or self-purchased equipment, and do not insist on uniform coverage."
+   },
+   {
+    "t": "通不通宽带跟我住的地儿无关，我不操这份心。",
+    "t_en": "The broadband connection has nothing to do with where I live, I don't care about that."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 268,
+  "scene": "河流要建大坝发电，环保说淹林、支持者说供电。张力在：能源还是生态。",
+  "scene_en": "Rivers need to build dams to generate electricity, environmental protection says flooded forests, supporters say power supply. Tension: energy or ecology.",
+  "options": [
+   {
+    "t": "我认为大坝调水发电实在，枯水季有电、还能防洪，利大于弊。",
+    "t_en": "I think that dam water diversion and power generation is real, there is electricity in the dry season, and it can also prevent floods, the benefits outweigh the disadvantages."
+   },
+   {
+    "t": "我倾向慎重，淹掉的一片林和鱼道断了补不回，能不建就不建。",
+    "t_en": "I tend to be cautious. A forest and fish path that has been flooded is broken and cannot be repaired. If it is not built, it will not be built."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 269,
+  "scene": "进口能源不稳，要不要死磕自家产量引分歧。张力在：自主还是全球采购。",
+  "scene_en": "Imported energy is unstable, whether to bog down in their own production will lead to disagreement. Tension: autonomous or global sourcing.",
+  "options": [
+   {
+    "t": "我认为能源握自己手里才安心，外部一卡就瘫，自主优先。",
+    "t_en": "I think that only when the energy is in your own hands can you feel at ease, the external card will be paralyzed, and autonomy will take precedence."
+   },
+   {
+    "t": "我倾向哪家便宜买哪家，全球化分工省成本，没必要样样自己造。",
+    "t_en": "I prefer which one is cheaper to buy, the global division of labor saves costs, and there is no need to make it yourself."
+   },
+   {
+    "t": "我主张来源多几条线，不押一户、也不闭门，稳当。",
+    "t_en": "I advocate that the source has a few more lines, do not bet one house, do not close the door, and be steady."
+   },
+   {
+    "t": "我更想押风电光伏这类自家屋顶就能发的，少看别人脸色。",
+    "t_en": "I would rather push wind, electricity, photovoltaics, and so on on my own roof, so as not to look at other people's faces."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 270,
+  "scene": "新修的路桥年年要养，钱谁出起争议。张力在：使用者付费还是财政维。",
+  "scene_en": "The newly built roads and bridges have to be maintained year after year, and the money is disputed. The tension is in: the user pays or the financial dimension.",
+  "options": [
+   {
+    "t": "我认为走的人出养路费、过桥费，谁用谁担，公平。",
+    "t_en": "I think it's fair for people who walk to pay tolls and tolls, and who pays for them."
+   },
+   {
+    "t": "我支持从税收里出维护，路是公共品，全民受益全民养。",
+    "t_en": "I support maintenance from taxation, the road is public goods, and the whole people benefit from universal support."
+   },
+   {
+    "t": "我倾向沿线受益的地方政府分摊，谁近谁多担，就近原则。",
+    "t_en": "I tend to share among local governments that benefit along the route, and the principle of proximity is the principle of who is near and who is burdened."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 388,
+  "scene": "要在你家门口建一座新电站供全市用，选址方说安全达标，邻居们却没人愿意它挨着自己。",
+  "scene_en": "To build a new power station in front of your house for the whole city, the site selection party said that it was safe and up to standard, but no one in the neighborhood wanted it to be next to them.",
+  "options": [
+   {
+    "t": "我反对建在我这，别来我家旁。",
+    "t_en": "I object to being built here, don't come near my house."
+   },
+   {
+    "t": "我接受，全市用电总得有地方。",
+    "t_en": "I accept that there must be a place for electricity in the city."
+   },
+   {
+    "t": "我支持但要求透明环评和补偿。",
+    "t_en": "I support but demand transparency and reimbursement."
+   },
+   {
+    "t": "我主张分布式小站代替大站。",
+    "t_en": "I advocate distributed small stations instead of large stations."
+   },
+   {
+    "t": "我要求周边居民投票定址。",
+    "t_en": "I asked the surrounding residents to vote on the address."
+   },
+   {
+    "t": "我支持远程供电少建本地站。",
+    "t_en": "I support remote power supply with fewer local stations."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 389,
+  "scene": "居民电费拟设阶梯补贴，用得少的少交、用得多的多交。大户说不公平，节能家庭说该奖。",
+  "scene_en": "Residents' electricity bills are planned to be subsidized by stairs, and those that use less are underpaid and much more overpaid. The big family said it was unfair, and the energy-saving family said it was the prize.",
+  "options": [
+   {
+    "t": "我支持补贴，鼓励省电。",
+    "t_en": "I support subsidies and encourage saving electricity."
+   },
+   {
+    "t": "我反对，用电多交税是惩罚。",
+    "t_en": "I object that paying more taxes on electricity is a penalty."
+   },
+   {
+    "t": "我支持只保基本额度免费。",
+    "t_en": "I support free basic limits only."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 390,
+  "scene": "智能电网要收集每家用电习惯来调峰，称省电省钱。你想到自家作息被摸得一清二楚。",
+  "scene_en": "The smart grid should collect each household's electricity habits to adjust the peak, saying that it saves energy and saves money. When you think of your own life, you are clearly touched.",
+  "options": [
+   {
+    "t": "我支持共享，整体省电利大家。",
+    "t_en": "I support sharing, saving electricity for everyone."
+   },
+   {
+    "t": "我反对共享，用电细节是隐私。",
+    "t_en": "I am against sharing, electricity details are private."
+   },
+   {
+    "t": "我支持匿名汇总不关联个人。",
+    "t_en": "I support anonymous aggregation that does not associate individuals."
+   },
+   {
+    "t": "我主张本地储能少依赖电网。",
+    "t_en": "I advocate less reliance on the grid for local energy storage."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 488,
+  "scene": "一片风力发电场计划建在社区北侧的山脊上。它能让本地电价下降，但会改变天际线，最近的住户距离约一公里。",
+  "scene_en": "A wind farm is planned for the ridge north of the community. It would bring local electricity prices down, but it would change the skyline, and the nearest homes are about a kilometer away. Supporters point out that the power has to be generated somewhere. Opponents ask why it always seems to be somewhere like this, and the homeowners closest to the ridge have started asking what happens to their property values.",
+  "options": [
+   {
+    "t": "我支持建，想要清洁能源就得有人承担看得见的代价，不能只让别处扛。",
+    "t_en": "I support building it. If we want clean energy, someone has to carry the visible cost; it can't always be dumped on somewhere else."
+   },
+   {
+    "t": "我反对建在这里，同样的项目完全可以放到没人住的地方去。",
+    "t_en": "I oppose building it here. The same project could easily go somewhere nobody lives."
+   },
+   {
+    "t": "我支持建，条件是本地居民长期享受电费折扣和项目分红。",
+    "t_en": "I support building it, on condition that local residents get a long-term discount on their electricity and a share of the project's revenue."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 489,
+  "scene": "关于电网该由谁经营出现分歧：公有统一定价、引入多家公司竞争、由社区自建微电网，或者骨干公有加零售市场化。",
+  "scene_en": "There is disagreement over who should run the grid: public ownership with uniform pricing, competition among several companies, community-built microgrids, or a public backbone with a market for retail supply.",
+  "options": [
+   {
+    "t": "我支持公有并设保底价，电是生活必需品，不该随行情大起大落。",
+    "t_en": "I support public ownership with a guaranteed price. Electricity is a necessity and should not swing wildly with the market."
+   },
+   {
+    "t": "我支持引入竞争，多家公司抢用户，价格和服务才会往上走。",
+    "t_en": "I support introducing competition. When several companies compete for customers, prices and service improve."
+   },
+   {
+    "t": "我支持社区自建微电网自发自用，能源尽量掌握在用电的人手里。",
+    "t_en": "I support community microgrids generating for their own use, keeping energy as far as possible with the people who use it."
+   },
+   {
+    "t": "我支持骨干网公有、零售端放开，两头的好处各取一点。",
+    "t_en": "I support a public backbone with retail opened up, taking some of the benefit from each end."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 490,
+  "scene": "一条跨区域输电线路要穿过若干村庄的农田，沿线农户将获得一次性补偿，但耕作会被永久分割。",
+  "scene_en": "A cross-region transmission line is to cut through farmland in a number of villages. Farmers along the route will receive a one-off payment, but their fields will be permanently divided by the towers and the access roads. The grid company says the line is needed to move power where it is used; the villages point out that the payment is spent once, while the split in the fields lasts for as long as they farm.",
+  "options": [
+   {
+    "t": "我支持修建，只要补偿到位，整体的用电稳定比局部不便更重要。",
+    "t_en": "I support building it. As long as the compensation is adequate, stable power for the whole system matters more than local inconvenience."
+   },
+   {
+    "t": "我反对，应该优先发展本地分布式发电，少建这种跨区域的大工程。",
+    "t_en": "I oppose it. Local distributed generation should be developed first, and fewer of these large cross-region projects built."
+   },
+   {
+    "t": "我支持由沿线各村集体共同协商路线走向和补偿方案，方案由他们签字才生效。",
+    "t_en": "I support the villages along the route negotiating the alignment and the compensation together, with the plan taking effect only once they have signed it."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 517,
+  "scene": "你所在的地区计划新建一座大型能源设施以满足快速增长的用电需求，候选方案是「建设周期短、成本低、但碳排放较高的燃气电厂」，或「清洁但前期投入巨大、周期更长的光伏与储能基地」。当地有就业与电价敏感的居民支持前者，也有环保组织和年轻居民坚持后者。你是规划听证会上的公众代表，需要表态。",
+  "scene_en": "Your region plans to build a large energy facility to meet fast-growing electricity demand. The candidates are a gas-fired plant—quick to build, cheap, but with higher carbon emissions—or a clean but hugely expensive and slower solar-plus-storage base. Local residents sensitive to jobs and electricity prices support the former, while environmental groups and younger residents insist on the latter. You are a public representative at the planning hearing and must take a position.",
+  "options": [
+   {
+    "t": "我会支持燃气电厂：在电价和就业压力面前，先把稳定便宜的电力供上最重要，清洁转型可以等技术和成本成熟后逐步推进。",
+    "t_en": "I will support the gas plant: with electricity prices and jobs at stake, ensuring stable and cheap power first matters most; the clean transition can proceed gradually as technology and costs mature."
+   },
+   {
+    "t": "我会坚持光伏储能方案：即便前期更贵，也不能再为短期成本锁定几十年的高碳资产，气候账迟早要还，早转型成本更低。",
+    "t_en": "I will insist on the solar-storage plan: even if it costs more upfront, we must not lock in decades of high-carbon assets for short-term cost; the climate bill comes due eventually, and early transition is cheaper."
+   },
+   {
+    "t": "我会建议走中间路线：以燃气电厂作为过渡备用，同时配套投资储能与可再生能源，在保供与减排之间分期平衡。",
+    "t_en": "I will suggest a middle path: use the gas plant as transitional backup while investing in storage and renewables alongside, balancing supply security and emission cuts in phases."
+   },
+   {
+    "t": "我会推动优先挖掘需求侧的节能潜力与电网智能化改造，而不是一味新建大型发电设施，用更少的能源满足同样多的需求。",
+    "t_en": "I will push to first tap demand-side efficiency and grid upgrades rather than simply building large new facilities, meeting the same needs with less energy."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 538,
+  "scene": "你家乡的山区计划修建一座大型抽水蓄能电站，可以为周边城市提供稳定的清洁能源，减少对煤电的依赖。但电站需要淹没一个有着三百多年历史的古村落，村里还有几十户居民不愿搬迁，他们世代居住在此，祖坟和祠堂都将被水淹没。项目支持者说这是迈向碳中和的必经之路，反对者则认为「发展」不该以抹去文化根脉为代价。",
+  "scene_en": "The mountains where you grew up are slated for a large pumped-storage hydropower station that would give nearby cities steady clean electricity and cut dependence on coal. But the reservoir would drown a village more than three hundred years old, and dozens of households refuse to move: they have lived there for generations, and their ancestral graves and lineage hall would go under water. Supporters call it a necessary step towards carbon neutrality; opponents say development should not be paid for by erasing a cultural root.",
+  "options": [
+   {
+    "t": "我会支持电站建设，同时要求开发商和政府对村民给予足额补偿，并将祠堂和有价值的老建筑整体迁建——发展总要付出代价，关键是怎么减损。",
+    "t_en": "I would support building the station while requiring the developer and the government to compensate the villagers fully and relocate the lineage hall and valuable old buildings as whole structures. Development always has a cost; the question is how to reduce the loss."
+   },
+   {
+    "t": "我会坚决反对这个项目，古村落是不可再生的文化遗产，能源方案有很多，但三百年的社区一旦拆散就再也回不来了。",
+    "t_en": "I would firmly oppose the project. An ancient village is cultural heritage that cannot be regenerated, and there are many energy options, but once a three-hundred-year community is broken up it never comes back."
+   },
+   {
+    "t": "我会主张重新选址，哪怕工程成本增加也要避开古村落，清洁能源和文化遗产不应该是零和博弈，技术上总有替代方案。",
+    "t_en": "I would argue for choosing another site, even at higher engineering cost. Clean energy and cultural heritage should not be a zero-sum game; technically there are always alternatives."
+   },
+   {
+    "t": "我觉得应该让全村公投决定，如果多数村民愿意接受补偿搬迁，那就推进；如果多数人反对，就暂停项目——外人没资格替他们决定。",
+    "t_en": "I think the whole village should decide by referendum: if most villagers accept compensation and relocation, proceed; if most oppose, pause the project. Outsiders have no right to decide for them."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 567,
+  "scene": "一个快速工业化的沿海地区每逢夏季轮流停电，同时背负着十五年内排放减半的国家指标。能源主管机构召集市民咨询委员会为三个方案排序，你是委员之一。方案 A：一批小型模块化核反应堆——近零碳、全天候，但造价高、审批慢，且十年前一场国外核事故的阴影仍在。方案 B：数吉瓦的风光电站加电网级储能——单位电量最便宜、上马最快，但要占用大量农田与荒漠栖息地，且在漫长的无风阴周里电网照样吃紧。方案 C：扩建现有燃气电厂——快速可靠，但等于锁定几十年的排放和对进口燃料的依赖。委员会的排序分量不轻；而四个月后，停电季就会回来。",
+  "scene_en": "A rapidly industrializing coastal region faces rolling blackouts each summer and a national mandate to cut emissions in half within fifteen years. The energy authority convenes a citizens' advisory panel, on which you serve, to rank three options. Option A: a fleet of small modular nuclear reactors — near-zero carbon and always-on, but expensive, slow to license, and haunted by a foreign reactor accident a decade ago. Option B: several gigawatts of solar and wind farms plus grid-scale batteries — the cheapest power per unit and quick to build, but consuming farmland and desert habitat, and leaving the region exposed during long windless, overcast weeks. Option C: expand the existing gas-fired plant — fast and dependable, but locking in decades of emissions and dependence on imported fuel. The panel's ranking carries real weight; the blackouts return in four months.",
+  "options": [
+   {
+    "t": "我会把核反应堆排在第一位。气候的算术不近人情：一个到 2040 年还靠燃气保供的电网，就是一个完不成指标的电网，而电池至今扛不住连绵无风的两周。小型模块化反应堆具有非能动安全性，阻碍它的那种恐惧，本来就是对着上一代电站校准出来的。贵吗？贵。但应对一场紧急状态，哪个严肃的方案不贵？",
+    "t_en": "I would rank the reactors first. Climate arithmetic is unforgiving: a grid still burning gas for dependability in 2040 is a grid that fails its mandate, and batteries still cannot carry a windless fortnight. Small modular designs are passively safe, and the fear that stalls them was calibrated to an older generation of plants. Expensive? Yes. So is every serious response to an emergency."
+   },
+   {
+    "t": "我会把可再生能源排在第一位，不只是因为便宜。屋顶的光伏、归风机脚下的城镇共同持有的风电份额、每个变电站里的电池：一个去中心化的电网就算出事，也是一小块一小块地坏，而不是一瞬间全灭。是的，租用农地必须谨慎，无风的季节也还得让燃气顶一阵——但电池技术每年都在进步，这座桥每年都在变短。",
+    "t_en": "I would rank renewables first, and not only for the price. Solar panels on rooftops, wind shares owned by the towns beneath the turbines, batteries in every substation: a decentralized grid fails gracefully, in pieces, instead of catastrophically all at once. Yes, farmland must be leased carefully, and gas must back up the still weeks — but the battery chemistry improves every year, and every year the bridge gets shorter."
+   },
+   {
+    "t": "我会把扩建燃气排在第一位，并把不便明说的话说出口：医院、水泵和冷链疫苗不是靠意愿运转的。反应堆十年内拿不到许可，可再生能源眼下还扛不住无风的一周，但燃气轮机能在下个停电季到来之前转起来。排放是笔严肃的债——而所有的债，都得先站稳脚跟再还，而不是在轮流停电里还。",
+    "t_en": "I would rank gas expansion first and say the quiet part aloud: hospitals, water pumps and cold-chain vaccines do not run on intentions. The reactors will not be licensed for a decade, the renewables cannot yet carry a windless week, but the gas turbines can be spinning before the next blackout season. Emissions are a serious debt — and like all debts, you service it from a position of stability, not from inside a rolling outage."
+   },
+   {
+    "t": "我会把三个选项都排在没人提的第四个选项后面：少用。工业需求响应合同、严苛到不近人情的建筑能效标准、贵到足以改变行为的晚高峰动态电价，加上节能改造的融资支持。最便宜、最快、最干净的每一兆瓦，都是从未被需求的每一兆瓦。发电方式最终躲不开——但一个不肯动自己用电曲线的地区，吵的这些电站将来一座也省不下。",
+    "t_en": "I would rank all three below the option nobody tabled: use less. Industrial demand-response contracts, brutal efficiency standards for buildings, dynamic pricing that makes the evening peak expensive enough to shift behavior, and financing for retrofits. The cheapest, fastest, cleanest megawatt is the one never demanded. Generation choices are unavoidable in the end — but a region that refuses to touch its consumption curve will need every one of the plants it is arguing about."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 617,
+  "scene": "启明核电站的两台机组将在八年后到达原设计寿命。电网规划面临抉择：延寿二十年，可为城市的脱碳目标提供近三成的稳定基荷电力，但抗震等级需按新标准补强，废料的中期存储也已接近饱和；提前退役则意味着以燃气调峰补位，碳目标倒退五年，数万人的产业社区将空心化。附近居民在两轮听证里态度分裂，反核的年轻人和电厂的职工家属各自带着标语。",
+  "scene_en": "The two units at Qiming nuclear plant reach the end of their design life in eight years. The grid plan faces a choice: a twenty-year extension would supply nearly thirty percent of the city's steady baseload for decarbonisation, but seismic reinforcement to the new standard would be needed, and interim waste storage is near saturation. Early retirement means filling the gap with gas peaking plants, setting the carbon target back five years and hollowing out an industrial community of tens of thousands. Nearby residents are split across two hearings, the young anti-nuclear group and the plant workers' families each with their own placards.",
+  "options": [
+   {
+    "t": "我会支持延寿：在储能技术真正成熟之前，可调度的低碳基荷没有替代品。用燃气补位换来的「安全」，是用确定的碳排放和倒退五年的气候目标支付的——风险要量化，不能只靠恐惧定价。废料问题同步启动永久处置库选址，别再拖给下一代。",
+    "t_en": "I would support the extension. Until storage technology truly matures there is no substitute for dispatchable low-carbon baseload. The safety bought by filling the gap with gas is paid for in certain emissions and a climate target set back five years; risk must be quantified, not priced by fear alone. In parallel, start siting a permanent waste repository rather than deferring it to the next generation."
+   },
+   {
+    "t": "我会主张按期退役：核电的风险不在日常运行，在于那条一旦出错就不可逆的尾部——以及留给几百年的废料。气候目标可以追，被污染的土壤和水追不回来。把延寿的钱全部投进电网、储能与需求侧管理，十年后的电网不需要赌。",
+    "t_en": "I would argue for retirement on schedule. The risk of nuclear power is not day-to-day operation but the tail that cannot be reversed once it goes wrong, and the waste left for centuries. Climate targets can be caught up; contaminated soil and water cannot. Put all the extension money into the grid, storage and demand-side management, and the grid of ten years from now will not need a gamble."
+   },
+   {
+    "t": "我会支持延寿，但把条件写死：延寿收益的固定比例注入本地的能源转型基金，用于受影响社区的就业转换与屋顶光伏；永久处置库选址落定前，延寿许可每年复核。让为全城供电的社区，也从电里拿到自己的那份未来。",
+    "t_en": "I would support the extension, but with the conditions written in hard: a fixed share of the extension's returns goes into a local energy transition fund for job conversion in affected communities and rooftop solar, and until a permanent repository site is settled the extension licence is reviewed annually. Let the community that powers the whole city also take its own share of the future from the electricity."
+   },
+   {
+    "t": "我会把决定权还给受影响的居民：在专业机构的安全评估全部公开后，由电站周边三个县市与全市居民分别公决，多数决决定延寿与否，法定补偿方案随票同步公布。电是公共品，风险却落在具体的经纬度上——让承担风险的人签字，是能源决策的底线。",
+    "t_en": "I would give the decision back to the people affected: after the safety assessments by the professional bodies are fully published, hold separate referendums among the three counties around the plant and among the city's residents, with the majority deciding extension or not and the statutory compensation plan published alongside the ballot. Electricity is a public good, but the risk lands on specific coordinates; having those who bear the risk sign off is the floor for energy decisions."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 627,
+  "scene": "市政府推「光伏屋顶全覆盖」计划——所有三层以上新建住宅强制配套光伏，未配套的不予验收。但老城区的居民反对意见尖锐：屋顶产权属整栋楼共有，单户无权决定；老房子承重不够；西晒面电费收益归谁不清楚。街道办在两轮协调会上仍僵持不下，最后决定「先从别墅区与新建小区试点，暂不强制老城区」。环保组织批评这是「嫌贫爱富」。",
+  "scene_en": "The city is pushing a rooftop solar for all programme: every new residential building of three storeys or more must be fitted with solar panels, and buildings without them will not pass completion inspection. Residents in the old town object sharply. The roof belongs to the whole building as shared property, and no single household can decide; the old structures cannot carry the weight; and it is unclear who would receive the income from the panels on a west-facing roof. Two rounds of coordination meetings have ended in deadlock, and the subdistrict has finally decided to start with the villa districts and new developments and leave the old town voluntary for now. Environmental groups call it favouring the rich and ignoring the poor.",
+  "options": [
+   {
+    "t": "我会支持原方案，老城区也应强制：气候不等人。先给老城区三年改造补贴，三年后仍未配套的征收碳排放补偿金。把光伏屋顶当成二十一世纪的电表基础——和接电、接水一样是公共服务。",
+    "t_en": "I will support the original plan, with the old town included. The climate will not wait. Give the old town a three-year retrofit subsidy, and charge a carbon compensation fee on anyone still without panels after that. Treat a solar roof as the electricity meter of the twenty-first century: a public service like a water or power connection."
+   },
+   {
+    "t": "我会同意分层推进但反对「老城区豁免」：老城区的问题是产权和补贴方案没设计好，不是不该做。街道办应协调出「屋顶共有+收益分账」的可执行方案；老房子承重不足可走光伏外墙或社区集中式。",
+    "t_en": "I will agree to a phased approach but oppose an old-town exemption. The problem in the old town is that ownership and subsidy design were never worked out, not that it should not be done. The subdistrict should broker a workable shared-roof and revenue-split scheme, and where the structure cannot bear the load, use solar facades or community shared arrays."
+   },
+   {
+    "t": "我会支持试点，但应让市场来推：补贴取消，改为电费收益的稳定预期。老城区不强制，靠邻居示范与电费账单上的收益数字慢慢说服人。环境问题最终靠经济激励解决。",
+    "t_en": "I will support the pilot but argue the market should drive it: drop the subsidy and offer a stable expectation of electricity income instead. No compulsion in the old town; let neighbours' examples and the numbers on their bills do the persuading. Environmental problems are ultimately solved with economic incentives."
+   },
+   {
+    "t": "我会主张先立法解决屋顶产权共有问题：屋顶产权归整栋业主共有，配套光伏需全体业主过半数同意。把「装光伏」和「修电梯」放同一法律框架——业主自治是基础，强制只是兜底。",
+    "t_en": "I will argue for legislating the shared roof ownership question first: the roof belongs to all the owners in the building, and installing solar requires a majority of them to agree. Put installing panels in the same legal framework as installing a lift. Owners' self-government is the foundation, and compulsion is only the fallback."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 785,
+  "scene": "沿海某市规划新建核电站补峰填谷，选址地村民担心辐射与事故风险，联名抗议；市政府强调技术成熟、能保供电安全；环保组织则主张先上可再生能源。邻避效应让项目陷入僵局，支持电与害怕风险的两种声音僵持不下。平衡各方诉求显得格外不易。",
+  "scene_en": "A coastal city plans a new nuclear plant to fill the peaks and valleys of demand. Villagers at the proposed site fear radiation and accident risk and have signed a protest; the city government stresses that the technology is mature and will secure supply; environmental groups argue for renewables first. The not-in-my-backyard effect has deadlocked the project, and the voices in favour of electricity and the voices afraid of risk are locked together. Balancing the claims of all sides looks unusually hard.",
+  "options": [
+   {
+    "t": "我支持建核电台，核电清洁稳定、保障能源安全，技术成熟风险可控，邻避情绪不该绑架事关全局的能源规划，总要有人就近承担。",
+    "t_en": "I support building the nuclear plant; it's clean, stable, secures energy supply, and with mature tech the risk is manageable—NIMBY sentiment shouldn't hijack planning."
+   },
+   {
+    "t": "我反对在本地建，谁都想要电却不想电站建在自家旁，风险与收益该公平分配，我的家园我有权拒，不能只让一部分人承担代价。",
+    "t_en": "I oppose it in my locality; everyone wants power but not the plant next door—risk and benefit should be fairly shared, and I have a right to refuse in my home."
+   },
+   {
+    "t": "我主张优先风光储、缓建核电，用分布式可再生能源替代，更可持续也更本地友好，把能源的选择权留在社区自己手里。",
+    "t_en": "I'd prioritize wind-solar-storage and delay nuclear, substituting distributed renewables—more sustainable and kinder to the locality, keeping energy choice local."
+   },
+   {
+    "t": "我更信技术透明与利益共享，建电站同时给当地分红、配医疗设备，用看得见的补偿换信任，比单纯喊口号更有说服力。",
+    "t_en": "I trust transparent tech and benefit-sharing: build the plant yet give locals dividends and medical support—visible compensation buys trust better than slogans."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 786,
+  "scene": "西部某县发现丰厚风光资源，国家拟建特高压把电送往东部负荷中心，当地盼带动就业却也忧生态与低价送电吃亏；东部则乐得用上绿电。区域利益在资源外送中如何平衡，成了两地网民隔空互怼的焦点。最终的方案仍在反复权衡之中。",
+  "scene_en": "A county in the west has rich wind and solar resources, and the state plans an ultra-high-voltage line to carry the power to load centres in the east. The local area hopes for jobs but worries about the ecological cost and about selling its electricity cheap. The east is happy to get green power. How to balance regional interests when resources are shipped out has become the focus of an online slanging match between the two ends of the line, and the final scheme is still being weighed.",
+  "options": [
+   {
+    "t": "我支持全国一张网统筹，资源西电东送是优化布局，西部让利换长期投资划算，全国一盘棋才能把绿色能源的蛋糕做得更大。",
+    "t_en": "I support national grid coordination; sending western power east optimizes layout, and the west trading concessions for long-term investment pays off in a bigger national pie."
+   },
+   {
+    "t": "我反对低价外送，西部资源应优先本地工业化、把附加值留下，别再当廉价能源基地，让财富和就业流失到千里之外的东部。",
+    "t_en": "I oppose cheap exports; western resources should industrialize locally and keep the value-add—stop being a cheap energy base letting wealth and jobs drain east."
+   },
+   {
+    "t": "我主张就地消纳，在西部建数据中心与高载能产业，把电变成就业而非只卖电，让资源红利真正落在当地百姓的饭碗里。",
+    "t_en": "I'd consume power locally: build data centers and energy-intensive industry in the west, turning electricity into jobs rather than just selling electrons away."
+   },
+   {
+    "t": "我更看重市场定价，跨省送电按市场议价、西部多分收益，用价格而非行政调配来决定资源去向，少些计划多些契约。",
+    "t_en": "I value market pricing: cross-province power trades at market rates with the west keeping more gain—price, not admin, allocates resources, more contract less plan."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 787,
+  "scene": "东北老工业城有座支撑城市供暖供电三十年的燃煤电厂，如今排放超标、连年亏损。市里想关停转型，下岗工人怕失业、供暖断档；环保人士催着退出煤电。绿色转型与民生饭碗如何两全，成了当地两会上的烫手山芋。围绕它的争论远未到落幕之时。",
+  "scene_en": "In an old industrial city in the northeast there is a coal plant that has supplied the city's heating and electricity for thirty years. It now exceeds emission limits and has lost money for years. The city wants to shut it down and convert, but laid-off workers fear losing their jobs and fear the heating supply breaking down; environmentalists are pressing for a coal exit. How to reconcile the green transition with people's livelihoods has become the hot potato at the local legislative session. The argument around it is far from over.",
+  "options": [
+   {
+    "t": "我支持按时退役煤电，双碳目标下高污染机组该退，绿色转型不可挡，拖得越久沉没成本越高，越早转轨越主动。",
+    "t_en": "I support retiring coal on schedule; under dual-carbon goals, highly polluting units must exit—green transition is unstoppable, and delay only raises sunk costs."
+   },
+   {
+    "t": "我反对仓促关停，工人就业与冬季供暖是民生底线，转型须先安顿人再谈减排，不能让普通工人为宏观目标买单而失去生计。",
+    "t_en": "I oppose a hasty shutdown; workers' jobs and winter heating are livelihood bottom lines—transition must settle people before cutting emissions, not bill workers."
+   },
+   {
+    "t": "我主张渐进，给电厂装碳捕集、转应急调峰，用技术改造延寿而非直接炸掉，给地方财政和就业留出缓冲的时间窗口。",
+    "t_en": "I'd go gradual: add carbon capture and shift to emergency peaking—extend life via retrofitting rather than demolishing, buying time for fiscal and job buffers."
+   },
+   {
+    "t": "我更信市场出清，取消煤电补贴让其自然亏损退出，比行政关停更公平，让该淘汰的产能在竞争里体面退场而非靠命令。",
+    "t_en": "I trust market clearing: scrap coal subsidies so it exits naturally via losses—fairer than administrative shutdown, letting obsolete capacity exit with dignity."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 788,
+  "scene": "你买了新能源车，想在自家车位装充电桩，物业以电容不足、消防安全为由拒绝；同楼燃油车主也怕占公区、增风险。你与物业、邻居在绿色出行便利和既有权益间拉锯，矛盾久拖不决，充电成了每天的心病。此事一时难有定论，各方仍在角力。",
+  "scene_en": "You have bought an electric car and want to install a charger in your own parking space. The property manager refuses, citing insufficient electrical capacity and fire safety; petrol-car owners in the same building also fear the shared areas being taken up and the risk increased. You are caught between the property manager and your neighbours over the convenience of green travel and existing rights, the dispute drags on, and charging has become a daily worry. For now there is no settled answer, and the sides are still pushing against each other.",
+  "options": [
+   {
+    "t": "我支持业主有权装桩，新能源车是国家方向，物业应配合、电网增容，个人便利不该被拦，绿色出行的权利不能停在政策口号上。",
+    "t_en": "I support the owner's right to install; EVs are national policy, property should cooperate and the grid expand—personal convenience shouldn't be blocked, nor green rights just slogans."
+   },
+   {
+    "t": "我反对私桩遍地，公区电容与安全是全体业主的，应统一建公共充电站而非各占车位，公共资源要按多数人的共同利益来安排。",
+    "t_en": "I oppose private piles everywhere; shared-capacity and safety belong to all owners, so build unified public stations rather than each seizing a spot—common good rules."
+   },
+   {
+    "t": "我主张政府补贴统建小区共享桩，谁用谁付费、专业运维，平衡便利与安全，既不让个人被卡也不让全体业主担无谓风险。",
+    "t_en": "I'd have government subsidize shared community piles, pay-per-use with pro maintenance—balancing convenience and safety for individual and community alike."
+   },
+   {
+    "t": "我更担心消防风险，老旧小区先搞安全改造再谈装桩，安全优先于便利，不能为了赶时髦把整栋楼的防火底线给突破了。",
+    "t_en": "I worry about fire risk; old communities should upgrade safety first, then discuss piles—safety before convenience, not breaching the building's fire bottom line for trendiness."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 789,
+  "scene": "城南十公里有片高产基本农田，市政府为建产业园想征地为新区腾空间；农民盼征地补偿进城；农口干部则强调耕地红线、粮食安全谁担责。发展与保粮在推土机前正面碰撞，一字之差关乎几代人的饭碗。不同立场的人各执一词，僵持不下。",
+  "scene_en": "Ten kilometres south of the city lies a stretch of high-yield basic farmland. The city government wants to requisition it to make room for an industrial park; the farmers are hoping for compensation and a move into town; the agriculture officials stress the red line on arable land and ask who will answer for food security. Development and grain supply meet head-on in front of the bulldozers, and a single decision decides the rice bowl of several generations. Each side holds its ground and the deadlock persists.",
+  "options": [
+   {
+    "t": "我支持征地建园，工业化城镇化需要空间，补偿到位农民也受益，发展要紧，不能因为守着几亩地就耽误了整个区域的产业升级。",
+    "t_en": "I support requisition for the park; industrialization and urbanization need space, compensated farmers also benefit—development matters, don't stall upgrading for a few mu."
+   },
+   {
+    "t": "我反对占良田，十八亿亩红线是国家安全底线，耕地没了粮食靠谁，不能为一个园区毁掉子孙后代吃饭的根基，这是不可逆的代价。",
+    "t_en": "I oppose taking fertile land; the 1.8-billion-mu red line is national-security bottom, and with no farmland who feeds us—don't ruin descendants' food base for one park."
+   },
+   {
+    "t": "我主张盘活存量建设用地、旧厂改造，不碰农田也能发展，向存量要空间，把腾笼换鸟的文章做在已有的废墟而不是良田上。",
+    "t_en": "I'd revitalize existing built-up land and retrofit old plants; development without touching farmland—find space in the stock, not on fertile fields."
+   },
+   {
+    "t": "我更信让农民自主，征地须自愿公平议价、保障长远生计，不能行政强征，把土地的决定权交还给真正世代耕种它的人。",
+    "t_en": "I trust farmer autonomy; requisition must be voluntary fair bargaining with long-term livelihood secured—no forced seizure, letting tillers decide their land's fate."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 790,
+  "scene": "小区居民发现楼顶悄悄架了通信基站，担心辐射影响健康，集体要求拆除；运营商说辐射远低于国标、拆了信号就没了；部分懂行的业主则支持覆盖。信息不对等让矛盾持续升温，物业夹在中间左右为难。争议背后是利益与价值的多重拉扯。",
+  "scene_en": "Residents have discovered that a telecom base station was quietly installed on the roof and worry about the health effects of radiation. They are collectively demanding that it be removed. The operator says the radiation is far below the national standard and that removing it means no signal at all; some owners with technical knowledge support having coverage. Unequal access to information keeps stoking the conflict, and the property management is stuck in the middle. Behind the dispute is a many-sided pull between interests and values.",
+  "options": [
+   {
+    "t": "我支持拆或迁，健康无小事，即便国标达标也应尊重住户意愿，别拿健康赌概率，家门口的设施起码要征得挨着的人同意。",
+    "t_en": "I support removing or relocating it; health is no small matter, and even within national standards residents' wishes should be respected—don't gamble with health or ignore neighbors."
+   },
+   {
+    "t": "我反对以恐惧拒基站，科学证明合规辐射无害，拆除等于因噎废食、拖累数字基建，把整个小区的网络体验牺牲给不必要的焦虑。",
+    "t_en": "I oppose rejecting it out of fear; science shows compliant radiation is harmless, and removal is throwing the baby out with the bathwater, hurting digital infrastructure for all."
+   },
+   {
+    "t": "我主张透明公示加第三方检测加合理补偿，用证据和协商替代对抗，把辐射数据摊在阳光下，让居民自己判断而不是被双方话术牵着走。",
+    "t_en": "I'd require transparent disclosure, third-party testing and fair compensation—evidence and negotiation over confrontation, letting residents judge real data not rhetoric."
+   },
+   {
+    "t": "我更信选址去敏感区，基站优先布在商业楼与路灯杆，避开住宅楼顶更稳妥，用空间上的避让化解多数人对家门口设施的本能排斥。",
+    "t_en": "I trust keeping siting away from sensitive areas; prioritize commercial buildings and lampposts over residential rooftops—spatial avoidance eases instinctive resistance."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 791,
+  "scene": "连接两座城市的跨海大桥通车，基建投资巨、养护贵，运营方拟对小车收通行费并逐年提价以回本；两地通勤族叫苦说天天过桥成负担；旅游与物流却受益。收费公路的公益与回本两难，让桥头两端的民意吵成两派。怎样取舍，成了摆在桌面上的难题。",
+  "scene_en": "A sea-crossing bridge linking two cities has opened. The infrastructure investment was enormous and maintenance is expensive, so the operator plans to charge cars a toll and raise it year by year to recover the cost; commuters between the two cities complain that crossing daily has become a burden; tourism and logistics benefit. The dilemma between the public character of a toll road and recovering its cost has split opinion at both ends of the bridge into two camps. How to weigh it has become a problem on the table.",
+  "options": [
+   {
+    "t": "我支持收费回本，谁用谁付、使用者付费天经地义，基建成本不该全民埋单，让不走的纳税人替通勤者背几十年的债务并不公平。",
+    "t_en": "I support tolls to recoup cost; user-pays is fair and obvious, and infrastructure cost shouldn't be borne by everyone—making non-users subsidize commuters is unfair."
+   },
+   {
+    "t": "我反对高收费，大桥是公共基础设施，应低费甚至免费惠民，回本靠财政而非群众，基础设施的初心本就是服务人而不是赚钱。",
+    "t_en": "I oppose high tolls; the bridge is public infrastructure and should be low-cost or free for the public, with government fisc recouping cost—its purpose is service not profit."
+   },
+   {
+    "t": "我主张差异化，通勤族办月票优惠、游客物流全价，精准兼顾公益与回本，让天天走的人负担得起、偶尔来的多承担些。",
+    "t_en": "I'd differentiate: commuters get monthly-pass discounts while tourists and logistics pay full—balancing public good and recovery, regular users afford it."
+   },
+   {
+    "t": "我更信政企合作模式，引入社会资本共担风险，政府监管服务标准，别全压给运营方，让多元主体在约束下把这座桥运营得更可持续。",
+    "t_en": "I trust the PPP model: bring in social capital to share risk while government regulates service standards—don't pile it all on the operator, make it sustainable."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 869,
+  "scene": "河谷建坝提案：一座水电站将为全国提供 9% 的电力，运行零排放、寿命 80 年，但将淹没 60 平方公里森林、两座村庄，以及一条滋养下游渔业的洄游鱼道。建模的替代方案：四倍土地面积的光伏和风电加储能，成本 1.6 倍，建设期多十年。能源部请你给出建议。",
+  "scene_en": "A river valley proposal: a hydro dam that would supply 9% of the country's electricity with zero operating emissions for 80 years, but submerge 60 square kilometers of forest, two villages, and a fish migration route that feeds downstream fisheries. Alternatives modeled: four times the land covered in solar and wind plus storage, at 1.6 times the cost and a decade longer to build. The energy ministry asks your recommendation.",
+  "options": [
+   {
+    "t": "我会支持建坝：80 年稳定的零排放电力重于土地损失，村庄可以通过补偿搬迁解决。",
+    "t_en": "I would build the dam: firm zero-emission power for 80 years outweighs the land loss, and the villages can be relocated with compensation."
+   },
+   {
+    "t": "我会否决大坝并资助光伏-风电-储能路径：被淹没的河谷无法复原，差价就是保住它的真实成本。",
+    "t_en": "I would reject the dam and fund the solar-wind-storage path: a flooded valley cannot be un-flooded, and the price difference is the real cost of keeping it."
+   },
+   {
+    "t": "我会把大坝缩小为无大型水库的径流式设计，接受更低的出力以保住河谷与村庄。",
+    "t_en": "I would downsize the dam to a run-of-river design without a large reservoir, accepting lower output to keep the valley and villages."
+   },
+   {
+    "t": "我会建坝，并从第一天起就把下游渔业和搬迁家庭的补偿作为其收入的永久性 levy（专项税）列支。",
+    "t_en": "I would build the dam and earmark a permanent levy on its revenue for the downstream fisheries and the displaced families, priced in from day one."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 889,
+  "scene": "电网运营商须为一座 800 万人口的地区在两条脱碳路径间做决定。路径一：一座新核电站，全天候稳定电力，建设期 14 年，造价 32 亿。路径二：风电、光伏加储能组合达到同等年发电量，5 年内可部署，造价 26 亿，过渡期的季节性缺口由燃气调峰机组覆盖。两者资金全部来自用电者。你撰写监管机构意见书。",
+  "scene_en": "A grid operator must decide between two decarbonization paths for a region of 8 million. Path one: one new nuclear plant, firm 24/7 power, 14 years to build, 3.2 billion. Path two: wind, solar, and storage buildout reaching the same annual output, deployable in 5 years, 2.6 billion, with seasonal shortfalls covered by gas peakers during the transition. Both are fully financed by ratepayers. You write the regulator's opinion.",
+  "options": [
+   {
+    "t": "我会支持核电路径：六十年的稳定清洁电力值得等待，而路径二里的燃气调峰是比转型活得更久的化石承诺。",
+    "t_en": "I would back the nuclear path: firm clean power for sixty years justifies the wait, and gas peakers in path two are a fossil commitment that outlives the transition."
+   },
+   {
+    "t": "我会支持可再生路径：核电等待期第 5 到 14 年里避免的排放是永久性 avoided（避免）的，造价差正好投给储能研发。",
+    "t_en": "I would back the renewables path: emissions avoided in years 5 through 14 of the nuclear wait are emissions that never return, and the cost gap funds storage research."
+   },
+   {
+    "t": "我会先启动可再生建设，同时保留核电选址许可，到第六年再判断季节缺口数据是否足以支撑建站。",
+    "t_en": "I would start the renewables buildout now and hold the nuclear site license open, deciding year six whether the seasonal-gap data justify the plant."
+   },
+   {
+    "t": "我会让零售用户在账单上自选路径：核电订阅者锁定 20 年合同，可再生订阅者签灵活合同。",
+    "t_en": "I would let retail customers choose their path on their own bill, with nuclear subscribers locked into 20-year contracts and renewables subscribers into flexible ones."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 943,
+  "scene": "你住的小区要装一批屋顶光伏，收益归全体业主，但施工要动用维修基金、初期有点乱。",
+  "scene_en": "Your complex will install rooftop solar, profit to all owners, but construction taps the repair fund and is messy at first.",
+  "options": [
+   {
+    "t": "我支持装，长远电费省、还能分红，眼前乱一阵换来长久好处。",
+    "t_en": "I support it; long-run savings and dividends outweigh short-term mess for lasting gain."
+   },
+   {
+    "t": "我担心动用维修基金影响日后大修，主张先公示账目、业主投票再动钱。",
+    "t_en": "I fear tapping the repair fund hurts future big fixes; publish accounts and vote before spending."
+   },
+   {
+    "t": "我要求施工限时段、做好防水，别省了电却漏了顶，取舍要算全。",
+    "t_en": "I demand time-limited work and proper waterproofing — don't save power yet leak the roof; count it all."
+   },
+   {
+    "t": "我无所谓装不装，反正分红到我那份有限，别把我家屋顶弄漏就行。",
+    "t_en": "I don't mind either way; my dividend is small, just don't leak my rooftop."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 944,
+  "scene": "城郊要建一座大型变电站，选址附近居民担心辐射和房价，支持者说城市用电绕不开。",
+  "scene_en": "A large substation is planned on the city's edge; nearby residents fear radiation and property value, while supporters say the city's power can't avoid it.",
+  "options": [
+   {
+    "t": "我理解用电刚需，但选址该离住宅远一点、做足隔音屏蔽，别贴着人睡。",
+    "t_en": "I get the power need, but site it farther from homes with shielding — don't put it next to where people sleep."
+   },
+   {
+    "t": "我反对建在住区旁，辐射争议没完，宁可多花线拉远也安心。",
+    "t_en": "I oppose building by residences; the radiation dispute never ends, so spend more on distance for peace of mind."
+   },
+   {
+    "t": "我要求独立环评和实时公开监测数据，让群众自己看数值说话。",
+    "t_en": "I demand an independent assessment and live public monitoring so the public reads the numbers themselves."
+   },
+   {
+    "t": "我支持建但要求给受影响住户补偿和优先就业，代价不能只让一户扛。",
+    "t_en": "I support building but with compensation and priority jobs for affected households — not one household bearing it."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 970,
+  "scene": "你们县要建一座二百兆瓦的储能电站，选址在村外一片荒坡，工期两年。并网后能缓解周边三个乡镇的夏季限电，但施工期每天有两百辆重卡走村道，路面已经出现裂缝。征地补偿标准谈了两轮还没谈拢，村民意见不小，部分村民提出以土地入股换长期分红。",
+  "scene_en": "Your county plans a 200-megawatt storage plant on a barren slope outside the village, with a two-year build. Once connected it would relieve summer brownouts in three surrounding townships, but during construction two hundred heavy trucks a day will use the village road, which already shows cracks. Land compensation has been haggled over in two rounds without agreement, and some villagers propose contributing land for an equity stake and long-term dividends.",
+  "options": [
+   {
+    "t": "我支持尽快开工，夏天三个乡镇轮流停电比修路两年的尘土的难处更让人受不了。镇上小学去年夏天停了九天电，孩子们的午餐都要靠临时发电机。",
+    "t_en": "I support starting construction promptly — rolling blackouts across three townships in summer are harder to live with than two years of dust. The township primary school lost power for nine days last summer, and lunch relied on a borrowed generator."
+   },
+   {
+    "t": "我主张先把补偿和路面修复方案谈定签字，条款没落实之前不许动工。补偿谈不拢就开工，等路面塌了再找人，村里连维修钱都拿不出。",
+    "t_en": "I'd settle compensation and road-repair terms in writing first; no groundbreaking before those are signed. Start before compensation is settled and a collapsed road leaves the village without funds to repair it."
+   },
+   {
+    "t": "我想争取村集体以土地入股换长期分红，而不是一户一次性拿补偿款就结束。一次性补偿款几年就花完了，分红能一直分到电站退役。",
+    "t_en": "I'd push for the village collective to take an equity stake in exchange for long-term dividends rather than each household taking a one-off payment. A one-off payment is gone in a few years; dividends would continue until the plant retires."
+   },
+   {
+    "t": "我关心储能电站的消防预案和电池退役处置，想先看到环评报告的全文再表态。电池着火的新闻我看过不止一次，村里离得这么近，得先知道预案。",
+    "t_en": "I care about the fire plan and battery retirement disposal; I'd want to read the full environmental assessment before taking a position. I've seen more than one battery-fire report; living this close, the contingency plan matters first."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 991,
+  "scene": "你们市的老旧小区集中供暖管网超期服役，今年冬天已经爆管四次，最严重的一次让两栋楼冷了三天。改造要破开院内路面，工期横跨整个采暖季。供热公司提出分片施工、过渡期发用电暖器，居民则担心过渡期屋里只有十五六度，家里有老人小孩的更难熬。",
+  "scene_en": "Your city's aging district-heating network is well past its service life and has burst four times this winter; the worst outage left two buildings without heat for three days. Renovation means digging up the courtyard and spans an entire heating season. The utility proposes section-by-section work with loaner electric heaters. Residents worry indoor temperatures will sit around 15°C during the transition, hardest on households with infants and elderly relatives.",
+  "options": [
+   {
+    "t": "我支持分片施工，旧管网再爆一次就是整栋楼挨冻，早改一年少受一年罪。去年爆管那次，六楼的老太太在屋里裹着棉被坐了三天。",
+    "t_en": "I support section-by-section work — one more burst and the whole building freezes; a year earlier means a year less suffering. During last year's burst, the elderly woman on the top floor sat wrapped in blankets for three days."
+   },
+   {
+    "t": "我要求过渡期电费全由供热公司承担，并给出每日室温下限，达不到就按天减免供暖费。电暖器一天开十几个小时，一个月电费能到六七百，不该由住户自付。",
+    "t_en": "I'd require the utility to cover the electricity during the transition and guarantee a daily indoor temperature floor, with heating fees waived per day if it isn't met. Running heaters all day can cost six or seven hundred a month; residents shouldn't absorb that."
+   },
+   {
+    "t": "我主张把改造推到采暖季结束后，宁可再熬一个冬天，也别中途断热断得更久。院里去年十一月才刷完地面，一开挖又是一片泥。",
+    "t_en": "I'd push the work to after the heating season — better one more winter than heat cut off for longer mid-way. The courtyard was repaved only last November; digging again means mud everywhere."
+   },
+   {
+    "t": "我想让每栋楼自己选施工窗口，家里有卧床老人的可以先缓一年，身子骨好的楼先动。三号楼有两位卧床老人，真要断电暖，他们家是最扛不住的。",
+    "t_en": "I'd let each building pick its own work window — households with bedridden elders defer a year while others go first. Building three has two bedridden residents; a heating outage hits them hardest."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1047,
+  "scene": "你国要替换一座退役燃煤电厂的 2000 兆瓦容量。电网公司测算：新建核电可基荷运行但工期十二年、造价超支史频繁；风光加储能可三年建成，但冬季低出力时段需要燃气兜底。",
+  "scene_en": "Your country must replace 2,000 MW from a retiring coal plant. Grid modeling shows new nuclear can run baseload but takes twelve years with a history of cost overruns; wind-solar-plus-storage builds in three years but needs gas backup during winter lulls.",
+  "options": [
+   {
+    "t": "我会建核电。十二年等得起，因为燃煤电厂再跑十二年也是跑，而基荷电力一旦建成就运行六十年；储能至今没给出能过冬的答案。",
+    "t_en": "I would build nuclear. Twelve years is affordable because the coal plant has twelve more in it anyway, and baseload once built runs for sixty; storage still has no answer for winter."
+   },
+   {
+    "t": "我会建风光加储能。三年建成意味着三年减排，核电的清洁要等到第十二年才兑现，而气候变化不等人排完队。",
+    "t_en": "I would build wind, solar and storage. Three years to build means three years of cuts; nuclear’s cleanliness only cashes out in year twelve, and the climate does not wait in line."
+   },
+   {
+    "t": "我会按成本招标，不预设技术路线。政策的任务是最低成本的可靠电力，不是替技术路线站队；谁便宜谁上，核电风光燃气一视同仁。",
+    "t_en": "I would run a technology-neutral auction. The policy job is reliable power at lowest cost, not picking a team; whoever is cheapest wins, with nuclear, renewables and gas judged alike."
+   },
+   {
+    "t": "我会建燃气机组过渡，同步启动风光规划。它不是终点，但能在三年内顶上，为储能成本再降十年留出时间。",
+    "t_en": "I would build gas as a bridge while starting the renewables plan in parallel. It is not the destination, but it covers the gap in three years and buys storage a decade of falling costs."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1077,
+  "scene": "区域电网需要新建一条高压线路，把风电走廊接入海岸端。最便宜的路径穿过农田和两个村庄边缘；地下电缆方案成本增至三倍，工期还要多两年。廉价路径沿线的村民已组织起来反对，理由是土地价值和景观影响；电网工程师则警告，风电场每多并网延迟一年，区域就要多烧一年进口燃料。规划专员必须给出路线建议。",
+  "scene_en": "The regional grid needs a new high-voltage line to connect a wind corridor to the coast. The cheapest route crosses farmland and the edge of two villages; burying the line triples the cost and adds two years. Villagers along the cheap route have organized against it, citing land value and visual impact, while grid engineers warn that every year of delay the wind farms stay offline, the region burns more imported fuel. A planning officer must recommend a route.",
+  "options": [
+   {
+    "t": "我会建议走廉价的架空线路，并给土地所有者足额补偿。线路每拖延一年，整个区域都在为多烧的燃料买单，把钱花在挪塔位上，就意味着风电场本身少了一笔投入。",
+    "t_en": "I'd recommend the cheap overhead route with full landowner compensation. The fuel the region burns while the line waits is a cost paid by everyone, and money spent moving towers around is money not spent on the wind farms themselves."
+   },
+   {
+    "t": "在争议路段我会支付地下化的溢价。两个村庄不应独自承担全区域受益项目带来的景观和地价负担，把赔偿诉讼和申诉成本算进去，在人烟所在之处入地反而是更省的结局。",
+    "t_en": "I'd pay the underground premium on the contested segments. Two villages shouldn't carry a visual and property burden the whole region benefits from, and burying the line where people actually live is the cheaper outcome once compensation fights and appeals are counted."
+   },
+   {
+    "t": "我会让线路沿既有交通走廊绕行，哪怕总长度更长。复用已经是工业用途的土地，就不会新增农田和村庄的负担，多出的线路成本会在项目全周期里以更少的冲突收回。",
+    "t_en": "I'd reroute along the existing transport corridor even if the line runs longer. Reusing land that is already industrial keeps new farmland and villages untouched, and the extra length is paid back in fewer conflicts over the project's lifetime."
+   },
+   {
+    "t": "我会把决定推迟到独立小组听取村庄意见之后。一条不经过沿线居民同意就画定的路线，招来的是经年累月的申诉；一个下午的当面陈述，可能揭示出任何一张办公地图都没显示的折中方案。",
+    "t_en": "I'd hold the decision until an independent panel hears the villages. A route drawn without the people who live under it invites years of appeal; one afternoon of testimony may reveal a compromise the office maps never showed."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1090,
+  "scene": "某省级电网运营商须决定如何替代一座即将退役、承担区域四分之一峰荷的燃煤电厂。提案有三：建设覆盖四年的大型电池加风光项目，其间以柴油机组过渡；新建一座两年内交付稳定容量的燃气电厂，运营期二十五年；或将燃煤电厂退役推迟五年，同时升级输电线路以解锁邻省水电输入。",
+  "scene_en": "A provincial grid operator must decide how to replace a retiring coal plant that supplies a quarter of regional peak load. Proposals: a utility-scale battery plus solar and wind buildout spread across four years with a diesel bridge period; a new gas plant delivering firm capacity in two years with a twenty-five-year operating life; or extending the coal plant's retirement five years while transmission upgrades unlock hydropower imports from a neighboring province.",
+  "options": [
+   {
+    "t": "我会选择风光方案，即使有柴油过渡期。四年的机组噪音是有边界的成本，燃气电厂却把排放锁定二十五年；电池方案所需的输电升级，本身就是日后廉价水电大举入网的前提。",
+    "t_en": "I would take the renewables buildout even with the diesel bridge. Four years of generator noise is a bounded cost, while a gas plant locks its emissions in for twenty-five; the same transmission work that the battery plan needs is what lets cheap hydropower flood in later anyway."
+   },
+   {
+    "t": "我会建燃气电厂。柴油过渡的两年里若在冬季停电，最先受冲击的是医院和小工厂；一台可灵活调节出力的机组，正是波动性风光体系仍然需要的稳定搭档——若氢能成熟，日后还可改造。",
+    "t_en": "I would build the gas plant. Blackouts during a two-diesel bridge winter would hit hospitals and small factories first, and a plant that can throttle up and down is exactly the firm partner a variable renewables buildout still needs; it can convert to hydrogen later if that matures."
+   },
+   {
+    "t": "我会推迟燃煤电厂五年退役并购买输电升级。在替代品就位前把既有资产用满不是背叛气候目标，而是排序问题；每兆瓦输入的水电都立刻替代燃煤发电，不必等电池供应链追上来。",
+    "t_en": "I would extend the coal plant five years and buy the transmission upgrades. Using an existing asset fully before replacing it is not a betrayal of climate goals, it is sequencing; every imported hydropower megawatt displaces coal immediately, without waiting for a battery supply chain to catch up."
+   },
+   {
+    "t": "我会分而治之：工业密集的北部配燃气稳定容量，邻近水电的南部走电池加风光路线，并设公开的年度复核。负荷形态不同的两个地区不该共用一个强行统一的答案，年度复核也让这条分界随成本变化保持诚实。",
+    "t_en": "I would split the province: gas firm capacity for the industrial north, the renewables-and-battery path for the hydro-adjacent south, with an open annual review. Two regions with different load shapes should not share one forced answer, and the review keeps the split honest as costs shift."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1138,
+  "scene": "为接入新建的风光基地，电网公司需要架一条穿越六个乡镇的高压线路。方案一按统一电价把成本摊进全网账单，每户每月约多付四元，工程可在两年内完工。方案二按受益范围分摊：沿线乡镇按征地面积与塔基数量获得补偿，费用由用电增长最快的三座城市按比例承担，谈判预计拉长到五年，且已有两个乡镇表示不接受任何塔基。电网公司提醒，风光基地若不能按期并网，弃风弃光的损失会由全网承担，去年这一项已相当于每户多付七元。",
+  "scene_en": "To connect a new wind and solar base, the grid operator needs a high-voltage line across six townships. Option one spreads the cost across all bills at a uniform tariff, about four extra per household per month, and the line can be finished in two years. Option two allocates by beneficiary: townships along the route are compensated by land taken and towers sited, and the cost is borne proportionally by the three fastest-growing cities, with negotiations expected to stretch to five years — and two townships already say they will accept no towers at all. The operator warns that if the base cannot connect on schedule, curtailed generation is paid for by all customers, a cost that last year equalled seven per household per month.",
+  "options": [
+   {
+    "t": "我会选全网摊平。四元换两年工期，比弃风弃光让每户多付七元划算得多；电网本来就是按全网共用建的，逐段算账只会让一条线卡在最后一个乡镇。",
+    "t_en": "I would spread it network-wide. Four a month for a two-year build beats seven a month in curtailment; the grid was built as a shared network, and segment-by-segment accounting leaves the line stuck at the last township."
+   },
+   {
+    "t": "我会按受益分摊。谁的城市用电涨得最快，谁就该出这笔钱；统一电价让不受益的人替别人付账，还会让征地谈判失去真实的价码。",
+    "t_en": "I would allocate by beneficiary. The cities whose demand grows fastest should pay; a uniform tariff makes non-beneficiaries foot the bill and removes any real price signal from the land negotiations."
+   },
+   {
+    "t": "我会走混合：主干段全网摊，进城段由受益城市出，同时把沿线补偿标准统一写进法规，避免每个乡镇各谈一个价、越谈越久。",
+    "t_en": "I would mix it: the trunk section network-wide, the city segments paid by the beneficiary cities, and compensation standards for the route fixed in regulation so each township is not bargaining its own price and stretching the schedule."
+   },
+   {
+    "t": "我会先换技术路径再谈钱：评估沿既有公路走廊敷设或部分地下化的成本，如果多花的钱低于五年延误的代价，就不必为征地谈五年。",
+    "t_en": "I would change the technical route before arguing about money: cost out following an existing road corridor or partial undergrounding, and if the premium is below the price of a five-year delay, there is no need to bargain over land for five years."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1169,
+  "scene": "一条山谷被规划为抽水蓄能电站的上库，工程能在夜间储存风电、在傍晚放出，被认为是一百二十万千瓦风光装机并网的前提。谷底有一片面积约四十公顷的湿地草甸，是三种迁徙鸟类的中途停歇点，另有两个村子共一百七十户需要迁出。电网公司说，如果不建这个调峰设施，晚高峰只能靠燃气机组顶上去。环评公示期内收到四千多条意见。",
+  "scene_en": "A valley has been designated as the upper reservoir of a pumped-storage plant that would store wind power at night and release it at dusk, described by the grid operator as the precondition for connecting 1.2 gigawatts of renewables. On the valley floor lie about forty hectares of wet meadow where three migratory bird species stop over, and two villages of a hundred and seventy households would have to move. Without the peaking capacity, the operator says, the evening peak will be met by gas turbines. More than four thousand comments arrived during the consultation.",
+  "options": [
+   {
+    "t": "我会推动工程通过。湿地可以在下游重建，两个村子可以整体搬迁并给足补偿，但晚高峰那几小时如果继续烧气，风光装机就只是账面上的减排；储能是这个省能不能真的少烧煤的关口。",
+    "t_en": "I'd push the project through. Wetland can be recreated downstream and the two villages can be relocated with full compensation, but if the evening peak keeps burning gas, the renewables exist only on paper; storage is the gate this province must pass to actually burn less coal."
+   },
+   {
+    "t": "我会否掉这个选址，转而先做需求侧：分时电价、工业错峰、建筑保温改造，加上在已建成的工业区屋顶铺分布式储能。把那几小时的峰值削下来，就不必在一条有鸟停歇的谷底造一个湖。",
+    "t_en": "I'd reject this site and work the demand side first: time-of-use tariffs, industrial load shifting, building insulation, plus distributed storage on industrial rooftops that already exist. Shave those peak hours and there is no need to build a lake on a valley where birds stop."
+   },
+   {
+    "t": "我会要求换址并缩小规模：在二十公里外一处已开采的矿坑做下库，装机降到六十万千瓦，同时保留湿地。少了六成的调峰能力意味着要多留一台燃气机组备用，这个代价我愿意公开写进规划文件。",
+    "t_en": "I'd demand a different site at smaller scale: a worked-out quarry pit twenty kilometres away as the lower reservoir, capacity cut to six hundred megawatts, the meadow left alone. Losing sixty percent of the peaking capacity means keeping one gas unit in reserve, and I would state that price openly in the plan."
+   },
+   {
+    "t": "我会批准，但把条件定死：湿地按一比一点五的面积异地重建并由独立机构验收，搬迁户按市场价加三成补偿且优先获得电站运维岗位，每年公开鸟类监测数据，不达标即停机整改。",
+    "t_en": "I'd approve with hard conditions: wetland recreated elsewhere at one and a half times the area, verified by an independent body; households compensated at market value plus thirty percent with priority for plant jobs; annual bird monitoring published, with shutdown and remediation if targets are missed."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1179,
+  "scene": "一座关闭了六年的燃煤电厂留下了现成的接入电网、冷却水源与道路。一家公司提议在原址建三座小型模块化核反应堆，总装机九十万千瓦，为周边工业园供电供热。地方支持的原因是三百个长期岗位与稳定的电价；反对者提到乏燃料要就地暂存四十年，而距厂址八公里处有一座六万人的城区。监管机构要求先做一份公开的应急撤离方案评审。",
+  "scene_en": "A coal plant closed six years ago left behind a grid connection, cooling water intake and roads. A company proposes three small modular reactors on the site, nine hundred megawatts in total, supplying power and heat to the surrounding industrial park. Local support rests on three hundred permanent jobs and stable prices; opponents note that spent fuel would be stored on site for forty years, and that a town of sixty thousand lies eight kilometres away. The regulator wants a public review of evacuation planning first.",
+  "options": [
+   {
+    "t": "我会批准，并把审查重点放在乏燃料与撤离方案上。原有的电网接入与冷却水源省掉的正是新建项目最耗时的部分，而这一片工业园的用热目前还靠燃煤锅炉；把排放留在原址，比另找一块绿地重新开工更省。",
+    "t_en": "I'd approve, with scrutiny concentrated on spent fuel and evacuation. The existing grid link and cooling intake remove exactly the slowest parts of a new build, and the industrial park's process heat still comes from coal boilers; keeping the emissions story at a site already industrial is cheaper than opening a greenfield."
+   },
+   {
+    "t": "我会否掉核电，改在原址建风电、光伏加一套长时储能。小型堆的单位造价目前仍高于风光，工期也长，还要把乏燃料在这片地上留四十年；同样的钱投向已经并网的旧址，三年内能出电，也不必给下游留下一份要长期照看的废料。",
+    "t_en": "I'd reject the reactors and build wind, solar and long-duration storage on the site instead. Small modular units still cost more per megawatt than renewables and take longer to build; the same money on a site already connected delivers power in three years rather than waiting out another decade."
+   },
+   {
+    "t": "我会批准，但要求先把乏燃料的最终处置路线写进许可条件：四十年就地暂存只在有明确的转运接收方时才成立，否则不予装料。把废料问题留到下一届政府，是最容易也最不负责的那种延期。",
+    "t_en": "I'd approve with a condition: a final disposal route for spent fuel must be written into the licence, since forty years of on-site storage holds only if a receiving facility is identified, otherwise no fuel load. Leaving the waste question to the next government is the easiest and least defensible kind of delay."
+   },
+   {
+    "t": "我会先办一场有约束力的地方公投，把电价、岗位与撤离方案一并公布，并给八公里内的居民优先搬迁选择权与房产回购承诺。这件事的风险和收益落在同一批人身上，就该由这批人来定。",
+    "t_en": "I'd hold a binding local referendum first, publishing prices, jobs and evacuation plans together, with residents within eight kilometres offered first refusal on relocation and a guaranteed home buy-back. The risks and the benefits land on the same people, so those people should decide."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1218,
+  "scene": "一条 400 公里输电线路将把新建海上风电集群接入北部工业区；没有它，已核准的 2.1 吉瓦风电容量无法并网。规划路径穿过 14 个村庄，塔基占地业主获得每座塔 8000 元的一次性地役权补偿，而这条线预计把工业电价拉低 6%。两个村庄要求对其稻田段 3 公里实施入地敷设——每公里造价为架空线的 12 倍，监管机构称除非开发商自愿承担，否则须由全体电价分担。若地役权谈判停滞，施工许可将在 30 个月后失效。",
+  "scene_en": "A 400 km transmission line is needed to connect a new offshore wind cluster to the industrial north; without it, 2.1 GW of approved wind capacity cannot reach the grid. The planned route crosses 14 villages; landowners receive a one-time easement payment of 8,000 per tower, while the line's power lowers industrial electricity prices by an estimated 6%. Two villages demand undergrounding of the 3 km crossing their rice land, which costs twelve times more per kilometre and, per the regulator, must come from the general tariff unless the developer volunteers it. Construction licences lapse in 30 months if easement talks stall.",
+  "options": [
+   {
+    "t": "我会批准架空敷设、按标准付地役权补偿，否决选择性入地。一次性补偿加全国 6% 的电价降幅，这笔账站得住；谁组织得好谁就能拿到 12 倍造价的先例一开，今后每条线都要面对 14 个否决点。",
+    "t_en": "I'd approve overhead construction with the standard easement payments and reject selective undergrounding. One-off rural payments plus a national 6% price cut is a defensible trade; letting whoever organises best win a twelve-times segment converts every future line into a negotiation with fourteen vetoes."
+   },
+   {
+    "t": "我会用电价基金为那 3 公里入地买单。6% 的电价优惠产生在自家没有一根塔的田地上——那两个村庄替所有人的折扣扛着景观与农艺代价；把 12 倍造价摊到亿万张账单上是算术，不是施舍。",
+    "t_en": "I'd fund the 3 km undergrounding from the tariff. The 6% saving is generated by land that hosts no towers of its own; those two villages carry the visual and agronomic burden for everyone's discount, and spreading the twelve-times cost across millions of bills is arithmetic, not charity."
+   },
+   {
+    "t": "我会促成开发商出资的折中：运营商对两段争议区入地，成本的一部分通过向风电集群本身略高的并网费回收。从这条线获利最多的两方——发电方与工业买家——应当先于普遍电价为外部性定价。",
+    "t_en": "I'd negotiate a developer-funded compromise: the operator undergrounds the two contested segments and recovers part of the cost through a slightly higher connection fee for the wind cluster itself. The parties capturing the line's value, generators and industrial buyers, should price its externalities before the general tariff does."
+   },
+   {
+    "t": "我会宁可让许可失效也不按此路径建，重新研究沿既有高速公路走廊的方案。一条要靠在 14 个村庄强推地役权才能赶上 30 个月期限的线，是穿着计划外衣的进度表；高速走廊前期贵一些，但不会结出这种怨气。",
+    "t_en": "I'd let the licences lapse rather than build this route, and reopen routing studies for a corridor along the existing motorway. A line that needs forced easements across 14 villages to meet a 30-month deadline is a schedule wearing the clothes of a plan; motorway corridors cost more up front and never generate this kind of resentment."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "This doesn't really concern me; let the parties involved decide it themselves."
+   }
+  ]
+ },
+ {
+  "id": 1248,
+  "scene": "一座运行四十年的核电站在该国电力中占 18%，运营许可两年后到期。延役二十年需约三十亿元安全改造；替代方案是进口天然气发电，成本为核电的三倍，或等十二年建成替代容量。监管机构自己的复核列出三个关于反应堆压力容器脆化的未决问题，而乏燃料至今没有最终处置库。",
+  "scene_en": "A 40-year-old nuclear plant supplies 18% of a country's electricity and its operating licence expires in two years. Extending it for twenty years costs an estimated 3 billion in safety upgrades; the alternative is imported gas at three times the generation cost, or 12 years to build replacement capacity. The regulator's own review lists three unresolved questions about the reactor vessel's embrittlement, and the waste has no final repository.",
+  "options": [
+   {
+    "t": "我会延役十年而不是二十年，并把安全改造列为前置条件而非进度表上的一项。十年能买来建设替代容量的时间，同时不必用三倍的成本买十二年的天然气。",
+    "t_en": "I'd extend it for ten years, not twenty, and make the safety upgrades a precondition rather than a schedule item. Ten years buys the time to build replacement capacity without buying gas at three times the cost for twelve."
+   },
+   {
+    "t": "我会按期关闭。三个关于压力容器脆化的未决问题，是监管机构在替政府说出它自己不能说的话；而一条没有处置库的废物链条，是把成本转给不在这个房间里的人。",
+    "t_en": "I'd close it on schedule. Three unresolved questions about vessel embrittlement is the regulator telling the government what it cannot say itself, and a waste stream with no repository is a cost transferred to people who are not in the room."
+   },
+   {
+    "t": "我会延役，并要求运营方出资推进处置库选址，与接纳社区签订无否决权争议的协议并每年支付补偿。无论电站是否再运行一天，废物都已经在那里；而处置库是滚了四十年的那笔账。",
+    "t_en": "I'd extend it and require the operator to fund a repository siting process with a veto-free host community agreement and annual payments. The waste exists whether or not the plant runs another day, and the repository is the debt that has been rolled over for forty years."
+   },
+   {
+    "t": "我会关闭，并把省下的改造费用于建替代容量，从最便宜的选项开始：屋顶光伏、电网能消纳的陆上风电，以及电网加固。三十亿元大致相当于其中任一种的两吉瓦。",
+    "t_en": "I'd close it and build the replacement with the money saved on upgrades, starting with the cheapest capacity available: rooftop solar, onshore wind where the grid can take it, and grid reinforcement. Three billion is roughly the cost of 2 gigawatts of either."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1297,
+  "scene": "电网接入队列里排着四百吉瓦的可再生能源项目，是峰值需求的四倍。具备稳定出力的项目，排在可能永远不开工的项目之后。一项改革将允许调度机构按成熟度排序，并对储能与稳定容量加权；两家合计持有十二吉瓦光伏的开发商表示将退出。",
+  "scene_en": "The grid connection queue holds 400 GW of renewable projects, four times peak demand. Projects with firm capacity are queued behind speculative ones that may never build. A reform would let the operator rank projects by readiness, weighting storage and firm capacity; two developers holding 12 GW of solar say they would withdraw.",
+  "options": [
+   {
+    "t": "我会采纳这套排序。400 吉瓦排在 100 的峰值后面，这已经不算队列，而是一种盘旋等待；退出的那 12 吉瓦，价值低于那些不再排在它后面干等的容量。",
+    "t_en": "I'd adopt the ranking. A queue of 400 GW against a peak of 100 is not a queue, it is a holding pattern; the 12 GW that leaves is worth less than the capacity that stops waiting behind it."
+   },
+   {
+    "t": "我会坚持严格先到先得，另加退出即没收的保证金。按成熟度排序，意味着由调度机构决定哪种技术胜出；而保证金让一份投机申请产生成本，又不把那种权力交给任何人。",
+    "t_en": "I'd keep strict first-come-first-served and add a deposit forfeited on withdrawal. Ordering by readiness means the operator decides which technology wins; a deposit makes a speculative application cost something without giving anyone that power."
+   },
+   {
+    "t": "我会纯按每兆瓦时成本排序。成熟度是一个替代指标，储能加权是一种偏好；账单支付者实际买的是出力的价格，不管背后是什么技术。",
+    "t_en": "I'd rank purely by cost per megawatt-hour. Readiness is a proxy and storage weighting is a preference; the price of the output is the measure that the bill-payer is actually buying, whatever the technology behind it."
+   },
+   {
+    "t": "我会先建输电线路，由全部用户分摊，并按线路就绪的顺序开放接入。瓶颈在那根线；一项不动线路的队列改革，只是重新安排谁在等。",
+    "t_en": "I'd build the transmission first and let every ratepayer fund it, with connections offered in the order the lines are ready. The constraint is the wire, and a queue reform that leaves the wire in the same place just rearranges who waits."
+   },
+   {
+    "t": "我对这事没有固定看法，换个日子答案可能就变了。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1317,
+  "scene": "三座数据中心园区消耗全州百分之九的电力，支付的电价却比居民电价低三成。峰值需求如今每周有四个晚上迫使电力公司到现货市场购电，这笔成本被摊到所有账单上。一项提案拟取消这项折扣，并要求新建园区承担其引发的电网升级费用的四成。",
+  "scene_en": "Three data centre campuses draw 9% of the region's electricity and pay an industrial tariff 30% below the household rate. Peak demand now forces the utility to buy on the spot market four evenings a week, and that cost is spread across all bills. A proposal ends the discount and requires new campuses to fund 40% of the grid upgrade they trigger.",
+  "options": [
+   {
+    "t": "我会取消折扣，并让新建园区承担它造成的升级成本。百分之九的负荷享受折扣，而居民在每周四个晚上承担现货电价——这是从每一个缴费人向三家公司转移的一笔钱，而且数额并不小。",
+    "t_en": "I'd end the discount and make new campuses pay for the upgrade they cause. Nine per cent of the load buying at a discount while households absorb the spot price four evenings a week is a transfer from every bill-payer to three firms, and it is not a small one."
+   },
+   {
+    "t": "我会保留这项折扣。这三个园区雇了两千四百人，并为一套折旧很快的设备缴纳地方税；现在提高它们的电价，只会把下一座园区送到另一个愿意给同样条件的州去，负荷并没有消失，只是搬走了。",
+    "t_en": "I'd keep the discount. Those three campuses employ 2,400 people and pay local tax on equipment that depreciates fast; raising their tariff now sends the next campus to a state that will offer the same deal, and the load does not disappear, it just moves."
+   },
+   {
+    "t": "我会保留折扣，条件是每个园区自建发电与储能，覆盖自身的峰值负荷。电网的成本来自那四个晚上，而不是全年总量；让它们在峰值时自给，处理的就是那四个晚上的成本，不必再回头争电价高低。",
+    "t_en": "I'd keep the discount on condition that each campus builds generation and storage to cover its own peak. The grid cost comes from the four evenings, not from the annual total; making them self-sufficient at peak deals with that evening cost without relitigating the tariff."
+   },
+   {
+    "t": "我会让监管机构办一场对所有大用户开放的容量竞拍。为三家公司单独谈定的折扣，是一个别人无法出价的价格；竞拍能找出这份负荷的真实价值，并对所有参与的一方一视同仁。",
+    "t_en": "I'd let the regulator run a capacity auction open to every large user. A negotiated discount for three firms is a price nobody else can bid for; an auction finds what the load is actually worth and applies it to whoever shows up."
+   },
+   {
+    "t": "我对这事没有固定看法，换个日子答案可能就变了。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1346,
+  "scene": "某地计划投资120亿元建设近海风电场，年发电约8亿度，可覆盖60万户用电；但场址位于候鸟迁徙通道，并会让约200户渔民失去作业海域。备选方案是在内陆300公顷农地上建同等容量，成本高出15%，但不影响鸟类与渔业。能源部门测算近海方案每年可减排二氧化碳60万吨。听证会需在“核准近海风电”与“改用内陆场址”之间表态。",
+  "scene_en": "A region plans to invest 12 billion yuan in an offshore wind farm generating about 800 million kWh a year, enough for 600,000 households; but the site lies on a migratory bird corridor and would cost about 200 fishing households their working waters. The alternative is to build the same capacity on 300 hectares of inland farmland, costing 15% more but sparing birds and fisheries. The energy department estimates the offshore plan could cut 600,000 tonnes of CO2 annually. The hearing must take a position between approving the offshore wind farm and switching to the inland site.",
+  "options": [
+   {
+    "t": "我会支持核准近海风电，60万吨减排和60万户用电是眼前的收益；多花15%建内陆会让清洁电力推迟上线。",
+    "t_en": "I would support approving the offshore wind farm; cutting 600,000 tonnes of CO2 and powering 600,000 households are immediate gains, and spending 15% more inland would delay clean power."
+   },
+   {
+    "t": "我会支持改用内陆场址，候鸟通道和200户渔民的生计不该为15%的成本让步；60万吨减排在别处也能实现。",
+    "t_en": "I would support switching to the inland site; the migratory corridor and the livelihoods of 200 fishing households should not give way for 15% cost, and the 600,000-tonne reduction can be achieved elsewhere."
+   },
+   {
+    "t": "我会支持近海方案但要求划定2平方公里禁建区并给200户补偿，让60万吨减排和渔业共存；一律否决会拖慢能源转型。",
+    "t_en": "I would support the offshore plan but require a 2-square-kilometer no-build zone and compensation for the 200 households, letting the 600,000-tonne reduction coexist with fisheries; blanket rejection would slow the energy transition."
+   },
+   {
+    "t": "我会支持内陆农地方案并把电价提高3%来覆盖15%成本，由用电者承担；不该让候鸟和渔民替60万户的用电买单。",
+    "t_en": "I would support the inland farmland site and raise electricity prices by 3% to cover the 15% cost, with consumers bearing it; birds and fishermen should not pay for the power of 600,000 households."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ }
+]

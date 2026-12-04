@@ -1,0 +1,501 @@
+[
+  {
+    "id": 41,
+    "scene": "Une vieille usine locale est acculée à la faillite par des importations bon marché : ses commandes chutent et elle risque de fermer, laissant des milliers de travailleurs au chômage. Certains préconisent la protection, d'autres la laissent dépérir. C'est un arbitrage entre la protection industrielle et la sélection par le marché.",
+    "opts": [
+      "Je préconiserais que le gouvernement impose des droits de douane pour freiner les importations et laisser une marge de respiration à l'industrie locale ; on ne peut rester sans rien faire devant le chômage des travailleurs.",
+      "Je préférerais laisser jouer la concurrence pour forcer l'usine à se moderniser : la protection ne fait qu'entretenir la paresse, et les pertes de parts de marché montrent que le produit doit être repensé.",
+      "Je soutiendrais des subventions pour accompagner sa transformation plutôt que la protection du retard : on l'aiderait à se remettre sur pied, mais elle devrait ensuite se renforcer par elle-même.",
+      "Je pencherais pour sa fermeture et une réallocation des ressources : le marché élimine les capacités de production inefficaces, et mieux vaut une douleur brève qu'une longue aggravation.",
+      "Je n'arriverais pas à trancher ; aucune des orientations ne me semblerait tout à fait juste."
+    ]
+  },
+  {
+    "id": 42,
+    "scene": "Lors des achats et de l'attraction des investissements, faut-il favoriser les petites marques locales ? Les partisans arguent qu'il faut soutenir le tissu local, leurs opposants que la qualité doit primer quelle que soit l'origine. Est en jeu l'arbitrage entre préférence locale et concurrence ouverte.",
+    "opts": [
+      "Je donnerais la priorité aux marques locales : mieux vaut garder l'argent dans le pays, en privilégiant d'abord notre industrie et notre emploi.",
+      "Je ferais primer la qualité, sans égard pour l'origine : on achèterait à celui qui propose le meilleur produit, car le protectionnisme local ne fait que gâter les entreprises.",
+      "J'accorderais des allègements fiscaux aux petites marques locales pour abaisser leur seuil de départ, sans pour autant contraindre qui que ce soit à acheter.",
+      "Ma réponse dépendrait de détails que le scénario ne précise pas ; je ne pourrais m'engager sur aucune option."
+    ]
+  },
+  {
+    "id": 43,
+    "scene": "Votre entreprise envisage de délocaliser son usine vers une région à moindre coût ; les employés locaux risquent de perdre leur emploi et les recettes fiscales locales de diminuer. L'entreprise invoque une optimisation de son implantation, tandis que les salariés et la collectivité souhaitent son maintien. C'est un conflit entre la libre circulation du capital et la responsabilité locale.",
+    "opts": [
+      "Je préconiserais que l'entreprise reste sur place pour préserver les emplois ; elle ne devrait pas abandonner des salariés implantés ici depuis longtemps pour la seule raison d'économiser.",
+      "Je défendrais le droit de l'entreprise à choisir le site le plus avantageux : c'est une optimisation commerciale normale, et l'en empêcher serait déraisonnable.",
+      "Je ne me sentirais pas concerné ; je laisserais les parties prenantes décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 44,
+    "scene": "Dans un secteur, une entreprise est devenue dominante avec une part de marché supérieure à soixante-dix pour cent ; les petits acteurs survivent à peine, et consommateurs comme autorités de régulation craignent un abus de position. Les avis divergent sur la manière de traiter ce géant. C'est la vieille question du monopole et de la concurrence.",
+    "opts": [
+      "Je préconiserais une intervention de l'État pour démanteler l'entreprise et appliquer le droit de la concurrence : une position dominante finit toujours par abuser du pouvoir de marché, et il faut l'encadrer tôt.",
+      "Je préférerais laisser le marché fonctionner librement : si le géant offre un mauvais service à des prix élevés, les consommateurs choisiront d'autres fournisseurs.",
+      "Je préconiserais de ne pas imposer de démantèlement, mais de renforcer la surveillance pour empêcher l'abus de position dominante et les pratiques d'exclusivité.",
+      "Je m'en remettrais au choix des consommateurs : mécontents, ils cesseraient d'utiliser ses produits, et le marché trouverait ses propres limites.",
+      "Je préconiserais une nationalisation directe : un secteur clé ne devrait pas être contrôlé par un géant privé.",
+      "Je m'abstiendrais si cela était possible ; la formulation de la question me pousse à adopter une position que je ne défends pas réellement."
+    ]
+  },
+  {
+    "id": 45,
+    "scene": "Une usine introduit une ligne de production robotisée : l'efficacité double, mais une partie des travailleurs est remplacée et risque le licenciement. Le débat porte sur la question de savoir s'il faut taxer les machines pour subventionner les personnes, ou former les travailleurs à s'adapter. C'est un enjeu de progrès technique et de sécurité de l'emploi.",
+    "opts": [
+      "J'appuierais un « impôt sur les robots » prélevé sur les entreprises qui déploient des machines, afin d'indemniser les travailleurs licenciés.",
+      "Je considérerais le progrès technique comme inévitable : l'essentiel serait de recycler et de réorienter les travailleurs licenciés, plutôt que de freiner la technologie.",
+      "Je préconiserais de ralentir l'automatisation pour préserver les emplois ; l'efficacité ne devrait pas coûter si facilement leur gagne-pain à des gens ordinaires.",
+      "J'accepterais l'automatisation, mais je préconiserais de réduire simultanément le temps de travail, afin que les gains de productivité profitent à tous sous forme de moins d'heures et de plus de repos.",
+      "Je n'aurais pas de position arrêtée ; ma réponse pourrait varier d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 46,
+    "scene": "Les produits agricoles étrangers coûtent trente pour cent de moins que les produits locaux ; dans les supermarchés, les consommateurs se tournent vers les importations, tandis que les agriculteurs locaux se plaignent et réclament des restrictions. C'est un conflit entre le pouvoir d'achat des consommateurs et les moyens de subsistance des agriculteurs.",
+    "opts": [
+      "Je préconiserais de protéger les agriculteurs et de limiter les importations : sans cela, l'agriculture locale s'effondrerait et notre approvisionnement dépendrait d'autrui.",
+      "Je préconiserais l'ouverture, puisque les consommateurs y gagnent : on achèterait au meilleur prix, et la liberté commerciale profite au quotidien des gens.",
+      "Je préconiserais de maintenir une autonomie de base à caractère stratégique et d'ouvrir le reste aux importations, conciliant ainsi sécurité et prix abordables.",
+      "Franchement, aucune de ces réponses ne m'exprime ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 47,
+    "scene": "Dans les secteurs clés et les services essentiels, le débat sur la domination publique ou privée reste ouvert. Certains veulent un contrôle public, d'autres une privatisation totale, d'autres encore une formule mixte. C'est une divergence fondamentale sur le choix du régime de propriété.",
+    "opts": [
+      "Je préconiserais la propriété publique dans les secteurs stratégiques : ce qui touche aux intérêts vitaux et à l'intérêt général doit rester entre les mains de l'État pour garantir la stabilité.",
+      "Je défendrais une privatisation complète comme la plus efficace : la concurrence apporte de la vitalité, et le privé fait ce que fait le public, avec plus de souplesse.",
+      "Je préconiserais une propriété mixte, où capitaux publics et privés mettent en commun leurs atouts respectifs, sans s'enfermer dans une alternative binaire.",
+      "Je préconiserais la neutralité concurrentielle : public et privé seraient soumis aux mêmes règles, et le plus performant l'emporterait.",
+      "Je préconiserais une répartition claire : public dans les domaines stratégiques, privé dans les services courants.",
+      "Je trancherais selon l'efficacité : je retiendrais la formule la plus efficace, sans prendre position a priori.",
+      "Je ne me sentirais pas concerné ; toute issue me conviendrait."
+    ]
+  },
+  {
+    "id": 48,
+    "scene": "Une plateforme de livraison ou de transport à la demande a porté sa commission à près de trente pour cent ; chauffeurs et commerçants se plaignent de gagner moins que ce que la plateforme prélève et réclament une régulation. Le débat oppose une limitation légale des tarifs au laisser-faire du marché.",
+    "opts": [
+      "Je préconiserais une loi plafonnant la commission des plateformes, afin qu'elles ne puissent puiser arbitrairement dans les revenus grâce à leur position dominante.",
+      "Je préférerais laisser le soin aux parties de négocier et de s'autoréguler : c'est une affaire entre la plateforme et le marché, où l'État n'a pas à intervenir.",
+      "Je ne pourrais prendre parti ; je ne dispose pas d'éléments suffisants pour juger."
+    ]
+  },
+  {
+    "id": 49,
+    "scene": "Un groupe de consommateurs a acheté des produits défectueux d'une certaine marque ; le groupe de défense des droits compte des centaines de membres. Les uns veulent engager une action collective, d'autres attendre l'autorité de régulation, d'autres encore s'estiment malchanceux. Les moyens de faire valoir ses droits divergent. Est en jeu la défense individuelle face à l'action collective.",
+    "opts": [
+      "Je prendrais l'initiative d'organiser une action collective : unis, nous pourrions défendre nos droits, car un consommateur isolé ne fait pas le poids face à une grande entreprise.",
+      "Je préconiserais de sévères sanctions par l'autorité de régulation, afin que les services d'application mettent fin à ces pratiques qui lèsent les consommateurs.",
+      "Je m'estimerais malchanceux et éviterais simplement cette marque la prochaine fois, sans vouloir consacrer temps et énergie à une réclamation.",
+      "Je créerais une liste noire rendant publique l'entreprise fautive pour avertir les autres, ce qui constitue déjà une forme de défense des droits.",
+      "Je verrais dans cette question un faux dilemme ; le cas échéant, je procéderais autrement."
+    ]
+  },
+  {
+    "id": 50,
+    "scene": "De nombreuses entreprises manufacturières délocalisent leurs lignes de production vers des régions à bas coûts, et l'on craint un vide dans la chaîne industrielle nationale. Certains préconisent de préserver l'autonomie, d'autres l'intégration mondiale. C'est un arbitrage global entre la sécurité industrielle et l'efficacité.",
+    "opts": [
+      "Je préconiserais de maintenir une chaîne industrielle autonome et maîtrisée : les maillons essentiels ne devraient pas tous partir à l'étranger, sous peine de dépendance critique.",
+      "Je préférerais s'intégrer à la division internationale du travail : on irait là où les coûts sont les plus bas, et l'efficacité maximale profiterait à toutes les parties.",
+      "Je préconiserais de garder les maillons clés sous contrôle national et d'externaliser le reste, partageant également sécurité et efficacité.",
+      "Je serais véritablement indifférent ; cela n'aurait guère d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 317,
+    "scene": "Une seconde succursale d'une chaîne nationale de commerces de proximité s'ouvre au pied de votre immeuble, concurrençant la petite épicerie locale établie depuis des années. Vos achats quotidiens deviennent plus pratiques, mais vous êtes touché par le sort du vieux commerçant.",
+    "opts": [
+      "Je ferais en sorte d'acheter dans la petite boutique locale, pour préserver le commerce du quartier.",
+      "J'irais là où c'est le moins cher : les consommateurs n'ont pas à se préoccuper du sort des commerçants.",
+      "Je proposerais que la collectivité accorde une réduction de loyer à la vieille boutique pour la soutenir.",
+      "Je n'aurais pas de position arrêtée ; ma réponse pourrait varier d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 318,
+    "scene": "Un artisanat traditionnel local est confronté à la concurrence de produits mécanisés bon marché ; certaines voix proposent que l'État verse des subventions et passe des commandes aux artisans.",
+    "opts": [
+      "J'appuierais les subventions : les savoir-faire traditionnels méritent d'être protégés.",
+      "Je m'y opposerais : laisser le marché opérer sa sélection serait plus efficace.",
+      "Je proposerais de ne financer que la formation et la reconversion, sans maintenir des capacités de production obsolètes.",
+      "Je préconiserais d'aider les artisans à se connecter au marché du sur mesure haut de gamme pour écouler leur production.",
+      "Franchement, aucune de ces réponses ne m'exprime ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 319,
+    "scene": "Dans un supermarché, le même produit existe en version locale et en version d'une autre région, à prix similaires. Vous remarquez l'origine indiquée sur l'emballage, et un ami vous conseille de privilégier le produit local.",
+    "opts": [
+      "Je privilégierais le produit local : l'argent resterait dans ma région, ce qui me semblerait plus sûr.",
+      "Je me moquerais de l'origine et achèterais tout simplement le produit qui me convient le mieux.",
+      "Je ne me sentirais pas concerné ; je laisserais les parties prenantes décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 417,
+    "scene": "Plusieurs ateliers locaux de menuiserie artisanale sont concurrencés par des biens similaires produits à la machine ailleurs, à des prix presque deux fois moindres. Les habitants du quartier débattent de l'opportunité de lancer une campagne d'achat de préférence locale.",
+    "opts": [
+      "J'achèterais en priorité aux ateliers locaux : ce serait préserver le savoir-faire du quartier et le gagne-pain de connaissances.",
+      "J'achèterais le moins cher : l'argent économisé par un foyer ordinaire est une valeur bien réelle.",
+      "J'appuierais l'usage de fonds publics pour aider les ateliers à repenser leur design et à se reconvertir, plutôt que d'entraver l'arrivée de produits d'ailleurs.",
+      "Je m'abstiendrais si possible ; la formulation de la question me pousse à adopter une position que je ne défends pas réellement."
+    ]
+  },
+  {
+    "id": 418,
+    "scene": "Dans une communauté insulaire fictive, quatre-vingts pour cent de l'alimentation provient de l'extérieur. Le conseil débat de l'instauration de droits de douane sur les denrées importées, dont le produit servirait à soutenir les fermes locales, au prix d'une hausse des prix alimentaires à court terme.",
+    "opts": [
+      "J'appuierais les droits de douane : pouvoir produire sa propre nourriture est un seuil de sécurité, et l'on ne peut tout miser sur l'extérieur.",
+      "Je m'y opposerais : la hausse des prix pèserait en définitive sur les foyers les plus pauvres, et la répartition du coût serait profondément inéquitable.",
+      "Je préconiserais des droits de douane nuls, assortis d'accords d'approvisionnement réciproque à long terme avec les îles voisines, afin de répartir le risque.",
+      "J'appuierais un taux saisonnier : protéger les fermes pendant la récolte locale et ouvrir entièrement le marché en période de disette.",
+      "Je n'aurais pas de position arrêtée ; ma réponse pourrait varier d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 419,
+    "scene": "Une vieille usine respecte toutes les normes d'émission, mais sa consommation d'énergie par unité produite est bien supérieure à celle de ses concurrents. Sa fermeture libérerait des quotas pour de nouvelles activités, mais laisserait plusieurs centaines de travailleurs âgés sans emploi.",
+    "opts": [
+      "J'appuierais une fermeture à échéance fixe : le coût de cette forte consommation énergétique a toujours été supporté par la collectivité.",
+      "Je préconiserais de maintenir l'activité : il faut d'abord préserver le revenu de ces centaines de foyers, et la transition pourra se faire progressivement.",
+      "J'appuierais la création d'un fonds de transition, réduisant la production par étapes tout en formant gratuitement les travailleurs à de nouveaux métiers.",
+      "Franchement, aucune de ces réponses ne m'exprime ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 501,
+    "scene": "Votre ville abrite une filature traditionnelle centenaire qui emploie environ 2 000 travailleurs locaux, mais qui, incapable de rivaliser avec les importations à bas coûts, est au bord de la fermeture. La municipalité débat de l'instauration de droits de douane élevés sur les textiles importés pour protéger l'industrie locale ; les économistes préviennent que cela ferait monter les prix à la consommation et pourrait provoquer des représailles tarifaires de la part des partenaires commerciaux. Vous participez à cette audition publique comme représentant des citoyens.",
+    "opts": [
+      "Je soutiendrais les droits de douane, en privilégiant l'emploi des travailleurs locaux et les moyens de subsistance des familles : la sécurité industrielle compte davantage que les fluctuations de prix à court terme.",
+      "Je m'opposerais aux barrières tarifaires et défendrais une concurrence ouverte, pour que les consommateurs bénéficient de prix plus bas, en faisant confiance au marché pour orienter les travailleurs vers des secteurs plus compétitifs.",
+      "Je proposerais des subventions fiscales pour aider l'entreprise à moderniser ses technologies plutôt que de restreindre directement le commerce : on protégerait ainsi l'industrie sans risquer une guerre commerciale.",
+      "Je préconiserais de ne rien faire et de laisser le marché éliminer naturellement les entreprises inefficaces : c'est un processus inéluctable de l'évolution économique.",
+      "Je proposerais de négocier avec les partenaires commerciaux un accord de commerce équitable exigeant d'eux qu'ils relèvent leurs normes de travail, plutôt que d'imposer des droits de douane unilatéralement.",
+      "Je m'abstiendrais si possible ; la formulation de la question me pousse à adopter une position que je ne défends pas réellement."
+    ]
+  },
+  {
+    "id": 521,
+    "scene": "Vous dirigez une petite usine de composants électroniques, spécialisée dans les connecteurs de précision. Vous recevez une commande d'un grand sous-traitant d'un pays en développement, qui souhaite acheter à long terme à un prix inférieur de 30 % au prix du marché, avec la promesse d'un doublement annuel des volumes. L'accepter exigerait d'embaucher temporairement et de faire des heures supplémentaires, réduisant votre marge à presque rien ; le refuser laisserait 40 % de vos capacités inutilisées et exposerait vos anciens salariés à des baisses de salaire ou à des licenciements. Vous apprenez en outre qu'un concurrent a déjà accepté une commande similaire à bas prix et survit grâce aux volumes.",
+    "opts": [
+      "J'accepterais la commande : les volumes assureraient l'équilibre et maintiendraient les emplois existants. Dans une économie de marché, la trésorerie prime sur la marge ; on survit d'abord, on parle de reconversion ensuite.",
+      "Je refuserais ce prix abusif et préférerais réduire la production pour me tourner vers le sur mesure haut de gamme, en valorisant la technologie et la qualité plutôt qu'en rivalisant par les prix : la course à la baisse des prix ne mène nulle part.",
+      "Je demanderais l'intervention de l'État ou d'une association professionnelle pour instaurer un prix plancher ou un examen des pratiques déloyales face à des commandes qui écrasent visiblement les marges de l'industrie nationale ; une entreprise ne devrait pas combattre seule.",
+      "Je renégocierais avec le client, demandant une hausse progressive des prix ou le partage des coûts de développement des moules, tout en cherchant d'autres clients à l'étranger pour répartir le risque : il ne faut pas mettre tous ses œufs dans le même panier.",
+      "Je m'abstiendrais si possible ; la formulation de la question me pousse à adopter une position que je ne défends pas réellement."
+    ]
+  },
+  {
+    "id": 545,
+    "scene": "Vous dirigez une entreprise manufacturière exportatrice de composants électroniques. Récemment, pour protéger l'industrie nationale, le gouvernement a imposé des droits de douane élevés sur les matières premières essentielles importées, affirmant vouloir maintenir la chaîne de valeur sur le territoire. Il en résulte une hausse d'environ 25 % de vos coûts de production, tandis que votre principal concurrent, implanté dans un pays voisin, n'est pas touché. Votre plus gros client a commencé à demander des devis à d'autres fournisseurs. Parallèlement, le gouvernement a institué des aides aux entreprises nationales, mais les procédures d'agrément sont complexes et les versements lents.",
+    "opts": [
+      "J'appuierais la politique protectionniste du gouvernement : la sécurité de la chaîne de valeur prime sur le profit à court terme, et même au prix de quelques difficultés, il faut maintenir les capacités essentielles sur le territoire plutôt que de dépendre de l'étranger.",
+      "Je m'opposerais à cette protection tarifaire : la hausse des coûts nous ferait perdre notre compétitivité sur les marchés internationaux, et les clients partis reviennent difficilement. Le gouvernement devrait alléger les impôts et les coûts au lieu d'en ajouter.",
+      "Je comprendrais l'intention de protéger l'industrie nationale, mais la politique devrait être plus ciblée — par exemple ne subventionner que les secteurs véritablement stratégiques — plutôt que d'appliquer des droits de douane uniformes qui pénalisent les fabricants en aval.",
+      "J'envisagerais de transférer une partie de mes capacités dans le pays voisin pour contourner les droits de douane : une entreprise doit d'abord survivre, et la division internationale du travail est l'option la plus efficace ; aller à contresens conduit à l'élimination.",
+      "Je considérerais que le gouvernement devrait accélérer le versement des aides en même temps qu'il instaure les droits de douane, et aider les entreprises à moderniser leurs technologies et à se reconvertir, au lieu de leur laisser supporter seules le coût de la politique.",
+      "Je ne me sentirais pas concerné ; toute issue me conviendrait."
+    ]
+  },
+  {
+    "id": 579,
+    "scene": "Le prix des modules photovoltaïques importés a chuté de près de moitié en trois ans, et les installations locales d'énergies renouvelables ont fortement augmenté ; pourtant, deux des trois usines nationales de modules ont annoncé leur arrêt et la dernière a demandé des mesures de protection commerciale. La coalition industrielle favorable aux droits de douane qualifie la capacité de fabrication critique d'actif stratégique et met en garde contre la répétition d'un scénario où « la conception reste au pays tandis que la production part à l'étranger » ; les installateurs et les organisations environnementales préviennent que la hausse des prix repousserait de plusieurs années les projets d'énergie propre de centaines de collectivités. L'audience sur la politique commerciale approche, et vous figurez sur la liste du comité consultatif.",
+    "opts": [
+      "Je soutiendrais les droits de douane : chaque maillon de la chaîne de l'énergie propre touche à l'emploi, aux normes et à la sécurité d'approvisionnement ; lorsque le marché nous aurait appris la leçon, les capacités de fabrication et les équipes d'ingénieurs seraient déjà dispersées. Un ralentissement temporaire des installations serait acceptable, mais un écosystème industriel complet ne se rachète pas.",
+      "Je m'opposerais aux droits de douane : la fenêtre d'action contre le réchauffement climatique n'attend pas, et le module le moins cher installé sur un toit est la réduction d'émissions la plus directe. Protéger des capacités inefficaces par des tarifs reviendrait à faire payer tous les contribuables pour les retardataires ; le fouet qui pousse une industrie à se moderniser est précisément la concurrence.",
+      "Je soutiendrais un tarif progressif assorti d'un calendrier : élevé la première année, puis décroissant, obligeant les usines nationales à ramener leurs coûts à niveau dans un délai fixé ; les recettes tarifaires financeraient directement les installations photovoltaïques distribuées des particuliers. On éviterait ainsi une mort subite de l'industrie sans transformer la protection en béquille permanente.",
+      "Je m'opposerais aux droits de douane, mais soutiendrais une autre politique industrielle : renoncer à concurrencer l'assemblage de modules, segment saturé, et investir dans la recherche et les essais pilotes sur les batteries de nouvelle génération. Plutôt que d'ériger un mur sur la voie mature d'autrui, mieux vaut prendre la tête de la suivante : ouverture commerciale et pari technologique ne s'excluent pas.",
+      "Je n'arriverais pas à trancher ; aucune des orientations ne me semblerait tout à fait juste."
+    ]
+  },
+  {
+    "id": 580,
+    "scene": "Dans une mer fictive partagée par deux pays, les stocks de poisson-sabre et de castagnole sont tombés sous le quart de leur pic historique. Un comité scientifique recommande une fermeture conjointe de deux ans et la répartition d'un quota de capture ; mais l'association des armateurs nationaux fait valoir que la flotte voisine est peu réglementée et que les filets interdits restent en usage, si bien qu'un respect unilatéral reviendrait à céder la pêcherie à autrui. Quatre-vingts pour cent de l'approvisionnement du marché local du poisson et des milliers d'emplois de transformation en dépendent. Le ministère des Affaires étrangères consultera les parties avant de négocier le mois prochain, et vous participez à la table ronde sur la politique de la pêche.",
+    "opts": [
+      "Je soutiendrais l'accord sur un quota conjoint, même si mon pays devait d'abord y perdre : l'effondrement de la pêcherie n'a pas de gagnants, et ce n'est qu'après le rétablissement du stock que se pose la question de la répartition. L'accord devrait prévoir des patrouilles conjointes, des inspections à bord et le partage des données de suivi satellite — la confiance mutuelle se construit sur la visibilité réciproque, non sur la présomption de bonne volonté d'autrui.",
+      "Je préconiserais que mon pays prolonge unilatéralement la fermeture saisonnière et subventionne la reconversion des pêcheurs, tout en refusant de transférer l'autorité d'application à quelque mécanisme conjoint que ce soit : nous pouvons gérer notre propre flotte, et la manière dont le voisin pêche relève de lui. Fonder l'espoir de reconstitution de la ressource sur le respect d'un accord par autrui, c'est remettre son propre gagne-pain entre d'autres mains.",
+      "Je préconiserais une défense ferme de la pêcherie : accroître le nombre de patrouilleurs pour escorter notre flotte, tracer d'abord notre propre ligne d'application dans les eaux contestées et présenter les faits avant les négociations. La répartition des ressources a toujours été une affaire de rapport de forces, et le respect unilatéral d'un accord ne fait qu'éliminer ceux qui l'observent — établir une présence d'abord, parler de partage ensuite.",
+      "Je soutiendrais la gestion conjointe, mais exigerais que les pêcheurs siègent dans la délégation de négociation : répartition du quota, indemnisation de la fermeture saisonnière, versement du fonds de reconversion — parmi les auteurs des règles, il devrait y avoir des gens qui sentent le diesel. Un accord signé sans les pêcheurs, aussi élégant soit-il, sera déchiré dès la première nuit de son application.",
+      "Ma réponse dépendrait de détails que le scénario ne précise pas ; je ne pourrais m'engager sur aucune option."
+    ]
+  },
+  {
+    "id": 635,
+    "scene": "Vous êtes secrétaire général de l'association professionnelle de la céramique de la ville. La vaisselle en porcelaine issue de plus de trois cents petits et moyens fours locaux est acculée par des importations dont le prix à l'importation est inférieur au coût de votre propre argile : plus de soixante ateliers ont fermé en deux ans, et des maîtres capables de tourner des pâtes très fines et de préparer des émaux commencent à se reconvertir dans la livraison de repas. L'assemblée générale vous a soumis trois options : demander des mesures de sauvegarde pour cinq ans (quotas ou surtaxe) ; utiliser un fonds sectoriel pour aider les fours à se tourner vers le design haut de gamme et les expériences liées au patrimoine culturel immatériel ; ou ne rien faire et laisser les entreprises inefficientes sortir du marché, les ressources allant à celles qui survivent.",
+    "opts": [
+      "Je préconiserais les mesures de sauvegarde. Ce n'est pas protéger le retard, mais donner un prix à la période de transition : il faut dix ans pour former un maître capable de tourner une pâte fine, et une fois l'équipe dispersée, on ne la reconstitue plus. Laisser le prix décider à la place de la concurrence, c'est sacrifier toute une génération et l'identité d'une ville.",
+      "Je m'opposerais à la protection. Les bols bon marché sont arrivés, et les premiers bénéficiaires en sont tous les foyers qui ont besoin d'en acheter ; récupérer cette modicité par une surtaxe reviendrait à imposer l'ensemble des consommateurs pour entretenir des fours qui refusent de changer. La concurrence fait mal par nature, c'est précisément ce qu'elle est en train de faire.",
+      "Je dépenserais l'argent pour les personnes plutôt que pour les fours : des aides à la requalification pour les maîtres en reconversion, des allocations de subsistance pour les apprentis, et un soutien à quelques fours dotés de capacités de design pour se tourner vers le haut de gamme et le tourisme culturel. Préserver le gagne-pain des artisans n'impose pas de protéger toute la gamme bas de gamme.",
+      "Je préconiserais que la branche se dote de son propre consortium : des circuits d'exportation sous une marque commune, des laboratoires d'émaux et des ressources de design partagés, afin que les petits fours, unis, atteignent des marchés qu'ils ne pourraient atteindre seuls. Les protections accordées de l'extérieur arrivent à expiration ; la capacité née de l'intérieur, non.",
+      "Je ne me sentirais pas concerné ; toute issue me conviendrait."
+    ]
+  },
+  {
+    "id": 671,
+    "scene": "Des puces nationales de haute performance frappées par des sanctions étrangères mettent la chaîne de valeur sous tension. Une position préconise un soutien public massif et une autonomie complète de la chaîne ; une autre estime plus avantageux de rester intégré à la division internationale du travail. C'est un choix de voie entre « autonomie technologique » et « coopération mondiale ». Chaque camp avance des arguments, mais au moment de trancher, personne ne parvient à convaincre les autres ; avantages et inconvénients étant clairement posés, la manière d'arbitrer devient une difficulté pratique incontournable.",
+    "opts": [
+      "Je soutiendrais un effort national de subvention pour internaliser toute la chaîne, de la conception à la fabrication : les intérêts vitaux ne sauraient rester entre les mains d'autrui. C'est l'option qui correspond le mieux à ma conviction constante.",
+      "Je m'opposerais à une autonomie totale : la division internationale du travail est plus efficace, et investir pour réinventer la roue coûte plus cher que d'acheter et d'intégrer. C'est le raisonnement qui me paraît le plus cohérent.",
+      "Je préconiserais l'autonomie pour les équipements et matériaux essentiels, tout en maintenant l'ouverture et la coopération sur les maillons périphériques : saisir le point critique sans fermer les portes. Dans les faits, on ne peut que choisir le moindre mal.",
+      "Je considérerais que la recherche et le développement doivent être menés par les entreprises, avec moins d'intervention publique : l'orientation par le marché porte ses fruits mieux que les directives administratives. C'est la voie que je privilégie.",
+      "Franchement, aucune de ces réponses ne m'exprime ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 672,
+    "scene": "Les petits colis du commerce électronique transfrontalier bénéficient depuis longtemps d'un seuil d'exonération, ce qui pénalise le commerce de détail physique local. Les commerçants locaux demandent la suppression de ce seuil, tandis que les consommateurs craignent une hausse des prix et moins de choix. C'est une tension entre « protéger le tissu local » et « préserver les avantages pour les consommateurs ». Avantages et inconvénients étant clairement posés, la manière d'arbitrer devient une difficulté pratique incontournable.",
+    "opts": [
+      "Je soutiendrais la suppression de l'exonération sur les petits colis, afin d'assurer des conditions équitables aux commerçants locaux : les colis importés ne devraient pas jouir durablement d'un avantage. Tout bien pesé, c'est le seul choix possible.",
+      "Je m'y opposerais : l'exonération permet aux consommateurs d'acheter des importations bon marché, un avantage bien réel qui va directement dans le portefeuille des gens. En définitive, c'est l'option qui me convient le mieux.",
+      "Je préconiserais un seuil raisonnable : exonérer les petits envois à usage personnel et n'imposer que les achats groupés à des fins de revente, pour équilibrer les deux côtés. C'est la voie la plus simple à suivre.",
+      "Je préférerais laisser le marché fixer les prix, sans que l'État accorde cet avantage, afin que produits nationaux et étrangers concourent à armes égales. Par raison comme par sentiment, je me range de ce côté.",
+      "Je ne me sentirais pas concerné ; toute issue me conviendrait."
+    ]
+  },
+  {
+    "id": 673,
+    "scene": "Une pâtisserie historique de la ville, active depuis des décennies, perd sa clientèle au profit de chaînes de cafés et de marques de boulangerie à la mode ; le vieux maître pâtissier craint que son savoir-faire ne disparaisse. Certains réclament un soutien public aux enseignes anciennes, d'autres estiment qu'il faut s'en remettre à la sélection naturelle du marché. C'est un arbitrage entre « préserver la culture » et « la loi du marché ». Le débat continue de s'amplifier, et tous attendent une issue convaincante.",
+    "opts": [
+      "Je soutiendrais l'aide publique aux enseignes anciennes : elles portent la mémoire de la ville et des emplois, et l'on ne peut les laisser écraser par les chaînes sans réagir. C'est l'option qui correspond le mieux à ma conviction constante.",
+      "Je m'y opposerais : la sélection du marché est la plus juste, et ce qui n'est plus bon ni innovant doit céder la place à de nouvelles marques. C'est le raisonnement qui me paraît le plus cohérent.",
+      "Je préconiserais d'aider les vieilles enseignes à moderniser leur marque, à se lancer en ligne et à l'étranger, en vendant le savoir-faire traditionnel par des moyens modernes. Dans les faits, on ne peut que choisir le moindre mal.",
+      "Je considérerais que les consommateurs n'ont qu'à voter avec leur portefeuille : chacun juge ce qui est bon, sans qu'il soit besoin d'une intervention publique. C'est la voie que je privilégie.",
+      "Je ne pourrais prendre parti ; je ne dispose pas d'éléments suffisants pour juger."
+    ]
+  },
+  {
+    "id": 674,
+    "scene": "Une entreprise technologique locale très valorisée est courtisée par un fonds étranger souhaitant acquérir une participation importante. Les uns saluent l'arrivée du capital, les autres craignent la fuite des technologies clés et des données. L'autorité de régulation est confrontée au choix entre « ouvrir la porte aux investissements » et « contrôle de sécurité ». Chaque revendication a ses partisans, ce qui rend la conciliation particulièrement difficile ; chaque habitant a ses propres contraintes, et aucune réponse standard ne s'impose pour parvenir à un équilibre.",
+    "opts": [
+      "Je soutiendrais des restrictions sur les acquisitions étrangères : les technologies essentielles touchent à la sécurité nationale, et un intérêt vital ne peut passer entre des mains étrangères. Tout bien pesé, c'est le seul choix possible.",
+      "Je saluerais la libre circulation des capitaux : l'argent et le savoir-faire managérial apportés par les investisseurs étrangers profitent à la croissance de l'entreprise. En définitive, c'est l'option qui me convient le mieux.",
+      "Je préconiserais un contrôle de sécurité pour les secteurs sensibles et une ouverture pour les autres, avec une gestion par catégories. C'est la voie la plus simple à suivre ; par raison comme par sentiment, je me range de ce côté.",
+      "Je préférerais une approche dominée par le marché, n'intervenant que dans les cas relevant clairement de la défense ou des services essentiels, avec le moins de barrières générales possible. Par raison comme par sentiment, je me range de ce côté.",
+      "Je verrais dans cette question un faux dilemme ; le cas échéant, je procéderais autrement."
+    ]
+  },
+  {
+    "id": 675,
+    "scene": "Le pays dispose de terres arables limitées et dépend depuis longtemps en partie des importations pour ses denrées de base. Le camp agricole préconise un fort degré d'autonomie pour garantir la sécurité ; le camp commercial estime l'achat international moins cher et préférerait consacrer les terres à des cultures à plus forte valeur. C'est un arbitrage entre « autonomie alimentaire » et « avantage comparatif ». Chaque habitant a ses propres contraintes, et aucune réponse standard ne s'impose pour parvenir à un équilibre ; partisans et opposants sont nombreux des deux côtés, et la communauté peine à dégager un consensus.",
+    "opts": [
+      "Je soutiendrais une forte autonomie pour les denrées de base : avoir son assiette entre ses propres mains est rassurant, et une interruption d'approvisionnement en temps de crise serait une affaire grave. C'est l'option qui correspond le mieux à ma conviction constante.",
+      "Je m'opposerais à une autonomie excessive : acheter des céréales sur le marché international coûte moins cher, et libérer des terres pour des cultures de rapport à forte valeur est plus avantageux. C'est le raisonnement qui me paraît le plus cohérent.",
+      "Je préconiserais de maintenir des réserves stratégiques avec des importations modérées au quotidien : le marché en temps normal, les stocks en cas d'urgence, les deux solutions à la fois. Dans les faits, on ne peut que choisir le moindre mal.",
+      "Je préférerais laisser les coopératives agricoles décider elles-mêmes de leurs cultures : les signaux du marché sont plus réactifs que les directives administratives. C'est la voie que je privilégie.",
+      "Je serais véritablement indifférent ; cela n'aurait guère d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 819,
+    "scene": "Un grand fabricant national d'acier et de machines demande des droits de douane d'urgence sur les importations, estimant que les concurrents étrangers profitent de normes environnementales et de travail plus souples, ce qui rend une concurrence équitable impossible. Il avertit que sans protection, des milliers d'emplois locaux disparaîtraient et que des capacités industrielles seraient perdues définitivement. Les associations de consommateurs s'y opposent : les prix intérieurs protégés seraient déjà supérieurs de 20 à 30 %, et les emplois sauvés le seraient au détriment du pouvoir d'achat de chaque foyer. Les économistes sont divisés, les uns y voyant le maintien d'une industrie stratégique, les autres une nostalgie coûteuse de modèles de production obsolètes.",
+    "opts": [
+      "Je soutiendrais les droits de douane : la capacité industrielle est une question de résilience nationale, et concurrencer des pays aux normes plus faibles n'est pas du libre-échange mais de l'arbitrage réglementaire.",
+      "Je m'opposerais aux droits de douane : les consommateurs ne devraient pas payer plus cher pour soutenir une industrie non compétitive, et la prospérité durable vient de la spécialisation, non de la protection.",
+      "Je soutiendrais des droits de douane conditionnels à des normes environnementales et de travail réciproques : protéger les producteurs nationaux uniquement tout en incitant les partenaires commerciaux à élever leurs règles au même niveau.",
+      "Je réorienterais les mêmes fonds publics vers la formation et l'accompagnement des travailleurs touchés, pour les aider à se tourner vers des secteurs en croissance, plutôt que de figer la structure industrielle.",
+      "Je ne connais pas assez la situation particulière de ce secteur pour adopter une position ferme."
+    ]
+  },
+  {
+    "id": 843,
+    "scene": "Un gouvernement décide s'il faut prolonger la protection tarifaire d'une industrie nationale de batteries dont les cellules coûtent environ 40 % de plus que les importations. L'association professionnelle affirme avoir besoin de cinq ans pour atteindre une taille critique et invoque l'emploi dans deux régions. Un groupe de consommateurs fait valoir que le coût sera répercuté sur les acheteurs de véhicules électriques et sur les projets de stockage sur le réseau déjà mis en adjudication. Une troisième option consisterait à remplacer les droits de douane par une subvention indexée sur la production vérifiée ; une quatrième laisserait le secteur se contracter tout en finançant la reconversion professionnelle. Un seul de ces instruments sera retenu.",
+    "opts": [
+      "Je prolongerais les droits de douane de cinq ans : face à un écart de prix aussi important et à un délai aussi court, les usines de ces deux régions ne tiendraient pas jusqu'au jour où elles atteindraient une taille critique.",
+      "Je laisserais le secteur se contracter et financerais la reconversion : l'écart de 40 % serait supporté par les acheteurs de véhicules et les projets de réseau, et les marchés déjà signés ne peuvent être renégociés sur le prix.",
+      "Je remplacerais les droits de douane par une subvention liée à la production vérifiée : les versements suivraient les cellules effectivement produites, tandis que le prix payé par l'acheteur resterait au niveau des importations.",
+      "Je maintiendrais la liberté des importations, mais uniquement en provenance d'usines respectant les normes de travail et d'environnement établies : la protection devrait alors être justifiée à l'atelier, non à la frontière.",
+      "Je ne pourrais prendre parti ; je ne dispose pas d'éléments suffisants pour juger."
+    ]
+  },
+  {
+    "id": 899,
+    "scene": "Votre région natale exporte principalement de petits articles ; récemment, le principal marché acheteur a relevé ses normes environnementales et de travail, et de nombreuses usines, incapables de s'y conformer, font face à des annulations de commandes. La ville débat de l'opportunité d'une modernisation collective des lignes de production.",
+    "opts": [
+      "Je soutiendrais que la ville prenne la tête d'un dispositif de prêts pour aider les usines à moderniser leurs équipements et leurs horaires de travail : une seule entreprise n'en a pas les moyens, et seule l'union permet de conserver les commandes.",
+      "Je considérerais qu'il faut laisser le marché éliminer les retardataires, sans filet de sécurité public : seule une contrainte exercée produit une reconversion efficace.",
+      "Je préconiserais d'envoyer d'abord des représentants négocier avec les acheteurs un délai de grâce et une mise en conformité par étapes, afin de laisser respirer les usines plutôt que de rompre brutalement les commandes.",
+      "Je craindrais que les prêts n'accablent les petites usines ; mieux vaudrait les aider à se tourner vers le marché intérieur plutôt que de tout miser sur la demande extérieure.",
+      "Franchement, aucune de ces réponses ne m'exprime ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 900,
+    "scene": "Deux entreprises locales du même secteur envisagent de fusionner pour résister à la pression sur les prix d'une grande plateforme étrangère, mais la fusion entraînerait vraisemblablement la suppression de postes redondants.",
+    "opts": [
+      "Je soutiendrais la fusion : c'est en survivant que l'on préserve le plus grand nombre d'emplois, tandis que des résistances dispersées seraient éliminées une à une.",
+      "Je m'opposerais à acheter la survie au prix de licenciements : il vaudrait mieux chercher une voie de différenciation plutôt que de combler les profits avec le gagne-pain des travailleurs.",
+      "J'accepterais la fusion à condition qu'un fonds de reconversion et de formation soit créé, afin que les personnes licenciées aient une destination et que la transition ne laisse personne derrière.",
+      "En tant que personne susceptible d'être licenciée, je mettrais discrètement mon curriculum vitae à jour et examinerais les possibilités extérieures, gardant l'initiative entre mes mains.",
+      "Franchement, aucune de ces réponses ne m'exprime ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 953,
+    "scene": "La filature historique de votre ville tourne à mi-régime depuis le départ des commandes à l'étranger ; le syndicat, la direction et la municipalité se réunissent pour examiner les issues, et les salariés ont reçu trois propositions très différentes.",
+    "opts": [
+      "Je soutiendrais des aides publiques à la transition assorties d'un plan de formation obligatoire : placer les travailleurs sur des lignes automatisées est la condition pour obtenir de nouvelles commandes.",
+      "Je m'opposerais à ce que l'argent public prolonge des capacités en déclin : s'il faut fermer, qu'on ferme, et que la négociation des indemnités de licenciement soit laissée aux partenaires sociaux.",
+      "Je voudrais promouvoir une reprise par les salariés actionnaires, transformant l'usine en coopérative qui accepterait des commandes personnalisées en petites séries, avec les travailleurs comme maîtres de leur destin.",
+      "Je préconiserais de convertir les bâtiments en parc logistique et d'entreposage à louer, les loyers assurant le revenu des gens, et de laisser le textile derrière nous.",
+      "Proche de la retraite, je me soucierais peu des détails des plans : je suivrais quiconque garantirait mon salaire et mes cotisations sociales pour les années restantes.",
+      "Je ne pourrais prendre parti ; je ne dispose pas d'éléments suffisants pour juger."
+    ]
+  },
+  {
+    "id": 977,
+    "scene": "Le cluster de textile d'ameublement de votre ville compte plus de soixante petites usines, et quatre-vingts pour cent de leurs commandes proviennent d'un même pays de destination. La semaine dernière, elles ont appris que ce pays appliquerait des droits de douane sur cette catégorie de produits ; certaines entreprises estiment que les commandes baisseront de quarante pour cent. La municipalité propose deux options : verser des subventions de réorientation vers le marché intérieur selon la taille des entreprises, ou charger l'association d'organiser une mission commune de participation à des salons sur les marchés émergents.",
+    "opts": [
+      "Je soutiendrais les subventions pour la reconversion vers le marché intérieur : il faut d'abord stabiliser les emplois ; les marchés s'ouvriront peu à peu, mais une fois les travailleurs dispersés, l'usine disparaît. Plus de trois mille personnes de la ville vivent de cette activité ; si les usines s'arrêtent, le marché et l'école maternelle se videront aussi.",
+      "Je privilégierais la participation aux salons sur les marchés émergents : une entreprise qui vit de subventions reste sans avantage lorsque les droits sont levés, et l'argent serait gaspillé. Rapporté au coût unitaire, un salon n'ajoute en réalité que quelques mao par article.",
+      "Je préconiserais de mener les deux options de front, mais de verser les subventions en fonction du montant des nouvelles commandes intérieures et non de les répartir également selon la taille : celui qui vend réellement reçoit l'argent. Une répartition par taille donnerait autant aux bons qu'aux mauvais, et l'an prochain resterait identique.",
+      "Je demanderais d'abord à l'association de recenser le nombre de mois de trésorerie dont dispose chaque entreprise, pour secourir en priorité celles qui ne tiendront pas jusqu'à la fin de l'année. Ainsi, l'argent suffira : on aide d'abord les plus fragiles, et celles qui s'autofinancent n'occupent pas de place.",
+      "Je pencherais pour des mesures réciproques sur les importations en provenance de ce pays, afin que le coût soit partagé plutôt qu'absorbé unilatéralement de notre côté. Un ajustement unilatéral risque de passer inaperçu et d'inviter la partie adverse à durcir encore.",
+      "Ma réponse dépendrait de détails que le scénario ne précise pas ; je ne pourrais m'engager sur aucune option."
+    ]
+  },
+  {
+    "id": 1002,
+    "scene": "Une usine nationale de panneaux solaires de votre région emploie 1 400 personnes et constitue le plus gros employeur d'une ville de taille moyenne. Aujourd'hui, des panneaux importés de qualité comparable coûtent trente pour cent de moins, et les installateurs locaux signalent que de plus en plus de clients les choisissent. Une association professionnelle fait campagne pour un droit de douane temporaire sur les panneaux importés ; les partisans du libre-échange rétorquent que des panneaux moins chers accélèrent la transition énergétique et que la protection renchérirait chaque installation. Une commission parlementaire va prochainement tenir des auditions et recueille les contributions écrites des citoyens.",
+    "opts": [
+      "Je soutiendrais le droit de douane temporaire lors de l'audition. Si l'usine ferme, la ville perd son plus gros employeur du jour au lendemain, et recycler 1 400 travailleurs demanderait plusieurs années ; un tarif limité dans le temps donnerait à l'usine le délai nécessaire pour combler son écart de coût.",
+      "Je m'opposerais au droit de douane lors de l'audition. Chaque année supplémentaire de tarif renchérit l'installation solaire et retarde d'autant la réduction des émissions ; le coût de soutenir une seule usine est réparti sur tous les consommateurs d'énergie, et l'accompagnement des travailleurs devrait relever de budgets de recyclage, non de barrières commerciales.",
+      "Je m'opposerais au tarif, mais soutiendrais la création d'un fonds d'accompagnement pour aider l'usine à se tourner vers la production de composants difficiles à remplacer par les importations, avec des offres de recyclage immédiates. La concurrence doit être maintenue, mais le coût de la transition devrait être supporté par les finances publiques et non entièrement par une seule ville.",
+      "Je préconiserais de remplacer le tarif par un étiquetage obligatoire de l'origine et du cycle de vie complet, afin que les acheteurs pèsent eux-mêmes le prix au regard de la provenance et des modes de production. Je fais davantage confiance à un marché informé qu'à un impôt uniforme sur les importations.",
+      "Je ne me sentirais pas concerné ; toute issue me conviendrait."
+    ]
+  },
+  {
+    "id": 1025,
+    "scene": "Il y a deux ans, votre pays a augmenté les droits de douane sur les panneaux solaires importés : l'usine nationale a préservé 2 000 emplois, mais les installations photovoltaïques sur toiture ont baissé de trente pour cent et les installateurs se plaignent que les panneaux coûtent 40 % de plus que dans le pays voisin. Le Parlement évalue l'opportunité de prolonger ces droits.",
+    "opts": [
+      "Je prolongerais les droits de douane. Derrière ces 2 000 emplois se trouvent 2 000 foyers et une chaîne industrielle encore immature ; le ralentissement des installations peut attendre, mais reconstruire une industrie effondrée prendrait dix ans.",
+      "Je supprimerais les droits de douane. Chaque lot d'installations reporté sur les toits signifie une année supplémentaire de gaz importé brûlé ; la perte de trente pour cent des installations, convertie en émissions de carbone et en factures d'énergie, dépasse déjà les salaires de ces 2 000 emplois.",
+      "J'utiliserais les droits de douane comme levier, exigeant des fabricants étrangers qu'ils implantent une usine dans le pays en échange de l'accès au marché. Ceux qui veulent ce marché laisseront sur place capacités et emplois ; ceux qui ne veulent que vendre ne pourront contourner le tarif.",
+      "Je prolongerais les droits de douane tout en versant des aides à l'installation pour les toitures des foyers à faible revenu : il faut ménager les deux extrémités — les emplois de l'usine sont conservés et les familles qui ne pouvaient acheter des panneaux ne sont pas exclues par la hausse des prix.",
+      "Je serais véritablement indifférent ; cela n'aurait guère d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 1055,
+    "scene": "Votre pays produit 19 % du lithium mondial et le Parlement débat de restrictions à l'exportation : les partisans invoquent le précédent des pays exportateurs de terres rares, affirmant que la vente de minerai brut n'apporte pas de pouvoir de négociation ; les sociétés minières avertissent que les restrictions pousseront les acheteurs à bâtir une chaîne d'approvisionnement ailleurs, avec des commandes irréversibles au bout de cinq ans.",
+    "opts": [
+      "Je limiterais les exportations de minerai brut et n'autoriserais que les produits transformés. Cette part de 19 % est le seul véritable atout à la table des négociations ; le précédent des terres rares montre qu'elle peut acheter un pouvoir de fixation des prix, et qu'elle est plus efficace utilisée une seule fois.",
+      "Je maintiendrais la liberté d'exporter. La fidélité d'une chaîne d'approvisionnement se compte en années, son infidélité en cinq ; pousser les acheteurs à en créer une autre, c'est offrir un cadeau à des pays concurrents, et un atout trop serré se dévalue de lui-même.",
+      "J'instaurerais des quotas d'exportation assortis d'accords de long terme avec des pays partenaires : des parts de marché contre des usines en aval. On ne chasserait pas les clients comme avec un embargo, sans laisser à l'étranger la valeur ajoutée du traitement comme aujourd'hui.",
+      "Je consacrerais le budget au recyclage du lithium et aux technologies de substitution plutôt qu'au contrôle des exportations. Dans cinq ans, le lithium récupéré des batteries sera une nouvelle mine ; on peut réglementer les exportations, pas la chimie.",
+      "Je serais véritablement indifférent ; cela n'aurait guère d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 1093,
+    "scene": "Une usine de modules solaires de votre région, qui emploie 4 000 personnes, voit ses commandes partir vers des importations moins chères de trente pour cent et a annoncé des licenciements si la situation ne change pas. Le ministère du Commerce pèse trois réponses : un droit de douane temporaire sur les modules importés, des subventions salariales directes financées par le budget général pour maintenir la compétitivité de l'usine, ou une non-intervention au motif que des modules moins chers accélèrent la transition énergétique du pays. Les organisations professionnelles et les entreprises d'installation défendent des positions opposées et exercent chacune des pressions.",
+    "opts": [
+      "Je soutiendrais le droit de douane temporaire. Quatre mille emplois font vivre toute une communauté, et les bas prix tiennent souvent à des normes de travail et d'environnement plus souples ailleurs ; offrir à l'industrie nationale une fenêtre d'ajustement de cinq ans vaut mieux que de la laisser saigner à petit feu dans une course aux subventions.",
+      "Je m'opposerais au tarif. Des modules moins chers de trente pour cent signifient un tiers d'électricité propre supplémentaire pour le même budget, au bénéfice de tous les usagers et des objectifs climatiques ; renchérir tous les projets pour sauver une seule usine ne tient pas à l'arithmétique, et les travailleurs licenciés devraient être pris en charge par des formations à la réinsertion.",
+      "Je préférerais les subventions salariales aux droits de douane. Le tarif répercute le coût directement sur les installateurs et les utilisateurs en aval, tandis que la subvention verse l'argent aux travailleurs eux-mêmes, laissant le marché trancher sur l'avenir de l'entreprise ; pour une dépense équivalente, une voie consiste à ériger un mur, l'autre à soutenir les personnes.",
+      "Je ne pourrais prendre parti ; je ne dispose pas d'éléments suffisants pour juger."
+    ]
+  },
+  {
+    "id": 1113,
+    "scene": "Le Parlement examine un ensemble de droits de douane et de subventions à la production destinés à protéger les usines nationales de modules photovoltaïques contre des importations vendues sous leur coût estimé. Les fabricants avertissent que, sans protection, trois usines employant au total 12 000 personnes fermeraient en deux ans et que l'approvisionnement national en modules ne devrait pas dépendre d'une seule chaîne de production étrangère. Importateurs et entreprises d'installation rétorquent que les tarifs renchériraient l'achat de modules pour les foyers et ralentiraient le rythme national des installations, et que les courses aux subventions entre États brûlent surtout des deniers publics tandis que la production se déplace simplement ailleurs. Vous êtes membre de la commission chargée de formuler une recommandation.",
+    "opts": [
+      "Je recommanderais d'associer droits de douane et subventions. Une fois les usines nationales et leur main-d'œuvre qualifiée perdues, leur reconstitution coûterait bien plus que l'écart de prix sur les modules ; et un pays qui dépend de l'étranger pour ses équipements énergétiques négociera toujours en position de faiblesse.",
+      "Je recommanderais de ne pas instaurer de tarifs. Le coût de la protection est de toute façon payé par les foyers — sur le rayon ou dans le feuillet d'impôt — et l'expérience montre que les usines subventionnées sollicitent une prolongation tous les quelques années. Je préférerais consacrer la même somme à des aides directes à l'installation pour alléger les factures d'électricité, indépendamment de l'origine des modules.",
+      "Je recommanderais de ne pas fixer de droits de douane, mais d'instaurer un soutien financier de durée limitée pour la modernisation des usines nationales et la formation des travailleurs à la reconversion, avec une évaluation publique tous les deux ans : pour être prolongée, l'aide devrait faire ses preuves.",
+      "Je verrais dans cette question un faux dilemme ; le cas échéant, je procéderais autrement."
+    ]
+  },
+  {
+    "id": 1145,
+    "scene": "Une politique d'exportation relative à un minerai critique doit être arrêtée. Le pays transforme environ trente pour cent de la production mondiale de ce minerai, dont les débouchés sont les batteries et les aimants permanents. La proposition exigerait qu'une part déterminée du traitement aval soit effectuée dans le pays avant l'exportation, les entreprises n'atteignant pas ce seuil acquittant une surtaxe proportionnelle à leurs volumes exportés. Les partisans estiment que maintenir la fusion et la transformation des matériaux sur place est l'une des rares occasions de sortir de la position structurelle de vendeur de minerai brut et de conserver emplois et valeur ajoutée ; deux entreprises sont d'ailleurs prêtes à investir. Les opposants font valoir que l'électricité coûte deux fois plus cher que chez le voisin et que les autorisations environnementales prennent en moyenne quarante mois, si bien qu'un traitement obligatoire risque simplement de renvoyer les commandes vers des usines étrangères. Les estimations internes de l'association professionnelle indiquent que la surtaxe pourrait réduire les volumes exportés d'un cinquième à court terme, mais que la capacité locale de traitement pourrait couvrir la moitié de cette perte en deux ans.",
+    "opts": [
+      "Je préconiserais le traitement aval obligatoire. Ne vendre que du minerai brut, c'est céder le segment le plus rentable et se enfermer au bas de la chaîne, exposé à la volatilité des prix ; perdre un cinquième des commandes à court terme pour disposer de la moitié de cette capacité en deux ans est un compromis raisonnable.",
+      "Je m'opposerais à l'obligation. Avec une électricité deux fois plus chère que chez le voisin et des délais d'autorisation de quarante mois, la contrainte ne ferait que pousser les acheteurs à changer de fournisseur ; une fois les coûts et les procédures réglés, les capacités viendront d'elles-mêmes.",
+      "Je préférerais une montée en charge conditionnelle et progressive : la surtaxe diminuerait chaque année et les entreprises conformes bénéficieraient d'un circuit rapide pour l'électricité et les autorisations, afin que ceux qui acceptent d'investir tirent les premiers profit, au lieu que tous paient une amende ensemble.",
+      "Je commencerais par créer les conditions préalables avant toute politique : inscrire dans des engagements des contrats d'électricité de long terme pour la fusion et des délais légaux pour les études d'impact, afin d'échanger des garanties vérifiables contre l'implantation d'usines, plutôt que de contraindre par des restrictions à l'exportation.",
+      "Je serais véritablement indifférent ; cela n'aurait guère d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 1185,
+    "scene": "Deux aciéries nationales ont réduit leur production face à la baisse des prix de l'acier importé, supprimant environ 4 000 emplois en un an et portant le taux de chômage d'une ville à neuf pour cent. L'association professionnelle demande un droit de douane de vingt-cinq pour cent sur l'acier importé pour une durée de quatre ans. Les fabricants de machines et de pièces automobiles en aval s'y opposent : l'acier représente trente pour cent de leurs coûts, la taxe leur ferait perdre des commandes sur les marchés internationaux, et ils emploient trois fois plus de salariés que les deux aciéries. Le ministère des Finances doit trancher dans le cadre des règles du régime commercial international.",
+    "opts": [
+      "J'instaurerais le droit de douane. Lorsqu'une ville perd 4 000 emplois, les restaurants, les écoles et les lignes de bus déclinent avec elle ; la hausse des coûts des entreprises en aval peut être absorbée par des gains d'efficacité et la diversification des approvisionnements, alors qu'une cité de l'acier éteinte est bien difficile à rallumer.",
+      "Je refuserais le tarif et consacrerais l'argent à la formation et à la reconversion de la région. Les 4 000 personnes ont besoin de nouveaux emplois et de nouvelles compétences, alors qu'un droit de vingt-cinq pour cent revient à faire payer par trois fois plus de travailleurs en aval ces 4 000 personnes, en intégrant le coût dans chaque offre à l'exportation.",
+      "J'instaurerais une mesure de sauvegarde limitée dans le temps : un tarif de douze pour cent pendant deux ans, à condition que les deux aciéries convertissent leurs fours électriques et publient leurs données d'efficacité énergétique dans ce délai. Une protection est possible, mais elle doit être liée à une contrepartie explicite, non renouvelée automatiquement au bout de quatre ans.",
+      "Je suivrais une autre voie : négocier un accord sectoriel avec les principaux pays exportateurs, fixant des prix planchers et une transparence sur les capacités, tout en remboursant aux entreprises en aval une partie de la taxe sur les intrants. Porter le problème des prix à la table des négociations expose moins à des représailles réciproques qu'un tarif unilatéral.",
+      "Je ne pourrais prendre parti ; je ne dispose pas d'éléments suffisants pour juger."
+    ]
+  },
+  {
+    "id": 1204,
+    "scene": "Selon une commission commerciale, les fabricants nationaux de modules photovoltaïques — qui emploient 40 000 personnes — ont perdu un tiers de leurs parts de marché en trois ans au profit d'importations vendues 25 % sous le coût de production, ce qui constitue un dumping subventionné. Le ministère du Commerce a préparé un projet de tarif de 30 % pour quatre ans. Installateurs et association des utilisateurs s'y opposent : l'an dernier déjà, les installations ont reculé de neuf pour cent sous l'effet de la baisse des prix, et la taxe repousserait d'environ trois ans le moment où les foyers atteindront « la parité avec le réseau ». Les organisations environnementales sont partagées : les uns veulent que les modules soient déployés au moindre coût, les autres estiment que laisser disparaître la capacité nationale rendrait la transition énergétique dépendante d'une chaîne d'approvisionnement étrangère unique.",
+    "opts": [
+      "J'instaurerais le tarif. Quatre ans suffisent aux lignes nationales pour se consolider ou se retirer selon leurs mérites ; faire reposer la transition énergétique sur une seule chaîne d'approvisionnement étrangère est une exposition nationale que je ne suis pas disposé à porter.",
+      "Je n'instaurerais pas de tarif et consacrerais cette somme à des subventions directes à l'installation. Le tarif renchérit chaque module pour protéger un secteur ; la subvention allège la dépense de chaque foyer, et les modules peuvent venir de là où ils coûtent le moins.",
+      "J'appliquerais un tarif plus modéré, de 15 %, assorti d'une part de production locale qui diminue chaque année. Un mur à 30 % serait largement absorbé par les marges ; un droit modéré avec un calendrier de sortie explicite donne aux installateurs un horizon à planifier, au lieu d'un frein brutal.",
+      "Je laisserais entrer les importations et orienterais les fonds d'ajustement vers les 40 000 travailleurs : recyclage, aides à la mobilité, transition vers la retraite anticipée. Protéger les usines, c'est protéger la répartition géographique d'une industrie ; protéger les travailleurs, c'est protéger les personnes qui la composent.",
+      "Je verrais dans cette question un faux dilemme ; le cas échéant, je procéderais autrement."
+    ]
+  },
+  {
+    "id": 1234,
+    "scene": "Un droit de douane de sauvegarde de 22 % sur l'acier importé a permis de maintenir trois aciéries nationales. Les entreprises d'électroménager et de machines qui achètent cet acier affirment que leurs coûts d'intrants sont désormais supérieurs de 18 % à ceux de leurs concurrents étrangers et qu'elles ont perdu deux contrats d'exportation de ce fait. Les trois aciéries emploient 9 000 personnes et soutiennent 30 000 emplois dans les villes alentour ; les utilisateurs en aval emploient 60 000 personnes, concentrées dans deux régions qui ont déjà perdu une usine automobile.",
+    "opts": [
+      "Je maintiendrais le tarif. Une aciérie fermée ne rouvre pas lorsque les prix remontent ; les 9 000 emplois et les villes environnantes finiraient par apparaître dans les budgets sous forme de fermetures d'écoles et de cabinets médicaux sans médecin.",
+      "Je supprimerais le tarif et laisserais les entreprises en aval s'approvisionner aux prix internationaux. Les 60 000 emplois qui utilisent l'acier comme intrant sont plus nombreux que les 9 000 qui le produisent ; protéger le groupe le plus petit se paie par un handicap de coût de 18 % imposé au plus grand.",
+      "Je réduirais le tarif de cinq points de pourcentage par an et octroyerais aux aciéries une subvention de conversion vers l'acier bas carbone, à condition qu'elles maintiennent leurs effectifs. L'alternative entre l'aciérie et l'usine d'électroménager n'existe que si rien n'est fait pour permettre à l'aciérie de tenir aux prix internationaux.",
+      "Je remplacerais le tarif par un transfert d'ajustement de huit ans versé directement aux villes des aciéries : une assurance-revenu pour les travailleurs licenciés et un fonds de reconversion géré par les collectivités elles-mêmes. Le tarif ressemble davantage à une subvention permanente destinée à rendre moins visible un problème d'emploi temporaire.",
+      "Ma réponse dépendrait de détails que le scénario ne précise pas ; je ne pourrais m'engager sur aucune option."
+    ]
+  },
+  {
+    "id": 1269,
+    "scene": "Une proposition vise à instaurer un droit de douane de vingt-cinq pour cent sur l'acier importé pour préserver 12 000 emplois dans les aciéries. Les entreprises de transformation en aval, qui emploient 60 000 personnes au total, affirment que le coût des matières premières augmenterait de neuf pour cent et deux d'entre elles proposent déjà leurs commandes à des usines étrangères. Le ministère du Commerce souligne que trois des quatre aciéries restantes ont annoncé des plans de décarbonation qui reposent précisément sur la trésorerie actuelle.",
+    "opts": [
+      "J'instaurerais le tarif de 25 % pour cinq ans, avec une date de révision publiée. Une aciérie fermée ne peut pas rouvrir lorsqu'une filière d'approvisionnement est rompue ; cinq ans suffisent pour convertir les fours et sont assez courts pour que le sujet soit encore débattu avant l'échéance.",
+      "Je refuserais le tarif et verserais la même somme dans un fonds de recyclage ciblé sur les deux usines les plus exposées. Préserver les 12 000 emplois d'une aciérie coûte à chaque foyer du pays un prix plus élevé pour tout ce qui contient de l'acier, y compris pour les 60 000 emplois en aval.",
+      "J'appliquerais le tarif avec un remboursement de la taxe pour les exportateurs, afin que les transformateurs récupèrent le montant acquitté sur les biens expédiés. Ainsi, le coût des intrants reste neutre pour la partie de l'industrie qui concourt à l'étranger, et le coût de la protection est supporté par le marché intérieur.",
+      "Je lierais le tarif à l'investissement : il ne s'appliquerait que pendant la construction de capacités de fours à arc électrique et expirerait automatiquement si l'étape n'était pas atteinte. Une protection assortie d'un délai achète une reconversion ; une protection sans délai achète un cours de bourse.",
+      "Je n'arriverais pas à me décider ; chaque orientation me semblerait un peu décevante."
+    ]
+  },
+  {
+    "id": 1270,
+    "scene": "Un projet de loi exigerait des fournisseurs de services cloud desservant des clients nationaux qu'ils stockent la copie principale des données sur le territoire et que les installations concernées soient détenues à quarante pour cent par des actionnaires locaux. Deux ministères font déjà fonctionner leurs systèmes sur des plateformes hébergées à l'étranger. Les prestataires estiment la mise en conformité à dix-huit mois et à 300 millions de yuans. Or, un accord commercial signé l'an dernier contient une clause sur les flux transfrontaliers de données.",
+    "opts": [
+      "Je l'adopterais tel quel. Un ministère qui ne peut accéder à ses propres archives en cas de litige diplomatique a déjà remis son droit de veto à un autre gouvernement ; la clause de 40 % de participation locale vise à empêcher que l'installation ne soit revendue dans le cadre de ce dispositif.",
+      "J'abandonnerais ce texte et lui préférerais une « décision d'adéquation » assortie d'un droit d'audit. Les données ne s'arrêtent pas à une frontière ; les copies qui comptent sont réparties dans trois juridictions, et une règle de « stockage local uniquement » rendrait la reprise après une panne régionale plus difficile, non plus facile.",
+      "Je limiterais l'exigence aux données gouvernementales, sans toucher aux données commerciales. Le risque évoqué est celui d'un « État privé de ses propres archives » ; les journaux de stock d'un détaillant ne comportent pas ce risque, et les rapatrier ne coûterait au détaillant que de l'argent inutile.",
+      "J'exigerais que les clés de chiffrement soient conservées dans le pays et qu'un droit d'audit soit maintenu, sans imposer le stockage local. Ce qui protège réellement un document, c'est « qui peut le déchiffrer » et « qui peut être tenu pour responsable » ; ni l'un ni l'autre n'oblige à enfermer une copie dans un immeuble de la capitale.",
+      "Ma réponse dépendrait de détails que le scénario ne précise pas ; je ne pourrais choisir aucune option."
+    ]
+  },
+  {
+    "id": 1329,
+    "scene": "Une région compte 200 entreprises de pièces détachées, dont trente pour cent de la production est exportée. Une politique industrielle proposerait un seuil de contenu local de 50 % dans les marchés publics, calculé par lot d'achat et non sur une base annuelle, vérifié par un tiers avec une possibilité d'appel pour l'entreprise ; les entreprises en échec ne pourraient participer aux appels d'offres suivants. Elle devrait créer 5 000 emplois mais augmenter les coûts d'achat de 8 %. L'autre option serait de signer un accord de libre-échange supprimant les droits de douane, avec une période de transition de cinq ans et des bons de formation à la reconversion utilisables uniquement dans les lycées professionnels locaux ; les prix à la consommation pourraient baisser d'environ 5 % et la production locale devrait se contracter de 6 %. Quelle voie choisir ?",
+    "opts": [
+      "Je soutiendrais le seuil de contenu local : les 5 000 emplois permettraient de retenir les travailleurs qualifiés des 200 entreprises, le surcoût de 8 % pourrait être absorbé par les interlocuteurs industriels de long terme, et une chaîne de valeur complète vaut ce prix.",
+      "Je soutiendrais la suppression des droits de douane : une baisse de prix de 5 % profiterait directement à un million de consommateurs, et la partie la moins efficiente des 200 entreprises sortirait du marché, les ressources allant vers les segments les plus compétitifs.",
+      "Je ramènerais le seuil de 50 % à 30 % sur trois ans, avec un fonds de transition : les 5 000 emplois et les 8 % de coût appellent un amortissement, et un passage brutal risquerait de ne pas laisser aux entreprises le temps de s'adapter.",
+      "Je privilégierais la baisse des prix et m'opposerais à l'usage de seuils d'achat pour subventionner les producteurs : le coût de 8 % finirait par être supporté par les contribuables, et chacun devrait choisir lui-même entre des importations moins chères et des produits nationaux un peu plus coûteux.",
+      "Je m'abstiendrais si possible ; la formulation de la question me pousse à adopter une position que je ne défends pas réellement."
+    ]
+  },
+  {
+    "id": 1359,
+    "scene": "Un pays envisage de ramener de dix pour cent à zéro les droits de douane sur une catégorie de produits électromécaniques ; on estime que chaque foyer économiserait environ 500 yuans par an, mais les usines locales du même secteur pourraient supprimer 20 000 emplois. En contrepartie, le gouvernement propose d'imposer l'achat de composants nationaux dans les projets publics, qui représentent trente pour cent du montant des marchés. Le monde des affaires avertit qu'une exigence de contenu local attirerait des représailles commerciales, tandis que les associations de consommateurs soulignent que 500 yuans comptent davantage pour les foyers à faible revenu. Les importations de cette catégorie se sont élevées à environ 9 milliards de yuans l'an dernier, et les usines locales ont fourni quarante pour cent du marché intérieur. Quelle combinaison soutiendriez-vous ?",
+    "opts": [
+      "Je soutiendrais une suppression totale du tarif, sans exigence de contenu local : 500 yuans, c'est de l'argent bien réel pour un foyer ordinaire, et le risque de représailles peut être écarté par la négociation.",
+      "Je soutiendrais le maintien du tarif et de l'obligation d'achat local : derrière les 20 000 emplois se trouve toute une chaîne industrielle, et salaires comme recettes fiscales restent sur le territoire.",
+      "Je soutiendrais la baisse du tarif avec maintien du seuil de contenu local : les consommateurs bénéficieraient de prix plus bas et les usines disposeraient d'une période de transition, chaque camp y trouvant son compte.",
+      "Je m'opposerais au tarif comme à l'exigence locale et préférerais des aides à la formation pour les travailleurs touchés : mieux vaut aider directement les gens à se reconvertir que de fausser les prix.",
+      "Je m'abstiendrais si possible ; la formulation de la question me pousse à adopter une position que je ne défends pas réellement."
+    ]
+  }
+]

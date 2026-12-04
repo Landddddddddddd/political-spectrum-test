@@ -1,0 +1,1220 @@
+[
+ {
+  "id": 101,
+  "scene": "你所在的公司里，同岗位的两位同事资历相当，但月底发现做同样工作的女同事薪资明显低于男同事。她正犹豫要不要开口，周围人也分成两派：有人觉得这是私人谈薪能力问题，有人觉得需要制度来纠正。这件事把“个人努力能否解决结构性不公”摆在了大家面前。",
+  "scene_en": "In your company, two colleagues in the same position have the same seniority, but at the end of the month, it was found that female colleagues who do the same work are significantly less paid than male colleagues. She was hesitating to speak, and the people around her were divided into two groups: some felt that it was a matter of personal ability to talk about salary, and some felt that a system was needed to correct it. This puts \"whether personal efforts can solve structural injustices\" in front of everyone.",
+  "options": [
+   {
+    "t": "我会推动公司公开同岗位薪酬区间，并支持立法要求企业定期披露性别薪资差距——透明本身就能形成压力，让不公在阳光下被看见和纠正。",
+    "t_en": "I will push companies to disclose salary ranges for the same position, and support legislation that requires companies to regularly disclose gender pay gaps - transparency itself can create pressure to allow injustices to be seen and corrected in the sun."
+   },
+   {
+    "t": "我认为薪资最终是每个人和雇主谈出来的结果，女同事可以也应当在面试和年度评估时主动争取，不该全靠外部规则替她开口。",
+    "t_en": "I think that the salary is ultimately the result of everyone talking to the employer. Female colleagues can and should take the initiative in interviews and annual assessments, and should not rely on external rules to speak for her."
+   },
+   {
+    "t": "我主张由第三方或劳工部门对公司做性别薪资审计，并把结果向全体员工公示，用事实督促管理层把差距补平。",
+    "t_en": "I advocate that a third party or labor department conduct a gender pay audit on the company, and publicize the results to all employees, and use the facts to urge management to close the gap."
+   },
+   {
+    "t": "我对谁多拿少拿并不特别在意，只要自己那份活儿对得起工资就行，别人的薪酬结构不是我操心的事。",
+    "t_en": "I don't particularly care about who gets more or less, as long as my job is worthy of wages, and the salary structure of others is not something I worry about."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "scene": "一家准备上市的企业董事会九个座位全是男性，投资人问起多元化时，管理层一时答不上来。股东和员工对“是否该规定一定比例席位必须由女性担任”吵得很凶，一方担心硬指标挤掉更合适的人，一方认为不强制就永远没改变。",
+  "scene_en": "The nine seats on the board of a company preparing to go public are all male, and when investors asked about diversity, management could not answer for the time being. Shareholders and employees are fiercely arguing about whether a certain proportion of seats must be filled by women. One party is worried that hard indicators will squeeze out more suitable people, and one party believes that if it is not forced, it will never change.",
+  "options": [
+   {
+    "t": "我会投票支持为董事会设定明确的最低女性席位比例，因为不靠硬性指标，权力结构往往自己不会向多元化松动。",
+    "t_en": "I would vote for a clear minimum percentage of female seats on the board, because without hard targets, power structures tend not to loosen themselves towards diversity."
+   },
+   {
+    "t": "我认为席位该给最胜任的人、无论男女，用配额反而可能让能力被性别标签覆盖，也委屈了落选的男性候选人。",
+    "t_en": "I think that the seats should be given to the most competent people, both men and women, and quotas may instead allow the ability to be covered by gender labels, which also grips the unselected male candidates."
+   },
+   {
+    "t": "我赞成公司自己定一个提升女性高管比例的软目标，用导师制和晋升通道去引导，而不是用强制名额来一刀切。",
+    "t_en": "I agree that the company itself has set a soft goal to increase the proportion of female executives, using mentorship and promotion channels to guide them, rather than using mandatory quotas to be one-size-fits-all."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "scene": "一对刚迎来新生儿的同事夫妻，都在同一家公司担任骨干，产假该由谁休、休多久成了两难。女方身体需要恢复，男方也想参与育儿，而公司更关心岗位衔接。这触及“育儿责任如何在家庭与制度间分配”。",
+  "scene_en": "A couple of colleagues who have just welcomed a newborn are working at the same company. Who should take maternity leave and how long is a dilemma. The woman's body needs to be restored, the man also wants to participate in childcare, and the company is more concerned about job connection. This touches on “how parenting responsibilities are distributed between families and institutions.”",
+  "options": [
+   {
+    "t": "我支持把带薪育儿假均分给父母双方，并且鼓励父亲也休——孩子需要两个人，制度不该默认带娃只是母亲的事。",
+    "t_en": "I support the splitting of paid parental leave to both parents and encourage fathers to take it too - children need two people and the system should not assume that bringing a child is only a matter for the mother."
+   },
+   {
+    "t": "我觉得以母亲休为主更自然，她要哺乳和恢复，父亲在外挣钱养家是更顺当的安排，不必强行平分。",
+    "t_en": "I think it is more natural to focus on the mother Hugh, she needs to breastfeed and recover, and it is more appropriate for her father to earn money and support the family outside, so there is no need to force an equal division."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "scene": "新来的同事在自我介绍时说明自己使用的代词，但你过去习惯按对方的外貌来决定称呼。办公室里有人立刻改口，有人觉得别扭，还有人担心万一叫错会冒犯。这成了“个人称呼习惯”与“他人身份认同”之间的小摩擦。",
+  "scene_en": "New colleagues describe the pronouns they use when introducing themselves, but you used to decide what to call them based on how they looked. Some people in the office immediately changed their tongue, some people found it awkward, and others worried that they would be offended if they made a mistake. This becomes a small friction between \"personal naming habits\" and \"identity of others\".",
+  "options": [
+   {
+    "t": "我会直接照对方说的代词来称呼，这不需要我理解背后的全部原因，尊重一个人的自我界定是起码的礼貌。",
+    "t_en": "I will call people by their pronouns directly, which does not require me to understand all the reasons behind it, and respecting one's self-definition is a minimum of politeness."
+   },
+   {
+    "t": "我倾向于按医学上出生的性别来称呼，因为那是我从小习惯也最不会出错的参照，不希望被要求违背直觉。",
+    "t_en": "I tend to call it by medically-born sex because that's the reference I grew up with the least amount of mistakes and don't want to be asked to go against my instincts."
+   },
+   {
+    "t": "我认为大家不必被强制统一称呼方式，但也不该故意去刺伤对方，顺其自然、彼此留点余地就好。",
+    "t_en": "I don't think people need to be forced to unify the way they are called, but they shouldn't intentionally stab each other, just let it happen naturally and leave room for each other."
+   },
+   {
+    "t": "说实话记这些代词让我有点头大、容易忘，但我还是会尽量照做，因为我明白对当事人来说这很重要。",
+    "t_en": "To be honest, remembering these pronouns makes me a bit big and easy to forget, but I still try to do it, because I understand that it is important for the parties."
+   },
+   {
+    "t": "我觉得反复强调和纠正称呼反而把小事弄得很紧张，大家自然相处就好，不需要把性别标签天天挂在嘴边。",
+    "t_en": "I think repeatedly emphasizing and correcting the name makes the small things very tense, everyone gets along naturally, and there is no need to hang the gender label every day."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "scene": "一家公司招人时，HR在系统里悄悄给“已婚未育女性”打了低分，简历还没到用人部门就先被筛掉。被筛下的人毫不知情，而公司内部对“招人到底该多自由”分歧很大。",
+  "scene_en": "When a company recruits people, HR quietly gives a low score to \"married and childless women\" in the system, and the resume is screened out before it reaches the employment department. People who have been screened are unaware of it, and there is a great deal of disagreement within the company about how liberal it should be to recruit people.",
+  "options": [
+   {
+    "t": "我支持招聘时隐去姓名、性别、婚育状况等无关信息，让能力在匿名中先被看到，把人为偏见挡在第一步。",
+    "t_en": "I support hiring to hide irrelevant information such as name, gender, marital status, etc., so that abilities can be seen in anonymity first, and artificial bias can be blocked in the first step."
+   },
+   {
+    "t": "我认为招人是企业自己的事，该用谁不该用谁由老板和团队定，外部不该伸手管得太细。",
+    "t_en": "I think that recruiting people is a matter for the company itself, who to use should not be determined by the boss and the team, and the outside should not reach out and manage it too thinly."
+   },
+   {
+    "t": "我主张给求职者畅通的举报渠道，一旦查实存在基于性别的隐性歧视就重罚，用成本倒逼企业收敛。",
+    "t_en": "I advocate for unimpeded reporting channels for job seekers. Once it is confirmed that there is hidden discrimination based on gender, severe penalties will be imposed, and companies will be forced to converge with costs."
+   },
+   {
+    "t": "我更看好先把面试官和HR的偏见意识培训到位，从人的观念改起，比冷冰冰的处罚更能治本。",
+    "t_en": "I prefer to train the bias awareness of the interviewer and HR first. From the perspective of people, it is more effective than cold punishment to cure the root cause."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "scene": "一场业余联赛要决定分组规则，有位选手的生理特征与出生证上的性别不一致，报名时卡住了。运动员、赛事方和观众各有立场：有人要公平竞赛，有人要包容参与。",
+  "scene_en": "An amateur league had to decide on grouping rules. One player's physiological characteristics were inconsistent with the gender on the birth certificate, and he got stuck when signing up. Athletes, event parties, and spectators have positions: there are people who want to compete fairly, and there are people who want to be inclusive.",
+  "options": [
+   {
+    "t": "我认为比赛分组应按出生时的性别来定，这样在体能标准上最清楚、最不容易引发争议。",
+    "t_en": "I think that the grouping of the competition should be based on the sex at birth, which is the clearest and least controversial in terms of physical standards."
+   },
+   {
+    "t": "我倾向让选手按自己认同的性别参赛，社会的包容应当延伸到赛场，身份认同值得被尊重。",
+    "t_en": "I tend to let players compete according to their gender identity, and social inclusion should extend to the arena, and identity should be respected."
+   },
+   {
+    "t": "我建议另设一个不限性别的公开组，既保留传统分组，也给所有人一个公平同场的机会。",
+    "t_en": "I recommend creating a separate, gender-neutral, open group that preserves the traditional grouping and gives everyone a fair chance to participate."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "scene": "部门里一位资深男同事对下属女员工言语越界，女方鼓起勇气告诉了朋友，但没敢正式举报，怕被穿小鞋。公司尚未有任何处理，员工群里已有人私下议论该信谁。",
+  "scene_en": "A senior male colleague in the department spoke out of bounds to the female employees under his supervision. The woman summoned up the courage to tell her friends, but she did not dare to officially report it, afraid of being put on small shoes. The company has not dealt with anything yet, and there are already people in the employee group who have privately discussed who to write to.",
+  "options": [
+   {
+    "t": "我认为一旦有可信指控就应立即停职调查、严处不贷，对越界者零容忍才能保护大多数人。",
+    "t_en": "I believe that if there are credible allegations, the investigation should be suspended immediately, strictly enforced, and there should be zero tolerance for cross-border people to protect the majority of people."
+   },
+   {
+    "t": "我主张先走完调查程序、拿到证据再处分，不能仅凭一面之词就毁掉一个人的名誉。",
+    "t_en": "I advocate completing the investigation process, obtaining evidence, and then disposing of it. You can't destroy a person's reputation just by one word."
+   },
+   {
+    "t": "我支持设立不受部门领导干预的独立投诉渠道，让受害者敢说、说了有人管，而不是被捂在内部。",
+    "t_en": "I support the establishment of an independent complaint channel free from the intervention of department leaders, so that victims can speak up and say that someone is in charge, rather than being covered up internally."
+   },
+   {
+    "t": "我觉得这类事最好双方坐下来调解、道歉了结，闹大了对公司和当事人都不好看。",
+    "t_en": "I think that this kind of thing is best for both parties to sit down and mediate, apologize and finish, it is not good for the company and the parties."
+   },
+   {
+    "t": "我更看重平时做反骚扰培训和清晰的行为边界宣导，把问题挡在发生之前。",
+    "t_en": "I pay more attention to anti-harassment training and clear behavioral boundaries to prevent problems before they occur."
+   },
+   {
+    "t": "换作是我可能会先忍一忍、尽量避开那个人，毕竟撕破脸在这环境里代价太大。",
+    "t_en": "In other words, I may put up with it first and try to avoid the person, after all, tearing my face is too costly in this environment."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "scene": "中学分科时，班里成绩最好的女生却被告知“女孩子学文科更稳”，她自己也有点动摇。老师和家长的观念，正在悄悄影响一个孩子的方向。",
+  "scene_en": "In the middle school division, the girl with the best grades in the class was told that \"girls are more stable in the liberal arts\", and she was also a little shaken. The ideas of teachers and parents are quietly influencing the direction of a child.",
+  "options": [
+   {
+    "t": "我会主动鼓励她按兴趣选理工，并带她见女工程师做榜样，偏见不该替她决定人生。",
+    "t_en": "I would take the initiative to encourage her to choose science and engineering according to her interests, and take her to see a female engineer as an example. Prejudice should not decide her life for her."
+   },
+   {
+    "t": "我觉得孩子喜欢什么就学什么，不用特意按性别去推，顺其自然反而最自在。",
+    "t_en": "I think that children like to learn what they like, do not need to push according to gender, and are naturally the most comfortable."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "scene": "一家公司准备出台员工着装守则，写明“女性须化淡妆、男性须短发”，草案一发，有人觉得专业，有人觉得冒犯。穿着到底是个人自由还是团队门面，争论由此而起。",
+  "scene_en": "A company is preparing to introduce a dress code for employees, stating that \"women must wear light makeup and men must have short hair\". As soon as the draft is issued, some people feel that they are professional and some people feel offended. The debate starts over whether to dress as an individual or as a team.",
+  "options": [
+   {
+    "t": "我认为公司不该强制任何人怎么化妆怎么穿，只要整洁得体，外表是个人自己的事。",
+    "t_en": "I think that the company should not force anyone how to wear makeup. As long as it is neat and tidy, the appearance is a personal matter."
+   },
+   {
+    "t": "我理解公司希望对外形象统一专业，所以要求基本得体的着装是合理的管理范围。",
+    "t_en": "I understand that the company hopes to unify its professional appearance, so it is reasonable to require basically decent dress management."
+   },
+   {
+    "t": "我赞成按接待客户、下车间等不同场景提要求，而不是对所有场合一刀切地管妆容。",
+    "t_en": "I am in favor of making requests based on different scenarios such as receiving customers, getting out of the workshop, etc., rather than one-size-fits-all makeup for all occasions."
+   },
+   {
+    "t": "如果真要定标准，我认为男女应当用同一套尺度，不能一边要求化妆一边对男性毫无约束。",
+    "t_en": "If you really want to set the standard, I think that men and women should use the same set of scales, and you can't ask for makeup without restricting men."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "scene": "邻居夜里又传来争吵和摔东西的声音，女方第二天戴着墨镜遮淤青去上班。物业和社区都知情，但一直没人真的介入，大家也在“该不该管人家家务事”上犹豫。",
+  "scene_en": "Neighbors quarrelled and threw things at night, and the woman wore sunglasses to cover bruises to go to work the next day. The property and the community are aware, but no one has really intervened, and everyone is hesitant about whether to take care of the family's affairs.",
+  "options": [
+   {
+    "t": "我认为只要证据成立就应立即追究刑责并签发保护令，家暴不是私事，受害者需要国家兜底保护。",
+    "t_en": "I believe that as long as the evidence is established, criminal responsibility should be immediately investigated and a protection order should be issued. Domestic violence is not a private matter, and victims need the protection of the state."
+   },
+   {
+    "t": "我倾向先由社区调解、给双方冷静机会，能和解就不一定非要走到处罚那一步。",
+    "t_en": "I tend to mediate with the community first, giving both parties a chance to calm down, and being able to reconcile doesn't have to be a punitive step."
+   },
+   {
+    "t": "我支持一边开设庇护所接走受害者、一边追究施暴者责任，保护与追责两条线都不能少。",
+    "t_en": "I support the establishment of shelters to pick up victims and hold perpetrators accountable, and the two lines of protection and accountability are no less."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 338,
+  "scene": "你和伴侣都上班，但家里家务和带娃几乎都落在你一人身上。你想重新分活，对方觉得一直这样也没问题。",
+  "scene_en": "You and your partner go to work, but household chores and childcare fall almost entirely on you. You want to redistribute your work, and the other party feels that it is okay to do so all the time.",
+  "options": [
+   {
+    "t": "我列出分工表，要求对半承担。",
+    "t_en": "I list the division of labor and ask for half-responsibility."
+   },
+   {
+    "t": "我按擅长分，不强求绝对均等。",
+    "t_en": "I am good at grading and do not insist on absolute parity."
+   },
+   {
+    "t": "我主张请小时工，把时间买回来。",
+    "t_en": "I advocate hiring hourly workers to buy back time."
+   },
+   {
+    "t": "我联合同事推动单位给育儿假。",
+    "t_en": "My co-workers are pushing for parental leave."
+   },
+   {
+    "t": "我接受现状，省得为小事争执。",
+    "t_en": "I accept the status quo and avoid arguing about small things."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 339,
+  "scene": "某单位招聘为改善结构，对某一性别设了名额保障。落选的另一性别应聘者认为自己更胜任，网上吵翻。",
+  "scene_en": "In order to improve the structure of recruitment, a certain unit has set up a quota guarantee for a certain gender. The unsuccessful candidate of the other gender thinks they are more competent and quarrels online.",
+  "options": [
+   {
+    "t": "我支持设名额，结构失衡需要纠偏。",
+    "t_en": "I support the establishment of quotas, and structural imbalances need to be corrected."
+   },
+   {
+    "t": "我反对名额，能力该是唯一标准。",
+    "t_en": "I am against the quota, ability should be the only criterion."
+   },
+   {
+    "t": "我支持透明评审，不预设名额。",
+    "t_en": "I support transparent reviews with no preset quota."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 340,
+  "scene": "公共场馆计划在男女厕之外增设不分性别的第三卫生间，方便陪伴异性别长辈或孩子的人。部分人觉得多余。",
+  "scene_en": "Public venues plan to add a third gender-neutral bathroom outside the men's and women's toilets, making it easier for people to accompany elders or children of the opposite sex. Some people feel redundant.",
+  "options": [
+   {
+    "t": "我支持增设，照顾到被忽略的需求。",
+    "t_en": "I support additions to accommodate neglected needs."
+   },
+   {
+    "t": "我反对，现有分隔就够了。",
+    "t_en": "I object, the existing separation is enough."
+   },
+   {
+    "t": "我支持但只设在人流少的楼层。",
+    "t_en": "I support but only on less crowded floors."
+   },
+   {
+    "t": "我主张全部改家庭卫生间更通用。",
+    "t_en": "I advocate that all family bathrooms be more versatile."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 439,
+  "scene": "一家公司管理层中某一性别占比长期不足两成。有人提议在章程中写入最低比例，有人认为这会让被提拔者背上非议。",
+  "scene_en": "At one company, one gender has long made up less than a fifth of management. Some people have proposed writing a minimum share into the company charter. Others say that would put a permanent asterisk next to anyone promoted under it, as if the position had been owed rather than earned. Both sides agree the number has not moved on its own for years; they disagree about what should now be done about it.",
+  "options": [
+   {
+    "t": "我支持设最低比例，不设硬指标，这个数字十年也不会动。",
+    "t_en": "I support a minimum share. Without a hard target, that number will not move in ten years either."
+   },
+   {
+    "t": "我反对配额，晋升只该看能力，人为设比例对谁都不公平。",
+    "t_en": "I oppose quotas. Promotion should turn on ability alone, and a set ratio is unfair to everyone."
+   },
+   {
+    "t": "我支持改造招聘与晋升流程本身，比如匿名初筛和结构化面试，而不是定比例。",
+    "t_en": "I support rebuilding the hiring and promotion process itself, with anonymous first-round screening and structured interviews, rather than setting a ratio."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 440,
+  "scene": "一项提案要求育儿假在父母双方之间等长发放且必须休完，不休作废。企业担心成本，一些家庭说自己更愿意灵活分配。",
+  "scene_en": "A proposal would require parental leave to be granted in equal length to both parents, and to be taken in full or forfeited. Employers say the cost and the scheduling disruption would be heavy, especially for small firms. Some families say they would rather divide the leave flexibly according to what actually works for them. The proposal's supporters argue that without a hard rule, most households will simply fall back into the old division of labor.",
+  "options": [
+   {
+    "t": "我支持等长且强制休，不强制的话大多数家庭还是会落回原来的分工。",
+    "t_en": "I support equal and mandatory. Without the requirement, most families will just fall back into the same division as before."
+   },
+   {
+    "t": "我反对强制，谁休多久应该由每个家庭按自己的实际情况商量。",
+    "t_en": "I'm against making it mandatory. Who takes how much leave should be worked out by each family according to their own situation."
+   },
+   {
+    "t": "我支持假期等长但完全自愿，先把权利给足再谈观念。",
+    "t_en": "I support leave of equal length that is entirely voluntary. Give people the full right first, and let attitudes catch up."
+   },
+   {
+    "t": "我支持由公共基金承担育儿假的全部成本，否则企业只会绕开可能要休假的人。",
+    "t_en": "I support having a public fund cover the whole cost of parental leave. Otherwise employers will simply find ways around hiring anyone who might take it."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 441,
+  "scene": "社区羽毛球联赛报名时，有人提议取消传统的性别分组，改为按积分水平分级；也有人觉得沿用旧分组更省事。",
+  "scene_en": "At sign-up for the community badminton league, someone proposed dropping the traditional gender divisions in favour of tiers based on rating points; others think keeping the old divisions is simply less trouble.",
+  "options": [
+   {
+    "t": "我支持改成按水平分级，同水平打起来才好看，分组依据应该是能力。",
+    "t_en": "I support moving to tiers by rating. Matches are better when the levels are even, and ability should be the basis for grouping."
+   },
+   {
+    "t": "我支持沿用原来的分组，规则简单、大家熟悉，改动会让不少人不来了。",
+    "t_en": "I support keeping the existing divisions. The rules are simple and familiar, and changing them would put a lot of people off coming."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 503,
+  "scene": "你任职的科技公司正在推行一项高级管理岗位性别配额计划，要求未来三年内女性高管比例达到40%。公司目前有15%的女性高管，许多男性员工认为这可能导致能力被忽视，而女性员工则认为这是打破玻璃天花板的必要手段。人力资源部向你这位资深员工征求意见。",
+  "scene_en": "The tech company you work for is rolling out a gender quota for senior management, requiring women to make up 40 percent of executives within three years. Women currently hold 15 percent of those roles. Many male employees say ability will end up being overlooked; many women say this is the necessary way to break the glass ceiling. HR has asked you, as a senior employee, for your view.",
+  "options": [
+   {
+    "t": "我会支持配额计划，历史上系统性歧视需要强制性矫正措施，没有外部压力改变不会自然发生。",
+    "t_en": "I would support the quota. Historical systemic discrimination needs mandatory corrective measures. Without outside pressure, nothing changes on its own."
+   },
+   {
+    "t": "我会反对硬性配额，认为应该只根据能力和业绩提拔，任何身份标准都是对优秀者的不公。",
+    "t_en": "I would oppose a hard quota. Promotion should be based on ability and results alone. Any identity criterion is unfair to the people who are excellent."
+   },
+   {
+    "t": "我会建议改为设定透明的晋升标准和匿名评估机制，消除隐性偏见，而非直接设定性别比例。",
+    "t_en": "I would suggest transparent promotion criteria and anonymous evaluation instead, to remove implicit bias rather than directly setting a gender ratio."
+   },
+   {
+    "t": "我会提议从基层培养做起，增加女性技术岗位的比例，而非只在高管层做表面文章。",
+    "t_en": "I would propose starting from the ground up, increasing the share of women in technical roles, rather than doing cosmetic work only at the executive level."
+   },
+   {
+    "t": "我认为公司应该公开所有岗位的薪酬和晋升数据，让市场和社会监督来自然推动公平。",
+    "t_en": "I think the company should publish pay and promotion data for every role, and let market and public scrutiny push fairness along naturally."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 523,
+  "scene": "你是一家科技公司的中层管理者，部门里男女比例约为7:1。最近人力资源部推行了一项新政策：同等条件下优先晋升女性员工，以纠正长期性别失衡。部门里一位业绩确实突出的男同事连续三年落选晋升，而一位资历稍浅但表现合格的女同事获得了晋升名额。男同事私下向你抱怨，认为这是反向歧视，影响了团队士气。",
+  "scene_en": "You are a mid-level manager at a tech company where your department runs about seven men to one woman. HR has just introduced a policy: all else being equal, women are promoted first, to correct a long-standing imbalance. A male colleague with genuinely strong results has missed promotion three years running, while a slightly less senior but competent female colleague got the slot. He complains to you privately that this is reverse discrimination and that team morale is suffering.",
+  "options": [
+   {
+    "t": "我会支持这项政策，结构性不平等需要矫枉过正，短期的配额制是为了打破长期的性别天花板，整体公平需要过程性补偿。",
+    "t_en": "I would support the policy. Structural inequality needs overcorrection, and a short-term quota is meant to break a long-standing glass ceiling; overall fairness requires transitional compensation."
+   },
+   {
+    "t": "我认为晋升应该只看能力和业绩，不管性别。如果因为性别而优先或延后，就是对个人努力的不尊重，我会在内部反馈中反对这种配额。",
+    "t_en": "I think promotion should look only at ability and results, regardless of gender. Prioritising or deferring someone because of gender disrespects individual effort, and I would oppose such a quota in my internal feedback."
+   },
+   {
+    "t": "我理解纠正性别失衡的意图，但 quotas 会让被晋升的女性也被质疑是靠政策而非实力，我会建议改为隐名评审和结构化面试，减少偏见而非强制比例。",
+    "t_en": "I understand the intent to correct the imbalance, but quotas mean the women promoted will also be suspected of getting there through policy rather than ability. I would propose anonymised review and structured interviews instead, reducing bias rather than mandating proportions."
+   },
+   {
+    "t": "我会主张对部门所有女性员工进行系统性的培训和 mentorship，提升她们的真实竞争力，而不是用配额制造虚假的平等，实力平等才是真的平等。",
+    "t_en": "I would argue for systematic training and mentorship for all the women in the department, raising their real competitiveness instead of manufacturing false equality through quotas. Equality of ability is the real equality."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 551,
+  "scene": "你所在公司的员工医疗保险方案面临续约，保险公司提出按性别分别定价：女性因生育相关医疗支出统计上更高，需多缴约15%；男性则在某些慢性病风险上保费略高。人力资源部对此分为两派：一方认为精算定价是数据驱动的公平，把真实成本摊到每个人头上反而让整体更便宜；另一方认为按性别收不同保费本身就是歧视，保险的意义就是把风险放到一个池子里共担。你必须给出立场。",
+  "scene_en": "Your company's employee health insurance is up for renewal, and the insurer has proposed pricing by sex: women would pay about fifteen percent more, because medical spending related to childbirth is statistically higher, while men would pay slightly more for certain chronic disease risks. Human resources has split in two. One side says actuarial pricing is data-driven fairness, and that spreading the true cost across everyone actually makes the whole scheme cheaper. The other says charging different premiums by sex is discrimination in itself, and that the entire point of insurance is to put risk into one pool and share it. You have to take a position.",
+  "options": [
+   {
+    "t": "我会坚持统一保费，不分性别——保险的本质就是池化风险，按性别拆分等于让个人为自己无法改变的生理特征额外付费，这正是保险要消除的不确定性。",
+    "t_en": "I will hold out for one premium regardless of sex. Insurance is by its nature the pooling of risk; splitting it by sex means charging people extra for a physical characteristic they cannot change, which is exactly the uncertainty insurance exists to remove."
+   },
+   {
+    "t": "我会接受差异化定价，只要它基于真实精算数据——让所有人付一样的钱，其实是在用一方的钱补贴另一方，只是把差别藏起来了，透明比假装公平更诚实。",
+    "t_en": "I will accept differentiated pricing, provided it rests on real actuarial data. Making everyone pay the same is in fact one group subsidising another, only with the difference hidden. Being transparent is more honest than pretending to be fair."
+   },
+   {
+    "t": "我会提议由公司承担性别造成的保费差额，让员工自付部分完全一致——既尊重精算现实，又不让任何员工因为性别多掏腰包。",
+    "t_en": "I will propose that the company absorb the difference created by sex, so that what employees pay out of pocket is exactly the same. It respects the actuarial reality without making any employee pay more because of their sex."
+   },
+   {
+    "t": "我认为这是保险公司和企业之间的商业合同，市场自然会找到最优方案，不该用意识形态去干预定价逻辑。",
+    "t_en": "I see this as a commercial contract between the insurer and the company, and the market will find the best arrangement on its own; ideology should not be used to override the logic of pricing."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 591,
+  "scene": "上市公司监管新规草案提出：五年内上市公司董事会中任一性别不得低于三分之一，未达标者须公开说明理由，连续两年未达标将被处以罚款。行业协会的测算显示，照现有晋升速度，自然达标还需二十年以上；反对的企业方代表称，配额会把「合格的人」换成「符号性的人」，董事遴选应只看能力。监管机构开放公众意见征询，你所在的机构需要提交正式立场。",
+  "scene_en": "A draft regulation for listed companies proposes that within five years no board may have less than one third of either sex, that companies falling short must publish their reasons, and that two consecutive years of non-compliance brings a fine. Industry association modelling shows that at current promotion rates, natural compliance is more than twenty years away. Business representatives opposed say a quota replaces qualified people with symbolic ones, and that board selection should rest on ability alone. The regulator has opened a public comment period, and your organisation has to file a formal position.",
+  "options": [
+   {
+    "t": "我会支持强制配额加罚款：等二十年就是再让二十年的人才被漏掉。董事会的「能力标准」本身就没经受过检验——大量董事会里坐着的是圈子、校友和旧部。配额是最粗笨但最有效的扳手，先把门撬开，标准自然会重新定义。",
+    "t_en": "I will support a mandatory quota with fines. Waiting twenty years means losing another twenty years of talent. The merit standard for boards has never actually been tested: a great many boards are filled with the same circle, the same alumni, the same former subordinates. A quota is the crudest and most effective wrench there is: force the door open, and the standard will redefine itself."
+   },
+   {
+    "t": "我会反对配额，支持披露制：强制企业公开董事会构成的性别数据、晋升漏斗和目标，让投资者、员工和公众用脚投票。符号性的任命骗不了市场，也帮不了真正有能力的女性——真实的机会在晋升漏斗的每一层。",
+    "t_en": "I will oppose quotas and support disclosure instead: require companies to publish gender data on board composition, their promotion funnel and their targets, and let investors, employees and the public vote with their feet. Symbolic appointments fool nobody and help no genuinely capable woman; the real opportunity lies at every level of the promotion funnel."
+   },
+   {
+    "t": "我会支持配额，但反对罚款，改为「遵守或解释」：企业要么达标，要么公开解释原因与整改时间表。给企业留出路径差异——有的从内部培养，有的外部引进——比一刀切的罚单更能改变长期的选拔文化。",
+    "t_en": "I will support the quota but oppose the fine, replacing it with comply-or-explain: a company either meets the target or publishes its reasons and a remediation timetable. Leaving room for different paths, some training internally and some recruiting from outside, changes the long-term selection culture more than a one-size-fits-all penalty."
+   },
+   {
+    "t": "我认为真正的问题在董事会产生的方式：提名权集中在董事长和猎头的小圈子里，无论配额与否，选出来的都是「让在位者安心的人」。我会主张董事提名程序强制引入股东和员工代表——程序变了，构成自然会变。",
+    "t_en": "I think the real problem is how boards are produced: nomination rights are concentrated in a small circle around the chair and the headhunters, so with or without a quota, the people chosen are the ones who make the incumbents comfortable. I will argue for mandatory shareholder and employee representation in the nomination process. Change the procedure and the composition will change by itself."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 592,
+  "scene": "劳动部门起草「育儿假改革」：方案A是给父亲单独划出不可转让的六个月带薪假，配套国家生育基金全额支付；方案B是给每对父母合计十二个月，家庭自主分配；现行制度则是母亲为主、父亲象征性两周。数据显示方案A在先行地区显著提升了父亲休假率，也有企业私下抱怨招聘成本上升：「反正男员工也要休了，那不如谁都不招。」你所在的咨询会被要求给出建议。",
+  "scene_en": "The labor department has drafted a parental leave reform. Option A gives fathers six months of paid leave that cannot be transferred, fully funded by a national birth fund. Option B gives each couple twelve months in total to divide as they choose. The current system is centered on the mother, with a symbolic two weeks for the father. Data from early-adopting regions shows Option A significantly raises fathers' take-up. Some employers grumble privately that hiring costs will rise: if male employees will take leave too, better to hire neither. The consultancy you work for has been asked for a recommendation.",
+  "options": [
+   {
+    "t": "我会支持方案A：不设不可转让的配额，育儿假就永远是「母亲的假」——数据已经证明，把分配完全交给家庭，结果就是照旧。国家全额支付则切断了「雇谁谁亏」的算计，性别平等从来是制度设计出来的，不是等来的。",
+    "t_en": "I would support Option A. Without a non-transferable quota, parental leave will always be the mother's leave. The data already shows that leaving the division entirely to families produces the same result as before. Full state funding removes the calculation that whoever you hire is a loss, and gender equality has always been designed into institutions, not waited for."
+   },
+   {
+    "t": "我会支持方案B：国家不该替家庭决定谁带孩子。有的家庭母亲愿意全程照护，有的父亲想休满，都应被尊重——统一的国家方案才是最大的傲慢。配套好就业保护与返岗权利，家庭自会作出适合自己的安排。",
+    "t_en": "I would support Option B. The state should not decide for families who raises the child. Some families have a mother who wants to do the whole period of caregiving, some have a father who wants to take the full leave, and both deserve respect. A single national formula is the greater arrogance. With employment protection and the right to return in place, families will work out what suits them."
+   },
+   {
+    "t": "我会支持方案A并加码执行监督：匿名投诉渠道、「休育儿假影响晋升」由雇主举证自清、把父亲休假率纳入企业年度披露。假写在纸上是容易的，让父亲真的敢休、母亲真的不因此掉队，靠的是执行的牙齿。",
+    "t_en": "I would support Option A and add enforcement oversight: anonymous complaint channels, a rule that an employer claiming leave harmed a promotion must prove it, and fathers' take-up rates included in annual corporate disclosure. Writing a right on paper is easy. Making fathers actually dare to take it, and mothers not fall behind because of it, takes enforcement with teeth."
+   },
+   {
+    "t": "我会主张把假期的支付责任社会化，但假期设计从简：全国统一的育儿金直接发给家庭，金额与休假期数挂钩，让家庭自己谈分工。国家划定经济底线，把生活的形状还给每个家庭——既不惩罚选择，也不强制对称。",
+    "t_en": "I would argue for socializing the cost of the leave, but simplifying its design: a national childcare payment paid directly to families, with the amount tied to the number of months taken, leaving the family to negotiate the division itself. The state sets the economic floor and gives the shape of life back to each household, neither punishing choices nor mandating symmetry."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 641,
+  "scene": "你在一所医学院的教材委员会里。几十年来，人体解剖与临床医学教材一直以成年男性的身体作为所谓标准人体：肌肉起止点画的是男体，典型症状列的是男体的表现，女性则只在生殖与妊娠章节里出现——后果是一代代医学生学到的是半个人的医学。学生联署要求重编并讲透差异。出版社的报价摆在面前：重编要吃掉你们三年教材预算的一半，工期还要拖两年。",
+  "scene_en": "You sit on a medical school's textbook committee. For decades, anatomy and clinical textbooks have taken the adult male body as the standard human: muscle attachments drawn on male bodies, typical symptoms listed as male presentations, and women appearing only in chapters on reproduction and pregnancy, so that generation after generation of students learn medicine for half the population. Students have petitioned for a rewrite that teaches the differences properly. The publisher's quote is on the table: the rewrite would eat half your three-year textbook budget and delay everything by two years.",
+  "options": [
+   {
+    "t": "我会主张就重编，即便要拖两年。把男体叫做标准人体不是中性表述，它直接写进了几亿人的诊断延迟里——心脏病的胸痛表现男女不同，这件事教出血的代价。这笔钱迟早要出，只是由哪一届学生承担。",
+    "t_en": "I would argue for the rewrite, even with a two-year delay. Calling the male body the standard is not a neutral description; it is written directly into diagnostic delays for hundreds of millions of people. Chest pain in a heart attack presents differently in men and women, and that costs lives when it is taught badly. This money has to be spent eventually; the only question is which cohort of students pays."
+   },
+   {
+    "t": "我会先做最省钱的一步：给现有教材里每处以男体为标准的表述加框标注差异，并增补女性典型表现的独立章节。完美的重编本要两年，九月就上课的这批学生等不起，能救的一步先落地。",
+    "t_en": "I would do the cheapest step first: box a note on every place in the existing textbooks that treats the male body as standard, and add separate sections on typical female presentations. A perfect rewrite takes two years and the students starting in September cannot wait, so land the step that saves lives now."
+   },
+   {
+    "t": "我会反对这次改造。称为标准，是因为教材要先教通例，临床阶段再教变异；把每个章节铺成双份，学生的记忆负担翻倍而通例反而糊了。真正的问题在临床带教的偏见里，不在图上。",
+    "t_en": "I would oppose this overhaul. We call it standard because textbooks must teach the general case first and variants come in clinical training; making every chapter double doubles the memorisation load and blurs the general case. The real problem is bias in clinical teaching, not in the diagrams."
+   },
+   {
+    "t": "我会要求先把成本拆开看：重编的费用里多少是绘图、多少是审稿、多少是出版社的排产损失。若是前者，我们可以组师生自己做；若是后者，就让报价透明到可被反驳为止。",
+    "t_en": "I would ask for the cost to be broken down first: how much of the rewrite is illustration, how much is review, and how much is the publisher's lost print scheduling. If it is the first, we can form a team of staff and students to do it ourselves; if it is the last, make the quote transparent enough to be argued with."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 701,
+  "scene": "你们公司招聘研发岗，HR汇报两名候选人实力相当，一位是育龄女工程师、一位是男工程师。有主管暗示「优先男的，免得将来休产假扯后腿」。作为用人部门负责人，在晋升与公平之间你怎么定？，当团队战力和公平原则打架，你这一票往哪边投？",
+  "scene_en": "Your company is hiring for an R and D post. HR reports two candidates of equal strength: a female engineer of childbearing age and a male engineer. A manager hints that they should prefer the man, so as not to be held back later when she takes maternity leave. As the head of the hiring department, how do you decide between the team's strength and fairness? When team capability and the principle of fairness collide, which way does your vote go?",
+  "options": [
+   {
+    "t": "按能力录用，任何以生育为由的差别对待都是歧视，企业要带头破除职场性别偏见，我宁可得罪主管也不拿偏见当理由。",
+    "t_en": "Hire on merit; any differential treatment based on childbearing is discrimination, and companies should lead in breaking workplace gender bias. I'd rather offend the supervisor than use bias as excuse."
+   },
+   {
+    "t": "理解主管的顾虑，小微企业讲究现成战力，用人上优先考虑团队即战力也属现实考量，生意场上不能拿情怀对冲交付压力。",
+    "t_en": "I understand the supervisor's concern; small firms value immediate firepower, and prioritizing ready combat strength is a pragmatic call—business can't offset delivery pressure with ideals."
+   },
+   {
+    "t": "应推动制度保障，比如强制男性陪产假、普惠托育，从源头消解「生育惩罚」，而非让企业各算各的、把矛盾甩给面试官。",
+    "t_en": "We should push institutional guarantees—mandatory paternity leave, universal childcare—to remove the 'motherhood penalty' at its root, rather than each firm calculating alone and dumping the conflict on interviewers."
+   },
+   {
+    "t": "我尊重市场信号，若业内多数企业都看重某岗位的连续性，顺着这个惯例选人也是降低风险的正常判断，硬拗着选反而可能影响团队绩效。",
+    "t_en": "I respect market signals; if an industry widely values continuity in a role, following that consensus to choose is a normal risk-reducing judgment—forcing the opposite is unfair to team performance."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 702,
+  "scene": "学校女儿回家说，体育课男生跑得快能免跑圈、女生慢就被留堂加练。你联系老师，对方说「男女体能差异本就不同对待更科学」。你接受这套说法吗，会怎么跟女儿和学校沟通？，面对老师口中所谓科学的差别对待，你准备怎么替女儿争？",
+  "scene_en": "Your daughter comes home from school and says that in PE, boys who run fast are let off the extra laps, while girls who are slow are kept back for more training. You ring the teacher, and the answer is that physical differences between boys and girls make different treatment the more scientific approach. Do you accept that explanation, and how do you talk to your daughter and to the school about it?",
+  "options": [
+   {
+    "t": "不接受，用性别划线区别对待本身就是刻板印象，应当按个人能力而非男女来安排训练，我打算写邮件请老师改成自选强度。",
+    "t_en": "I don't accept it; drawing lines by sex is stereotyping itself—training should follow individual ability, not male vs female. I'll email the teacher to switch to self-selected intensity."
+   },
+   {
+    "t": "接受，男女生理差异客观存在，分档教学更照顾多数人的体验，也算因材施教的务实做法，没必要上纲上线伤了师生和气。",
+    "t_en": "I accept it; sex-based physiological differences are real, and tiered teaching better suits most students—a pragmatic way of teaching to the individual, no need to make a fuss and strain relations."
+   },
+   {
+    "t": "差异可以承认，但规则要透明公平，由家长和学生代表共同制定体测标准，避免老师一人拍板，也让女儿参与定自己该跑多少。",
+    "t_en": "Differences can be acknowledged, but rules must be transparent and fair, with parents and student reps jointly setting fitness standards instead of one teacher deciding, and let my daughter help set her own target."
+   },
+   {
+    "t": "小事一桩，我让孩子自己适应规则、练好体能，别为这种事跟学校硬杠，影响孩子情绪和老师在班的印象反而不划算。",
+    "t_en": "It's minor; I'll have my child adapt to the rules and build fitness, and avoid clashing with the school over this so my kid's mood and the teacher's impression aren't hurt—not worth it."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 703,
+  "scene": "社区要推「爸爸育儿假」宣传，鼓励男性休产假带娃。有邻居笑称「大老爷们带什么孩子」，也有人点赞打破男主外传统。你愿意在自己家带头休满陪产假，给女儿做个不一样的榜样吗？，在单位氛围和传统角色之间，你愿意做那个不一样的爸爸吗？",
+  "scene_en": "The community is running a campaign for paternity leave, encouraging men to take parental leave and look after the baby. One neighbor jokes about grown men minding children; others applaud breaking the old idea that the man is only the breadwinner. Are you willing to set the example in your own home, taking the full paternity leave and giving your daughter a different kind of model? Between the mood at work and the traditional role, are you willing to be that different father?",
+  "options": [
+   {
+    "t": "当然休满，育儿是父母共同的责任，男性带头打破「赚钱养家」的单一角色才叫真正平等，我想让女儿看见爸爸也能温柔顾家。",
+    "t_en": "Of course I'll take the full leave; childcare is a shared parental duty, and men leading the break from the single 'breadwinner' role is real equality—I want my daughter to see dad can be tender at home."
+   },
+   {
+    "t": "还是以工作为重，家里长辈和妻子能带，我多赚钱养家更实在，角色分工各司其职没啥不好，硬拗反而全家手忙脚乱。",
+    "t_en": "Work comes first; elders and my wife can care for the child, and my earning more is more practical. Each role has its job, and that's fine—forcing it only frazzles the family."
+   },
+   {
+    "t": "休不休假是个人自由，不应被宣传道德绑架，也别用「模范爸爸」的标签来压人，我用多少假是我家和公司之间的事。",
+    "t_en": "Whether to take leave is personal freedom; it shouldn't be morally coerced by campaigns, nor should people be pressured with 'model dad' labels. How much leave I take is between my family and firm."
+   },
+   {
+    "t": "看单位让不让，领导准我就休、不准我也没法，个体拗不过单位氛围，随大流最省心，真想要假不如等项目间隙再休。",
+    "t_en": "It depends on whether my employer allows it; if the boss approves I'll take it, if not there's nothing I can do. The individual can't fight workplace culture, so I go with the flow—better to take it between projects."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 704,
+  "scene": "热播剧里女主靠自身努力当上CEO却被弹幕骂「不近人情、不像女人」。你女儿问为什么成功女性总被要求「温柔」。你怎样跟她解释这种现象，又怎样教她面对？，当弹幕的恶意撞上女儿的疑惑，你打算怎么给她撑腰？，你又会用什么话替她挡下那些恶意？",
+  "scene_en": "In a hit drama the heroine works her way up to CEO, and the comment stream calls her cold and unfeminine. Your daughter asks why successful women are always expected to be gentle. How do you explain this to her, and how do you teach her to face it? When the malice in the comments meets your daughter's confusion, how do you back her up, and what words will you use to shield her from it?",
+  "options": [
+   {
+    "t": "我告诉她这是旧偏见，成功不该被性别框定，我们要一起质疑那些「女人该怎样」的隐形规矩，你做自己想做的那种厉害的人。",
+    "t_en": "I tell her it's an old bias; success shouldn't be boxed by gender, and we should question those invisible rules about 'how women should be'—be the capable person you want to be."
+   },
+   {
+    "t": "我劝她理解传统，温柔和能干不矛盾，融入主流期待反而走得更顺，没必要刻意对着干，棱角太硬容易在职场撞得头破血流。",
+    "t_en": "I advise her to understand tradition; gentleness and competence aren't contradictory, and fitting mainstream expectations eases the path—no need to confront it; too sharp an edge gets bloodied at work."
+   },
+   {
+    "t": "我带她参与性别教育社群，推动学校和媒体重构榜样叙事，让更多元的成功被看见，也让她知道不是只有一种活法被允许。",
+    "t_en": "I'll involve her in gender-education communities to push schools and media to rebuild role-model narratives so more diverse success becomes visible, and show her there's more than one allowed way to live."
+   },
+   {
+    "t": "弹幕而已别当真，网络情绪过眼就忘，教女儿专注自己目标、别被陌生人的评价牵着走，键盘侠的话哪天就翻篇了。",
+    "t_en": "It's just barrage comments—don't take them seriously; online noise fades fast. Teach my daughter to focus on her own goals and not be led by strangers' opinions; keyboard warriors move on tomorrow."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 705,
+  "scene": "你们小区业委会改选，参选的两位热心人都很能干，一位是全职妈妈、一位是企业女高管。有业主嘀咕「高管肯定没空管琐事」。你投票看什么，会不会被这些闲话带节奏？，闲话和真本事之间，你这一票到底跟着什么走？，落笔那一刻你心里到底想的是谁？",
+  "scene_en": "Your compound is electing a new owners' committee, and the two keen candidates are both capable: one a full-time mother, the other a female executive. Some owners mutter that an executive will surely have no time for small matters. What do you vote on, and will you let that kind of talk steer you? When you mark the paper, who is actually in your mind?",
+  "options": [
+   {
+    "t": "我投能力和公心，不因为她是高管就预设没空，也不因为是妈妈就默认更细心，看方案说话，闲话不该左右我一票。",
+    "t_en": "I vote on competence and public spirit—not assuming the executive lacks time, nor assuming the mom is inherently more attentive. Let the proposals speak; gossip shouldn't sway my vote."
+   },
+   {
+    "t": "我更倾向全职妈妈，小区多是家长里短，时间充裕、同理心强的人处理邻里事更接地气，高管再厉害也怕是空中楼阁。",
+    "t_en": "I lean toward the full-time mom; the neighborhood runs on everyday matters, and someone with ample time and empathy handles local issues more practically—an exec may be lofty but detached."
+   },
+   {
+    "t": "我主张把业委会职责清单化、轮值化，不管谁当选都用制度约束精力投入，别押宝某类人，规则比人靠谱。",
+    "t_en": "I argue for a listed, rotated division of duties so whoever is elected is bound by system to invest effort—don't bet everything on one type of person; rules beat individuals."
+   },
+   {
+    "t": "谁跟我关系近、平时肯帮我忙我就投谁，能力高低不如实惠的人情往来重要，业委会嘛不过是个抬头方便的由头。",
+    "t_en": "I vote for whoever is closer to me and willing to help out; ability matters less than tangible personal favors—the owners' committee is just a convenient title for mutual aid."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 832,
+  "scene": "某专业协会在经历一年的投诉后正在重写会议规则，争议焦点是谁被邀请发言。协会自己的数据显示，过去五届会议中由单一主席召集的分论坛，约五分之四的讲者来自同一性别；而通过公开征集产生的席位则接近均衡。部分会员主张对邀请席位设配额，另一些人主张邀请权完全交给主席，还有一派建议每年公布构成数据但不设硬性规则。理事会只会采纳其中一种做法。",
+  "scene_en": "A professional association is rewriting its conference rules after a year of complaints about who gets invited to speak. Its own data from the last five conferences shows that panels assembled by a single chair drew about four fifths of their speakers from one gender, while slots filled through open calls came out close to even. Some members want a quota on invited slots. Others want invitations left entirely to the chair. A third group proposes publishing the figures every year and leaving the decision open. The council will adopt one approach.",
+  "options": [
+   {
+    "t": "我会对邀请席位设配额：选择权放在一个人的通讯录里时，五届会议的数据没有发生过变化。",
+    "t_en": "I would set a quota on invited slots; the numbers from five conferences did not move while selection rested with one person's address book."
+   },
+   {
+    "t": "我会把邀请权留给主席：紧跟领域的召集人能判断今年谁的工作重要，而配额是按类别而非按贡献分配席位。",
+    "t_en": "I would leave invitations to the chair; a convenor who follows the field closely can judge whose work matters this year, and a quota assigns slots by category rather than by contribution."
+   },
+   {
+    "t": "我会每年公布构成数据但不强制：公开会改变召集人在同行面前愿意为之辩护的东西。",
+    "t_en": "I would publish the composition figures every year and leave the choice open; transparency changes what convenors are willing to defend in front of their peers."
+   },
+   {
+    "t": "我会取消邀请制，所有席位改为公开征集且不按性别计数：我们自己的数据里，公开征集已经产出了均衡结果。",
+    "t_en": "I would abolish invitations and fill every slot through open call without counting gender; open calls in our own data already produced the balanced outcome."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 856,
+  "scene": "一家拥有 4000 名员工的物流公司必须重写育儿假政策。现行方案给产妇 52 周全薪假，父亲只有 10 天。新任人事总监提议改为每位家长一份不可转让的 40 周性别中立账户。财务部警告成本，一些女性高管私下担心这会侵蚀来之不易的与生育挂钩的保障，年轻父亲们则非常欢迎。你向董事会提供咨询意见。",
+  "scene_en": "A logistics firm with 4,000 employees must rewrite its parental-leave policy. The current scheme gives birth mothers 52 weeks fully paid, fathers 10 days. The new HR director proposes a single gender-neutral account of 40 weeks per parent, non-transferable. Finance warns of costs; some female managers privately worry the change will erode hard-won protections tied to maternity; younger fathers are delighted. You advise the board.",
+  "options": [
+   {
+    "t": "我会采纳中立方案：把长假只绑在产妇身上，等于让职业代价全部集中在一种性别上，父亲居家的时间会改变这笔账。",
+    "t_en": "I would adopt the neutral scheme: tying long leave only to birth mothers keeps every career penalty concentrated on one gender, and fathers' time at home changes that arithmetic."
+   },
+   {
+    "t": "我会保留仅限产妇的结构并直接延长：产后恢复和哺乳在父母之间并不对称，假装对称只是变相削减成本。",
+    "t_en": "I would keep the mothers-only structure and simply extend it: physical recovery and nursing are not symmetrical between parents, and pretending otherwise is a cost cut in disguise."
+   },
+   {
+    "t": "我会设定 26 周性别中立基础假，再加 26 周可转让份额，由每个家庭自己决定谁留在家里，而不是公司替他们决定。",
+    "t_en": "I would make the base neutral at 26 weeks and add 26 transferable weeks, so each family decides who stays home without the company deciding for them."
+   },
+   {
+    "t": "只有公司同时出资建共享的内部托儿所，我才会支持中立方案，因为只有假期等于把成本转嫁给家庭而非消除它。",
+    "t_en": "I would go neutral only if the company funds a shared on-site nursery as well, since leave alone shifts costs onto households rather than removing them."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 876,
+  "scene": "某证券交易所监管机构提议：上市公司须在四年内让董事会的弱势性别比例不低于 40%，否则除牌。反对者称董事会应只凭能力就座；支持者引用了十年自愿目标——比例从 9% 升到 17% 后陷入停滞。征求意见期临近截止，你必须提交立场。",
+  "scene_en": "A stock exchange regulator proposes that listed companies fill at least 40% of board seats with the underrepresented gender within four years, with delisting as the sanction. Opponents argue boards should be seated on competence alone; supporters cite a decade of voluntary targets that moved the ratio from 9% to 17% and stalled. The consultation closes soon and you must file a position.",
+  "options": [
+   {
+    "t": "我会提交支持：十年客气地劝说只挪动了 8 个百分点，只有可执行的底线才能改变候选名单本身。",
+    "t_en": "I would file in support: ten years of asking politely moved the needle 8 points, and only an enforceable floor changes who is even considered."
+   },
+   {
+    "t": "我会提交反对：董事席位是所有者的信义抉择，国家规定其构成等于用配额替代判断。",
+    "t_en": "I would file against: a board seat is an owner's fiduciary choice, and the state dictating its composition substitutes quota for judgment."
+   },
+   {
+    "t": "我会提议仅强制披露：每家上市公司逐年公开董事会构成与继任管道，其余交给投资者。",
+    "t_en": "I would propose a disclosure-only rule: every listed firm publishes its board composition and pipeline annually, and investors do the rest."
+   },
+   {
+    "t": "我会支持该底线，但把它绑定在候选人池要求而非结果上，让企业必须公平面试，而国家不替任何人安排席位。",
+    "t_en": "I would support the floor but tie it to candidate-pool requirements rather than outcomes, so firms must interview fairly without the state seating anyone."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 911,
+  "scene": "公司晋升答辩里，你注意到同能力的女同事常被问「如何平衡家庭」，男同事却很少被这么问。你准备下次答辩前反馈这件事。",
+  "scene_en": "At promotion reviews you notice equally capable female colleagues get asked 'how will you balance family' while men rarely do. You plan to raise it before the next round.",
+  "options": [
+   {
+    "t": "我会在意见箱实名写下这个观察，请评审统一提问标准，别让私生活成扣分点。",
+    "t_en": "I'd submit this observation by name and ask reviewers to unify questions, so private life isn't a penalty."
+   },
+   {
+    "t": "我直接找 HR 要求答辩评分表去掉家庭类问题，用同一套能力维度量所有人。",
+    "t_en": "I'd ask HR to drop family questions from the rubric and measure everyone on the same competency dimensions."
+   },
+   {
+    "t": "我先把自己答辩答漂亮、用实绩说话，制度的事慢慢推，个人先立住。",
+    "t_en": "I'd ace my own review on results first; push the system later, but establish myself personally now."
+   },
+   {
+    "t": "我联合同事做一份匿名数据，证明提问确实存在偏差，再拿着证据去谈更硬气。",
+    "t_en": "I'd compile anonymous data proving the question bias, then negotiate with evidence — far firmer ground."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 912,
+  "scene": "幼儿园招生简章写「鼓励爸爸多参与亲子活动」，有家长觉得多余，也有人觉得点得好。",
+  "scene_en": "The kindergarten brochure says 'encourage dads to join activities more'; some parents find it pointless, others think it's a good nudge.",
+  "options": [
+   {
+    "t": "我觉得挺好，带娃不该默认是妈妈的事，提示一下能松动老观念。",
+    "t_en": "I think it's good; childcare shouldn't default to moms, and a nudge loosens old habits."
+   },
+   {
+    "t": "我认为招生简章别替家庭分配角色，写「欢迎家长参与」就够，不点名反而更平等。",
+    "t_en": "I think the brochure shouldn't assign roles; 'welcome parents' suffices — not naming is more equal."
+   },
+   {
+    "t": "我无所谓措辞，反正我家爸妈都参与，写啥不影响我们怎么做。",
+    "t_en": "I don't mind the wording; both parents in my home join anyway, so it changes nothing we do."
+   },
+   {
+    "t": "我更想看幼儿园是否真有弹性接送和父亲假配套，口号不如实事。",
+    "t_en": "I'd rather see real flexible pickup and parental leave than slogans — deeds beat words."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 964,
+  "scene": "你所在的行业协会准备发布一份技术岗招聘模板，建议会员企业在简历表里取消性别与婚育状况两栏。几家制造型企业反对，说排夜班和核算产假预算都需要提前知道；另几家则担心，删掉这两栏之后，自己连有没有性别失衡都统计不出来。协会秘书处让你在理事会上表态。",
+  "scene_en": "Your industry association is preparing a hiring template for technical roles that would remove gender and marital/parental-status fields from application forms. Several manufacturers object, saying they need that information in advance to assign night shifts and budget for parental leave; others worry that without the fields they cannot even measure whether they have a gender imbalance. The secretariat asks you to take a position at the board meeting.",
+  "options": [
+   {
+    "t": "我支持删除这两栏，排班和预算可以用入职后收集的信息做，面试之前不该出现。真需要排夜班的，入职后问一句就知道，产假预算也能按实际人数算。",
+    "t_en": "I support removing both fields — shift planning and budgeting can use information gathered after hiring; it should not exist before the interview. For night shifts, one question after hiring settles it, and parental-leave budgets can follow actual headcount."
+   },
+   {
+    "t": "我建议保留字段但改为自愿填写，同时由协会每年发布一份匿名汇总的性别比例报告。匿名汇总能看出结构问题，又不至于让某一份简历在初筛时就被划掉。",
+    "t_en": "I'd keep the fields but make them voluntary, and have the association publish an anonymized annual report on gender ratios. Anonymized totals reveal structural patterns without letting a single résumé be struck at first screening."
+   },
+   {
+    "t": "我认为这属于企业自己的用人安排，协会发模板可以，但不该拿着模板去压会员。六十多家会员情况差得远，一张表硬推下去，小厂只能照着填。",
+    "t_en": "I see this as each firm's own staffing decision — the association may issue a template but shouldn't use it to press members. Members differ widely; forcing one form on sixty firms means small plants just fill in boxes."
+   },
+   {
+    "t": "我倾向保留婚育栏，班组排夜班时确实要提前知道谁在哺乳期，事后补问就来不及了。哺乳期的女工不能排夜班，这是排班表上必须提前留出的空位。",
+    "t_en": "I'd keep the parental-status field; when assigning night shifts, teams genuinely need to know in advance who is nursing — asking afterwards is too late. Nursing workers cannot take night shifts, and that gap has to be reserved before the roster is drawn."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1005,
+  "scene": "你所在国家的议会正在重新设计育儿假。目前九成的带薪休假由母亲休掉，雇主们把这当作招聘年轻女性时犹豫的理由。方案一：每孩 12 个月带薪假在父母之间不可转让，谁不休就作废；方案二：维持现有灵活共享的假期池，另加一笔统一数额的生育补助金；方案三：假期总额更高，但完全由每个家庭自行分配。雇主担心成本，工会担心僵化，财政部门则想要一个能进预算的确切数字。",
+  "scene_en": "Your country's parliament is redesigning parental leave. Today, mothers take 90% of paid leave, which employers cite as a reason to hesitate before hiring young women. One proposal makes 12 months of paid leave per child strictly non-transferable between parents; another keeps the current flexible pool and adds a flat birth grant instead; a third offers generous leave but lets each family split it however it wants. Employers warn about costs, unions warn about rigidity, and the finance ministry wants a number it can budget.",
+  "options": [
+   {
+    "t": "我会支持不可转让的 12 个月方案。假期不休就作废，父亲就会去休；等招聘主管看到男性和女性离职休假的可能性一样大，他们犹豫要不要招年轻女性的借口就站不住脚了。",
+    "t_en": "I would support the non-transferable twelve months. If leave lapses when unused, fathers take it, and once hiring managers see both sexes as equally likely to leave, the excuse for hesitating over young women loses its footing."
+   },
+   {
+    "t": "我会支持保留灵活共享的假期池。每个家庭情况不同，护士和倒班工人组成的家庭，与两个自由职业者的安排完全不一样；我宁愿相信父母自己分配时间，也不想让一部法律替他们做决定。",
+    "t_en": "I would support keeping the flexible pool. Families differ — a nurse married to a shift worker plans differently from two freelancers — and I would rather trust parents to divide the time than have a statute decide for them."
+   },
+   {
+    "t": "我会支持统一数额的生育补助金。现金对任何家庭形态都管用，又不规定谁必须留在家里，还避免给雇主提供一个预测应聘者将来休不休假的新由头。",
+    "t_en": "I would back the flat birth grant. Cash supports every family shape without dictating who stays home, and it avoids handing employers any fresh reason to guess at a candidate's future leave."
+   },
+   {
+    "t": "我会让育儿假成本由雇主和国家分摊，不让任何一家企业独自承担全额账单。否则假期池只是纸面上还在，招聘主管早就悄悄把这份风险算进了女性的职业发展里。",
+    "t_en": "I would split the cost of leave between employers and the state so no single firm bears the full bill. Otherwise the flexible pool survives on paper while hiring managers quietly price the risk into women's careers."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1031,
+  "scene": "你国上市公司董事会中女性占比 14%，十年只涨了四个百分点。议会辩论两项提案：设 40% 配额并配套罚款，或仅强制披露性别数据而不设指标。",
+  "scene_en": "Women hold 14% of board seats at listed companies in your country, up just four points in a decade. Parliament debates two bills: a 40% quota with fines attached, or mandatory gender disclosure with no target.",
+  "options": [
+   {
+    "t": "我会支持配额。披露制度已试了十年，四个百分点的增速说明信任自它会等到退休；不挂钩罚款的指标只是另一种建议。",
+    "t_en": "I would back the quota. Disclosure has had ten years and delivered four points, which means waiting for goodwill means waiting for retirement; a target without fines is just another suggestion."
+   },
+   {
+    "t": "我会支持只强制披露。名单在阳光下挂十年，董事会的构成自己会变；配额会让席位变成凑数，反而坐实了对女性董事的怀疑。",
+    "t_en": "I would back disclosure only. Ten years of names in daylight already moves boards; quotas turn seats into headcount filler and feed the very doubts about women directors they claim to fix."
+   },
+   {
+    "t": "我会把立法资源投给育儿假改革：父亲配额休满才生效。董事会的性别结构是果，家庭里的分工才是因，从上游改比在董事会门口设岗更有效。",
+    "t_en": "I would spend the legislative capital on parental-leave reform: a father’s quota must be used for the benefit to activate. Board composition is the fruit; the division of labor at home is the root, and upstream beats a checkpoint at the boardroom door."
+   },
+   {
+    "t": "我会两项都不通过。董事席位的分配是股东和自己钱的私事，十年四个百分点不是失灵，是市场按自己的节奏在走。",
+    "t_en": "I would pass neither. Board seats are a private matter between shareholders and their own money; four points in ten years is not failure, it is the market moving at its own pace."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1061,
+  "scene": "你所在的省级游泳联赛收到一名跨性别女性运动员的注册申请，成绩处于女子组中游。联赛章程未作规定，各俱乐部教练分裂成三派，联赛委员会必须在赛季前定规则。",
+  "scene_en": "Your provincial swimming league has received a registration from a transgender woman whose times sit mid-pack in the women’s field. The rulebook is silent; coaches are split three ways, and the committee must set a rule before the season.",
+  "options": [
+   {
+    "t": "我会按出生登记性别分组。女子组存在的起点是生理差异，章程沉默不等于边界不存在，先把原有的线画清楚。",
+    "t_en": "I would keep categories by sex registered at birth. The women’s field exists because of physical difference; a silent rulebook does not mean the boundary is not there, so draw the existing line clearly first."
+   },
+   {
+    "t": "我会按可测量的生理指标（如睾酮水平与成年身高）设资格线，而不是按身份文件。让规则跟着证据走，两边都不必靠猜。",
+    "t_en": "I would set eligibility by measurable physical criteria — testosterone levels and adult height, say — not identity documents. Let the rule follow evidence, so neither side has to guess."
+   },
+   {
+    "t": "我会把决定权交给各单项俱乐部联盟自定。游泳和棋类的身体相关性差着量级，一条规则管所有项目，注定对一半项目不公平。",
+    "t_en": "I would devolve the decision to each sport’s club federation. Swimming and chess differ by orders of magnitude in physical relevance; one rule for every sport is guaranteed unfair to half of them."
+   },
+   {
+    "t": "我会增设公开组，现有组别不动。让所有运动员都有赛道可比，把这场争论从互斥改成并列。",
+    "t_en": "I would add an open category and leave existing ones untouched. Give every athlete a lane to race in, and turn the argument from either-or into side-by-side."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1084,
+  "scene": "某全国体育联合会正在修订业余与青少年联赛的跨性别参赛政策。耐力项目教练引用精英赛事的成绩数据；包容倡导者指出业余比赛的意义是完赛而非领奖台；一些女选手已宣布退赛，说她们的担忧还没被倾听就被驳回了。联合会必须在三类方案中选择：按出生性别划分组别；按当前激素水平划分；或在现有组别之外增设无资格限制的公开组。",
+  "scene_en": "A national sports federation is revising its transgender participation policy for amateur and youth leagues. Endurance-event coaches cite performance data from elite competition; inclusion advocates point out that amateur races are about finishing, not podiums; some female competitors have withdrawn, saying their concerns are dismissed before they are heard. The federation must choose between category rules based on sex at birth, rules based on current hormone levels, or an open category alongside existing ones with no eligibility rules.",
+  "options": [
+   {
+    "t": "我会在有排名的比赛中保留按出生性别划分的组别，同时增设人人可参加的公开组。纪录和领奖台保持一致的参照框架，也没有人被挡在赛道之外；公开组吸收排名组无法容纳的部分，两边都不必改写。",
+    "t_en": "I would keep categories by sex at birth for ranked competition, while adding a fully open category anyone may enter. Records and podiums keep a consistent frame, and nobody is shut out of racing; the open category absorbs what the ranked categories cannot, without rewriting either."
+   },
+   {
+    "t": "我会按当前激素水平设定资格，由独立医学小组统一执行。这与反兴奋剂规则逻辑相同，依据的是当下生理状态而非身份或出生记录，给每位运动员一条清晰、可申诉的标准，而不是各地拼接的碎片规则。",
+    "t_en": "I would set eligibility by current hormone levels, applied uniformly by an independent medical panel. It follows the same logic as anti-doping rules, uses present physiology rather than identity or birth records, and gives every athlete one clear, appealable standard instead of a patchwork by region."
+   },
+   {
+    "t": "我会让所有业余和青少年赛事默认开放，只给精英排名赛保留组别。十公里慈善跑不是奥运会，为一枚完赛奖牌建立核查官僚体系，消耗的是青少年联赛输不起的信任。",
+    "t_en": "I would make all amateur and youth events open by default and keep categories only for elite ranked competition. A ten-kilometer charity run is not the Olympics, and building verification bureaucracy for a finisher's medal spends trust that youth leagues cannot afford to lose."
+   },
+   {
+    "t": "我会放慢节奏，先资助一个两年试点并公开参与人数与名次数据，再定规则。双方都在数据稀薄之处凭信念争论；建立在实测结果而非游说声量之上的政策，才能扛过下一场争议。",
+    "t_en": "I would slow down and fund a two-year pilot with published participation and placement data before fixing rules. Both sides are arguing from conviction where numbers are thin, and a policy built on measured outcomes rather than whichever faction lobbied hardest will survive the next controversy."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1124,
+  "scene": "一家制造企业提供六个月的育儿假，但符合条件的父亲中只有五分之一休满一个月以上，其余人表示长期缺勤在考核时会被读作投入不足。劳动部起草了一项规则：其中四个月专属于第二照护人，不休即作废，费用由国家保险基金与雇主分担。妇女团体与劳动部称，在可比经济体中，这类制度是少数被观测到确实改变照护分工的措施之一。雇主联合会则表示，小企业无法在短期内承受四个月的岗位空缺；也有家长认为，一个家庭如何分配这几个月不该由国家来决定。",
+  "scene_en": "A manufacturing company offers six months of parental leave, but only a fifth of eligible fathers take more than a month; the rest say a long absence is read as low commitment at review time. The labour ministry drafts a rule: four months of the leave are reserved to the second parent and are forfeited if unused, with the cost shared between the state insurance fund and the employer. Women's groups and the ministry say this is one of the few measures observed to shift the division of care in comparable economies. Employer federations say a small firm cannot absorb a four-month absence on short notice, and some parents say the state should not decide how a household divides its months.",
+  "options": [
+   {
+    "t": "我会支持这四个月的专属安排。父亲不休假的原因不是偏好，而是考核委员会会把缺勤读成什么；把月份设成不可转让，改的正是委员会的读法，而这恰恰是宣传运动一直没改动的部分。",
+    "t_en": "I will support the reserved months. The reason fathers do not take leave is not preference but what a review committee reads into an absence; making the months non-transferable changes what the committee reads, and that is the part no awareness campaign has managed to change."
+   },
+   {
+    "t": "我会反对。哪个家长暂时退出工作一段时间，家庭比一个部委更清楚；不休就作废的规则，是把一种选择强加给早已做出另一种安排的家庭。",
+    "t_en": "I would oppose it. A household is better placed than a ministry to decide which parent steps back for a season, and a rule that voids the months if unused pushes a choice onto families that had already made a different one."
+   },
+   {
+    "t": "我会支持这条规则，同时要求为五十人以下的企业配套补偿机制，让缺勤的成本由共同池子分摊，而不是全落在这条供应链上规模最小的那家雇主的工资表里。",
+    "t_en": "I would support the rule together with a compensation scheme for firms under fifty staff, so the cost of the absence is pooled rather than landing on the payroll of the smallest employer in the chain."
+   },
+   {
+    "t": "我会取消「不休作废」，改为给双方各休满三个月的家庭发一笔补贴：要的是分工这个结果，补贴同样能换来分工，又不必作废任何人的假期。",
+    "t_en": "I would drop the forfeiture and pay a bonus to households where both parents take at least three months; the split is what matters, and a bonus reaches the same split without voiding anyone's leave."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I would handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1151,
+  "scene": "一国正在重新设计育儿假制度。现行规定母亲可休十六个月带薪育儿假，父亲只有两周；头胎出生后女性就业率下降约三分之一，约每九名父亲只有一人用完自己的短期额度。新提案把双方育儿假改为不可转让：总共十六个月，父母各八个月，父亲未休部分到期作废。雇主方面警告，每个岗位都要两人轮换，排班成本会上升；工会则回应，当假期平等属于父母双方时，招聘者就无法再猜测谁会在未来一年里离岗。",
+  "scene_en": "A country is redesigning its parental leave system. At present mothers can take sixteen months of paid leave while fathers get two weeks; after a first child, women's employment rate drops by a third and only about one father in nine uses his short allowance. A new proposal makes each parent's leave non-transferable: sixteen months in total, eight for each parent, and any unused father's months simply expire. Employers warn that rotating two workers through each role will raise scheduling costs, while unions reply that when leave belongs equally to both parents, hiring managers can no longer guess who will disappear for a year.",
+  "options": [
+   {
+    "t": "我会投给不可转让的平分方案。只要育儿假被默认是要由母亲耗掉的假期，每一场面试背后都会有一次关于谁明年可能离岗的沉默盘算；让父母双方同样可能休假，等于把这份风险摊到所有人头上，而不是单独压在女性身上。",
+    "t_en": "I'd vote for the non-transferable split. As long as leave is something only mothers are expected to burn through, every interview ends with a silent calculation about who might be away next year; making both parents equally likely to take time spreads that risk across everyone instead of parking it on women."
+   },
+   {
+    "t": "我会保留现行制度，让每个家庭自行决定十六个月怎么分。写进法律的统一规定看不到这对夫妻是不是一起经营生意、哪位老人住得近、谁挣得更多；假期政策应该跟着家庭的实际情况走，而不是反过来让家庭服从表格。",
+    "t_en": "I'd keep the current design and let each family divide the months however it wants. A one-size rule written into law can't see whether a couple runs a business together, which grandparent lives nearby, or who earns more; leave policy should follow the family's actual situation, not the other way round."
+   },
+   {
+    "t": "我会用中性激励替代强制配额：无论哪一方在家带娃，都拿到同样高的固定薪资替代率，并设置一项税收抵免——如果父母双方休假比例差距始终很大，抵免就相应缩减。用钱改变行为比强制条文更稳定，最终决定权仍留在家庭手里。",
+    "t_en": "I'd replace the quota with a neutral incentive: a flat, generous replacement rate for whichever parent stays home, and a tax credit that shrinks if the gap between mothers' and fathers' leave uptake stays wide. Money changes behavior more reliably than mandates, and families keep the final say."
+   },
+   {
+    "t": "我会接受平分方案，但要求国家报销小雇主的临时替岗成本。我担心的不是原则本身，而是账单落在谁头上：一家十人作坊确实扛不住两个人同时离岗，如果负担全压在这里，政策只会在招聘环节催生更隐蔽的区别对待。",
+    "t_en": "I'd accept the equal split but pair it with state reimbursement of temporary staffing costs for small employers. My worry isn't the principle, it's who pays: a ten-person workshop genuinely cannot absorb two simultaneous departures, and if the burden lands there, the policy will breed quieter discrimination in hiring."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1191,
+  "scene": "一份公司法修订草案要求上市公司董事会中任一性别不得低于四成，自生效起八年内有效，到期由议会复评。目前上市公司董事会中女性占百分之十四，其中三分之一集中在三家由女性创办的企业；五百多家公司里有七成董事会完全由男性组成。商会反对，认为符合资历的候选人不足，并警告公司会把注册地迁往规则较松的地区；支持者指出，一个类似规定的国家用了六年把比例从百分之九提到四成。",
+  "scene_en": "A company law amendment would require that no gender fall below forty percent of a listed company's board, in force for eight years before parliamentary review. Women currently hold fourteen percent of listed board seats, a third of them at three firms founded by women, and seven in ten of the five hundred listed companies have all-male boards. The chamber of commerce objects that qualified candidates are scarce and warns of reincorporation abroad; supporters note that one country with a comparable rule moved from nine to forty percent in six years.",
+  "options": [
+   {
+    "t": "我会支持这个配额。七年里董事会的构成几乎没动过，说明靠自愿提名解决不了这件事；八年到期复评既给了企业一个明确的调整窗口，也给了议会一个可以收回的把手。",
+    "t_en": "I'd support the quota. Board composition has barely moved in seven years, which says voluntary nomination is not solving it; an eight-year window with review gives companies a clear horizon and gives parliament a handle to withdraw it."
+   },
+   {
+    "t": "我会反对配额，改为强制披露与提名流程公开：每家公司须公布候选人长名单、筛选标准与落选原因，投资者可在年会上质询。把程序照亮比设一个数字门槛更可能改变结果，也不至于让被提名的女性被同事看作占了名额。",
+    "t_en": "I'd oppose the quota and require disclosure instead: every company publishing its long list, selection criteria and reasons for rejection, with investors able to challenge at the annual meeting. Lighting up the process is likelier to change outcomes than a number, and it spares the women appointed being seen by colleagues as placeholders."
+   },
+   {
+    "t": "我会支持配额，但同时要求企业公开为董事候选人做准备的培训与轮岗记录。要让四成这个数字在八年之后站得住，得有人在这八年里把中层的关键岗位也打开，否则第八年只是把同一批人换到更多张桌子上。",
+    "t_en": "I'd support the quota and require companies to publish the training and rotation records behind their board candidates. For forty percent to hold after eight years, someone has to open the mid-level jobs in those same years; otherwise year eight just moves the same few people onto more tables."
+   },
+   {
+    "t": "我会反对用性别配额，改把资源投到让兼职与育儿期不惩罚职业发展的地方：延长带薪假、补贴托育、规定晋升评审不得以连续在职年限为唯一标准。管住这些制度，董事会里的比例会自己跟着变。",
+    "t_en": "I'd skip the gender quota and put the resources into removing the career penalty for part-time work and caregiving: longer paid leave, subsidised childcare, and promotion reviews barred from treating continuous service as the only yardstick. Fix those institutions and board numbers follow on their own."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1209,
+  "scene": "按国家方案，一家 3000 人的公司须把男性陪产假从 5 天带薪延长到 12 周、按 70% 薪资发放，其中 4 周不可转让、不休即作废。人力部门测算首年成本约占工资总额 1.1%。同类公司在不可转让设计下，休假率从 22% 升至 71%；管理层私下担心在 35 岁以下男工程师占 38% 的团队里项目排班吃紧。一名董事主张，公司应从第一天起给养父母与同性伴侣同等假期，否则方案会在内部被质疑为不平等。",
+  "scene_en": "Following a national scheme, a company of 3,000 employees must extend paternity leave from five paid days to twelve weeks at 70% pay, with four weeks non-transferable and forfeited if not taken. HR models put the first-year cost at 1.1% of payroll. Take-up in comparable firms jumped from 22% to 71% under the non-transferable design; managers privately worry about project staffing in teams where 38% of engineers are men under 35. One board member argues the company should offer the same twelve weeks to adoptive parents and same-sex couples from day one, or the scheme will be challenged as unequal internally.",
+  "options": [
+   {
+    "t": "我会严格按方案落实 12 周，包括不可转让的四周，排班靠建立机动储备解决，而不是指望有人放弃休假。可转让的假，实际就是不休的假；1.1% 是排班的代价，维持现状是另一笔账。",
+    "t_en": "I'd implement the twelve weeks exactly as the scheme requires, including the non-transferable four, and plan staffing with a rota reserve rather than by hoping people skip leave. Leave that is transferable in practice becomes leave that is untaken; the rota cost is 1.1%, the alternative is the status quo."
+   },
+   {
+    "t": "我会落实方案，并抢在有人提出之前把同等假期给养父母与同性伴侣。只对应某一种家庭形态的福利，会把怨气写进组织架构；提前拉平成本很小，换来的是一条挑不出毛病的规则。",
+    "t_en": "I'd implement it and extend identical leave to adoptive and same-sex parents before anyone asks. A benefit that maps onto one family shape builds grievance into the org chart; equalising it up front costs little and buys an unchallengeable rule."
+   },
+   {
+    "t": "我会争取一个豁免条款：产能利用率低于六成的企业可将不可转让假期延后至多一年。政策目标是大范围内的行为改变，但正处在合同空窗期的公司不该被迫在合规与客户之间二选一。",
+    "t_en": "I'd lobby for an opt-out under which a business running below 60% utilisation may defer the non-transferable weeks by up to a year. The policy's goal is behaviour change at scale, but a company in a contract gap shouldn't be forced to choose between compliance and a client."
+   },
+   {
+    "t": "我会给所有育儿者 12 周、70% 薪资，但每一周都可在伴侣之间转让——家庭内部如何分工，由家庭决定，不由法规决定。不可转让的设计好看的是统计数字；可转让的设计贴近家庭实际的运转方式。",
+    "t_en": "I'd offer the twelve weeks to all parents at 70% pay but keep every week transferable between partners, on the view that families, not statutes, decide how care is split. The non-transferable design improves the statistics; the transferable one matches how households actually run."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "If abstaining is allowed, I'd abstain; the way this is framed pushes me to declare a stance."
+   }
+  ]
+ },
+ {
+  "id": 1239,
+  "scene": "上市公司董事会中女性占 18%。一项提案要求在六年内，非执行董事席位中至少有 40% 由代表性不足的性别担任，不合规者罚款，二百五十人以下企业可适用「遵守或解释」。挪威式的配额在四年内把比例推到 40%；两个只做披露的国家，九年间从 15% 走到 21%。批评者则说，配额会让同一批人脉广的女性同时坐进五家董事会。",
+  "scene_en": "Women hold 18% of board seats in listed companies. A proposal would require 40% of non-executive seats to be held by the under-represented sex within six years, with a fine for non-compliance and a comply-or-explain alternative for firms under 250 staff. Norway-style quotas lifted the share to 40% in four years; in two countries that chose only disclosure, the share moved from 15% to 21% in nine years. Critics say quotas seat the same connected women on five boards.",
+  "options": [
+   {
+    "t": "我会通过配额，并保留「遵守或解释」的例外。九年的披露只把数字推动了六个百分点；一个十年来有 82% 是同一群体的董事会，问题不在人才管道，而在决策本身。",
+    "t_en": "I'd pass the quota with the comply-or-explain carve-out. Nine years of disclosure moved the number by six points, and a board that has been 82% one group for a decade is not a pipeline problem at the top; it is a decision at the top."
+   },
+   {
+    "t": "我会保留披露，另加一项要求：企业须公布提名标准与首次任董事者的比例。配额只固定某一天的数目；而每年公布的提名标准，改变的是席位空出时电话打给谁——那一步才是真正关着的。",
+    "t_en": "I'd keep disclosure and add a requirement that firms publish their nomination criteria and the share of first-time directors. A quota fixes the count on a date; criteria published each year change who gets called when a seat opens, which is the step that has actually been closed."
+   },
+   {
+    "t": "我会通过配额，并加上一条限制：任何人不得同时担任超过两家上市公司的董事。所谓「同一批女性轮着坐五家董事会」并不是反对配额的理由，而是主张配额本该配上的那条限制的理由。",
+    "t_en": "I'd pass the quota and add a cap: no director may sit on more than two listed boards. The criticism that the same women get cycled through five boards is not an argument against quotas; it is an argument for the cap that should have come with them."
+   },
+   {
+    "t": "我会把目标定在经营层职位，而不是非执行席位。非执行席位是可以在不改变谁在管事的前提下把数目凑齐的地方；真正决定职业生涯的是经营管理委员会，那个数字才值得立法。",
+    "t_en": "I'd set the target for executive roles instead of non-executive seats. Non-executive seats are where the count can be met without changing who runs anything; the operating committee is where a career is decided, and that is the number worth legislating."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1281,
+  "scene": "育儿假共六个月，可以在父母之间转让，其中百分之九十二由母亲休。一项提案为第二照料方保留三个月，不用即作废。小企业称，替一名技术岗三个月大约需要一万五千元；就业部估算，这项改变会在十年之内把女性就业率提高两个百分点，并把这一估计写进了提案说明。",
+  "scene_en": "Parental leave is six months, transferable between parents. Mothers take 92% of it. A proposal reserves three months for the second parent on a take-it-or-lose-it basis. Small firms say replacing a skilled worker for three months costs about 15,000; the employment ministry estimates the change would raise the female employment rate by two points within a decade.",
+  "options": [
+   {
+    "t": "我会把这三个月定为不可转让。92% 不是自由选择显露出的偏好；它是在每一张招聘桌旁，默认答案都是「母亲会休」时的结果，而一段保留期改变的是问向父亲的那个问题。",
+    "t_en": "I'd make the three months non-transferable. Ninety-two per cent is not a preference revealed by free choice; it is what happens when the default answer at every hiring table is that the mother will take it, and a reserved block changes the question asked of the father."
+   },
+   {
+    "t": "我会让这六个月保持可转让，由家庭自行分配。一位母亲在晋升通道上、父亲在轮班岗的家庭，和反过来的一家，会作出不同的安排；而部里写的一条规则，看不出自己面对的是哪一种。",
+    "t_en": "I'd leave the six months transferable and let households divide it. A family with a mother on a career track and a father on shifts will make a different arrangement from the reverse, and a rule written in the ministry cannot know which one it is looking at."
+   },
+   {
+    "t": "我会只保留两个月，可按周拆分。三个月长到足以让小企业招一个替班，然后开始偏好不会休这种假的候选人；八周能让父亲进入育儿日常，又不产生这个效应。",
+    "t_en": "I'd reserve two months rather than three, splittable by the week. Three months is long enough that a small firm hires a replacement and starts preferring candidates who will not take it; eight weeks gets the father into the routine without that effect."
+   },
+   {
+    "t": "我会保留三个月，并对 50 人以下、承担替班成本的企业给予税收抵免。那一万五千元是真实支出；一条不附带任何资金的强制规定，最终由「不招二十九岁的人」来买单。",
+    "t_en": "I'd reserve three months and add a tax credit for firms under 50 staff that cover the replacement cost. The 15,000 is real, and a mandate that arrives with no money attached is a mandate that gets paid for by not hiring someone aged 29."
+   },
+   {
+    "t": "这事我确实不好站队，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1301,
+  "scene": "一家公司的晋升委员会把「可支配度」计入总分三成，评分内容包括晚间客户电话、出差与临时顶班。休满六个月育儿假回来的工程师，在这一项上平均低两分，其中八成是女性。委员会正在讨论两种改法：把休假月份从「可支配度」的计算窗口里剔除，或者干脆取消这一评分项，改为固定核心工时加自愿报名的有偿值守。",
+  "scene_en": "A firm's promotion committee scores 'availability' — evening client calls, travel, last-minute cover — at 30% of the total. Engineers returning from six months of parental leave average two points lower on that item, and 80% of them are women. The committee is debating whether to exclude leave months from the availability window, or to replace the item with fixed core hours plus voluntary on-call pay.",
+  "options": [
+   {
+    "t": "我会把休假月份从计算窗口里剔除。六个月的缺席已经被扣过一次，就是休假期间没有产出；此后八个季度里，它还会在评分里再被扣一次。第二次扣分与这个人眼下在做的工作没有关系。",
+    "t_en": "I'd exclude leave months from the window. A six-month absence gets charged twice — once as output lost during the leave, again across the next eight quarters in the score — and the second charge has nothing to do with the work the person is doing now."
+   },
+   {
+    "t": "我会取消这一评分项，改为固定核心工时，另加自愿报名的有偿值守。把「可支配度」算成分数，实际奖励的是家里还有第二个成年人可以接手的人；直接为值守付钱，就等于把这笔交换写在票据上，而不是藏进评分里。",
+    "t_en": "I'd drop the item and replace it with fixed core hours plus optional paid on-call. Scored availability rewards a household with a second adult in it; paying for on-call puts the trade on the invoice instead of hiding it inside a rating."
+   },
+   {
+    "t": "我会保留这一项，同时允许任何人用降档换掉它：少接晚间电话的人，薪资档位相应下调一级。公司确实需要有人在晚上九点接电话，这样做是给这个需求标价，而不是假装它不存在。",
+    "t_en": "I'd keep the item and let anyone buy out of it: whoever takes fewer evening calls moves to a lower pay band. The firm does need someone answering at nine at night, and this prices that need instead of pretending it doesn't exist."
+   },
+   {
+    "t": "我会先不改评分规则，只要求每季度公布按休假记录分组的晋升率。差距一旦挂在公开页面上，委员会就必须用数据来回应，而不是靠一条事先写好的规定把它解释过去。",
+    "t_en": "I'd leave the scoring alone for a year and require promotion rates by leave history to be published each quarter. Once the gap sits on a public page, the committee has to answer for it with data rather than a rule written in advance."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me; I'd rather skip this one."
+   }
+  ]
+ },
+ {
+  "id": 1322,
+  "scene": "某市公立机构的管理培训名额每年600个，女性入选率连续三年只有22%。新方案拟规定未来三年里女性名额不低于40%，由人事部门按季度审计，未达标要说明理由并压缩下一批预算，审计结果向参保单位公开，连续两年未达标的负责人需向理事会说明。方案同时要求导师配对与轮岗记录存档，方便追溯培养过程。支持者认为这能补足晋升通道，反对者担心部分岗位匹配度下降、培训成本增加约120万元。该不该把比例写进硬性规定？",
+  "scene_en": "A city's public institutions offer 600 management-training slots each year, and the share of women selected has been only 22% for three years running. A new plan would require women to hold at least 40% of slots over the next three years, with quarterly audits by the personnel department; institutions falling short must explain why and face a cut in the next budget tranche. Audit results would be disclosed to contributing units, and heads of institutions missing the target two years running would report to the council. The plan also requires mentor pairing and rotation records to be kept so the training process can be traced. Supporters say it fills the promotion pipeline; opponents worry about lower role fit and about 1.2 million yuan in added training costs. Should the proportion be written into a binding rule?",
+  "options": [
+   {
+    "t": "我会支持写进硬规定，因为600个名额里从22%提到40%意味着每年多约108名女性进管道，公开审计能防止只喊口号，预算约束让执行有依据。",
+    "t_en": "I would support writing it into a binding rule, because moving from 22% to 40% of 600 slots means about 108 more women enter the pipeline each year; public audits prevent empty slogans and budget conditions give the rule force."
+   },
+   {
+    "t": "我会反对硬配额，改用匿名简历和统一面试评分，因为按性别切名额可能让个别岗位匹配度下降，120万元更该花在托育支持上而不是指标本身。",
+    "t_en": "I would oppose a hard quota and use anonymous resumes and a common interview score instead, because slicing slots by gender may lower fit for some roles, and the 1.2 million yuan is better spent on childcare support than on the target itself."
+   },
+   {
+    "t": "我会要求按季度公开分性别数据并给整改期，但名额由各机构自定，因为统一指标会掩盖岗位差异，透明压力比罚预算更能持续改变22%的现状。",
+    "t_en": "I would require quarterly gender-disaggregated data and a correction period while letting each institution set its own slots, because a uniform target hides role differences and transparency pressures change the 22% figure more sustainably than budget penalties."
+   },
+   {
+    "t": "我会把重点放在社区托育和弹性工作制，不设名额，因为女性退出管理管道常发生在35岁前后，配套支持比硬比例更能留住人，也少些对立。",
+    "t_en": "I would focus on neighborhood childcare and flexible hours rather than set quotas, because women often leave the management pipeline around age 35, and supporting infrastructure retains them better than a hard ratio and creates less friction."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1352,
+  "scene": "某市老城区的公共厕所长期按男女一比一设置厕位。抽样显示，女性平均排队约四分钟，男性不到一分钟；市里准备投入八百万元改造。方案一把女性厕位增到男性的两倍，按生理与使用时长差异配置；方案二不按性别分，改为一半隔间做成不分性别的通用厕位，谁都可以用。支持者说通用厕位方便带孩子和与异性亲属同行的人，反对者担心它反而让女性排队更久。你支持哪种配置？",
+  "scene_en": "A city's old district has long built public toilets with a one-to-one ratio of stalls for men and women. A survey found women wait about four minutes on average while men wait under one minute, and the city is ready to spend eight million on renovations. Plan one doubles the number of women's stalls, matching capacity to time used. Plan two drops gender labeling and makes half the stalls all-gender, open to anyone. Supporters say all-gender stalls help people with children or opposite-sex relatives; critics worry women would still queue longer. Which layout do you favor?",
+  "options": [
+   {
+    "t": "我会选女性厕位翻倍，因为四分钟对不到一分钟的差距摆在那儿，多三百个隔间比改标签更能解决排队。",
+    "t_en": "I would double the women's stalls, because a four-minute versus sub-minute wait is right there in the data, and three hundred more stalls fix the queue better than changing labels."
+   },
+   {
+    "t": "我会选全通用厕位，因为带老人或异性孩子出门时，按性别划线反而把人挡在门外。",
+    "t_en": "I would choose all-gender stalls, because when you are out with an elderly parent or a child of another gender, drawing a gender line keeps people out."
+   },
+   {
+    "t": "我会维持一比一、只扩大总面积，因为沿用多年的分法大家已经习惯，先多建总厕位比改规则稳妥。",
+    "t_en": "I would keep the one-to-one ratio and just add more total stalls, because people are used to the long-standing arrangement and building more is safer than rewriting the rule."
+   },
+   {
+    "t": "我会让运营方按客流数据自己决定比例，政府只规定总数，因为哪家客流大哪家自己最清楚。",
+    "t_en": "I would let operators set the ratio from their own footfall data, with government setting only the total, because each site knows its own traffic best."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ }
+]

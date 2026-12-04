@@ -1,0 +1,1228 @@
+[
+ {
+  "id": 11,
+  "scene": "项目临上线出了状况，公司临时要求全组周末无偿加班赶工，明说不给调休也不给加班费，主管在群里@所有人「要有大局观」。你算了一下，这已经是两个月里第三次了。一边是项目集体利益，一边是自己被无偿占用的休息权和劳动回报。",
+  "scene_en": "The situation occurred when the project was on-line. The company temporarily required the entire group to work unpaid overtime on the weekends. It was clearly stated that no vacation or overtime pay would be given. The supervisor in the group @ Everyone \"must have a big picture\". You calculate, this is the third time in two months. On the one hand is the collective interest of the project, and on the other hand is the right to rest and the return of labor that is occupied without compensation.",
+  "options": [
+   {
+    "t": "我服从安排留下来加班，项目紧的时候集体利益要紧，团队扛过去比个人的周末更重要。",
+    "t_en": "I obey the arrangement to stay and work overtime, when the project is tight, the collective interest is important, and the team is more important than the personal weekend."
+   },
+   {
+    "t": "我要求公司依法支付加班费，给不出合理报酬我就拒绝无偿加班——我的休息时间和劳动不是白给的。",
+    "t_en": "I ask the company to pay overtime according to law, and I refuse to work unpaid overtime without a reasonable remuneration - my rest time and labor are not given for free."
+   },
+   {
+    "t": "我嘴上不说什么，私下开始更新简历、悄悄看外面的机会，这种一直白嫖加班的公司待不久。",
+    "t_en": "I didn't say anything, began to update my resume privately, and quietly looked at the opportunities outside, this company that had been working overtime for a long time."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "scene": "部门要砍掉三分之一的人，主管把名单建议权交给你，让你提该留谁走谁。留下的人都认识、要走的也可能是并肩几年的同事，你怎么排都伤人。这考验的是「凭什么决定别人的去留」——资历、能力、家庭还是运气。",
+  "scene_en": "The department wants to cut one-third of the people, and the supervisor gives you the right to suggest the list and let you know who should be left behind. The people who are left behind all know and want to leave may also be colleagues who have been working side by side for several years. How can you hurt everyone in the row? The test is “why do you decide to stay” - seniority, ability, family, or luck.",
+  "options": [
+   {
+    "t": "我建议按入职资历排，先走新人、留住老员工，团队稳定和经验延续更重要。",
+    "t_en": "I suggest that according to the seniority of entry, it is more important to go new people first, retain old employees, and maintain team stability and experience."
+   },
+   {
+    "t": "我主张唯才是举，谁产出高、谁不可替代就留谁，感情和资历不该凌驾于事效。",
+    "t_en": "I advocate that meritocracy is a move, whoever produces high output and whoever is irreplaceable should be left behind, and feelings and qualifications should not override effectiveness."
+   },
+   {
+    "t": "我建议优先保住家里唯一经济来源的那位，失业对他家是灭顶之灾，人情味得有。",
+    "t_en": "I suggest giving priority to the one who keeps the only source of income in the family. Unemployment is a disaster for his family, and it has a human touch."
+   },
+   {
+    "t": "我说干脆抽签定去留，谁走谁留全看运气，这样最没争议、不显得针对谁。",
+    "t_en": "I said that I would simply draw lots to stay, and who would leave it all to luck, so it was the least controversial and did not seem to be aimed at anyone."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "scene": "同组一个同事总把自己的活甩给你，借口「你比较熟」「顺手帮个忙」，你手上的事已经排满了，对方却越来越理所当然。你不接怕关系僵，接了又把自己累垮。这是边界感和好人成本之间的拉扯。",
+  "scene_en": "A colleague in the same group always throws his work to you. On the pretext of \"you are familiar\" and \"help me out\", the things you have on your hands are already full, but the other party is getting more and more natural. You don't have to be afraid of relationship stiffness, and then you wear yourself out. It's a tug of war between a sense of boundaries and the cost of good people.",
+  "options": [
+   {
+    "t": "我当面和他对清分工，明确哪些是我的、哪些该他自己做，该拒的额外任务我直接说不做。",
+    "t_en": "I cleared the division of labor with him in person, clarifying what was mine and what he should do himself, and I directly said no to the additional tasks that should be refused."
+   },
+   {
+    "t": "我忍着没撕破脸，怕闹起来以后合作更难堪，自己多扛一点、默默吃亏算了。",
+    "t_en": "I endured not to tear my face, fearing that it would be more embarrassing to cooperate after the commotion, and I carried a little more and quietly ate the loss."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "scene": "公司准备上一套排班算法，声称能根据客流自动排班、省掉主管的人工排班时间，并说能「更公平」。但一线员工听说后有人担心系统不近人情、把人当零件排，也有人觉得终于不用看主管脸色。这关乎效率、人情和谁来决定规则。",
+  "scene_en": "The company prepares a scheduling algorithm that claims to automatically schedule according to passenger flow, saves supervisors' manual scheduling time, and says it can be “fairer”. However, after the front-line employees heard that the system was not humane and used people as parts rows, some people felt that they finally did not need to look at the supervisor's face. It's about efficiency, people and who decides the rules.",
+  "options": [
+   {
+    "t": "我支持上算法，排班快、不偏心、还省人力成本，比人工拍脑袋强。",
+    "t_en": "I support the algorithm. The scheduling is fast, unbiased, and saves labor costs, which is better than manual headshots."
+   },
+   {
+    "t": "我担心算法冷冰冰不近人情，产假、生理期、家庭突发都不懂变通，应该保留人工调整的余地。",
+    "t_en": "I am worried that the algorithm is cold and impersonal. Maternity leave, menstrual period, and family emergencies are not flexible, and there should be room for manual adjustment."
+   },
+   {
+    "t": "我要求排班规则制定时得有员工代表参与讨论，不能让技术部门关起门来定我们的班。",
+    "t_en": "I ask that the scheduling rules be developed with the participation of staff representatives, and that the technical department not be allowed to close the door and schedule our shift."
+   },
+   {
+    "t": "我无所谓，排班本来就是管理层的事，系统排还是人排都跟我没啥关系。",
+    "t_en": "I don't care. Scheduling is originally a management matter, and neither the system nor the platoon has anything to do with me."
+   },
+   {
+    "t": "我要求公司把算法的逻辑公开、可解释，不能是个黑箱，凭什么排我夜班得让我知道依据。",
+    "t_en": "I asked the company to make the logic of the algorithm public and explainable. It can't be a black box. Why do I have to work night shifts to let me know the basis."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "scene": "一次偶然对账，你发现自己和同岗位、同年限的男同事薪资差了约两成，能力产出其实不相上下。你心里不是滋味，但也不确定该闹还是该忍。这关乎同工同酬、个人谈判和会不会被穿小鞋。",
+  "scene_en": "In a casual reconciliation, you find that you and your male colleagues in the same position and the same year have a salary difference of about 20%, and the ability output is actually comparable. You don't have a taste in your heart, but you're not sure whether to make a fuss or to put up with it. This is about equal pay for equal work, personal bargaining, and whether you will be wearing small shoes.",
+  "options": [
+   {
+    "t": "我去找 HR 要个说法，要求把同岗薪酬拉平，同样的活不该因为是女性就少拿。",
+    "t_en": "I went to HR to make a statement, asking for equal pay for the same job, and I should not take less because I am a woman."
+   },
+   {
+    "t": "我不去扯性别，靠自己谈下一份涨薪，把业绩摆出来让老板给我加，本事到哪都吃得开。",
+    "t_en": "I don't talk about gender, talk about the next salary increase on my own, put the performance out for the boss to add to me, and I can eat anywhere."
+   },
+   {
+    "t": "我忍了，怕一旦闹起来被边缘化、好项目不再分给我，哑巴亏先吃着。",
+    "t_en": "I put up with it, afraid that once the commotion was marginalized, good projects would no longer be assigned to me, and the mute would eat first."
+   },
+   {
+    "t": "我联合同岗同事一起推动公司公开薪酬区间，让同岗同酬有制度保障，单打独斗太弱。",
+    "t_en": "Together with my colleagues, I have promoted the company to open the salary range, so that the same pay for the same job is guaranteed by the system, and fighting alone is too weak."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "scene": "经济下行，公司把新人培训预算砍掉大半，主管问你这个老员工怎么看、有没有省钱的替代办法。有人想保住核心成长投入，也有人觉得公司花钱得讲回报。这是「员工成长」和「成本约束」之间的取舍。",
+  "scene_en": "The economy is down, and the company has cut most of the new employee training budget. The supervisor asks you what you think of the old employee and whether there are alternative ways to save money. Some people want to keep their core growth investment, and others feel that the company has to pay for it. This is a trade-off between “employee growth” and “cost constraints.”",
+  "options": [
+   {
+    "t": "我建议转成内部老带新，让老人带新人、零成本也能传经验，预算砍了但培养不能断。",
+    "t_en": "I suggest turning into an internal old belt, so that the elderly can bring new people and zero cost can also pass on experience. The budget has been cut, but the training can not be interrupted."
+   },
+   {
+    "t": "我坚持保留核心的那块培训，这是对公司人才的投资，砍了以后新人上手慢、损失更大。",
+    "t_en": "I insist on retaining the core training, which is an investment in the company's talents. After cutting, newcomers will start slowly and lose more money."
+   },
+   {
+    "t": "我主张公司再难也得保障员工成长投入，培训不是可选项，是雇主该负的责任。",
+    "t_en": "I advocate that the company can no longer guarantee the investment in employee growth. Training is not optional, it is the responsibility of the employer."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "scene": "行业里多家公司都在传要降福利，几个同事私下聊起要不要在本公司组建工会、集体跟老板谈待遇。有人想牵头，有人只想搭车，也有人信奉个人单打独斗。这关乎集体议价和个人博弈。",
+  "scene_en": "Many companies in the industry are calling for benefits to be reduced, and several colleagues have privately talked about whether to form a union in the company and collectively discuss the treatment with the boss. Some people want to take the lead, some just want a ride, and some people believe that individuals fight alone. It's about collective bargaining and individual gaming.",
+  "options": [
+   {
+    "t": "我牵头把工会组起来，大家拧成一股绳跟资方谈福利，单个人太好拿捏。",
+    "t_en": "I took the lead in forming the union, and everyone twisted into a rope to talk about welfare with the management. It was too easy to handle it individually."
+   },
+   {
+    "t": "我愿意参加、跟着大家一起谈，但出头牵头的事我就不干了，风险留给别人。",
+    "t_en": "I am willing to participate and talk with everyone, but I will stop taking the lead and leave the risk to others."
+   },
+   {
+    "t": "我反对搞工会，福利该靠自己本事跟老板一对一谈，抱团反而伤了和公司的关系。",
+    "t_en": "I am against trade unions, welfare should rely on their own ability to talk to the boss one-on-one, holding the group but hurt the relationship with the company."
+   },
+   {
+    "t": "我有点担心被公司盯上、穿小鞋，先观望观望再说，不急着站队。",
+    "t_en": "I am a little worried about being targeted by the company and wearing small shoes. I will wait and see before I speak, and I am not in a hurry to stand on the team."
+   },
+   {
+    "t": "我更愿意直接给管理层写建议、走内部沟通改善待遇，不想走对抗那一套。",
+    "t_en": "I prefer to write suggestions directly to the management, take internal communication to improve the treatment, and do not want to go against that set."
+   },
+   {
+    "t": "我无所谓，大家怎么定我就怎么跟，谁牵头都行、不牵头也行。",
+    "t_en": "I don't care. I'll follow whatever you decide. Whoever takes the lead can take it or not."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "scene": "季度检查临近，老板暗示你把报表里不好看的数字「美化」一下、圆上过关。你知道这踩了合规红线，但顶头上司亲自开口、拒绝怕被穿小鞋。这是诚信、合规和服从上级之间的两难。",
+  "scene_en": "The quarterly inspection is approaching, and the boss suggests that you \"beautify\" the ugly numbers in the report and pass the circle. You know this is stepping on the compliance red line, but your boss personally opens up and refuses to be afraid of wearing small shoes. This is a dilemma between integrity, compliance, and obedience.",
+  "options": [
+   {
+    "t": "我拒绝照做，并跟老板把造假的法律和声誉风险说清楚，不能为了过关埋雷。",
+    "t_en": "I refused to do so, and explained to my boss the legal and reputational risks of counterfeiting, and I could not bury the mine in order to pass the customs."
+   },
+   {
+    "t": "我听上级的，按他意思把数据调漂亮交上去，上面要的我就给、别自作主张。",
+    "t_en": "I listened to my superiors and handed over the data beautifully according to his wishes. If I want it above, I will give it to you, don't make up your own mind."
+   },
+   {
+    "t": "我匿名把情况反映到合规或审计部门，既不正面撕破脸、也把问题捅出去。",
+    "t_en": "I anonymously report the situation to the compliance or audit department, neither tearing my face nor poking the problem out."
+   },
+   {
+    "t": "我提个折中办法，用含糊的口径把数据包装过去，既交了差又没明着造假，糊弄一下算了。",
+    "t_en": "I proposed a compromise method and packaged the data with a vague caliber. I both handed over the bad and did not know how to fake it, so I fooled the calculation."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "scene": "你入职时签的劳动合同里有一条「在职期间不得从事任何兼职副业」，可你晚上和周末确实想做点自己的小项目赚外快。守约还是把下班时间当自己的，你有点纠结。这关乎契约精神和私人时间归属。",
+  "scene_en": "The labor contract you signed at the time of joining the company has a clause that \"you are not allowed to engage in any part-time side job during your tenure\", but you do want to do your own small projects at night and on the weekend to make extra money. Keeping the contract or taking the time off work as your own, you are a bit tangled. It's about contractual spirit and private time ownership.",
+  "options": [
+   {
+    "t": "我遵守合同，不碰副业，白纸黑字签了就得认，免得违约惹麻烦。",
+    "t_en": "I abide by the contract, do not touch the side business, white paper and black signature must be recognized, so as not to breach the contract and cause trouble."
+   },
+   {
+    "t": "我觉得下班后的时间归我自己，合同管不着八小时之外，悄悄做点副业谁也管不着。",
+    "t_en": "I feel that the time after work belongs to me, the contract can not be controlled for more than eight hours, quietly doing a sideline, no one can care."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "scene": "公司就「以后常态远程办公还是回办公室坐班」征集大家意见，两边各有拥趸——有人嫌通勤累、有人觉得坐班协作顺。你怎么选、要不要公司补贴，各有说法。这是效率、协作和灵活之间的权衡。",
+  "scene_en": "The company solicited everyone's opinions on \"whether to work remotely or return to the office in the future\". There are fans on both sides - some people are tired of commuting, and some people feel that their work is smooth and collaborative. There are different opinions on how to choose and whether to subsidize the company. This is a trade-off between efficiency, collaboration and flexibility.",
+  "options": [
+   {
+    "t": "我倾向远程，省通勤、自己安排节奏反而更高效，在家也能把活干好。",
+    "t_en": "I prefer to work remotely, save on commuting, arrange my own rhythm, but it is more efficient, and I can do a good job at home."
+   },
+   {
+    "t": "我倾向坐班，面对面沟通顺、团队好管，协作氛围是远程比不了的。",
+    "t_en": "I tend to take classes, face-to-face communication is smooth, the team is easy to manage, and the atmosphere of collaboration is incomparable to that of remote work."
+   },
+   {
+    "t": "我主张把这事交给团队自己定，不同组情况不一样，别一刀切。",
+    "t_en": "I advocate leaving this matter to the team to decide for themselves. Different groups are in different situations, so don't be one-size-fits-all."
+   },
+   {
+    "t": "我要求公司补贴我在家办公的网络、水电和工位开销，居家办公也是为公司干活，成本不该全我自己扛。",
+    "t_en": "I ask the company to subsidize the network, utilities and station expenses of my home office. Working from home is also working for the company, and the cost should not be borne by me."
+   },
+   {
+    "t": "我无所谓，公司让怎么来就怎么来，远程坐班都行。",
+    "t_en": "I don't care, the company allows me to come as much as I want, and I can work remotely."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 305,
+  "scene": "公司形成一种惯例：下班后主管常在群里布置任务，不回消息会被认为不积极。你发现不少同事其实并不愿意，但没人敢先停下来。",
+  "scene_en": "The company has a habit of assigning tasks to supervisors in groups after work, and not responding to messages will be considered inactive. You find that many colleagues are actually unwilling, but no one dares to stop first.",
+  "options": [
+   {
+    "t": "我带头准点下线，并在周会上提出限制非工作时间联络。",
+    "t_en": "I took the lead in taking punctuality offline and proposed at the weekly meeting to limit non-working hours contact."
+   },
+   {
+    "t": "我照常回复，毕竟拿工资就该配合安排。",
+    "t_en": "I replied as usual, after all, I should cooperate with the arrangement to get a salary."
+   },
+   {
+    "t": "我私下联合同事约定集体准点走，用行动改变文化。",
+    "t_en": "I privately agreed with my co-workers to collectively go on time and change the culture with actions."
+   },
+   {
+    "t": "我向人事反映，要求把离线权写进制度。",
+    "t_en": "I responded to the personnel request to write the offline right into the system."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 306,
+  "scene": "你发现同组一位同事经常把活儿转给别人，自己准点走。组长似乎没察觉，团队其他人也都在默默帮忙补位。",
+  "scene_en": "You find that a colleague in the same group often transfers work to others and leaves on time. The team leader seems to be unaware, and the rest of the team is silently helping to fill the positions.",
+  "options": [
+   {
+    "t": "我向主管如实反映，这种事不该由我私下了结。",
+    "t_en": "I honestly told my supervisor that this kind of thing should not be closed by me privately."
+   },
+   {
+    "t": "我自己多担一点，维持团队表面和谐。",
+    "t_en": "I shoulder a little more on my own to maintain the superficial harmony of the team."
+   },
+   {
+    "t": "我直接跟那位同事说清楚分工边界。",
+    "t_en": "I spoke directly to the colleague to clarify the boundaries of the division of labor."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 307,
+  "scene": "公司准备推行薪酬保密制度，违者处分。你觉得同事之间是否该知道彼此工资，直接关系到公平感。",
+  "scene_en": "The company intends to implement a salary confidentiality system and punish those who violate it. Whether you feel that colleagues should know each other's wages is directly related to the sense of fairness.",
+  "options": [
+   {
+    "t": "我支持公开薪酬，阳光之下更容易发现歧视。",
+    "t_en": "I support open pay, and it's easier to spot discrimination in the sun."
+   },
+   {
+    "t": "我反对公开，收入是个人隐私不该被比来比去。",
+    "t_en": "I am against publicity, income is personal privacy and should not be compared."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 308,
+  "scene": "公司通知全员下月起必须回办公室坐班，取消远程办公。你住得远，且发现远程时效率更高，但管理层强调协作需要面对面。",
+  "scene_en": "The company informed all employees that they must return to the office from next month and cancel telecommuting. You live far away and are more efficient when found remotely, but management emphasizes the need for collaboration to be face-to-face.",
+  "options": [
+   {
+    "t": "我接受安排，公司有权决定工作方式。",
+    "t_en": "I accept the arrangement and the company has the right to decide how to work."
+   },
+   {
+    "t": "我申请弹性工时，愿意用成果而非坐班证明自己。",
+    "t_en": "When I apply for flexible working hours, I am willing to prove myself by results rather than by work."
+   },
+   {
+    "t": "我联合同事请愿，要求保留远程选项。",
+    "t_en": "My co-worker petitioned to keep the remote option."
+   },
+   {
+    "t": "我考虑跳槽去允许远程的团队。",
+    "t_en": "I am considering job-hopping to allow remote teams."
+   },
+   {
+    "t": "我装监控打卡软件配合管理，效率由数据说话。",
+    "t_en": "I install monitoring and punching software to cooperate with management, and the efficiency is spoken by the data."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 405,
+  "scene": "公司通知在所有办公电脑上安装行为管理软件，会记录屏幕截图、键盘活跃度和软件使用时长，数据保存期限没有说明。部分同事觉得无所谓，部分同事觉得被冒犯。",
+  "scene_en": "The company has notified that the behavior management software will be installed on all office computers, and screenshots, keyboard activity, and software usage time will be recorded, and the data retention period is not explained. Some colleagues feel indifferent, some colleagues feel offended.",
+  "options": [
+   {
+    "t": "我会照常安装，设备是公司的、时间也是买来的，被记录属于合理范围。",
+    "t_en": "I will install it as usual. The equipment is company-owned, the time is purchased, and the records are within a reasonable range."
+   },
+   {
+    "t": "我会和几位同事一起要求公司书面说明采集范围、用途和删除时间。",
+    "t_en": "Together with several colleagues, I will ask the company to state in writing the scope of the collection, the purpose and the time of deletion."
+   },
+   {
+    "t": "我会把私人事务全部挪到自己的手机上，公私分开就不必和公司较劲。",
+    "t_en": "I will move all my private affairs to my mobile phone, and there is no need to compete with the company by separating public and private."
+   },
+   {
+    "t": "我会去劳动权益咨询窗口问清楚这种监控是否越界，必要时走正式渠道。",
+    "t_en": "I will go to the labor rights inquiry window to ask if this monitoring is beyond the boundaries, and if necessary, go to the formal channel."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 406,
+  "scene": "一个六人小组年底只有两个优秀名额。其中一位同事产出明显偏低，但态度诚恳、经常帮别人收尾杂活。组长让大家私下给意见。",
+  "scene_en": "There are only two outstanding places at the end of the year for a group of six. One of the co-workers had a significantly lower output, but was sincere and often helped others with their chores. The team leader asked everyone to give their opinion in private.",
+  "options": [
+   {
+    "t": "我会建议按可量化的绩效数据排序，谁产出高谁拿，模糊标准最伤人。",
+    "t_en": "I would recommend sorting by quantifiable performance data, who produces the highest output and who takes it, and fuzzy standards are the most hurtful."
+   },
+   {
+    "t": "我会建议把奖金平摊，项目成果本来就分不清是谁一个人的功劳。",
+    "t_en": "I would recommend splitting the prize money evenly, because the results of the project could not be attributed to anyone else."
+   },
+   {
+    "t": "我会建议先给他一段带辅导的改进期，评价之前得先给成长的机会。",
+    "t_en": "I would recommend that he be given a period of improvement with coaching, and that he be given the opportunity to grow before commenting."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 407,
+  "scene": "一家中型公司在讨论要不要长期保留远程办公。管理层担心协作效率和纪律，年轻员工则算过通勤时间账，坚决不想回到每天坐班。",
+  "scene_en": "A medium-sized company is discussing whether to keep telecommuting for a long time. Management is concerned about collaborative efficiency and discipline, and young employees are counting their commute times and definitely don't want to go back to work every day.",
+  "options": [
+   {
+    "t": "我支持全面远程，只考核交付结果，怎么安排一天由每个人自己决定。",
+    "t_en": "I support full remote, only reviewing the delivery results, and how to arrange the day is up to everyone."
+   },
+   {
+    "t": "我支持混合制，每周固定两天到岗做需要面对面的事，其余远程。",
+    "t_en": "I support the hybrid system, coming to work two days a week to do things that need to be face-to-face, and the rest are remote."
+   },
+   {
+    "t": "我支持恢复统一坐班并严格打卡，纪律是协作效率的前提。",
+    "t_en": "I support the restoration of unified shift attendance and strict clocking, and discipline is a prerequisite for collaborative efficiency."
+   },
+   {
+    "t": "我支持上线在线时长与活跃度统计，用数据来判断远程到底有没有效。",
+    "t_en": "I support online time and activity statistics, and use data to determine whether the remote is effective."
+   },
+   {
+    "t": "我支持让每个小组按自己的业务节奏定规则，总部不该一刀切。",
+    "t_en": "I support having each group set the rules at their own pace of business, and headquarters should not be one-size-fits-all."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 408,
+  "scene": "本地配送骑手们想成立一个自治小组，就单价、恶劣天气补贴和申诉流程与平台谈判。平台方表示接单完全自愿，不接受集体议价。",
+  "scene_en": "Local delivery riders want to set up an autonomous group to negotiate with the platform on unit prices, bad weather subsidies, and the appeals process. The platform party indicates that accepting orders is completely voluntary and does not accept collective bargaining.",
+  "options": [
+   {
+    "t": "我支持成立自治小组，一方单独定价、另一方只能接受，本身就不对等。",
+    "t_en": "I support the establishment of autonomous groups, where one party sets the price separately and the other party can only accept it, which is not equivalent in itself."
+   },
+   {
+    "t": "我认为接单是自愿的，觉得价钱低可以换平台或换行当，这就是选择。",
+    "t_en": "I think that accepting orders is voluntary, and I think that the price is low enough to change the platform or change the line, this is the choice."
+   },
+   {
+    "t": "我认为应该由行业统一规则划定最低单价和连续工作时长上限。",
+    "t_en": "I believe that the minimum unit price and the maximum continuous working hours should be set by the uniform rules of the industry."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 542,
+  "scene": "你是一家科技公司的中层管理者，公司近期推行996工作制（早九点到晚九点、每周六天），声称是为了赶在竞争对手前发布新产品。部分员工私下抱怨身心俱疲，有人已经偷偷在更新简历准备跳槽；但也有人表示理解，认为初创公司就是这样，熬过去就是元老。CEO暗示年度绩效和晋升会向更投入的人倾斜。你手下有刚结婚打算要孩子的员工，也有单身愿意拼的年轻人。",
+  "scene_en": "You are a middle manager at a technology company that has just brought in 996 working: nine in the morning to nine at night, six days a week, on the argument that it is the only way to ship the new product before a competitor does. Some staff complain privately about being worn out, and a few are quietly updating their CVs. Others say they understand, that this is what a start-up is like and that those who last will be the old guard of the next stage. The CEO has hinted that annual ratings and promotion will tilt towards whoever puts in more. On your team you have people who have just married and are thinking about children, and single young people who are happy to grind.",
+  "options": [
+   {
+    "t": "我会严格执行公司制度，职场就是竞技场，想要高回报就得高付出，受不了的人可以离开，留下来的人自然会更优秀。",
+    "t_en": "I will enforce the company's policy to the letter. The workplace is a competitive arena, and if you want the high reward you have to make the high commitment. People who cannot take it can leave, and those who stay will naturally be stronger."
+   },
+   {
+    "t": "我会向上级反映员工的疲惫状况，建议至少保证每周一天完全休息，长期来看过劳反而降低效率、增加离职率，对公司和员工都得不偿失。",
+    "t_en": "I will report the exhaustion upwards and argue for at least one full day off a week. Over the long run, burnout lowers output and raises turnover, so the company loses as much as the staff do."
+   },
+   {
+    "t": "我会在团队内部尽量灵活处理，把不紧急的任务挪到正常工时，尽量不安排手下人加班，上面问起来我自己顶一部分。",
+    "t_en": "I will handle it as flexibly as I can inside the team: push non-urgent tasks back into normal hours and avoid putting my people on overtime wherever possible, and cover part of it myself when the question comes down from above."
+   },
+   {
+    "t": "我认为政府应该立法限制过度加班，不能全靠企业自觉，劳动者议价能力太弱，需要外部力量介入保护基本权益。",
+    "t_en": "I think the government should legislate against excessive overtime rather than leaving it to companies' good faith. Workers have far too little bargaining power, and outside pressure is needed to protect basic rights."
+   },
+   {
+    "t": "我支持多劳多得，但应该是自愿的公司可以设高额加班费吸引愿意加班的人，不愿意的按正常工时走，让市场来匹配不同人的选择。",
+    "t_en": "I support rewarding effort, but it should be voluntary: the company can offer generous overtime pay to attract people who want it, and let others work normal hours, leaving the market to match different people's choices."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 573,
+  "scene": "恒远科技的创始人宣布引入「271」绩效制度：每季度给全员强制分布打分，末位百分之十进入改进期，两轮垫底即解除合同。他引用行业标杆公司的先例，称「付高薪就要有高标准」。人力资源总监私下统计后发现，被淘汰的大多是入职不满两年的年轻员工和需要接送孩子的中年员工，而几个业绩平庸但资历深的老臣安然无恙。作为管理层会议的一员，你必须表态。",
+  "scene_en": "The founder of Hengyuan Technology has announced a 271 performance system: every quarter all staff are force-ranked, the bottom ten percent enter an improvement period, and two consecutive bottom placings end the contract. He cites benchmark companies and says that if you pay high salaries you have to set high standards. The HR director runs the numbers privately and finds that most of those pushed out are young employees with less than two years' service and middle-aged staff who have to pick up their children, while a few long-serving veterans with mediocre results are untouched. As a member of the management meeting, you have to take a stand.",
+  "options": [
+   {
+    "t": "我会支持推行：市场竞争不相信温情，强制分布逼出了标杆公司的效率，组织的活力恰恰来自流动。真正的问题是执行要公平——评估标准公开、申诉渠道畅通，让淘汰的是低绩效而不是资历浅。",
+    "t_en": "I will support rolling it out. Market competition has no room for sentiment, and forced distribution is what produced the efficiency at those benchmark firms; an organisation's vitality comes precisely from people moving through it. The real issue is fair execution: publish the criteria, keep appeals open, and make sure it is low performance being weeded out rather than short tenure."
+   },
+   {
+    "t": "我会反对强制排名：团队产出依赖信任与互助，一旦同事变成竞争对手，谁还愿意分享经验、帮人救火？我们高价招来的工程师最后会互相提防。绩效管理应该对事不对排名，协作文化被破坏的代价远高于那百分之十的「活力」。",
+    "t_en": "I will oppose forced ranking. Team output depends on trust and mutual help; once colleagues become rivals, who is going to share what they know or step in when someone is drowning? The engineers we paid so much to hire will end up watching each other. Performance management should be about the work, not about the ranking, and the cost of destroying a collaborative culture is far higher than that ten percent of vitality."
+   },
+   {
+    "t": "我会支持改革绩效体系，但换成另一种：取消强制分布，改为目标透明、频繁反馈，表现持续不达标者进入转岗或退出流程。要的是「没有混日子的角落」，而不是每季度必须找出一批人来垫底。",
+    "t_en": "I will support reforming the performance system, but into something else: drop forced distribution, move to transparent goals and frequent feedback, and put people whose performance stays below standard into a transfer or exit process. What we need is no corner where someone can coast, not a rule that requires a batch of people to be found at the bottom every quarter."
+   },
+   {
+    "t": "我会主张先划清劳动者保护的边界：绩效淘汰会把经营风险转嫁给员工。我会推动与工会协商，要求改进期保留培训、转岗优先权和体面的补偿方案，制度可以有竞争，但底线要写进集体合同。",
+    "t_en": "I will argue for drawing the boundary of worker protection first: performance-based dismissal shifts business risk onto employees. I will push for talks with the union, requiring training during the improvement period, priority in transfers, and a decent severance package. A system can be competitive, but the floor has to be written into the collective agreement."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 574,
+  "scene": "云驰平台的算法上个月把同城订单的每公里单价下调了百分之十四，理由是「提升派单效率、增强竞争力」。三千多名网约车司机中有人发起在某日早高峰集体下线，声浪迅速扩散。平台运营负责人警告：拒单和下线会影响服务分，长期「低活跃」账号可能被永久停止派单；司机群里则流传着一份各家平台的单价对比表。你的表哥开了六年网约车，房贷还剩九年，他问你该怎么办。",
+  "scene_en": "Last month the Yunchi platform cut the per-kilometer price of in-city orders by fourteen percent, citing improved dispatch efficiency and competitiveness. Some of its more than three thousand ride-hailing drivers have called for going offline together during one morning rush hour, and the call has spread fast. The platform's operations head warns that refusing orders and going offline will hurt service scores, and that accounts that stay inactive for a long time may be permanently cut off from dispatch. Meanwhile a price comparison table for the various platforms is circulating in the drivers' group chats. Your cousin has driven for six years and has nine years left on his mortgage. He asks you what he should do.",
+  "options": [
+   {
+    "t": "我会支持司机们组织起来：单个司机对算法毫无议价能力，只有集体行动才构成真正的谈判筹码。应该趁此推动司机工会的合法化，把单价规则、抽成上限、账号封禁程序都摆上谈判桌，这比单日下线重要得多。",
+    "t_en": "I would support the drivers organizing. A single driver has no bargaining power against an algorithm; only collective action is real leverage. This is the moment to push for legal recognition of a drivers' union, and to put the pricing rules, the commission ceiling and the account suspension procedure on the table. That matters far more than one day offline."
+   },
+   {
+    "t": "我会劝他照常出车：平台降价多半是因为竞争加剧和供需变化，价格是市场信号。如果云驰的分成确实不合理，司机会流失到对手平台，算法自会修正；用集体行动对抗价格规律，最后可能两头落空。",
+    "t_en": "I would tell him to keep driving as usual. The price cut is mostly a result of stronger competition and shifting supply and demand; price is a market signal. If Yunchi's cut is genuinely unreasonable, drivers will drift to rival platforms and the algorithm will correct itself. Fighting the law of price with collective action may end up losing on both fronts."
+   },
+   {
+    "t": "我会主张监管介入规则本身：要求平台公开派单与计价算法逻辑、设定抽成上限、封号前须人工申诉复核。司机可以接受市场波动的收入，但不能接受连规则都看不见的黑箱——这是数字时代的劳动保护。",
+    "t_en": "I would argue for regulators to step into the rules themselves: require platforms to disclose the logic of their dispatch and pricing algorithms, set a ceiling on commission, and require human review on appeal before an account is suspended. Drivers can accept income that moves with the market, but not a black box whose rules they cannot even see. This is labor protection for the digital age."
+   },
+   {
+    "t": "我会建议司机们做长线打算：把这次下线当作一次表态，但真正的出路是积累议价数据——行程成本、时薪、事故率——用平台式的工具反向组织信息，让每一轮博弈都建立在证据上，而非情绪上。",
+    "t_en": "I would advise the drivers to think long term. Treat this offline action as a statement, but the real way out is building up bargaining data: trip costs, hourly earnings, accident rates. Use platform-style tools to organize information in reverse, so that every round of negotiation rests on evidence rather than emotion."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 632,
+  "scene": "你在一家医疗器械公司带华东区销售团队。老王一个人扛着全组近四成的营收，几家三甲医院的关系牢得像固定资产；但两年里先后有五名新人从他组里离职，离职面谈记录里反复出现同一个词：羞辱。他没打过人，没违反员工手册任何一条，只是把最难啃的活丢给新人，再当着全组的面嘲笑结果。月底是述职会，总部给的口径是看结果。另外两名组长私下说：再不动他，我们还得接着招人。",
+  "scene_en": "You lead the east China sales team at a medical device company. Lao Wang alone carries nearly forty percent of the group's revenue, and his relationships with several top-tier hospitals are as fixed as capital assets. Yet five new hires have left his team in two years, and the same word keeps appearing in exit interviews: humiliation. He has never hit anyone and has broken no line of the employee handbook; he simply gives newcomers the hardest work and then mocks the results in front of the whole team. The monthly review is at the end of the month, and head office's line is that results are what count. The other two team leads say privately that if nothing is done about him, they will be hiring again.",
+  "options": [
+   {
+    "t": "我会给他一次明确而书面的整改：指出具体行为、配三个月沟通训练、再犯就转到不带人的单兵岗位。业绩是团队这个舞台替他搭出来的，舞台上怎么待人，不能由业绩豁免。",
+    "t_en": "I would give him one clear, written improvement plan: name the specific behaviour, attach three months of communication coaching, and move him to an individual role with no reports if it happens again. His results were built on the stage the team set for him, and how he treats people on that stage cannot be excused by results."
+   },
+   {
+    "t": "我会保他不动。公司付钱买的是结果，不是性格；一个成年新人因为被说两句就走，招聘环节本该问清抗压。换掉最强产出者，损失分摊到全组人的奖金池上，谁替那两名组长补。",
+    "t_en": "I would keep him as he is. The company pays for results, not personality; if a grown adult newcomer leaves because of a couple of remarks, the hiring process should have tested resilience. Replacing the strongest producer spreads the loss across everyone's bonus pool, so who is going to make that up for the two team leads?"
+   },
+   {
+    "t": "我会向总部申请把他转成独立的战略客户经理：留住他的关系和收入，同时让他不再站在新人职业入口的那个位置上。管理权是可以没有的，产出不必跟着一起赔进去。",
+    "t_en": "I would ask head office to move him into an independent strategic accounts role: keep his relationships and his revenue while taking him out of the position at the entry gate for newcomers. Line management is something you can do without; output need not be lost along with it."
+   },
+   {
+    "t": "我会先算一笔账摆进述职报告：两年五任新人，招聘费、三个月培训期的沉没成本、客户关系的交接损耗、上一位接手者重新爬坡的时间。说服他的上级不需要讲道理，账单就够。",
+    "t_en": "I would put the numbers into the review report first: five new hires in two years, recruitment costs, the sunk cost of the three-month training period, the loss on handing over client relationships, and the ramp-up time for the last person who took over. Persuading his manager does not need an argument; the bill is enough."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 656,
+  "scene": "一家互联网创业公司盛行「996」加班文化，老板在晨会上说年轻人就该拼搏、公司也会发加班费。已婚带娃的员工苦不堪言，单身员工倒觉得能多赚。这关乎「奋斗回报」与「劳工休息权」之间的持续拉扯。，两种诉求都有人撑腰，协调起来格外费劲。",
+  "scene_en": "An internet startup runs on a 996 culture of nine to nine, six days a week, and the boss tells the morning meeting that young people should strive and that the company does pay overtime. Employees with spouses and children are miserable; single colleagues rather like the extra money. This is the running tug-of-war between reward for hard work and the right to rest, and each claim has its backers, which is exactly why reconciling them is so hard.",
+  "options": [
+   {
+    "t": "我支持适度拼搏，只要公司真给足加班费、不强制，多劳多得、年轻时候多存点钱也挺好。",
+    "t_en": "I support hustling if the overtime pay is real and not coerced. More work, more pay — good for saving young."
+   },
+   {
+    "t": "我反对强制长时间加班，劳动法保障休息权，用加班换产出是透支人，公司该守住底线。，说到底还是更合我的脾气。",
+    "t_en": "I oppose forced long hours. Labor law protects rest; trading hours for output burns people out. Firms must hold the line."
+   },
+   {
+    "t": "我主张由工会代表和资方谈工时与报酬，集体议价比个人单挑老板有底气也更有谈判力。，照这个思路走最省心。",
+    "t_en": "I want unions to negotiate hours and pay with management. Collective bargaining beats facing the boss alone."
+   },
+   {
+    "t": "我认为政府应立法明确最长周工时并严查违规，光靠员工个人维权实在太弱势了。，于情于理我都站这边。",
+    "t_en": "The government should cap weekly hours by law and enforce it. Individual complaints are too weak alone."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 657,
+  "scene": "某零售企业上线算法排班与考核系统，员工每单、每步都被实时打分，排名末位者自动减薪。员工抱怨不知道评分标准、申诉无门，管理层称数据最客观。这触及「效率至上」与「算法透明」的矛盾。，不同居民各有各的难处，最后怎么平衡仍没有标准答案。",
+  "scene_en": "A retail company has brought in algorithmic scheduling and appraisal. Every order an employee handles and every movement they make is scored in real time, and whoever ranks at the bottom takes an automatic pay cut. Staff complain that they do not know what the scoring criteria are and that there is no way to appeal. Management says the data are the most objective thing there is. The clash is between efficiency above all and the demand that an algorithm be transparent.",
+  "options": [
+   {
+    "t": "我支持数据考核，算法不看人情、标准统一，比主管凭印象打分公平，效率也明显更高。，这最贴合我一贯的想法。",
+    "t_en": "I support data scoring — algorithms ignore favoritism and apply uniform standards, fairer and more efficient than managers' impressions."
+   },
+   {
+    "t": "我反对黑箱算法，评分逻辑不公开就该有人工复核通道，员工有权知道为什么被扣分。，我觉得这样最说得通。",
+    "t_en": "I oppose black-box algorithms. If the logic is hidden there must be human review; workers deserve to know why points are docked."
+   },
+   {
+    "t": "我认为员工必须能查看自己的评分并提起申诉，过程透明才能让人服气，不能系统说了算。",
+    "t_en": "Workers must see their scores and appeal. Transparency earns trust; the system alone can't be final."
+   },
+   {
+    "t": "我主张政府把算法纳入监管，要求企业披露考核模型、防歧视，别让机器替人做裁断。，这是我更认可的出路。",
+    "t_en": "Government should regulate algorithms, forcing firms to disclose models and prevent bias. Machines shouldn't decide fates."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 658,
+  "scene": "一家制造厂因订单季节性波动，想用劳务派遣工替代部分正式工以压低人力成本、灵活调配。正式工担心被边缘化，派遣工则看重能进门工作。这是「用工灵活」与「就业稳定」之间的现实取舍。，支持和反对的声音都不少，社区内部一时难以形成共识。",
+  "scene_en": "A manufacturing plant, facing seasonal swings in orders, wants to replace some permanent staff with agency workers in order to cut labor costs and adjust staffing flexibly. The permanent workers worry about being pushed to the margins, while the agency workers value simply getting a foot in the door. This is the real trade-off between flexibility in hiring and stability of employment. There are plenty of voices on both sides, and the community cannot form a consensus for now.",
+  "options": [
+   {
+    "t": "我支持灵活用工，订单淡旺季明显，派遣能降本保竞争力，企业活下来大家才有活干。，权衡之下也只能这么选。",
+    "t_en": "I support flexible staffing. With seasonal orders, dispatch cuts costs and keeps the firm competitive — survival helps everyone."
+   },
+   {
+    "t": "我反对滥用派遣，正式工与派遣工干一样的活却不同权，应保障劳动者稳定的就业。，说到底还是更合我的脾气。",
+    "t_en": "I oppose dispatch abuse. Same work, different rights erodes stability; workers deserve secure employment."
+   },
+   {
+    "t": "我主张允许派遣，但立法要求同工同酬、设转正比例，别让它变成廉价用工的漏洞。，照这个思路走最省心。",
+    "t_en": "Allow dispatch, but mandate equal pay and conversion quotas by law, so it isn't a cheap-labor loophole."
+   },
+   {
+    "t": "我认为用派遣还是正式工是企业自主经营权，市场会自然淘汰那些用工不合理的公司。，于情于理我都站这边。",
+    "t_en": "Whether to use dispatch is managerial discretion; the market will punish firms with bad labor models."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 659,
+  "scene": "远程办公普及后，一家公司要求居家员工装上监控软件，实时记录屏幕活动、统计键盘鼠标轨迹，称是为了保证效率。员工觉得家里被安了眼睛，管理层说数据只用于考核。这是「管理效率」与「居家隐私」的张力。，各方都拿得出道理，真要落定却谁也说服不了谁。",
+  "scene_en": "Now that remote work is common, one company requires home-based staff to install monitoring software that logs screen activity in real time and counts keyboard and mouse movements, saying it is to guarantee efficiency. Employees feel a camera has been installed in their home; management says the data is used only for appraisal. This is the tension between managerial efficiency and privacy at home. Everyone can make a case, yet once it comes to actually deciding, no one can convince anyone else.",
+  "options": [
+   {
+    "t": "我支持装监控，居家容易摸鱼，公司付薪水有权知道产出过程，不然远程就是钻空子。，这最贴合我一贯的想法。",
+    "t_en": "I support monitoring. Remote work invites slacking; the firm paying wages deserves to see the process."
+   },
+   {
+    "t": "我反对，家是私人空间，屏幕监控侵犯生活隐私，考核看结果就够了，别越界。，我觉得这样最说得通。",
+    "t_en": "I oppose it. Home is private; screen monitoring invades life. Judge by results, not by surveillance."
+   },
+   {
+    "t": "我倾向只看交付成果、不盯过程，给员工安排和节奏的自主权，效率反而更高。，毕竟现实里只能两害相权。",
+    "t_en": "I'd judge deliverables, not process, giving staff autonomy over schedule — that lifts productivity."
+   },
+   {
+    "t": "我主张员工代表和公司协商出监控的边界清单，哪些可记、哪些禁区，白纸黑字定下来。，这是我更认可的出路。",
+    "t_en": "Worker reps and the firm should negotiate a boundary list of what's monitored and what's off-limits, in writing."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 660,
+  "scene": "不少招聘启事写明「35岁以下优先」，中年求职者投简历石沉大海。年轻HR说这是经验与成本的权衡，被拒的求职者觉得是年龄歧视。这关乎「用人自主」与「就业公平」之间的冲突。，利弊明摆在面前，怎样取舍成了绕不开的现实难题。",
+  "scene_en": "Plenty of job adverts say under thirty-fives preferred, and middle-aged applicants send their CVs into silence. Younger recruiters call it a trade-off between experience and cost; the people turned down call it age discrimination. It is a conflict between an employer's freedom to choose whom to hire and fairness in the labour market, and the costs of the two positions fall on very different people.",
+  "options": [
+   {
+    "t": "我理解企业自主，35岁以上薪资预期高、家庭牵绊多，用人成本考量其实很现实。，权衡之下也只能这么选。",
+    "t_en": "I get employer discretion. Over-35 candidates expect higher pay and have family ties — cost is a real factor."
+   },
+   {
+    "t": "我反对年龄划线，这是赤裸裸的歧视，应立法禁止、设举报通道保障公平。，说到底还是更合我的脾气。",
+    "t_en": "I oppose age caps — outright discrimination. Ban them by law with reporting channels for fairness."
+   },
+   {
+    "t": "我认为市场会自然淘汰偏见，靠年龄筛人的公司留不住人，长远来看会吃亏。，照这个思路走最省心。",
+    "t_en": "The market punishes bias; firms filtering by age lose talent and suffer long-term."
+   },
+   {
+    "t": "我主张员工组织起来监督招聘、对明显歧视的岗位发起举报，用集体力量施压。，于情于理我都站这边。",
+    "t_en": "Workers should organize to monitor hiring and report blatantly discriminatory postings, applying collective pressure."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 816,
+  "scene": "你所在公司宣布下个月起将在所有远程员工的电脑上安装键盘记录和定期截屏软件，理由是远程工作后产出指标下降。一些同事认为这是在家工作的代价；其他人感觉这把他们的家庭办公室变成了监控区，摧毁了信任。管理层说数据只在绩效出现警示时才会审查，但政策平等适用于所有人。你可以选择回办公室全职工作以避开监控，但那意味着更长的通勤和更少的家庭时间。做出选择的截止日期是周五。",
+  "scene_en": "Your company has announced it will install keystroke-logging and periodic screenshot software on all remote employees' computers starting next month, citing productivity concerns after a drop in output metrics. Some colleagues accept it as the price of working from home; others feel it turns their home offices into surveillance zones and destroys trust. Management says the data will only be reviewed if performance flags appear, but the policy applies to everyone equally. You have the option to return to the office full-time to avoid monitoring, but that would mean a longer commute and less family time. The deadline to choose is Friday.",
+  "options": [
+   {
+    "t": "我会接受监控并继续远程工作；公司为我的时间付费，有权核实生产力，如果我勤奋工作就没什么可隐藏的。",
+    "t_en": "I would accept the monitoring and stay remote; the company pays for my time and has a right to verify productivity, and I have nothing to hide if I am working diligently."
+   },
+   {
+    "t": "我会拒绝安装软件并回办公室；在我自己家里进行监控跨越了我不愿接受的界限，即使这意味着通勤时间和灵活性减少。",
+    "t_en": "I would refuse the software and return to the office; surveillance in my own home crosses a line I am not willing to accept, even if it costs me commute time and flexibility."
+   },
+   {
+    "t": "我会推动集体协商方式：团队协商基于成果的指标而非监控，衡量交付物而不是按键。",
+    "t_en": "I would push for a collective bargaining approach: the team negotiates outcome-based metrics instead of surveillance, measuring deliverables rather than keystrokes."
+   },
+   {
+    "t": "我会寻找另一份基于信任的远程工作政策；市场提供替代选择，我宁愿用脚投票，也不愿接受我觉得有损尊严的条件。",
+    "t_en": "I would look for another job with a more trust-based remote policy; the market offers alternatives, and I would rather vote with my feet than accept conditions I find demeaning."
+   },
+   {
+    "t": "我还没决定；两个选项都有实际的代价，我还在权衡。",
+    "t_en": "I haven't decided yet; both options have real trade-offs and I am still weighing them."
+   }
+  ]
+ },
+ {
+  "id": 851,
+  "scene": "你是一家软件公司人事委员会的成员。上季度生产力下滑，首席运营官提议为全体 2000 名员工部署一套分析工具，记录键盘活动、会议发言时长和日程执行情况，并生成团队排名仪表盘。团队主管们意见分歧：有人认为数据能暴露员工一直隐瞒的超负荷问题，也有人认为这会成为毒化信任的监控层。你必须在表决前表态。",
+  "scene_en": "You sit on a software company's people committee. Productivity dipped last quarter, and the COO proposes deploying an analytics tool that logs keyboard activity, meeting speaking time, and calendar discipline for all 2,000 employees, with a dashboard ranking teams. Team leads are split: some argue the data would expose overload that workers have been hiding; others say the tool will become a surveillance layer that poisons trust. You must state your position before the vote.",
+  "options": [
+   {
+    "t": "我会全面部署这套工具：跨团队可比的数据是弄清谁真正超负荷、谁在搭便车的唯一办法，公平要靠量化来维持。",
+    "t_en": "I would deploy the tool in full: comparable data across teams is the only way to find out who is genuinely overloaded and who is coasting, and fairness runs on measurement."
+   },
+   {
+    "t": "我支持部署，但前提是原始活动数据只由员工本人掌握，管理者只能看到聚合的负荷指标，而非个人排名。",
+    "t_en": "I would support it only if raw activity stays with the employee and managers see aggregated load indicators instead of individual rankings."
+   },
+   {
+    "t": "我会否决这个方案，改为让各团队自定产出目标并在公开复盘会上检视进展，用结果而非按键来评价。",
+    "t_en": "I would vote it down and instead ask each team to set its own output goals and review progress in open retrospectives, keeping judgment on results rather than keystrokes."
+   },
+   {
+    "t": "我会推动全体员工投票决定，并先公开该工具的完整说明文档：被衡量的人应当自己定规则。",
+    "t_en": "I would push the decision to a staff-wide vote with the tool's full documentation published first: the people being measured should set the terms."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 871,
+  "scene": "一家 1200 人的会计师事务所收到员工理事会请求：全薪试行四天工作制。合伙人模型的预测两极分化——要么营收下滑 4%，要么生产率提升 10%，完全取决于会议与交接流程如何重构。两家各占营收五分之一的客户已放话：响应变慢就转移账户。你是董事会成员，必须做出决定。",
+  "scene_en": "A 1,200-person accountancy firm is asked by its staff council to trial a four-day week at full pay. The partners' model predicts either a 4% revenue dip or a 10% productivity gain, depending entirely on how meetings and handovers are redesigned. Two clients, each a fifth of revenue, have already said they will move accounts if response times slip. You sit on the board and must decide.",
+  "options": [
+   {
+    "t": "我会批准为期一年的试行并配套流程重构项目：如果生产率机制是真的，数据会证明，而人才争夺的成本已经计入。",
+    "t_en": "I would approve the one-year trial with the redesign program attached: if the productivity mechanism is real, the data will show it, and the war for staff is already priced in."
+   },
+   {
+    "t": "我会婉拒并改提四天压缩 40 小时方案：同样的工时、同样的客户覆盖，不拿公司五分之一的营收做实验。",
+    "t_en": "I would decline and offer a compressed 40-hour four-day option instead: same hours, same client coverage, no revenue experiment with a fifth of the firm at stake."
+   },
+   {
+    "t": "我会只在一家 150 人的办公室试行，按实测结果扩面，让两家锚定客户完全不受实验影响。",
+    "t_en": "I would run the trial in one 150-person office only and expand by measured results, protecting the two anchor clients from any experiment."
+   },
+   {
+    "t": "我会不试验直接永久推行：知识工作者实际的有效工作日本就不足四天，假装不是这样只是让日历虚胖。",
+    "t_en": "I would approve it permanently without a trial: knowledge workers already average fewer than four productive days, and pretending otherwise just pads calendars."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 893,
+  "scene": "你所在团队连续两个月加班到深夜赶项目，主管暗示这是「奋斗期」、不提倡请假。你本人开始失眠，家庭时间也被挤占。",
+  "scene_en": "Your team has worked late into the night for two straight months on a project, and your supervisor hints this is a 'grind period' where leaves are discouraged. You have started losing sleep and your family time is squeezed.",
+  "options": [
+   {
+    "t": "我会在一对一里和主管摊开自己的负荷和睡眠问题，提议重新排期或加人手，先把进度谈清楚。",
+    "t_en": "I would lay out my workload and sleep problem in a one-on-one and propose rescheduling or more staff, getting the timeline clear first."
+   },
+   {
+    "t": "我接受这段高强度，但会留存工时记录，若身体出问题就拿证据主张加班补偿，先保住项目再说。",
+    "t_en": "I would accept the intensity but keep timesheets, and if my health breaks I would use the evidence to claim overtime pay — finish the project first."
+   },
+   {
+    "t": "我带头在部门里提议设「无会无加班日」和调休制度，让大家都能喘口气，靠集体约定减压。",
+    "t_en": "I would lead a proposal for a 'no-meeting no-overtime day' and comp-time rules so everyone can breathe, easing pressure by collective agreement."
+   },
+   {
+    "t": "我直接按合同工时上下班，到点就走、必要的事次日处理，把边界守在纸面约定上。",
+    "t_en": "I would simply work the contracted hours and leave on time, handling leftover tasks next day, holding the boundary the contract sets."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 894,
+  "scene": "公司新来了一位能力很强但沟通风格很冲的同事，常在会议上直接否定别人的方案。你和他要合作一个重要交付，担心摩擦影响结果。",
+  "scene_en": "A highly capable but blunt new colleague frequently shoots down others' plans in meetings. You must collaborate with him on an important deliverable and worry friction will hurt the result.",
+  "options": [
+   {
+    "t": "我会私下约他聊聊工作习惯，说清楚我看重直说但希望先听完整再判断，把合作方式提前对齐。",
+    "t_en": "I would privately chat with him about working style, saying I value frankness but prefer hearing the full picture first, aligning our approach early."
+   },
+   {
+    "t": "我向主管申请调整分工，让各自负责独立模块、减少正面碰撞，用结构避开性格冲突。",
+    "t_en": "I would ask the supervisor to split responsibilities into independent modules to reduce clashes, using structure to avoid personality conflict."
+   },
+   {
+    "t": "我发起团队内部的「反馈公约」，约定提意见先复述对方要点再给建议，靠规则把沟通过程理顺。",
+    "t_en": "I would launch a team 'feedback pact' — restate the other's point before advising — smoothing communication through rules."
+   },
+   {
+    "t": "我忍住不快、照他的节奏配合把交付做好，个人情绪先放一边，结果比相处重要。",
+    "t_en": "I would swallow my annoyance and match his pace to finish well, setting personal feeling aside — results matter more than rapport."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 974,
+  "scene": "你所在的软件公司试行四天工作制，薪资不变，周五全公司休息。三个月后产品团队的交付没有下滑，缺陷率反而降了；但客服团队因为客户仍按五天在线，排班变得吃紧，两个人已经提出离职。管理层要决定是全员保留、退回五天，还是按团队分设。",
+  "scene_en": "Your software company has piloted a four-day week at unchanged pay, closing on Fridays. Three months in, the product team's delivery holds steady and defect rates have fallen, but customer support is stretched because clients still expect five days of coverage, and two staff have already resigned. Management must decide whether to keep it company-wide, revert to five days, or let each team choose.",
+  "options": [
+   {
+    "t": "我支持全员保留四天，客服可以加人或错峰排班，一个团队的困难不该让整个制度倒退。客服缺的是人手，不是制度出了问题，先把排班补上再谈结论。",
+    "t_en": "I'd keep four days company-wide with extra support staff or staggered shifts — one team's strain shouldn't roll back the whole policy. Support is short of people, not proof the policy failed; fix the roster before drawing conclusions."
+   },
+   {
+    "t": "我认为该退回五天，客户的服务时效比员工的休息安排更要紧，客服的流失已经说明问题。客户周五找不到人，订单就会转到随叫随到的供应商那里去。",
+    "t_en": "I'd revert to five days — clients' response times matter more than how rest days are arranged, and the support resignations show the cost. If clients can't reach anyone on Friday, orders move to a supplier who answers."
+   },
+   {
+    "t": "我倾向按团队分设，产品四天、客服五天，谁的业务节奏适合哪种就自己选。产品能四天，是因为交付按季度算；客服按小时算，节奏本来不同。",
+    "t_en": "I'd let each team choose — four days for product, five for support — according to its own workflow. Product can do four days because delivery is quarterly; support runs on the hour, a different rhythm."
+   },
+   {
+    "t": "我想要一份三个月的交付、缺陷和离职率数据，再拿数据投票决定去留。两个团队的数据放在一起看，才分得清是制度问题还是排班问题。",
+    "t_en": "I'd want three months of delivery, defect, and attrition data, then vote on whether to keep it. Seeing both teams' data side by side separates a policy problem from a scheduling one."
+   },
+   {
+    "t": "我建议客服改四天但延长单日工时，客户覆盖不掉，员工也能多休一天，排班上要留交接时间。早上八点到晚上七点，中间留一小时交接，能覆盖大部分客户来电。",
+    "t_en": "I'd suggest four days for support with longer daily hours and a handover window — coverage holds and staff still gain a day. Eight to seven with an hour for handover covers most inbound calls."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 995,
+  "scene": "你所在的工厂准备上一条自动化产线，能替代三十个装配岗位。厂方承诺不裁员，把相关工人转到质检和仓储岗，但新岗位工资低两成，且需要重新培训三个月，培训期只发基本工资。受影响的人里，四十岁以上的占了其中一半，且多数只做过装配一道工序。",
+  "scene_en": "Your factory is installing an automated line that replaces thirty assembly jobs. Management promises no layoffs and offers transfers to quality-control and warehouse roles, but those pay twenty percent less, require three months of retraining, and pay only base wages during training. Half of the affected workers are over forty, and most have only ever done a single assembly step.",
+  "options": [
+   {
+    "t": "我支持工会的要求，转岗不该顺带降薪，这不是工人自己选的，应该保住原工资。三十个人背后是三十个家庭，一个月少八百块，房贷就紧巴巴。",
+    "t_en": "I back the union — a transfer shouldn't come with a pay cut the workers didn't choose; prior wages should hold. Thirty workers mean thirty households; 800 less a month makes the mortgage tight."
+   },
+   {
+    "t": "我接受转岗降薪，岗位变了薪资跟着岗位走是常态，先留在厂里比出去找工作稳。外面同类的装配岗今年招得少，四十岁出去投简历基本没回音。",
+    "t_en": "I'd accept the lower pay — when the job changes, pay following the job is normal; staying in the plant beats job-hunting. Assembly openings are scarce this year; résumés from forty-year-olds get no reply."
+   },
+   {
+    "t": "我提议设置三年过渡补贴，每年递减，培训期按八折发薪，让转岗的人有时间适应。培训三个月只发基本工资，等于三个月少拿四成，家里顶不住。",
+    "t_en": "I'd propose a three-year transition subsidy tapering annually, with eighty-percent pay during training, giving transferees time to adjust. Three months at base pay means a forty-percent cut for a quarter, which families can't absorb."
+   },
+   {
+    "t": "我想要一份被替代岗位员工的年龄和技术分布，四十岁以上的该有单独的转岗安排。老张今年四十九，让他重新学看图纸，比年轻人慢得多。",
+    "t_en": "I'd want the age and skills breakdown of displaced workers — those over forty need a separate transfer arrangement. Lao Zhang is forty-nine; relearning to read blueprints takes him far longer than the younger workers."
+   },
+   {
+    "t": "我担心培训三个月后新岗位又被自动化，要求厂方先给出五年内的岗位规划再签字。去年刚买的检测设备，要是三年后又换机器，我们这些人的手艺白学。",
+    "t_en": "I worry the new roles get automated within a few years and would ask for a five-year staffing plan before signing. The inspection gear was bought last year; if it's replaced in three years, our new skills are wasted."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1022,
+  "scene": "你所在的三百人公司上线了 AI 简历初筛，招聘周期从六周缩到九天。有落选者比对后发现，简历里有两年职业空窗的申请者得分系统性偏低，而拒信是模板自动生成的，没有联系方式。",
+  "scene_en": "Your 300-person company switched to AI screening of resumes, cutting the hiring cycle from six weeks to nine days. Rejected applicants who compared notes found that candidates with a two-year employment gap scored systematically lower, and the rejection letters are auto-generated templates with no contact details.",
+  "options": [
+   {
+    "t": "我会保留系统，但公开打分维度，并给每个落选者一条人工申诉通道。效率值得要，但一个没人能问询的决定，不配替人关门。",
+    "t_en": "I would keep the system but publish the scoring dimensions and give every rejected applicant a human appeal channel. The efficiency is worth having, but a decision nobody can question should not be shutting doors on people."
+   },
+   {
+    "t": "我会扩大使用范围。九天完成初筛意味着候选人不用边等边耗，空窗期打分偏差可以通过调参修正，总体上它比疲劳的招聘专员更稳定。",
+    "t_en": "I would expand its use. A nine-day screening round means candidates stop burning savings while they wait; the gap-scoring bias can be tuned out, and overall the model is more consistent than a tired recruiter."
+   },
+   {
+    "t": "我会退回人工初筛。筛简历本来就是这个规模公司养得起的人力成本，为省两周把判断权交给看不懂空窗期的模型，账算不过来。",
+    "t_en": "I would go back to human screening. Reading resumes is a labor cost a company this size can afford; trading two weeks for a model that cannot read an employment gap is a bad deal."
+   },
+   {
+    "t": "我会让 AI 只做候选池排序，任何拒绝决定必须由一名招聘人员签字负责。机器可以排队，但关门的动作得由人来做，出了错也有名有姓可追。",
+    "t_en": "I would let the AI only rank the candidate pool, with every rejection signed off by a named recruiter. The machine may line people up, but the door must be closed by a person, so that when it errs there is someone to answer."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1052,
+  "scene": "你国四家企业的四天工作制试点满一年：产出持平，离职率下降 22%，客户投诉上升 8%。工会联盟推动立法全面推广，雇主协会要求保持自愿。",
+  "scene_en": "A one-year four-day-workweek pilot across four companies in your country ended with output flat, attrition down 22%, and customer complaints up 8%. The union federation is pushing legislation to expand it nationally; the employers' association wants it voluntary.",
+  "options": [
+   {
+    "t": "我会立法推广。产出持平说明这五分之一的工时本来就被磨掉了，离职率降两成是真金白银的招聘成本省了下来。",
+    "t_en": "I would legislate the rollout. Flat output means that fifth of the hours was being ground away anyway, and a 22% drop in attrition is recruiting costs saved in real money."
+   },
+   {
+    "t": "我会保持自愿。四家企业的样本决定不了千万家公司的排班，四天制在客户密集的行业就是另一笔账，立法一刀切会把弹性也切掉。",
+    "t_en": "I would keep it voluntary. Four companies cannot set the schedule for thousands of firms; in client-heavy industries four days is a different ledger, and a blanket law cuts away flexibility along with hours."
+   },
+   {
+    "t": "我会按行业集体谈判推进，立法只定框架。矿山和广告公司的四天不是同一种四天，让离排班最近的人谈出各自的版本。",
+    "t_en": "I would advance it through sector-level collective bargaining, with legislation setting only the frame. Four days in a mine and four days in an ad agency are not the same four days; let those closest to the schedule negotiate their versions."
+   },
+   {
+    "t": "我会不干预工时安排。想四天的人换四天的岗位，想五天钱的人留着五天的岗位，劳动力市场自己会分岔，不需要法律替所有人选一条。",
+    "t_en": "I would leave working hours alone. People who want four days take four-day jobs, people who want five days of pay keep five-day jobs, and the labor market forks on its own — no statute needed to pick a lane for everyone."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1091,
+  "scene": "你在同一家物流仓库的两份工作之间进入终面。合同 A 提供固定月薪，轮班安排提前两周公布；合同 B 底薪更高，但排班与时薪由需求预测算法决定：预测高峰日你能多赚六成，清淡日你可能在岗两小时后就被无偿打发回家。已在 B 合同上的两位同事说，他们的月收入在宽裕和勉强糊口之间来回摆动。",
+  "scene_en": "You have reached the final round for two jobs at the same logistics warehouse. Contract A offers a fixed monthly wage with rotating shifts announced two weeks ahead. Contract B pays a higher base rate but ties your schedule and hourly pay to a demand-prediction algorithm: on forecast peak days you can earn sixty percent more, on quiet days you are sent home unpaid after two hours. Two coworkers already on Contract B say their monthly income swings between comfortable and barely enough.",
+  "options": [
+   {
+    "t": "我会签固定合同。能提前知道下个月赚多少钱，我才能安排房租、还款和家里的事；高峰溢价听着诱人，但收入的波动风险最后都压在了最没有议价能力的员工身上。",
+    "t_en": "I would sign the fixed contract. Knowing what next month pays is what lets me plan rent, loan payments, and family obligations; the peak-hour premium sounds attractive, but the income risk ends up carried by the workers with the least bargaining power."
+   },
+   {
+    "t": "我会选算法合同并全力冲刺。我年轻、没养家，高峰日多赚六成正是我需要的；波动是我自己算过账之后愿意承担的成本，赌输了也由我自己收拾。",
+    "t_en": "I would take the algorithm contract and push hard. I am young with no dependents, and a sixty percent premium on peak days is exactly what I need; the volatility is a cost I have priced in and would bear myself."
+   },
+   {
+    "t": "两份合同我都不会只看文字就签，会先联合同事要求公司公开算法定价与派单规则。规则不透明，所谓溢价随时可以改口径；先有可核查的标准，再谈选哪一份。",
+    "t_en": "I would not sign either contract on paper alone; I would first join coworkers in demanding the company publish its pricing and dispatch rules. Without transparent criteria the promised premium can be redefined at any time; verifiable standards come before choosing."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1111,
+  "scene": "你所在的物流公司上线了一套 AI 系统，通过扫描记录、摄像头画面与任务计时持续为仓库员工打分。每周五得分最低的一成员工会自动收到警告信，分数同时进入晋升与排班决策。工会要求公司公开打分标准，并保证每位员工能在四十八小时内向人工复核员申诉。管理层回应称，算法比主管的个人印象更公平，公开标准会让部分员工钻空子，而四十八小时申诉权会让基层主管不堪重负。你被同事推选为谈判中的员工代表。",
+  "scene_en": "The logistics company you work for has rolled out an AI system that scores warehouse staff continuously from scanner logs, camera feeds and task timers. Every Friday the lowest-scoring decile automatically receives warning letters, and the scores feed into promotion and shift assignments. The union demands that the scoring criteria be published and that every worker be able to appeal to a human reviewer within 48 hours. Management replies that the algorithm is more even-handed than supervisor intuition, that exposing the criteria would let some staff game the system, and that a 48-hour appeal right would swamp the floor managers. You have been elected as one of the worker representatives in the negotiation.",
+  "options": [
+   {
+    "t": "我会坚持工会的完整要求。看不见标准就谈不上申辩，打分依据必须公开，每个分数都要能在几天内找到人工复核。如果这会让系统慢下来，那是公司选择自动给人排名时就该承担的成本。",
+    "t_en": "I will hold firm on the union's full demand. Workers cannot contest what they cannot see, so the criteria must be published and every score appealable to a human within days. If that slows the system down, that is a cost the company accepted when it chose to rank people automatically."
+   },
+   {
+    "t": "我会劝工会接受这套系统。对所有人一视同仁的透明规则，反而比过去主管凭交情排班的做法更公平；至于把具体权重留在公司内部，我认为是换取这种一致性的合理代价。",
+    "t_en": "I will tell the union to accept the system. A transparent rule applied to everyone treats long-timers and newcomers alike, while supervisor discretion in the old days quietly favoured whoever got along with the shift lead. Keeping the exact weights internal is a reasonable trade for that consistency."
+   },
+   {
+    "t": "我会争取一个折中条款：公司公开它测量的维度和大致权重，但不公开模型本身；同时设立由两名员工和一名主管组成的申诉委员会，按月复核有争议的分数。一旦发现同一类错误反复出现，修正模型的举证责任就转到公司一方。",
+    "t_en": "I will push for a middle clause: the company publishes the categories it measures and their rough weights, but not the model itself, and an appeal board with two workers and one manager reviews contested scores monthly. If the board finds repeated errors, the burden shifts to the company to fix the model."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1142,
+  "scene": "一家有两千名员工的公司要在明年确定办公模式。数据显示，远程工作日的人均产出比办公室低百分之四，但离职率也低三成，招聘周期缩短了三分之一，且能招到通勤范围内招不到的人。管理层提案要求每周至少四天到岗，理由是新人带教、跨部门协调与突发问题处理在远程下明显变慢，内部调查里有六成主管同意。员工问卷则显示，若强制四天到岗，两成的人会开始找工作，其中以有幼儿照护需求和单程通勤超过一小时者为主。财务测算指出，每降低一个百分点的离职率，相当于每年省下一笔相当于三十人年薪的招聘与交接成本。",
+  "scene_en": "A company of two thousand must fix its working model for next year. Data show output per remote day is four percent lower, but attrition is thirty percent lower and hiring cycles a third shorter, and it reaches candidates beyond commuting range. Management proposes at least four days on site, arguing onboarding, cross-team coordination and firefighting visibly slow at a distance, with sixty percent of managers agreeing in an internal survey. The staff survey says a four-day mandate would push twenty percent to start looking, concentrated among those with childcare needs and commutes over an hour. Finance notes each point of attrition avoided saves recruitment and handover cost equal to thirty salaries a year.",
+  "options": [
+   {
+    "t": "我会要求四天到岗。产出差百分之四不是小数，而新人带教和跨部门协调慢下来的代价从来不出现在报表里；离职率可以通过管理改善，协作流失却很难补。",
+    "t_en": "I would require four days. Four percent output is not trivial, and the cost of slower onboarding and coordination never shows up in a report; attrition can be managed down, but lost coordination is hard to rebuild."
+   },
+   {
+    "t": "我会保住远程弹性。三成离职率差距换来的招聘与交接成本，比那百分之四产出更值钱；问题出在用远程方式重做带教流程，而不是把人叫回办公室。",
+    "t_en": "I would keep the flexibility. The hiring and handover cost implied by thirty percent lower attrition is worth more than four percent of output; the task is rebuilding onboarding for remote work, not calling people back."
+   },
+   {
+    "t": "我会按岗位分：需要密集协作与带教的岗位四天到岗，独立交付型岗位自主选择，并把选择结果与团队产出一起公开，让安排自己收敛。",
+    "t_en": "I would split by role: four days for roles needing heavy coordination and mentoring, free choice for independent delivery roles, and publish the choices alongside team output so the arrangement converges on its own."
+   },
+   {
+    "t": "我会把决定权交给团队：公司只定结果指标和会议底线，由各团队自己投票决定到岗天数，代价与收益都由这个团队承担。",
+    "t_en": "I would hand the decision to teams: the company sets outcome metrics and a floor for meetings, each team votes its own on-site days, and that team carries both the costs and the gains."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1182,
+  "scene": "一家有两千名员工的公司要求从下月起每周到办公室四天，此前三年是全员远程。管理层引用的内部数据显示，新员工在前六个月的平均上手时间比疫情前长了五周，跨部门项目的延期率上升；员工调查则显示，通勤单程超过五十分钟的人中有六成在考虑离职，其中女性与有学龄子女者比例更高。人事部估算，如果这批人真的走掉，补招与培训成本约为年营收的百分之二。",
+  "scene_en": "A company of two thousand staff will require four days a week in the office from next month, after three years fully remote. Management cites internal data: new hires take five weeks longer to get up to speed than before the pandemic, and cross-team projects miss deadlines more often. The staff survey shows six in ten of those with commutes over fifty minutes are considering leaving, disproportionately women and parents of school-age children. HR estimates replacing them would cost about two percent of annual revenue.",
+  "options": [
+   {
+    "t": "我会执行四天到岗。新人上手慢五周这件事，远程会议解决不了，因为缺的是坐在旁边看别人怎么处理一个临时问题的那部分；公司不能为了留住一部分人，让每一批新人都靠自学摸索流程。",
+    "t_en": "I'd enforce the four days. Five extra weeks for a new hire is not something video calls fix, because what is missing is sitting nearby while someone handles an unexpected problem; a company cannot let every new cohort teach itself the process in order to keep one group happy."
+   },
+   {
+    "t": "我会取消统一要求，让每个团队自己定：以季度为周期，由团队负责人根据项目节奏与成员住址安排到岗日，公司只考核交付。把到岗当成管理工具而不是纪律条款，才可能既保住协作又不把通勤五十分钟的人逼走。",
+    "t_en": "I'd drop the blanket rule and let each team set its own rhythm quarter by quarter, with the lead scheduling office days around project phases and where members live, and the company measuring delivery only. Treating attendance as a management tool rather than a disciplinary clause is how you keep collaboration without driving out anyone with a fifty-minute commute."
+   },
+   {
+    "t": "我会保留全员远程，把省下的租金投到协作工具与每季度一次的集中周：所有人飞到一个城市待五天，做规划、评审与招聘。面对面确实有价值，但一年四周的集中，比每周四天更能让人愿意飞。",
+    "t_en": "I'd stay fully remote and put the saved rent into collaboration tools plus one concentrated week each quarter, flying everyone to one city for five days of planning, review and hiring. Meeting in person does matter, but four weeks a year gives people a reason to travel that four days a week does not."
+   },
+   {
+    "t": "我会折中：每周两天核心日全员到岗，其余自选，并把通勤补贴与弹性上下班写进制度。我担心的是那五十分钟的通勤和接送孩子的时间冲突，到岗天数改不动这两件事；补贴与弹性正好对着它们。",
+    "t_en": "I'd compromise on two core days with everyone in, the rest optional, backed by a commute allowance and flexible start times. My worry is the fifty minutes each way and the school pickup, neither of which the number of days shifts; an allowance and flexibility address exactly those two."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1221,
+  "scene": "一家中型出口企业的工程团队要接三大洲的客户来电。一项法案拟禁止雇主在合同工时之外联系员工，仅在正式宣布紧急情况时例外，每违规一次按次罚款。管理层表示，公司最大的两个客户要求当天答复，若法案通过，两条产品线会转给海外合作方。工会分部支持法案，但希望为「带薪待命轮值」留出例外，理由是排进班表并照付报酬的夜间工作，与晚上十一点突然收到一条消息并不是同一件事。",
+  "scene_en": "A mid-sized exporter's engineering team answers client calls from three continents. A bill would bar employers from contacting staff outside contracted hours except in a formally declared emergency, with a fine charged per incident. Management says its two largest accounts expect same-day answers and that it would move two product lines to a contract partner abroad. The union branch backs the bill but wants a carve-out for paid on-call rotations, arguing that night work which is rostered and paid is not the same thing as a message at eleven at night.",
+  "options": [
+   {
+    "t": "我会支持不设例外的禁令。工时之外随时可被找到这件事，在工资里没有任何对价，成本落在有孩子或兼着第二份工的人身上；岗位如果真的需要夜间响应，就把夜班排进班表并照付报酬，而不是伸手进别人的晚上。",
+    "t_en": "I'd support the ban with no carve-out. Being reachable after hours is compensated nowhere in the salary, and the cost lands on whoever has children or a second job; if a role genuinely needs night response, the company should roster nights and pay for them rather than reach into someone's evening."
+   },
+   {
+    "t": "我会反对这项法案。工时与报酬本来就是合同要谈的内容，同一个团队里两个人的答案可能相反：一个人想要待命补贴，另一个人想要清静。用一条统一法定界线，等于把本来想选的那个选项从当事人手里拿走。",
+    "t_en": "I'd oppose the bill. Hours and pay are what a contract is for, and two people in the same team may want opposite answers: one wants the premium for being on call, the other wants silence. One statutory line removes the choice from whoever wanted it."
+   },
+   {
+    "t": "我会按工会的方案通过：允许待命轮值，但须提前一个月排班、每月至多六夜、按双倍计酬，且班表对全体员工可见。排进表并付了钱的可用状态是一种班次；不在表上的消息是侵占，两者能在规则里分开。",
+    "t_en": "I'd pass it with the union's carve-out: on-call rotations allowed if rostered a month ahead, capped at six nights a month, paid at double time, and visible to all staff. Availability that is scheduled and paid is a shift; a message that is not on the roster is an encroachment."
+   },
+   {
+    "t": "我会不走立法，交给行业集体谈判去定：各行业的雇主与工会协商响应时段与补偿标准，谈成的协议对整个行业生效。按行业谈出来的规则，比一套全国标准更容易同时适配医院的夜班和软件团队的发布周。",
+    "t_en": "I'd skip legislation and let sectoral bargaining set it: employers and unions in each industry negotiate response windows and compensation, and the deal binds the whole sector. Rules written per industry fit a hospital's night shift and a software team's release week better than one national standard."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1251,
+  "scene": "一家拥有二百六十家门店的零售连锁两年前改用算法排班，系统按逐小时的销售预测匹配人力。此后 34% 的班次在开始前不足七十二小时才公布，员工每周工时在相邻两周之间平均波动十一个小时。公司表示，该系统把加班成本压低了 19%。一项法案拟要求提前十四天公布班表、不足一天通知即取消的班次须支付四小时工资，并为愿意的员工提供最低周工时保障。",
+  "scene_en": "A retail chain of 260 stores moved to algorithmic scheduling two years ago. The system matches staffing to hourly sales forecasts. Since then, 34% of shifts are published with less than 72 hours' notice, and staff report average weekly hours fluctuating by 11 between one week and the next. The company says the system cut overtime costs by 19%. A bill would require 14 days' notice, payment for four hours for any shift cancelled with less than a day's notice, and a minimum weekly hours guarantee for staff who want one.",
+  "options": [
+   {
+    "t": "我会三项全通过。提前七十二小时才公布的班表，是一个没法安排托儿、上课或第二份工的一周；而那四小时的补偿，才让一次取消的成本落到造成它的一方身上。",
+    "t_en": "I'd pass all three. A schedule published 72 hours ahead is a week a person cannot plan childcare, a course or a second job around, and the four-hour payment is what makes a cancellation cost the company that caused it."
+   },
+   {
+    "t": "我会否决强制预告，保留预测排班。按上月平均值而不是明天天气预报排人的门店，会有人站在空荡的货架旁；省下的那 19% 加班费，本来就会从工资总额的别处扣回来。",
+    "t_en": "I'd refuse the notice mandate and keep the forecast system. A store that staffs to last month's average instead of tomorrow's weather forecast has people standing in an empty aisle; the 19% saved on overtime is money that otherwise comes out of the wage bill somewhere else."
+   },
+   {
+    "t": "我会强制十四天预告与四小时补偿，但把最低工时保障设为自愿加入，选择不加入的可得一笔溢价。同一家门店里的两个人，在这件事上想要的正好相反；给两人同一份合同的规则，会从其中一个人手里拿走选择。",
+    "t_en": "I'd mandate the 14 days and the four-hour payment, but make the minimum-hours guarantee opt-in with a pay premium for those who decline it. Two people in the same store want opposite things here, and a rule that gives both the same contract takes the choice from one of them."
+   },
+   {
+    "t": "我会要求公司把排班数据交给员工委员会，由它按门店设定预告期。一个全国统一的预告期，对旅游小镇的门店和写字楼旁的门店并不合适；而知道自己站在哪个柜台后面的人，是柜台里的那些人。",
+    "t_en": "I'd require the company to publish its scheduling data to a staff committee that can set the notice period per store. A single national notice period is wrong for a store in a tourist town and a store next to an office park; the people who know which one they work in are behind the counter."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1263,
+  "scene": "一家四百人的物流公司要装一套软件：记录按键、每十分钟截一次屏，并给每个员工的活动打分。管理层引用两个班组的数据——记录工时与完成工单之间存在 22% 的差额。员工指出，其中六十人接客服电话，打字本来就是断断续续的。服务商把九十天的截图存在公司自己控制的服务器上。",
+  "scene_en": "A 400-person logistics firm is installing software that logs keystrokes, takes a screenshot every ten minutes and scores each worker's activity. Management cites a 22% gap between logged hours and completed tickets in two teams. Staff point out that 60 of them handle customer calls, where typing is intermittent by nature. The vendor keeps 90 days of screenshots on a server the firm controls.",
+  "options": [
+   {
+    "t": "我会拒绝安装，改按产出管理：结案工单、差错率、每百通电话的投诉数。一张截图只能说明有人在键盘前，不能说明托盘按时发出去了；决定薪酬的指标，应该是客户能感受到的那个。",
+    "t_en": "I'd refuse it and manage by output instead: tickets closed, errors, complaints per hundred calls. A screenshot shows that someone was at the keyboard, not that a pallet went out on time, and the metric that decides pay should be the one the customer feels."
+   },
+   {
+    "t": "我会允许在那两个被点名的班组试用九十天，并把结果先给这两个班组看，再作任何决定。如果差额是排班问题，一个月就能看出来；如果不是，公司也只花了一个季度去证伪一个怀疑。",
+    "t_en": "I'd allow it for the two flagged teams for 90 days, with the results shown to those teams before any decision. If the gap is a scheduling problem, the data will show it in a month; if it is not, the firm has spent a quarter proving a suspicion wrong."
+   },
+   {
+    "t": "我会全员安装，但加一个条件：主管用同一套指标计分，并与其他人的分数一起公布。只朝下用的度量叫监控系统；对每一层都用，它就变成一份别人可以与之争论的生产报表。",
+    "t_en": "I'd install it firm-wide with one condition: supervisors are scored by the same metrics, published alongside everyone else's. A measure applied only downward is a surveillance system; applied to every level, it becomes a production report people can argue with."
+   },
+   {
+    "t": "我会让每个班组秘密投票决定，结果一年内有效。有差额的那两个班组很可能投赞成，客服组会投反对；而这个差别本身，正是公司现在没有的信息。",
+    "t_en": "I'd let each team decide by secret ballot, binding for a year. The two teams with the gap may well vote yes and the call centre will vote no, and that difference is information the firm currently does not have."
+   },
+   {
+    "t": "我确实无所谓，这事无论怎样都几乎不影响我的生活。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1264,
+  "scene": "一家九百人的工程公司，同一职级内男女薪酬差 14%，用年资和岗位都解释不掉。职工委员会提议在公司内部维基上公布每名员工的薪酬带宽与档位。财务总监主张只公布带宽，因为逐个公布会让竞争对手反推出整套薪酬结构。招聘人员说，候选人投简历前就已经在问带宽了。",
+  "scene_en": "A 900-person engineering company has a 14% pay gap between men and women in the same grades that tenure and role do not explain. A works council proposal would publish every employee's band and step on an internal wiki. The finance director wants bands only, since individual figures would let competitors reconstruct the pay structure. Recruiters say candidates already ask for the band before applying.",
+  "options": [
+   {
+    "t": "我会逐个公布。一个谁都解释不掉的 14% 差额能一直存在，是因为数字锁在档案柜里；一旦同事能看到比自己高一级的档位，解释就必须由某个人拿出来。",
+    "t_en": "I'd publish individual figures. A 14% gap that nobody can explain survives because the numbers stay in a filing cabinet; once a colleague can see the step above their own, the explanation has to be produced by someone."
+   },
+   {
+    "t": "我会公布带宽与档位，另加外部机构年度审计，结果交职工委员会。审计才是把「公布」变成「改正」的那一步：一个差额被看见后连续三年没动，它就不再是疏忽。",
+    "t_en": "I'd publish bands and steps plus an annual audit by an outside firm, with the findings going to the works council. The audit is what converts publication into a correction: a gap that is visible and uncorrected for three years becomes a decision."
+   },
+   {
+    "t": "我会让薪酬继续保密、逐人谈。任何公开的结构都会变成招聘经理回头引用的上限；而在固定格子面前吃亏最大的，恰恰是那些会谈判的人。",
+    "t_en": "I'd keep pay confidential and negotiated case by case. Every published structure becomes a ceiling that hiring managers quote back at candidates, and the people who negotiate well are the ones a fixed grid treats worst."
+   },
+   {
+    "t": "我会公布带宽、禁止向候选人索要历史薪酬，并把每一次加薪都过一遍职级复核。只公布、不定数字怎么动的规则，只是让差额更清楚，并不会让它变窄。",
+    "t_en": "I'd publish bands, ban asking candidates for salary history, and route every raise through a grade review. Publication without a rule about how the number moves just makes the gap more legible; it does not make it narrower."
+   },
+   {
+    "t": "说实话，这一题没有哪个选项能代表我，我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1326,
+  "scene": "某服务行业约80万从业者中，六成按项目计酬，月收入上下浮动可达40%。主管部门拟设每小时28元的最低计酬底线，按城市分档、高物价城市上浮10%，由平台按单量补差并每月公示，连续三个月接单少于60小时者不适用；平台若拒付，从业者可向行业仲裁点申请调解，处理时限15个工作日。替代方案是只推自愿职业伤害险，年成本约3亿元、覆盖率不到一半且不含收入损失。要不要把最低小时工资写成强制规则？",
+  "scene_en": "In a service industry of about 800,000 workers, 60% are paid per project and monthly income can swing by 40%. The regulator proposes a floor of 28 yuan per hour, adjusted by city with a 10% uplift in high-cost cities, topped up by platforms by volume and published monthly; workers with fewer than 60 hours of work in three consecutive months would be exempt. If a platform refuses the top-up, workers could seek mediation at an industry arbitration point within 15 working days. The alternative is only a voluntary occupational-injury insurance costing about 300 million yuan a year, covering less than half the workforce and excluding income loss. Should the hourly minimum be made mandatory?",
+  "options": [
+   {
+    "t": "我会支持强制底线，因为六成从业者收入波动40%，28元每小时能让淡季也有基本进账，12亿元成本摊到每单并不算高。",
+    "t_en": "I would support a mandatory floor, because 60% of workers face 40% income swings and 28 yuan an hour gives a basic income in slow months; 1.2 billion yuan spread across orders is not a heavy burden."
+   },
+   {
+    "t": "我会反对强制，改为自愿保险加信息透明，因为不少人按单量灵活择时，28元底线可能让平台减少派单，12亿元成本最终会压到价格上。",
+    "t_en": "I would oppose mandates and choose voluntary insurance plus transparent information, because many workers choose hours flexibly and a 28-yuan floor could make platforms cut dispatches, with the 1.2 billion yuan eventually passed into prices."
+   },
+   {
+    "t": "我会设六个月过渡期，先对高频接单者试行28元底线，再评估是否扩围，因为12亿元是估算值，分步走能看清实际派单变化。",
+    "t_en": "I would set a six-month transition and first try the 28-yuan floor for high-frequency workers, then assess whether to expand it, because 1.2 billion yuan is an estimate and a gradual step shows real changes in dispatching."
+   },
+   {
+    "t": "我会把决定权交给行业工会和企业协商，不直接定28元，因为不同城市生活成本差一倍，统一底线会让低物价地区的从业者失去接单机会。",
+    "t_en": "I would leave the decision to industry unions and employers rather than set 28 yuan directly, because living costs differ twofold across cities and a uniform floor could cost workers in cheaper areas their shifts."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1356,
+  "scene": "一家客服公司用系统给员工打分：每天接够八十通、满意度九成五以上才算达标，排名末位百分之十的员工自动进入待岗名单。管理层说这套办法让平均处理时长下降了百分之十五；员工代表要求公开评分权重，并允许对误判申诉、由主管复核。公司担心公开规则会让人钻空子，待岗期间只发基本工资的六成，满三个月仍未达标就解除合同。你要在算法管理照旧只公布结果与公开权重并设人工复核之间选一个。",
+  "scene_en": "A customer-service firm scores workers automatically: eighty calls a day and a satisfaction rate above ninety-five percent count as meeting targets, and the bottom ten percent are placed on standby. Management says this cut average handling time by fifteen percent. Worker representatives demand the scoring weights be published and that wrong judgments be appealable to a supervisor. The company worries that publishing the rules invites gaming. On standby, staff receive only sixty percent of base pay, and failure to meet targets after three months ends the contract. Choose between keeping algorithmic management with results-only disclosure and publishing the weights with human review.",
+  "options": [
+   {
+    "t": "我会支持公开权重加人工复核，因为误判一次就丢工作太重，主管看一眼上下文就能纠正。",
+    "t_en": "I would publish the weights and add human review, because losing a job over one wrong score is too harsh and a supervisor can correct it with a glance at the context."
+   },
+   {
+    "t": "我会支持算法照旧，因为处理时长降了百分之十五，公开权重后大家照着指标凑数，服务反而会掉。",
+    "t_en": "I would keep the algorithm as it is, because handling time fell fifteen percent, and once weights are public people will game the metrics and service will suffer."
+   },
+   {
+    "t": "我会支持公开评分但由工会参与定权重，因为单人申诉太弱，得让员工集体坐到桌前。",
+    "t_en": "I would publish the scoring but let the union help set the weights, because an individual appeal is weak and workers need a seat at the table together."
+   },
+   {
+    "t": "我会让企业自己决定怎么考核，只要按合同付钱，员工不满意可以另找工作，因为考核方式本就属经营自由。",
+    "t_en": "I would let the company decide how to assess staff, as long as it pays the contract; unhappy workers can find another job, because assessment methods are a management freedom."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ }
+]

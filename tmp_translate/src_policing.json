@@ -1,0 +1,1212 @@
+[
+ {
+  "id": 171,
+  "scene": "市里一笔治安预算，是多加巡逻警车、还是投到青少年中心和就业帮扶上，议员和居民吵得凶：一边要眼前的平安，一边要治本。",
+  "scene_en": "A public security budget in the city, whether it is more patrol police cars, or invested in youth centers and employment assistance, parliamentarians and residents are fiercely noisy: while the immediate peace, while treating the root cause.",
+  "options": [
+   {
+    "t": "我支持多招警察、加巡逻，犯罪高发区最缺的就是看得见的警力。",
+    "t_en": "I support more police and patrols. What is most lacking in crime-prone areas is visible police."
+   },
+   {
+    "t": "我认为把钱投到社会服务、从源头减少犯罪，比事后抓人更划算。",
+    "t_en": "I think it is more cost-effective to put money into social services and reduce crime from the source than to arrest people afterwards."
+   },
+   {
+    "t": "我主张两边平衡着投，当下的安全和长远的根因都不能偏废。",
+    "t_en": "I advocate balanced casting on both sides, and the current security and long-term root causes can not be neglected."
+   },
+   {
+    "t": "我倾向削减警察、增强社区自治和调解力量，靠邻里互助比靠警棍更可持续。",
+    "t_en": "I tend to reduce the police, increase community autonomy and mediation, and rely on neighborhood support is more sustainable than a baton."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 172,
+  "scene": "一位刚入狱的犯人，监狱该拿他怎么办——是让他吃苦赎罪、还是教他手艺重返社会，狱政理念之争由来已久。",
+  "scene_en": "What should a prisoner who has just been incarcerated do with him - whether to make him suffer and atone for his sins, or to teach him how to rejoin society, the battle over the concept of prison administration has been going on for a long time.",
+  "options": [
+   {
+    "t": "我认为监狱的目的应是改造、帮人洗心革面重返社会，否则出来还是祸害。",
+    "t_en": "I think the purpose of prisons should be to reform and reform people's hearts and minds and reintegrate into society, otherwise it will be a disaster to come out."
+   },
+   {
+    "t": "我主张犯过错就该受罚、付出代价，惩罚本身就有正当性。",
+    "t_en": "I advocate that if you make a mistake, you should be punished and pay the price, and the punishment itself is justified."
+   },
+   {
+    "t": "我认为监狱首要是把危险的人隔开、保护社会，其他都是次要的。",
+    "t_en": "I think prisons are primarily about separating dangerous people and protecting society, and everything else is secondary."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 173,
+  "scene": "一名十六岁少年参与了严重暴力案件，是按成人追究、还是走少审特护，法庭和社会都在权衡：罚还是救。",
+  "scene_en": "A 16-year-old boy was involved in a serious case of violence. Whether he was prosecuted as an adult or was given special protection under trial, the court and society were weighing: punishment or salvation.",
+  "options": [
+   {
+    "t": "我认为手段残忍、危害大的未成年人也该按成人追究，年龄不该是免罪金牌。",
+    "t_en": "I think that minors who are cruel and harmful should also be prosecuted by adults, and age should not be a gold medal for impunity."
+   },
+   {
+    "t": "我主张未成年人走专门少审、以教育和保护为主，孩子的大脑和责任能力都未长成。",
+    "t_en": "I advocate that minors go through special low-level trials and focus on education and protection, and that the child's brain and responsibility are not developed."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 174,
+  "scene": "一种软性毒品在邻国合法化后，本地关于“要不要放开”的争论被点燃：医疗派说能减害，保守派说会泛滥。",
+  "scene_en": "After a soft drug was legalized in neighboring countries, the local debate over whether to let go was ignited: medical schools said it would reduce harm, and conservatives said it would flood.",
+  "options": [
+   {
+    "t": "我支持把这类物质纳入医疗监管、按医嘱使用，减害比一味禁更有效。",
+    "t_en": "I support the inclusion of such substances in medical supervision and use according to medical instructions, and it is more effective to reduce harm than to ban them."
+   },
+   {
+    "t": "我认为毒品就该全面禁止，任何松动都会让更多人坠入成瘾。",
+    "t_en": "I think that drugs should be completely banned, and any loosening will cause more people to fall into addiction."
+   },
+   {
+    "t": "我倾向把成年人纯粹自用非罪化，国家管贩卖、不管个人身体选择。",
+    "t_en": "I tend to decriminalize purely self-use by adults, with the state regulating trafficking regardless of individual physical choices."
+   },
+   {
+    "t": "我主张对涉毒一律严刑，用最强威慑守住底线。",
+    "t_en": "I advocate harsh punishment for all drug-related incidents, and defending the bottom line with the strongest deterrence."
+   },
+   {
+    "t": "说实话我反对任何形式的放开，毒品带来的家庭破碎我看太多了。",
+    "t_en": "To be honest, I'm against any kind of letting go, and the family breakdown brought about by drugs is too much for me to watch."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 175,
+  "scene": "小区治安变差，几位居民自发组了巡逻队、还打算配装备，物业欢迎，警察却担心“民间武装”出问题。",
+  "scene_en": "The security in the community deteriorated. Several residents spontaneously set up patrols and planned to equip them. The property welcomed them, but the police were worried about the problem of \"civilian armed forces\".",
+  "options": [
+   {
+    "t": "我支持居民自发巡逻互助，邻里看着邻里，安全感和人情都回来了。",
+    "t_en": "I support residents to patrol and help each other spontaneously, and the neighborhood looks at the neighborhood, and the sense of security and friendship has returned."
+   },
+   {
+    "t": "我认为治安该交给专业警察，业余巡逻既不规范也容易出乱子。",
+    "t_en": "I think that public security should be left to professional police, and amateur patrols are both irregular and prone to disorder."
+   },
+   {
+    "t": "我主张民间巡逻可以存在，但权力要受限、并向警方备案接受监督。",
+    "t_en": "I advocate that civilian patrols can exist, but have limited power and be supervised by the police."
+   },
+   {
+    "t": "我反对居民私自配装备组队，民间持械巡逻太容易走火，风险大于收益。",
+    "t_en": "I am opposed to residents illegally deploying equipment to form teams. Civilian armed patrols are too easy to get away with, and the risks are greater than the benefits."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 176,
+  "scene": "一个人第三次因同类轻罪被抓，法官在“是不是该加重”和“他是不是有难处”之间纠结。累犯该怎么对待。",
+  "scene_en": "A person was arrested for a third time for a misdemeanor of the same kind, and the judge struggled between \"whether it should be aggravated\" and \"whether he had difficulties\". What to do with recidivism.",
+  "options": [
+   {
+    "t": "我主张对屡教不改的累犯递进加重，不痛不痒的处罚只会养出老油条。",
+    "t_en": "I advocate the gradual aggravation of repeat offenders who repeatedly teach and do not change. Punishment that is not painful and itchy will only raise old oil bars."
+   },
+   {
+    "t": "我认为得看他为什么反复犯，是生计所迫还是恶意，不能一刀切加重。",
+    "t_en": "I think it depends on why he repeatedly committed crimes, whether it was forced by livelihood or malicious, and it can't be aggravated one-size-fits-all."
+   },
+   {
+    "t": "我倾向依旧以改造为主，累犯往往更弱势，拉一把比压一压更能断根。",
+    "t_en": "I still tend to focus on transformation, recidivism is often more vulnerable, pulling a more than pressing a root can be broken."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 177,
+  "scene": "一条商业街要装人脸摄像头防扒手，商家叫好，路人担心“走到哪被看到哪”。安全与隐私的天平怎么摆。",
+  "scene_en": "A commercial street should be equipped with face camera pickpockets, and the merchants shouted, and passers-by were worried about \"where to go and where to be seen\". What's the balance of security and privacy?",
+  "options": [
+   {
+    "t": "我支持在公共区域全面布控，犯罪怕被拍，安全感来自看得见的天眼。",
+    "t_en": "I support comprehensive control in public areas. Crime is afraid of being photographed, and the sense of security comes from the visible heavenly eyes."
+   },
+   {
+    "t": "我主张只在重点时段、重点区域装，既防罪也不把人全罩进镜头。",
+    "t_en": "I advocate installing it only in key time periods and key areas, neither preventing crimes nor covering people in the camera."
+   },
+   {
+    "t": "我倾向少装、把自由留给人，被全天候盯着的社会让人窒息。",
+    "t_en": "I tend to dress less, leave freedom to others, and suffocate in a society that is stared at around the clock."
+   },
+   {
+    "t": "我支持由社区自愿决定在自家范围装不装，自下而上、不靠强制。",
+    "t_en": "I support the community's voluntary decision not to dress up at home, from the bottom up, and without coercion."
+   },
+   {
+    "t": "我认为摄像可用，但要定规矩、限留存，在安全和人权间找平衡点。",
+    "t_en": "I believe that cameras are available, but there are rules, limits, and a balance between safety and human rights."
+   },
+   {
+    "t": "我对装不装摄像头没啥感觉，只要别拍进我家就行。",
+    "t_en": "I don't feel like installing a camera, as long as I don't shoot into my house."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 178,
+  "scene": "一位因小额盗窃被定罪的母亲，要不要送进监狱成了难题：收监孩子没人管，不收又怕没威慑。",
+  "scene_en": "A mother convicted of petty theft, whether to go to jail has become a difficult problem: incarcerated children are left unattended, not confiscated and afraid of no deterrence.",
+  "options": [
+   {
+    "t": "我支持对轻罪用社区服务、缓刑等非监禁方式，关进去反而毁了家庭、也费公帑。",
+    "t_en": "I support the use of non-custodial methods such as community service and probation for misdemeanors. Instead, imprisonment destroys the family and also costs the public money."
+   },
+   {
+    "t": "我主张轻罪也收监，才能形成威慑，否则违法成本太低人人敢试。",
+    "t_en": "I advocate that misdemeanors are also imprisoned in order to form a deterrent, otherwise the cost of violating the law is too low. Everyone dares to try."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 179,
+  "scene": "一位被抢劫的店主，损失不小，凶手没钱赔。钱该由谁出、怎么补上受害者的窟窿，各方看法不一。",
+  "scene_en": "A shopkeeper who was robbed, the loss was not small, and the murderer had no money to pay for it. There were differing views on who should pay and how to make up for the victims' holes.",
+  "options": [
+   {
+    "t": "我认为国家应先垫付赔偿给受害者，再去向罪犯追偿，不能让好人自己扛。",
+    "t_en": "I think the state should pay compensation to the victims first, and then go to the criminals to recover it, and can't let the good people carry it on their own."
+   },
+   {
+    "t": "我主张赔偿主体就是罪犯，自己作的孽自己还，公家不该兜底。",
+    "t_en": "I advocate that the subject of compensation is a criminal, and the sins he has committed should be repaid by himself, and the public should not go behind the scenes."
+   },
+   {
+    "t": "我支持用犯罪保险来覆盖，事前投保、事后理赔，市场化的解法。",
+    "t_en": "I support the use of crime insurance to cover, pre-insurance, after-the-fact claims, and market-oriented solutions."
+   },
+   {
+    "t": "我倾向用社会救助基金补一部分，靠社会互助接住受害的人。",
+    "t_en": "I prefer to use the social assistance fund to supplement some of the victims, and rely on social mutual assistance to catch the victims."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 180,
+  "scene": "两个犯同罪的被告，一个请得起顶级律师、一个靠指派律师，判决结果差了一截。法律面前，钱是不是悄悄分了三六九等。",
+  "scene_en": "Two defendants who committed the same crime, one who could afford a top lawyer and one who relied on an assigned lawyer, had a poor verdict. Before the law, was the money quietly divided into 369 grades?",
+  "options": [
+   {
+    "t": "我认为量刑必须有统一标准、不因财富而漂移，公平是司法的底线。",
+    "t_en": "I believe that sentencing must have a uniform standard and not be drifted by wealth, and fairness is the bottom line of justice."
+   },
+   {
+    "t": "我觉得请好律师本来就是优势，财富带来的影响在所难免，现实如此。",
+    "t_en": "I think that hiring a good lawyer is an advantage, and the impact of wealth is inevitable. This is the reality."
+   },
+   {
+    "t": "我主张把量刑逻辑公开透明，让偏差能被看见和纠正，比假装不存在强。",
+    "t_en": "I advocate making the sentencing logic open and transparent so that deviations can be seen and corrected, which is better than pretending that they do not exist."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 360,
+  "scene": "你常走的夜路最近加了定点巡查和移动探照，安全感上来了，也有人觉得像被盯梢。",
+  "scene_en": "The night road you often walked has recently added fixed-point inspections and mobile searching, which has given you a sense of security, and some people feel like they are being followed.",
+  "options": [
+   {
+    "t": "我支持加巡查，夜里踏实。",
+    "t_en": "I support the patrol and stay steady at night."
+   },
+   {
+    "t": "我反对高密度巡查，正常走动也紧张。",
+    "t_en": "I am opposed to high-density patrols, and I am nervous about walking normally."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 361,
+  "scene": "有人提议把多次轻微扰乱秩序的行为入刑，以儆效尤；也有人说罚点钱教育就行，别轻易留案底。",
+  "scene_en": "Some people propose to jail for repeated acts of slightly disrupting order, in order to follow suit; others say that punishing people with a little money is enough to educate them, and do not easily save the case.",
+  "options": [
+   {
+    "t": "我支持入刑，小乱不治会蔓延。",
+    "t_en": "I support incarceration, and small chaos will spread."
+   },
+   {
+    "t": "我反对入刑，轻微该以罚代刑。",
+    "t_en": "I oppose imprisonment, and a slight punishment should be substituted for punishment."
+   },
+   {
+    "t": "我支持累犯才入刑，初犯免。",
+    "t_en": "I support recidivism before being sentenced, and first-time offenders are exempted."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 362,
+  "scene": "一名初犯青年被判社区服务代替短期监禁，邻里议论：有人怕放出来不安全，有人觉得给机会更人道。",
+  "scene_en": "A young first-time offender was sentenced to community service instead of short-term imprisonment, and the neighbors argued that some were afraid that it would be unsafe to release him, and some felt that it would be more humane to give him a chance.",
+  "options": [
+   {
+    "t": "我支持社区矫治，利于回归社会。",
+    "t_en": "I support community-based remediation for social reintegration."
+   },
+   {
+    "t": "我倾向监禁，犯错就该隔离。",
+    "t_en": "I tend to be incarcerated and should be isolated if I make a mistake."
+   },
+   {
+    "t": "我支持严管下的社区服役。",
+    "t_en": "I support community service under strict control."
+   },
+   {
+    "t": "我主张让受害社区参与监督。",
+    "t_en": "I advocate for the involvement of victimized communities in surveillance."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 461,
+  "scene": "一个片区夜间小偷小摸增多。有人提议组织居民志愿巡逻队，有人认为应该要求专业力量增派夜班，还有人主张先把路灯和监控补齐。",
+  "scene_en": "Petty theft at night has increased in one neighborhood. Some residents want to organize a volunteer patrol. Others say the right move is to demand that the professional force put more officers on the night shift. Still others argue that the first thing to fix is the streetlights and the missing camera coverage, and that everything else is a distraction from a straightforward infrastructure problem.",
+  "options": [
+   {
+    "t": "我支持居民自己组队巡逻，熟人最清楚哪里不对劲，也最上心。",
+    "t_en": "I support residents organizing their own patrols. Locals know best what looks off, and they care the most."
+   },
+   {
+    "t": "我支持要求专业力量加派，业余的人上手管事容易把小事闹大。",
+    "t_en": "I support demanding more officers from the professional force. Amateurs stepping in to handle things tend to turn small problems into big ones."
+   },
+   {
+    "t": "我支持把照明和监控补齐，用设备替代靠人熬夜盯着。",
+    "t_en": "I support filling in the lighting and camera coverage, and using equipment instead of people staying up all night watching."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 462,
+  "scene": "一场关于刑罚目的的公开讨论中，四种主张相持不下：改造、威慑、赔偿受害者、按罪行分类对待。",
+  "scene_en": "In a public debate on what punishment is for, four positions are deadlocked: rehabilitation, deterrence, compensation for victims, and treating offences differently by type.",
+  "options": [
+   {
+    "t": "我认为核心是改造，出来以后能正常生活的人才不会再犯。",
+    "t_en": "I think the core is rehabilitation. Someone who can live normally after release will not reoffend."
+   },
+   {
+    "t": "我认为核心是惩罚与威慑，代价足够清楚，很多事才不会发生。",
+    "t_en": "I think the core is punishment and deterrence. When the cost is clear enough, a lot of things simply do not happen."
+   },
+   {
+    "t": "我认为核心是让受害者获得实际赔偿和道歉，而不是单纯关人。",
+    "t_en": "I think the core is that victims get real compensation and an apology, not just that someone is locked up."
+   },
+   {
+    "t": "我认为应按罪行类型分开处理，暴力与非暴力根本不该套同一套逻辑。",
+    "t_en": "I think offences should be handled by type. Violence and non-violence should never be run through the same logic."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 463,
+  "scene": "有过前科的人在求职时被系统自动筛出。有人认为雇主有权知道，有人认为这等于终身处罚。",
+  "scene_en": "People with a criminal record are being filtered out automatically when they apply for jobs. Some argue that an employer is entitled to know, particularly where the role carries responsibility for money or for other people's safety. Others say an automatic screen turns a sentence that has already been served into a punishment that never ends, and that it quietly removes whole groups of people from the labour market.",
+  "options": [
+   {
+    "t": "我支持设定年限，期满自动封存记录，人应该有把过去翻篇的可能。",
+    "t_en": "I support setting a time limit, after which the record is sealed automatically. People should have the chance to turn the page on their past."
+   },
+   {
+    "t": "我支持永久可查，雇主拿自己的钱和名声冒险，有权知道全部信息。",
+    "t_en": "I support permanent access. An employer is staking their own money and reputation, and has the right to know everything."
+   },
+   {
+    "t": "我支持只对直接相关的岗位开放查询，其他岗位一律不得调取。",
+    "t_en": "I support opening the record only for roles where it is directly relevant, and barring every other employer from requesting it."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 509,
+  "scene": "你所在城市发生了一系列公共场所暴力事件，警方通过数据分析锁定了一群有犯罪前科的人员，认为他们\"高风险\"。政府提议对这群人实施预防性监控和宵禁，无需新的犯罪证据即可限制其行动自由。民权组织强烈反对，认为这是\"先定罪后审判\"；安全部门则认为这是保护公众的必要手段。你是独立审查委员会成员。",
+  "scene_en": "A series of violent incidents in public places has hit your city. Using data analysis, the police have identified a group of people with criminal records and labeled them high risk. The government proposes preventive monitoring and a curfew for this group, restricting their freedom of movement without any new evidence of a crime. Civil rights organizations are strongly opposed, calling it conviction before trial. The security services call it a necessary measure to protect the public. You sit on the independent review committee.",
+  "options": [
+   {
+    "t": "我会支持预防性措施，在确定威胁面前，个人自由必须让位于公共安全，监管好过后悔。",
+    "t_en": "I would support the preventive measures. Against a clear threat, individual freedom has to give way to public safety; oversight is better than regret."
+   },
+   {
+    "t": "我会坚决反对，没有犯罪就不能惩罚，预防性监控是对法治原则的破坏，人人可能沦为嫌疑人。",
+    "t_en": "I would firmly oppose it. Without a crime there can be no punishment. Preventive monitoring destroys the rule of law, and anyone could become a suspect."
+   },
+   {
+    "t": "我会建议增加警力巡逻和社区干预，而非针对特定人群，用在场预防代替事后监控。",
+    "t_en": "I would recommend more police patrols and community intervention instead of targeting a specific group: prevention through presence rather than monitoring afterwards."
+   },
+   {
+    "t": "我认为应该严格限定预防性措施的期限和申诉渠道，作为临时手段而非长期制度。",
+    "t_en": "I think the duration and the appeal channels for preventive measures must be strictly limited, as a temporary tool rather than a permanent institution."
+   },
+   {
+    "t": "我会主张投资于社会根源解决——教育、就业和心理援助，从源头减少犯罪动机。",
+    "t_en": "I would argue for investing in the social roots of the problem, education, employment and mental health support, to reduce the motive for crime at its source."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 529,
+  "scene": "你所在的城市发生了一起震惊公众的抢劫伤人案：一名有多次前科的惯犯在出狱后半年内再次作案，导致一名路人重伤。媒体披露此人此前多次犯罪但量刑较轻，因为法律对某些情节的认定存在弹性空间。事件引发激烈讨论：有人呼吁加重累犯处罚，甚至推动「三振出局」式的终身监禁；也有人指出此人出狱后缺乏社会支持、就业困难，是系统性 Rehabilitation 失败，而非单纯个人之恶。",
+  "scene_en": "A robbery and stabbing that shocked the public has happened in your city: a repeat offender attacked again within six months of release, leaving a passer-by seriously injured. The media reported that he had offended several times before but received relatively light sentences, because the law leaves discretion in how certain circumstances are assessed. The case has set off a fierce argument: some call for much heavier penalties for repeat offenders, even three-strikes-style life sentences; others point out that after release he had no social support and could not find work, and that this is a systemic failure of rehabilitation rather than simple individual wickedness.",
+  "options": [
+   {
+    "t": "我会支持加重累犯处罚，对反复危害社会的惯犯必须大幅提高刑期，法律保护守法者而不是给惯犯反复试错的机会，公共安全优先。",
+    "t_en": "I would support heavier penalties for repeat offenders. Habitual criminals who keep harming society must face substantially longer sentences; the law protects the law-abiding rather than giving recidivists repeated chances to try again. Public safety comes first."
+   },
+   {
+    "t": "我认为问题出在出狱后的社会支持缺失，应该推动更生保护、就业培训和心理辅导，让人有路可走才不会重蹈覆辙，惩罚不是唯一答案。",
+    "t_en": "I think the problem is the lack of support after release. We should push for rehabilitation protection, job training and counselling, so that people have a path and do not repeat the offence. Punishment is not the only answer."
+   },
+   {
+    "t": "我主张对暴力累犯设立更严格的假释和监控条件，但不必一刀切终身监禁，用电子监控和社区矫正平衡安全与权利，让数据决定风险。",
+    "t_en": "I argue for stricter parole and monitoring conditions for violent repeat offenders without going straight to life sentences. Electronic monitoring and community correction can balance safety and rights, and the data can decide the risk."
+   },
+   {
+    "t": "我认为司法裁量权应该收紧，对类似情节的累犯设定更明确的最低刑期标准，减少法官主观弹性，让判决更可预期、更有威慑力。",
+    "t_en": "I think judicial discretion should be tightened by setting clearer minimum sentences for repeat offenders in similar circumstances, reducing judges' subjective latitude and making sentences more predictable and more deterrent."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 558,
+  "scene": "市政府提议在所有主要路口、交通枢纽和公共广场安装人脸识别摄像头，实时比对在逃人员数据库。警察局长说这将帮助抓捕暴力罪犯和寻找失踪儿童。隐私倡导者警告这等同于对所有人行动轨迹的永久监控，可能被滥用于政治追踪，且该技术在识别某些族群时存在偏差。市议会必须投票。",
+  "scene_en": "The city government proposes installing facial recognition cameras at all major intersections, transit hubs and public squares, matching them in real time against a database of wanted persons. The police chief says it will help catch violent criminals and find missing children. Privacy advocates warn it amounts to permanent surveillance of everyone's movements, could be misused for political tracking, and that the technology is biased in recognizing certain ethnic groups. The city council has to vote.",
+  "options": [
+   {
+    "t": "我会投赞成——在公共场所不做亏心事就没什么好怕的，抓捕罪犯和寻找失踪者的安全收益值得付出代价。",
+    "t_en": "I would vote yes. In public places, if you have done nothing wrong there is nothing to fear, and the safety gains of catching criminals and finding missing people are worth the cost."
+   },
+   {
+    "t": "我会投反对——对每个人行动轨迹的持续生物识别跟踪是对自由的根本威胁，技术的偏差和滥用潜力都不可接受。",
+    "t_en": "I would vote no. Continuous biometric tracking of everyone's movements is a fundamental threat to freedom, and the technology's bias and its potential for misuse are both unacceptable."
+   },
+   {
+    "t": "我支持安装，但前提是严格设限：数据30天内删除除非关联到案件、接受独立审计、禁止用于匹配在逃人员以外的任何用途。",
+    "t_en": "I support installing it, but only with strict limits: data deleted within thirty days unless tied to a case, independent audits, and a ban on any use other than matching wanted persons."
+   },
+   {
+    "t": "我认为应该把资源投到社区警务和犯罪根源治理上，而不是建一套把每个公民当潜在嫌疑人的监控基础设施。",
+    "t_en": "I think the resources should go into community policing and addressing the root causes of crime, not into building surveillance infrastructure that treats every citizen as a potential suspect."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 605,
+  "scene": "司法统计显示，本地区监狱已超员三成，其中近四成服刑人员所犯是盗窃、轻伤害、小额诈骗等非暴力轻罪，再犯率不降反升。改革方案提出：对初犯、非暴力的轻罪大幅适用社区矫正、电子监管与强制劳动赔偿，监狱留给暴力犯罪与再犯高危者。被害人协会抗议「正义打折」；矫正官工会则担忧社区监管会沦为无人负责的形式。立法听证进入最后一轮。",
+  "scene_en": "Judicial statistics show that the region's prisons are thirty percent over capacity, and that nearly forty percent of inmates are serving time for non-violent petty offences such as theft, minor assault and small-scale fraud, while recidivism is rising rather than falling. The reform proposal would route first-time, non-violent petty offenders into community correction, electronic monitoring and compulsory work-based compensation, reserving prison for violent and high-risk repeat offenders. The victims' association protests that justice is being discounted; the correction officers' union fears community supervision will become a formality nobody owns. The legislative hearing is in its final round.",
+  "options": [
+   {
+    "t": "我会支持方案：把盗窃犯和暴力犯关在同一屋檐下，等于开办犯罪进修学校。监禁摧毁工作、家庭与社会关系——恰恰是防止再犯的全部要素。社区矫正附带强制就业与赔偿，让被害人直接得到补偿，比单纯的岁月折抵更接近正义。",
+    "t_en": "I would support the plan. Putting thieves and violent offenders under the same roof is running a school for crime. Prison destroys work, family and social ties, which are exactly the things that prevent reoffending. Community correction with compulsory employment and compensation gives victims direct recompense, which is closer to justice than simply time served."
+   },
+   {
+    "t": "我会反对方案：量刑的意义一半在震慑，一半在于向社会与被害人宣告罪与罚的等式。把监狱从轻罪者的账单上划掉，等于告诉潜在的违法者门槛降了。被害人的痛感不是「落后的报应观」，是正义直觉本身。",
+    "t_en": "I would oppose the plan. Half the point of a sentence is deterrence, and half is declaring to society and to victims the equation between crime and punishment. Taking petty offenders off the prison ledger tells potential offenders that the bar has been lowered. Victims' pain is not a backward notion of retribution; it is the moral intuition of justice itself."
+   },
+   {
+    "t": "我会支持方案，但先回答钱从哪来：社区矫正需要矫正官、心理服务、就业衔接和电子监管，人均成本并不便宜。若预算不同步到位，非监禁化就只是把监狱的拥挤转移到无人看守的街道上——改革的诚意写在人头上。",
+    "t_en": "I would support the plan, but first answer where the money comes from. Community correction needs officers, psychological services, job placement and electronic monitoring, and the per-head cost is not cheap. If the budget does not arrive alongside, decarceration merely shifts prison overcrowding onto unguarded streets; the sincerity of a reform is written in its headcount."
+   },
+   {
+    "t": "我会支持方向但改变工具：对轻罪者优先适用罚金、周末拘禁与劳动赔偿这类「可感但不断人生」的刑罚，慎用电子脚环——公开可见的监控标记等于把审判搬进社区，服完刑的人背上仍是终身烙印。",
+    "t_en": "I would support the direction but change the instruments: for petty offenders, prefer fines, weekend detention and work-based compensation, punishments you can feel but that do not wreck a life, and use electronic tags sparingly. A visible monitoring mark moves the trial into the neighbourhood, and the person who has served their sentence still carries a brand for life."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 606,
+  "scene": "货运行业协会游说立法：让所有雇主都能无偿查询求职者的犯罪记录，「安全岗位之外的也该查，方向盘后面坐的是谁总得让人知道」。反方是更生保护团体：他们的回访显示，出狱者最集中的失业期正是出狱后第一年，而就业是再犯率最强的抑制变量。折中提案是「岗位分级查询」——涉及财务、儿童、驾驶的岗位可查，其余岗位禁止询问。你是立法助理，要为表决者写备忘录。",
+  "scene_en": "The freight industry association is lobbying for legislation that would let every employer check an applicant's criminal record free of charge, arguing that checks should not stop at safety-critical roles: people are entitled to know who is sitting behind the wheel. Against them are rehabilitation groups, whose follow-up data show that the period of heaviest unemployment for former prisoners is the first year after release, and that employment is the strongest single factor in reducing reoffending. The compromise on the table is tiered checks by role: permitted for roles involving money, children or driving, prohibited elsewhere. You are a legislative assistant, writing the memo for those who will vote.",
+  "options": [
+   {
+    "t": "我会建议采纳岗位分级查询：查什么、查到什么程度，取决于岗位本身的风险敞口，而不是雇主的好奇心。孩子的事查侵害前科，钱柜的事查经济前科，方向盘后面的事查危险驾驶——其余岗位，让人重新开始。",
+    "t_en": "I will recommend adopting tiered checks by role. What is checked, and how far back, should depend on the risk exposure of the job itself rather than the curiosity of the employer. A history of offences against children for work with children, financial offences for the cash box, dangerous driving for behind the wheel. For every other role, let people start again."
+   },
+   {
+    "t": "我会建议维持雇主的充分知情权：企业为自己的用人风险负责，信息越充分，判断越准确。一刀切禁止询问，等于强迫雇主闭着眼睛雇人——中小雇主赔不起一次错信，他们宁可少招，反而堵死了更多人的出路。",
+    "t_en": "I will recommend preserving the employer's full right to know. A business carries its own hiring risk, and the fuller the information, the better the judgement. A blanket ban on asking forces employers to hire blind, and small employers cannot afford one bad hire: they will simply hire fewer people, which shuts more people out."
+   },
+   {
+    "t": "我会建议在分级查询之外加一个更生保障：对完成矫正、连续三年无再犯者，记录自动对雇主屏蔽；同时由公共部门和国企带头设定更生者雇佣比例。光给雇主设限不够，得有人先开那扇门。",
+    "t_en": "I will recommend adding a rehabilitation guarantee on top of tiered checks: for anyone who has completed their sentence with no reoffending for three consecutive years, the record is automatically hidden from employers. At the same time, public bodies and state-owned firms should lead by setting hiring ratios for former offenders. Limiting employers is not enough; someone has to open that door first."
+   },
+   {
+    "t": "我会建议把重心放在信息的准确性上：现行数据库错录、漏更、旧案滞留的问题比比皆是，多少人被根本不属于自己的记录拦在门外。先立法保证记录的准确、纠错时限与申诉机制——在谈谁能看之前，先保证看到的是真的。",
+    "t_en": "I will recommend putting the emphasis on the accuracy of the information. Current databases are riddled with mistaken entries, records that were never updated and cases that should have been expunged, and plenty of people are shut out by records that are not even theirs. Legislate first for accuracy, deadlines for correction and an appeal mechanism. Before arguing about who may look, make sure what they see is true."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 648,
+  "scene": "你是假释委员会的五名成员之一。案卷里的人已服刑十九年，起因是二十三岁时的一次抢劫致人死亡。狱方材料显示他近八年表现稳定：他在监狱扫盲班里教会了数十名囚犯识字，自费給一名受害者家属写过信，车间带出的徒弟出去后没人再犯。而受害者家属每年都寄来一份反对意见，这封信也在卷里。审定会上你要说清楚：什么叫一个人已经变了。",
+  "scene_en": "You are one of the five members of the parole board. The man in the file has served nineteen years, for a robbery at twenty-three in which someone died. The prison's report shows eight years of stability: he has taught dozens of prisoners to read in the literacy class, written at his own expense to one of the victim's family, and none of the men he trained in the workshop have reoffended after release. The victim's family sends a letter of objection every year, and that letter is in the file too. At the review meeting you have to say clearly what it means for a person to have changed.",
+  "options": [
+   {
+    "t": "我会支持假释。刑罚有期限，这正是它的承诺；二十年后的他不是二十三岁的他，而一个人能在最没有自由的地方教别人识字，这种改变已经用十九年自证。受害者家属的痛苦我应当承受，但它不能决定刑期。",
+    "t_en": "I will support parole. A sentence has a term, and that is precisely its promise; the man at forty-two is not the man at twenty-three, and someone who can teach others to read in the place with the least freedom has proved that change over nineteen years. I should bear the family's pain, but it cannot set the length of the sentence."
+   },
+   {
+    "t": "我会支持附条件假释：先落实就业安置与心理干预，设接触禁令和定期报到。有同情心必须有结构——真放出去还有一个四十七岁的人要生活，而他也需要再一次向社会证明自己。",
+    "t_en": "I will support parole with conditions: employment placement and psychological support in place first, a no-contact order and regular reporting. Compassion has to have structure. If he really goes out, a forty-seven-year-old man still has to live, and he needs to prove himself to society one more time."
+   },
+   {
+    "t": "我会反对。一条命换十九年，这个换算我签不下字。受害者家属年年寄那封信，说明这件事从未结束；法律留给他们的参与权就在这一张纸上，其余一切都是我们在自我原谅。",
+    "t_en": "I will oppose it. One life exchanged for nineteen years is an equation I cannot sign. The family sends that letter every year, which shows this was never over. The right to take part that the law gives them is this one sheet of paper, and everything else is us forgiving ourselves."
+   },
+   {
+    "t": "我会要求先看再犯风险的科学评估，而不是由我们五个人凭直觉投票，并把受害者家属陈述也列入考量。把决定绑在可复核的依据上，比动情更负责任，也更经得起下一次复查。",
+    "t_en": "I will ask to see a scientific assessment of reoffending risk first, rather than the five of us voting on instinct, and to have the family's statement weighed in it. Tying the decision to evidence that can be reviewed is more responsible than being moved, and it will stand up better at the next review."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 736,
+  "scene": "本市盗窃案频发，市议会讨论是否对第三次盗窃一律判处强制最低刑期、即所谓「三振法案」。支持者说能震慑惯犯，反对者担心监狱人满为患、轻罪者被重判。你是列席的社区代表，需对这条刚性规则明确表态并说明理由。，相关各方的利益与原则在此相互拉扯，并不存在显而易见的标准答案，只能结合具体情境权衡轻重。",
+  "scene_en": "Theft is frequent in this city, and the council is discussing whether to impose a mandatory minimum sentence on any third theft conviction, the so-called three strikes law. Supporters say it would deter repeat offenders; opponents worry about overcrowded prisons and petty thieves being sentenced harshly. You are a community representative attending the session, and you need to take a clear position on this rigid rule and explain your reasoning. The interests and principles of the parties involved pull against each other here, and there is no obviously correct answer; the weight can only be judged in context.",
+  "options": [
+   {
+    "t": "我支持三振法案，对屡教不改的惯犯必须重罚才能保护守法居民，宽容过度反倒是在纵容犯罪横行、让邻里失去安全感。",
+    "t_en": "I support three-strikes laws; repeat offenders must face harsh penalties to protect law-abiding residents—too much leniency just enables crime."
+   },
+   {
+    "t": "我反对强制最低刑，法官应看具体情节量刑，小偷小摸也被重判既不人道也浪费纳税人的监狱开支，更堵死改过之路。",
+    "t_en": "I oppose mandatory minimums; judges should weigh circumstances—jailing petty thieves harshly is both inhumane and a waste of prison spending."
+   },
+   {
+    "t": "我主张把钱更多投在社区帮扶与就业培训上预防犯罪，比单纯加刑治标更治本，从收入与尊严的源头减少惯犯的产生。",
+    "t_en": "I'd invest more in community support and job training to prevent crime; that addresses roots better than just lengthening sentences."
+   },
+   {
+    "t": "我认为应区分暴力与非暴力累犯，仅对危害人身的三振重判，财产型小案交给缓刑与赔偿更为合适，避免刑罚失衡。",
+    "t_en": "I'd distinguish violent from non-violent recidivists—only strike hard on those harming persons, while property petty crimes fit probation and restitution."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 737,
+  "scene": "警方拟为巡逻警员全面配备随身摄像头，称可规范执法、留存证据；警察工会却担心增加行政负担并侵犯警员隐私。作为市政监督委员会委员，你要对这一笔不小的装备预算投票，并解释你更在意哪类风险。，这场争论没有轻易的胜负，每一种选择都附带代价，关键看你认为哪一端的价值更值得优先守护。",
+  "scene_en": "The police plan to issue body cameras to all patrol officers, saying the devices would discipline law enforcement and preserve evidence; the police union worries about extra administrative burden and officers' own privacy. As a member of the municipal oversight committee, you must vote on this not insignificant equipment budget and explain which kind of risk concerns you more. This argument has no easy winner; every choice carries a cost, and what matters is which value you think deserves protecting first.",
+  "options": [
+   {
+    "t": "我力挺全面配装，摄像头能约束双方行为、减少纠纷误判，对警察和市民都是保护而非单纯的监视工具，利大于弊。",
+    "t_en": "I strongly back full deployment; cameras constrain both sides and cut disputes, protecting officers and citizens alike rather than surveilling them."
+   },
+   {
+    "t": "我支持但要求录像仅用于涉诉调查、严格封存，不能沦为全天候追踪警员行踪的工具，必须防住内部滥用与泄露。",
+    "t_en": "I support it but require footage only for investigations and strict sealing—not a tool for tracking officers around the clock, guarding against abuse."
+   },
+   {
+    "t": "我反对强制配装，执法尊严与现场判断不应被镜头绑架，警员隐私和临场自主同样值得被尊重，信任不能靠监视建立。",
+    "t_en": "I oppose mandating cameras; dignity of policing and on-the-spot judgment shouldn't be held hostage by lenses—officers' privacy and autonomy matter too."
+   },
+   {
+    "t": "我建议先在小片区试点并公开统计数据再推广，用证据而非立场决定摄像头是否真的降低了冲突与投诉。",
+    "t_en": "I suggest piloting in a small district and publishing stats before scaling; let evidence, not stance, decide if cameras truly cut conflicts."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 738,
+  "scene": "市禁毒委讨论将个人持有少量毒品由刑事罪改为行政违法、侧重医疗戒断。支持者称监禁只会制造累犯，反对者怕释放错误信号助长滥用。你是公共卫生与司法联席会的市民代表，须在两个部门的逻辑间给出立场。，局面里的两难远非一句对错能概括，真正要紧的是厘清自己究竟把哪一方的诉求放在更靠前的位置。",
+  "scene_en": "The city's narcotics committee is discussing reclassifying personal possession of small quantities of drugs from a criminal offence to an administrative one, with the emphasis shifting to medical treatment and withdrawal. Supporters say prison only manufactures repeat offenders; opponents fear it sends the wrong signal and encourages use. You are the citizen representative on the joint public health and justice panel, and must take a position between the two departments' logics. The dilemma resists any one-line verdict; what matters is being clear about whose claim you put first.",
+  "options": [
+   {
+    "t": "我支持去刑化并用公共医疗帮成瘾者戒断，把他们当病人而非罪犯，社会成本更低也更显人道，也更易让其回归家庭。",
+    "t_en": "I support decriminalization with public medical detox; treat addicts as patients not criminals—lower social cost and more humane."
+   },
+   {
+    "t": "我坚决反对去刑化，持有即违法的红线不能松，宽松只会让更多年轻人误以为吸毒毫无后果，进而放纵自己。",
+    "t_en": "I firmly oppose decriminalization; the 'possession is illegal' red line must hold, or youth will think drugs carry no consequence."
+   },
+   {
+    "t": "我主张折中：首犯强制治疗、再犯才入刑，用阶梯式处理既给改过机会也保留必要的法律威慑，避免一棍子打死。",
+    "t_en": "I favor a middle path: mandated treatment for first offenders, prison only for repeat ones—a stepped approach keeping both chance and deterrence."
+   },
+   {
+    "t": "我认为应把禁毒经费大头转向社区教育与就业扶持，惩处只是末端，预防才是真正治本的出路灯，才是可持续之策。",
+    "t_en": "I think the bulk of anti-drug funds should shift to community education and job support; punishment is the tail, prevention the real fix."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 739,
+  "scene": "两名少年毁坏公物被捕，少年法庭提出让其对受害者道歉、修复损失、参加公益服务的恢复性司法方案，而非送进少管所。受害者家属态度不一。你是方案评审的社区成员，要权衡两种路径的利弊。，面对这类没有明确对错的分歧，不同立场各有其道理，最终如何取舍只能由处在其中的人按自身处境与价值排序去认真掂量。",
+  "scene_en": "Two juveniles have been arrested for damaging public property. The juvenile court proposes a restorative justice plan instead of reform school: apologizing to the victims, repairing the damage, and doing community service. The victims' families do not agree with one another. You are a community member reviewing the plan, and you have to weigh the pros and cons of the two paths. Faced with a disagreement that has no clear right or wrong, each position has its reasons, and in the end the choice can only be weighed by the people involved, according to their own circumstances and the order of their values.",
+  "options": [
+   {
+    "t": "我赞成恢复性司法，让少年直面后果、修复关系比关押更能真正悔改，也减轻司法系统的长期负担与纳税人的开销。",
+    "t_en": "I favor restorative justice; facing consequences and repairing relationships reforms better than confinement and eases the justice system's load."
+   },
+   {
+    "t": "我认为必须依法惩处以儆效尤，太柔和的处理会让肇事者觉得代价低，对受害者来说也不够交代，也难以安抚社区。",
+    "t_en": "I think they must be punished by law as a warning; too-soft handling makes offenders feel the cost is low and fails the victims."
+   },
+   {
+    "t": "我主张由受害者家属与少年及其家庭面对面协商补偿方式，国家不包办，让社区纽带去修复裂痕、重建彼此的信任。",
+    "t_en": "I propose the victim's family and the teen's family meet to negotiate restitution; the state shouldn't run it, letting community bonds mend the rift."
+   },
+   {
+    "t": "我担心恢复性司法缺乏统一标准易因人而异，应保留法官监督底线、防止富人用钱「买」到轻罚，维护法律面前平等。",
+    "t_en": "I worry restorative justice lacks uniform standards and varies by person; judges should guard the floor to stop the rich 'buying' leniency."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 740,
+  "scene": "高发罪社区拟加装人脸识别闸机与街面监控网络，警方称能快速锁定嫌疑人；居民有的觉得安全、有的怕被全天候盯梢。你是该社区议事会的轮值召集人，须协调两方诉求并拿出方案。，相关各方的利益与原则在此相互拉扯，并不存在显而易见的标准答案，只能结合具体情境权衡轻重。",
+  "scene_en": "A high-crime neighbourhood plans to install facial recognition gates and a street surveillance network. The police say suspects could be identified quickly; residents are divided between feeling safer and fearing round-the-clock scrutiny. As the rotating convenor of the neighbourhood council, you must reconcile the two sides and produce a plan. The interests and principles at stake pull against each other here, and there is no obviously correct answer, only a weighing of priorities in the specific circumstances.",
+  "options": [
+   {
+    "t": "我支持加装监控网络，治安差的片区先把发案率压下来最实在，居民夜里敢出门比隐私顾虑更重要，安全是安居的前提。",
+    "t_en": "I support the surveillance network; in high-crime areas cutting incidents matters most, and residents walking safely at night beats privacy worries."
+   },
+   {
+    "t": "我反对无差别人脸识别，正常居民不该被当嫌疑人扫描，安全感不能靠牺牲所有人的自由来换取，否则人人自危。",
+    "t_en": "I oppose indiscriminate facial recognition; law-abiding residents shouldn't be scanned like suspects—security can't cost everyone their freedom."
+   },
+   {
+    "t": "我主张限定监控只用于重大刑案回溯、数据定期销毁，并设独立监督，在安全与权利之间取得平衡，防止权力悄悄扩张。",
+    "t_en": "I propose limiting surveillance to major-case review with periodic data deletion and independent oversight, balancing security and rights."
+   },
+   {
+    "t": "我认为与其铺监控不如多派社区民警和夜间照明、改善环境，技术监视终究治标而不治本，人与人的联结更能防犯罪。",
+    "t_en": "I think more officers and night lighting beat blanket surveillance; environmental improvement addresses causes, not just symptoms."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 826,
+  "scene": "县监狱里近三分之一的人尚未被定罪；他们仍被羁押，只是因为拿不出对中等收入家庭而言微不足道的保释金。一项改革方案提出取消现金保释，改用风险评分来决定谁在审判前获释。公设辩护人办公室指出，该评分是在把今天的逮捕模式连同其中的倾斜喂进去，变成明天关押与否的决定。检方则说，缺少某种过滤机制，被控暴力的被告就会自动获释。你须表明立场。",
+  "scene_en": "Nearly a third of the people held in the county jail have not been convicted of anything; they remain detained because they cannot post bail amounts that would be trivial to a middle-income household. A reform package proposes ending cash bail and replacing it with a risk score that decides who is released before trial. The public defender's office says the score feeds today's arrest patterns, including their skew, into tomorrow's decisions about liberty. The prosecutor's office says that without some filter, defendants accused of violence are released automatically. You have to take a position.",
+  "options": [
+   {
+    "t": "我会取消现金保释；一个人在候审期间能否睡在自己家里，应取决于其到庭记录和公共安全考量，而不是亲属能在周五前凑出多少钱。",
+    "t_en": "I would end cash bail; whether someone sleeps at home pending trial should turn on their record of appearing and on public safety, not on how much their relatives can assemble before Friday."
+   },
+   {
+    "t": "我会拒绝采用风险评分；用过去的逮捕数据训练释放模型，是把一个本已反映执法选择的模式，变成一个无人可以交叉询问的数字。",
+    "t_en": "I would reject the risk score; training a release model on past arrest data takes a pattern that already reflects policing choices and returns it as a number nobody can cross-examine."
+   },
+   {
+    "t": "我会保留现金保释，同时由公共资金支持设立保释办公室为低收入被告提供担保；公权力出具的担保能把听证日留在一群人面前，否则他们会在被羁押的两周内失去工作和住所。",
+    "t_en": "I would keep cash bail and fund a public bail office for low-income defendants; a guarantee posted by the state keeps a hearing date in front of people who otherwise lose jobs and housing within a fortnight of being held."
+   },
+   {
+    "t": "我会取消现金保释并采用评分，但要求公布按群体拆分的错误率，并设立含辩护律师与曾服刑者在内的复核委员会。",
+    "t_en": "I would end cash bail and adopt the score, but require published error rates broken down by group and a review panel including defence lawyers and people who have served time."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 860,
+  "scene": "一名 15 岁且无前科的少年在街头骚乱中砸碎商店橱窗并偷走商品。检察官给出两条路径：附带犯罪记录的缓刑 detention 判决，或修复式方案——少年与店主会面、劳动偿还损失，并在一年内定期见导师。受害者意见分裂：一位店主要求判刑，另一位希望修复。你所在的少年司法委员会要为此类案件定政策。",
+  "scene_en": "A 15-year-old with no prior record smashed shop windows and stole goods during a street disturbance. The prosecutor offers two tracks: a suspended detention sentence with a criminal record, or a restorative program in which the teen meets the shop owners, works to repay damages, and reports to a mentor for a year. The victims are divided: one owner wants the sentence, another wants restoration. You sit on the youth-justice board that sets policy for such cases.",
+  "options": [
+   {
+    "t": "我会把修复式路径定为标准：15 岁的犯罪记录会跟人进入每一次求职，对店主而言偿还损失比缓刑更有价值。",
+    "t_en": "I would standardize the restorative track: a criminal record at fifteen follows a person into every job application, and repayment does more for the shop owners than a suspended sentence."
+   },
+   {
+    "t": "我会保留财产犯罪的默认拘留：第一次就给出可见的后果，才是对第二次的威慑。",
+    "t_en": "I would keep detention as the default for property offenses: a visible consequence at the first offense is what deters the second one."
+   },
+   {
+    "t": "我会让每位受害者为自己的案件选择路径，因为被回应的是他们的损失。",
+    "t_en": "I would let each victim choose the track for their own case, since it is their loss being answered."
+   },
+   {
+    "t": "我会选择修复式方案，但附加司法强制执行的还款计划，让问责落到实处而不只是谈话。",
+    "t_en": "I would order the restorative program but with judicially enforced repayment schedules, so accountability is real and not just a conversation."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 880,
+  "scene": "某市警察局提议部署预测警务系统：用十年案件数据每日为街区计算抢劫风险分值，并据此调配巡逻时长。试点显示覆盖区街头抢劫下降 18%。审计团体发现，由于历史上的报案偏差，模型给两个少数族裔聚居区派驻的巡逻密度是其他地区的 2.3 倍。警察委员会必须表决。",
+  "scene_en": "A metropolitan police force proposes a predictive-policing system that scores city blocks daily by robbery risk from a decade of incident data and shifts patrol hours accordingly. Its pilot cut street robbery 18% in covered zones. Audit groups find the model sends 2.3 times the patrol density to two majority-minority districts, driven by historic over-reporting there. The police board must vote.",
+  "options": [
+   {
+    "t": "我会投扩大部署票：抢劫下降 18% 首先保护的正是这些街区的居民，而模型出现之前巡逻分配也从未平等过。",
+    "t_en": "I would vote to expand the system: an 18% robbery cut protects residents of exactly those districts first, and patrol allocation was never equal before the model."
+   },
+   {
+    "t": "我会投取消票：把历史偏差喂给算法等于给它洗成客观，那 18% 是在不公正的基线上量出来的。",
+    "t_en": "I would vote to cancel it: feeding historic bias into an algorithm launders it into apparent objectivity, and the 18% was measured on an unjust baseline."
+   },
+   {
+    "t": "我会投继续运行票，但强制季度偏差审计和公开仪表盘，只在差距指数下降的区域扩面。",
+    "t_en": "I would vote to continue with a mandatory quarterly bias audit and public dashboards, expanding only in zones where the disparity index falls."
+   },
+   {
+    "t": "我会投支持票，但把社区自报的犯罪数据作为并列输入，让模型向居民自己的报告学习，而非只依赖警方文书。",
+    "t_en": "I would vote to fund community-reported crime data as a parallel input, so the model learns from residents' own reports rather than police paperwork alone."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 925,
+  "scene": "你小区电动车频繁被盗，物业建议装更多摄像头并和派出所联网。有住户担心监控密了像被盯着。",
+  "scene_en": "E-bikes are often stolen in your complex; the property suggests more cameras linked to the police. Some residents feel watched.",
+  "options": [
+   {
+    "t": "我支持联网摄像头，车老丢的人最盼这个，安全比那点不自在重要。",
+    "t_en": "I support linked cameras; frequent victims want exactly this, and security outweighs minor unease."
+   },
+   {
+    "t": "我理解防盗但反对处处摄像头，公共区域装关键口、私域别伸手。",
+    "t_en": "I get theft prevention but oppose cameras everywhere; cover key public points, not private corners."
+   },
+   {
+    "t": "我主张摄像头只存关键通道、留证用、定期清，既防盗又不长期盯着人。",
+    "t_en": "I propose cameras only at key passages for evidence, cleared periodically — deter theft without long-term watching."
+   },
+   {
+    "t": "我自家装了 GPS 车锁、上了保险，公共监控加不加我都先护住自己的车。",
+    "t_en": "I added a GPS lock and insurance; with or without public cameras, I secure my own bike first."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 926,
+  "scene": "一名少年因多次小偷小摸被抓，派出所征求社区意见：送工读教育还是交家长严管了事。",
+  "scene_en": "A teen caught shoplifting repeatedly — the station asks the community: send him to reform school or return him to strict parental supervision.",
+  "options": [
+   {
+    "t": "我倾向交家长严管加社区义工，给孩子留条回头路，别早早贴犯罪标签。",
+    "t_en": "I lean toward parental supervision plus community service, leaving the boy a way back rather than an early criminal label."
+   },
+   {
+    "t": "我支持工读教育，屡教不改就得有刚性手段，不然继续祸害邻里。",
+    "t_en": "I support reform school; repeat offenses need a firm measure or he'll keep harming neighbors."
+   },
+   {
+    "t": "我要求先查清家庭原委、配社工跟进，只罚不帮只会再犯。",
+    "t_en": "I demand probing the family situation with a social worker; punishing without help just repeats the cycle."
+   },
+   {
+    "t": "我作为失主无所谓哪种，只要以后别再丢东西，处置交给专门的人。",
+    "t_en": "As the victim I don't care which; just stop the theft, and leave disposal to the professionals."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 984,
+  "scene": "你所在的城区去年试点「轻微犯罪附条件不起诉」，盗窃金额较小的初犯若在三个月内完成社区服务并赔偿损失，可不予起诉。一年后统计显示盗窃案复发率从百分之十八降到百分之十一，但几家便利店店主抱怨「抓了又放」，说同一个惯偷来了三次，要求恢复一律拘留。",
+  "scene_en": "Your district piloted conditional non-prosecution for minor offenses last year: first-time offenders in small-value thefts can avoid charges by completing community service and paying restitution within three months. A year on, repeat theft has fallen from eighteen to eleven percent, but several convenience-store owners complain that suspects are \"caught and released\" — one repeat offender has come back three times — and want routine detention restored.",
+  "options": [
+   {
+    "t": "我支持继续试点，复发率降了七个点说明赔偿和服务比关几天更管用，数据比印象可信。十一个点对十八个点，差别不是感觉出来的，是派出所台账上的数。",
+    "t_en": "I'd continue the pilot — a seven-point drop in repeat theft suggests restitution and service work better than a few days in a cell. Eleven against eighteen percent is not a feeling; it comes from the station's own ledger."
+   },
+   {
+    "t": "我支持店主，偷了就该拘，程序上宽待一次，成本就会被当成很低，惯偷就是这么来的。同一个惯偷来了三次，店主每回都要重新做笔录，损失却一次比一次大。",
+    "t_en": "I side with the shopkeepers — theft should mean detention; leniency once signals a low price, and that is how repeat offenders appear. The same repeat offender came three times; the owner redid statements each time as losses grew."
+   },
+   {
+    "t": "我倾向保留试点但把赔偿期压到三十天，拖着不赔就转为起诉，店家能查进度。三十天是能查的期限，过了这个日子还在拖，说明赔偿这条路走不通。",
+    "t_en": "I'd keep the pilot but cap restitution at thirty days, converting to prosecution on delay, with shopkeepers able to track progress. Thirty days is a checkable deadline; past it, the restitution route has failed."
+   },
+   {
+    "t": "我建议公布试点一年内按案件类型分列的复发率，让店主自己看数据再判断要不要改。我家楼下的小店也被偷过，店主说他要看到数才能改主意。",
+    "t_en": "I'd publish repeat-offense rates by case type from the pilot year so shopkeepers can judge from the data whether to change course. The shop below my building was also robbed, and the owner says he'll change his mind only when he sees numbers."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1012,
+  "scene": "某分局一年内商店盗窃报案翻了一倍，主要集中在几条杂货街区。分局长有三个选项：把两名警员调去这些街区下午步行巡逻，代价是高速路巡段本就全市最慢的响应速度会进一步变差；出资设一名民事联络员，帮店主报案并装上他们自己能查看的摄像头；或者设立分流项目，把涉案金额低于某门槛的初犯送去修复与赔偿工作坊而不进入法院。市财政今年只够选一项。",
+  "scene_en": "In one precinct, shoplifting reports have doubled in a year, mostly from a handful of grocery blocks. The commander can assign two officers to walk those blocks on foot during afternoon hours, which would pull them off highway patrol where response times are already the worst in the city, or fund a civilian liaison who helps shop owners file reports and install cameras they can monitor themselves. A third option is a diversion program that sends first-time offenders under a value threshold to a repair-and-restitution workshop instead of court. The city budget covers only one of the three this year.",
+  "options": [
+   {
+    "t": "我会把两名警员排去步行巡逻。那几条街的店主每周都在丢货，而下午能看见的警员，是唯一能在人走进店门前改变其盘算的东西。",
+    "t_en": "I would put the two officers on foot patrol. Store owners on those blocks are losing stock weekly, and a visible officer in the afternoon is the one thing that changes a would-be thief's calculation before he walks in."
+   },
+   {
+    "t": "我会出资设民事联络员并装摄像头。这些报案大多没变成案子，是因为没人帮店主把表格填对；而店主自己看录像时，知道该报哪张脸。",
+    "t_en": "I would fund the civilian liaison and the cameras. Most of these reports never become cases because nobody helps a shop owner fill out the form correctly, and when owners review their own footage they know which faces to report."
+   },
+   {
+    "t": "我会设立分流项目。门槛以下的初犯通常还是能被拉回来的人，而一份法院记录会让下一份工作或下一份租约更难拿到，反过来把同一个人推回同几条街。",
+    "t_en": "I would fund the diversion program. A first offense under the threshold is usually somebody who can still be pulled back, and a court record makes the next job or lease harder to get, which pushes the same person toward the same blocks again."
+   },
+   {
+    "t": "我会把钱分给联络员和分流工作坊，高速路巡段的人手不动。高速上的响应速度影响的是没得选的人，而那几条街不用把警员调走也能帮上忙。",
+    "t_en": "I would split the money across the liaison and the diversion workshop, and leave highway patrol staffing alone. Response times on the highway affect people who cannot choose to shop elsewhere, and the blocks can be helped without moving officers off that route."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1038,
+  "scene": "你省少年管教所超员 40%，再犯率 61%。司法厅拿两套方案：扩建少管所新增八百床位，或把预算转成社区矫治中心，让轻罪少年白天报到、晚间回家。",
+  "scene_en": "Your province’s juvenile detention centers run 40% over capacity with a 61% reoffending rate. The justice department offers two plans: expand detention by 800 beds, or shift the budget to community-correction centers where low-level offenders report by day and sleep at home.",
+  "options": [
+   {
+    "t": "我会扩建少管所。61% 的再犯率说明矫治不够重，围墙至少保证关押期内没有新的受害人，社区方案是把风险摊给街坊。",
+    "t_en": "I would expand detention. A 61% reoffending rate says the correction is not weighty enough; a wall at least guarantees no new victims during the term, while the community plan spreads the risk across the neighborhood."
+   },
+   {
+    "t": "我会选社区矫治。超员40%的围墙只会把少年犯培养成成年犯，白天报到、晚上回家的少年保住了学校、工作和不坐牢的朋友。",
+    "t_en": "I would pick community correction. A wall 40% over capacity is a finishing school for adult prison; the teen who reports by day and sleeps at home keeps his school, his job, and the friends who never went inside."
+   },
+   {
+    "t": "我会两条都批：轻罪走社区矫治，暴力罪保留监禁，家长承担连带矫治责任。按危险性分流，而不是按预算方便分流。",
+    "t_en": "I would approve both: community correction for minor offenses, detention for violent ones, with parents bearing joint correctional responsibility. Sort by risk, not by whichever line item is easier to fund."
+   },
+   {
+    "t": "我会把预算投给技能培训和犯罪记录封存的衔接：白天在技校学电工，出所后档案里没有这道墙。再犯率的另一半答案在释放那天之后。",
+    "t_en": "I would put the budget into vocational training plus record-sealing: apprenticeship as an electrician by day, and a file without a wall after release. The other half of the reoffending answer starts the day they get out."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1068,
+  "scene": "你市引入电子自动执法后，闯红灯率降 44%，但罚单申诉积压八万件，市民普遍反映「机器不开口，申诉如登天」。交通局讨论是否维持全自动开罚。",
+  "scene_en": "Since your city introduced automated enforcement, red-light running fell 44%, but ticket appeals have backed up 80,000 deep, and residents say the machine never listens and appeals take forever. The transport bureau is debating whether to keep fully automatic ticketing.",
+  "options": [
+   {
+    "t": "我会维持全自动开罚，同步上线线上申诉快审通道。降 44% 的闯红灯是真的少死人，申诉排队是效率问题，闯红灯是安全问题，别把两者搅在一起。",
+    "t_en": "I would keep fully automatic ticketing and launch a fast online appeal channel. A 44% drop in red-light running is lives saved; the appeal backlog is an efficiency problem and red-light running a safety one — do not blur the two."
+   },
+   {
+    "t": "我会退回人工执法加现场裁量。同一秒压线有赶救护车的母亲也有赶红灯的轿车，机器只认识线，不认识理由。",
+    "t_en": "I would return to human enforcement with on-the-spot discretion. In the same second, one car crosses on a yellow with a mother in labor and another on a dare; the machine reads the line, never the reason."
+   },
+   {
+    "t": "我会保留电子取证，但任何罚款生效前必须有一名警员复核。机器可以看见违法，让机器单独决定处罚，是把裁量外包给算法。",
+    "t_en": "I would keep electronic evidence but require one officer to confirm before any fine takes effect. The camera may see the violation; letting it decide the penalty alone outsources discretion to an algorithm."
+   },
+   {
+    "t": "我会维持自动执法，并立法把罚款净收入独立注入道路安全基金，杜绝执法创收的嫌疑。系统惹人恨的一半原因不是罚得对不对，是罚来的钱去哪了。",
+    "t_en": "I would keep automated enforcement and legislate that net fine revenue flows into a dedicated road-safety fund, removing the revenue motive. Half of what people hate is not whether the fine was right, but where the money went."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1087,
+  "scene": "零售盗窃案激增后，市议会讨论应对。店主报告损失与上涨的保费；法律援助律师报告，多数惯犯正受成瘾困扰，而商店窃贼的审前羁押已让一批孩子处于无人照看的状态。桌上的提案有：设立专门的零售盗窃法庭，对初犯和二次犯提供治疗替代监禁；提高最低罚款并当场开单；或在商业街区增加便衣巡逻。",
+  "scene_en": "After a spike in retail theft, a city council debates its response. Shopkeepers report losses and rising insurance premiums; legal-aid lawyers report that most repeat offenders are struggling with addiction, and that pretrial detention of shoplifters has left children in unsupervised homes. Proposals on the table: a dedicated retail-theft court offering treatment instead of jail for first and second offenses, higher minimum fines with immediate citation, or expanded plainclothes patrols in commercial corridors.",
+  "options": [
+   {
+    "t": "我会为专门法庭拨款。成瘾驱动的盗窃不会止步于监狱大门，而羁押让一个家失去大人、由此产生的成本，最终都会由城市在别处支付；带真实违约后果的治疗轨道，瞄准的是重复循环本身，而不是单次案件。",
+    "t_en": "I would fund the specialty court. Addiction-driven theft does not stop at the jail gate, and detention that empties a child's home creates costs the city pays elsewhere; a treatment track with real consequences for noncompliance aims at the repeat cycle instead of the individual episode."
+   },
+   {
+    "t": "我会提高即时罚款并当场开单。当周就到账的后果，比十八个月后的开庭日更能影响行为；店主看到的是可感的执法，罚款收入还能部分反哺同一届议会一直拖着不批的治疗项目。",
+    "t_en": "I would raise the immediate fines and cite on the spot. Consequence that arrives the same week shapes behavior better than a court date eighteen months out, shopkeepers see enforcement they can believe in, and the revenue can partly fund the treatment programs the same council keeps deferring."
+   },
+   {
+    "t": "我会先扩充便衣巡逻，一年后再评估。无论法院之后怎么做，盗窃就发生在店面上；可见的在场能震慑占多数、对风险敏感的机会型盗窃者，也为把治疗体系建像样争取时间，而不是在人员不足时仓促上线。",
+    "t_en": "I would expand plainclothes patrols first and reassess in a year. Whatever the courts do later, the theft is happening now on the shop floor, visible presence deters the opportunistic majority who respond to risk, and it buys time to build the treatment infrastructure properly instead of launching it half-staffed."
+   },
+   {
+    "t": "我会同时设立专门法庭和公开的结果看板——再犯率、治疗完成率、店铺损失报告——让议会每年看数据，而不是每逢选举季重吵一遍路线之争；路径之争固然重要，但有没有人真的在测量更重要。",
+    "t_en": "I would combine the specialty court with a published dashboard of outcomes — reoffense rates, treatment completion, store loss reports — so the council reviews the data annually instead of re-litigating the philosophy every election season; the approach matters less than whether anyone actually measures it."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1129,
+  "scene": "市中心低于一定金额的店铺盗窃案大幅上升，检察署正在试点分流：首次作案、承认行为并完成与店主的修复性会议的，不留刑事记录，案件在六周内结案而非十一个月。零售业协会称，这是要求会员与抢过自己的人坐在同一间屋子里，然后把这叫做正义。检察署则表示，法院已经积压两年，一份记录会跟一个二十岁的人一辈子、断掉学徒机会，而试点参与者的再犯率下降了四分之一。警方称，同一个人在被送进法庭之前平均已被抓过四次。",
+  "scene_en": "Shoplifting under a set value has risen sharply in the city centre, and the prosecutor's office is piloting diversion: a first-time offender who admits the act and completes a reparative conference with the shopkeeper avoids a criminal record, and the case closes in six weeks instead of eleven months. The retail association says its members are being asked to sit in a room with the person who robbed them and call the result justice. The prosecutors say the courts are two years behind, that a record follows a twenty-year-old for life and closes off apprenticeships, and that repeat offences among participants fell by a quarter. Police say the same people are detained four times before any file reaches a courtroom.",
+  "options": [
+   {
+    "t": "我会扩大试点。为一货架失窃商品让一个二十岁的人背一辈子记录，代价超过盗窃本身；而六周结案的流程，是唯一能跟上法院现有案件量的那种流程。",
+    "t_en": "I would expand the pilot. A record that follows a twenty-year-old for life over a shelf of stolen goods costs more than the theft did, and a process that closes in six weeks is the only kind that can keep pace with the volume the courts are carrying."
+   },
+   {
+    "t": "我会让这类案子留在法庭上。让店主与抢过自己的人面对面坐着，再把这叫做正义，是把国家积压案件的成本转嫁给被侵害的一方。",
+    "t_en": "I would keep these cases in court. Asking a shopkeeper to sit across from the person who robbed them and call the result justice puts the cost of the state's backlog onto the people who were wronged."
+   },
+   {
+    "t": "我会保留分流，但把店主的参与改为自愿，并单设一条赔偿渠道：年轻人照样不留记录，也不会有哪个受害方被拉进一场自己没选的会面。",
+    "t_en": "I would keep diversion but make the shopkeeper's participation voluntary and give them a separate compensation track, so the young person still avoids a record and no victim is drafted into a meeting they did not choose."
+   },
+   {
+    "t": "我会把它收窄到金额较低、确属首次的案子，并排除有暴力犯罪前科的人：试点数字来自一群本来再犯概率就最低的人身上。",
+    "t_en": "I would narrow it to first offences under a low value and exclude anyone with a prior violence conviction; the pilot's numbers come from a group that was already the least likely to reoffend."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I would abstain if I could — the way this is framed forces a stance I do not actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1164,
+  "scene": "一个城区半年内发生十一宗持刀伤人案，警察局把随机截查的数量提高到原来的三倍，重点放在一条商业街和两处公屋群。数据显示，截查中搜出武器的比例约为百分之四，而被截查者中七成是十八至二十五岁的男性，其中多数来自同一个族裔社区。社区中心说，年轻人现在宁可绕路二十分钟也不走那条街。警察局长准备申请把授权再延长一年。",
+  "scene_en": "After eleven knife attacks in six months, a district police force tripled random stop-and-search, concentrated on one shopping street and two public housing estates. The data show weapons found in about four percent of stops, while seven in ten of those stopped are men aged eighteen to twenty-five, most from the same ethnic community. The community centre says young people now walk twenty minutes out of their way to avoid that street. The chief constable is preparing to request a one-year extension.",
+  "options": [
+   {
+    "t": "我会批准延长。这条街上真的有人在流血，四千次截查换来一百多把刀被收走，这个数字在我看来够本；被拦下来问几句话的难堪，和被抬进救护车不是同一量级的事。",
+    "t_en": "I'd approve the extension. People are bleeding on that street, and four thousand stops that take a hundred-odd knives off the pavement is a trade I can defend; the indignity of being stopped and questioned is not the same order of thing as being carried into an ambulance."
+   },
+   {
+    "t": "我会把授权改成有条件的：每次截查必须当场填写可核查的具体理由，全部数据按街区公开，命中率低于阈值的片区自动停止授权。要留住的是效果，不是这项权力本身。",
+    "t_en": "I'd make the power conditional: a checkable stated reason recorded at every stop, all data published by neighbourhood, and any area whose hit rate falls below a threshold losing the authorisation automatically. What should survive is the effect, not the power itself."
+   },
+   {
+    "t": "我会把追加的警力预算转到别处：放学后的球场、夜间开放的青少年中心、社区自己雇的巡逻协调员。让那条街上多两百个有事可做的少年，比多两百次搜身更早一步拦住持刀的人。",
+    "t_en": "I'd move the extra policing money elsewhere: pitches open after school, youth centres running at night, patrol coordinators hired by the community itself. Two hundred teenagers with something to do on that street intercept a knife-carrier earlier than two hundred extra searches."
+   },
+   {
+    "t": "我会把重点从街面转到刀具的来源：查清这些刀从哪几家店、哪个网店流出去的，对售刀者设登记与年龄门槛，同时要求商业街的店主联合出资装照明和摄像头。",
+    "t_en": "I'd shift the focus from the pavement to where the knives come from: trace which shops and online sellers move them, require registration and an age floor for sales, and have the shopping street's owners jointly fund lighting and cameras."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1174,
+  "scene": "一名十七岁少年三次撬开邻居家的储物间，偷走工具与两辆自行车，第三次被摄像头拍到。按现行法律，三次入室可判六个月感化院；地方法院正在试点另一种做法：由被害人、少年、双方家长与一名协调员围坐一桌，少年须当面说明做了什么，并与被害人共同商定赔偿与修复方案，履行完毕则不留刑事记录。被害人在问卷中说愿意试试，但要求“他得自己来还”。",
+  "scene_en": "A seventeen-year-old has broken into a neighbour's shed three times, taking tools and two bicycles, and was caught on camera the third time. Under current law, three break-ins can mean six months in a youth institution. The local court is piloting something else: the victim, the youth, both sets of parents and a facilitator sit around one table, the youth must describe what he did, and together they agree reparation and repair, with no criminal record if it is completed. The victim said in a survey she would try it, on one condition: 'he has to bring it back himself.'",
+  "options": [
+   {
+    "t": "我会扩大这个试点。六个月感化院里，他学到的是怎么在里面熬时间；而坐在被害人的客厅里，亲手把工具一件件还回去，是他第一次要面对那个被自己撬了三次门的人。",
+    "t_en": "I'd expand the pilot. Six months inside teaches him how to serve time; sitting in the victim's living room handing back the tools one by one is the first time he has to face the person whose door he forced three times."
+   },
+   {
+    "t": "我会保留刑事判决，把修复会议作为量刑前的一环。三次入室说明这不是一次失手，程序需要有强制力在后面兜底；会谈可以让被害人拿回东西，但不能替代记录在案的后果。",
+    "t_en": "I'd keep the conviction and use the conference as a step before sentencing. Three break-ins is not one bad night, and the process needs enforceable consequences behind it; a meeting can get the victim her belongings back but cannot replace a recorded outcome."
+   },
+   {
+    "t": "我会把重点放在赔偿的兑现上：由法院监督分期偿还，少年须在周末参与社区维修工作抵扣金额，履行记录进入档案，一年内无新案则封存。让赔偿真的发生，比让会谈真的感人更重要。",
+    "t_en": "I'd focus on making the reparation actually happen: court-supervised instalments, weekend repair work in the community credited against the sum, completion recorded, and the file sealed after a year without a new offence. Reparation that occurs matters more than a meeting that moves people."
+   },
+   {
+    "t": "我会先扩大被害人支持服务，再谈修复会议。被害人愿不愿意坐在同一张桌子前，取决于她有没有人陪着、有没有人可以替她说话；把这项服务做好，愿意参加的人才不会只是那些性格强硬的人。",
+    "t_en": "I'd fund victim support services before expanding the conferences. Whether a victim wants to sit at that table depends on having someone beside her and someone to speak for her; build that first, and the people who opt in stop being only those with the thickest skin."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1213,
+  "scene": "一项针对 18 岁以下犯者的转介项目——以被害人调解加社工方案替代起诉——已运行三年。2400 名参加者中 68% 完成；完成者两年内再犯率 19%，对照组（被起诉者）为 31%。警察工会发起宣传，突出 32% 中途退出者最终仍被送回法庭，以及五起转介者在项目期间实施严重伤害的案件。司法部须决定：全国推广、限定仅初犯适用、或维持现状。",
+  "scene_en": "A diversion programme for offenders under 18, combining mediation with victims and a social-work plan instead of prosecution, has run for three years. Of 2,400 participants, 68% completed; re-offence within two years was 19% for completers versus 31% for a matched group who were prosecuted. A police union campaign highlights the 32% who dropped out and were returned to court anyway, plus five cases in which a diverted offender committed a serious assault during the programme. The justice ministry must decide whether to expand nationally, restrict diversion to first-time offenders, or keep the current mixed practice.",
+  "options": [
+   {
+    "t": "我会全国推广，并把五起伤害案与结案数据一起公布。转介项目的再犯率差 12 个百分点；把失败藏起来等于把故事永久送给反对者，公开它则是把公众当作有能力权衡整个项目的人。",
+    "t_en": "I'd expand nationally and publish the five assault cases alongside the completion data. Diversion shows a twelve-point difference in re-offending; hiding the failures would hand opponents the story permanently, while publishing them treats the public as able to weigh a programme whole."
+   },
+   {
+    "t": "我会把转介限定为初犯。项目的收益集中在无前科的参加者身上；把为初犯校准的工具铺到再犯头上，19% 这个数字迟早变成明天的头条。",
+    "t_en": "I'd restrict diversion to first-time offenders. The programme's gains concentrate among participants with no prior record; spreading a tool calibrated for beginners across repeat offenders is how a 19% rate becomes tomorrow's headline."
+   },
+   {
+    "t": "我会维持现状，但加一道强制风险筛查并附申诉通道，让那五起伤害案有书面交代：当时知道什么、漏了什么、谁做的决定。一个解释不了自己最坏五例的项目，保不住 68% 为它挣来的信任。",
+    "t_en": "I'd keep current practice but add a mandatory risk screen with an appeals route, so the five assault cases get a documented answer: what was known, what was missed, who decided. A programme that cannot explain its five worst outcomes will not keep the trust its 68% earn."
+   },
+   {
+    "t": "我会逐步收缩项目、恢复以起诉为默认。国家给被害人的承诺不是完成率；那五起案件里的每一个人，都是被这个系统移出法庭又放回街头的，19% 对 31% 定不出这笔账的价。",
+    "t_en": "I'd wind the programme down and restore prosecution as the default. The state's promise to a victim of assault is not a completion rate; each of the five cases was a person the system moved out of court and back toward the street, and 19% versus 31% does not price that."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't take a side here; I don't know enough to judge."
+   }
+  ]
+ },
+ {
+  "id": 1243,
+  "scene": "一年以下的刑期在监狱执行，两年内再犯率为 61%。一项提案拟改为居家拘禁，配电子脚环监控，每两周到监督机构报到一次。电子监控的年成本约为一个监位的五分之一。缓刑监督机构表示，其人力已缺编三成；两个选区的居民团体则反对在本地设立监督站。",
+  "scene_en": "Sentences under twelve months are served in prison, where the reoffending rate within two years is 61%. A proposal would replace them with home detention monitored by an ankle bracelet, plus a supervision appointment every fortnight. Electronic monitoring costs about a fifth of a prison place per year. The probation service says it is already 30% understaffed; residents' groups in two districts have objected to hosting a supervision office.",
+  "options": [
+   {
+    "t": "我会做这个替换，但先把监督人员配齐。61% 的再犯率，配不上一个成本高五倍以上的监位；而脚环加两周一次报到，能让人保住工作，那是最能让人不再回来的因素。",
+    "t_en": "I'd make the swap and hire the supervisors first. Sixty-one percent reoffending is not a public safety result worth a prison place at five times the cost, and a tag plus a fortnightly appointment keeps the person's job, which is the thing that most reliably keeps them out."
+   },
+   {
+    "t": "我会对涉及暴力的罪名保留短期监禁，只在财产与交通类罪名扩大脚环的适用。脚环能告诉你凌晨三点他在哪儿，却告诉不了你他旁边站着的那个人是否安全。",
+    "t_en": "I'd keep short sentences for offences involving violence and expand the tag only for property and traffic offences. A bracelet tells you where someone is at 3 a.m.; it does not tell you whether the person they are standing next to is safe."
+   },
+   {
+    "t": "我会彻底取消短期监禁，把省下的钱用于有监督的住房与戒毒治疗床位。一年刑期结束时没有住址、没有工作、朋友还是原来那些，这一年就是把下一次犯罪变得更容易。",
+    "t_en": "I'd abolish short sentences altogether and use the savings for supervised housing and drug treatment places. A twelve-month sentence that ends with no address, no job and the same friends is a year spent making the next offence more likely."
+   },
+   {
+    "t": "我会扩大脚环适用，但须经服刑人同意，不同意的仍执行监禁。未经同意的居家服刑，是在客厅里放一台监控器服刑，那间屋子里的每个人都在跟着服。",
+    "t_en": "I'd expand the tag and require the offender's consent, with a prison term as the alternative if they refuse. A sentence served at home without agreement is a sentence served with a monitor in the living room, and everyone in that household wears it."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1288,
+  "scene": "某区每月实施一千二百次拦截搜查，其中百分之八查到武器或毒品。黑人居民被搜查的比率是其他人的四倍。该区去年刀伤案件下降百分之九，但这次下降在权限扩大之前就已经开始。这项权限目前只适用于这一个区，警察局长希望把它扩展到另外两个区。",
+  "scene_en": "Stop-and-search in one district produces 1,200 searches a month, of which 8% find a weapon or drugs. Black residents are searched at four times the rate of others. Knife injuries in the district fell 9% last year, though the fall began before the powers were expanded. The commissioner wants to extend the powers to two more districts.",
+  "options": [
+   {
+    "t": "我会扩展到那两个区。9% 的下降，是居民走夜路回家时感觉得到的数字；96 次什么都没搜到，是那 4 次能搜到的代价；而那两个区自己提出了这项请求。",
+    "t_en": "I'd extend it to the two districts. A 9% fall is the number a resident feels when they walk home, and 96 searches that find nothing are the price of the four that do; the two districts have asked for the power."
+   },
+   {
+    "t": "我会拒绝扩展，把同一笔钱投到那两个区的青少年服务上。对某一群体四倍的搜查率，是由并不在被保护之列的人承担的成本；而下降在权限扩大之前就开始了。",
+    "t_en": "I'd refuse the extension and put the money into youth services in the same two districts. Four times the search rate on one group is a cost paid by people who are not the ones being protected, and the fall started before the powers grew."
+   },
+   {
+    "t": "我会只在每次搜查都记录理由、佩戴执法记录仪、并按群体每月公布搜查数与命中率的前提下扩展。8% 的命中率，要么是训练问题，要么是对象选择问题；月度数字是区分这两者的办法。",
+    "t_en": "I'd extend it only with recorded grounds for each search, body cameras, and monthly publication of search and find rates by group. An 8% find rate is either a training problem or a targeting problem, and monthly numbers are how the two get told apart."
+   },
+   {
+    "t": "我会先在一个区做六个月试点，配独立评估与日落条款。上一次扩权，是用一场早已开始的下降来评判的；一条「除非有人能证明它有效、否则权限到期终止」的条款，才能避免同一张图被反复读出同一个结论。",
+    "t_en": "I'd run a six-month pilot in one district with an independent evaluation and a sunset clause. The last expansion was judged by a fall that had already begun; a clause that ends the power unless someone can show it worked is what stops the same reading of the same graph."
+   },
+   {
+    "t": "我真不介意，这不会改变我生活里的什么。",
+    "t_en": "I genuinely don't mind; this wouldn't change much in my life."
+   }
+  ]
+ },
+ {
+  "id": 1308,
+  "scene": "一项试点把六百名非暴力犯罪者改为佩戴脚环居家监禁，替代九个月有期徒刑。遵守率为八成八，一年内再犯率比对照的服刑组低十四个百分点；每个名额的成本只有一间牢房的五分之一。批评者指出，脚环会持续记录位置，而一旦违规，当事人就要回去服满全刑。",
+  "scene_en": "A pilot puts 600 non-violent offenders on home detention with an ankle monitor instead of a nine-month sentence. Compliance runs at 88% and reoffending within a year is 14 points lower than the prison group; each place costs a fifth of a cell. Critics note the monitor tracks location continuously and that a breach returns the person to custody for the full term.",
+  "options": [
+   {
+    "t": "我会扩大试点。再犯率低十四个百分点，正是刑罚本该产生的效果；而由缓刑机构保存九个月的位置数据，比关在牢房里九个月要窄得多。",
+    "t_en": "I'd expand it. Fourteen points fewer reoffending is the outcome a sentence is supposed to produce, and continuous location data held by a probation service for nine months is a narrower thing than nine months in a cell."
+   },
+   {
+    "t": "我会扩大试点，但取消脚环，改为定时报到加电话核验。那十四个百分点来自让当事人保住工作和住所，而不是来自那个电子标签；去掉标签能保住效果，同时去掉那个会跟着人去商店的部分。",
+    "t_en": "I'd expand it but drop the ankle monitor for scheduled check-ins and phone verification. The fourteen points come from keeping the person in their job and their flat, not from the tag; cutting the tag keeps the effect and removes the part that follows someone to the shops."
+   },
+   {
+    "t": "我会保留牢房。一个会在凌晨两点报告人在哪里的标签，等于从住宅内部实时直播；而要惩罚一桩非暴力罪行，国家并不需要这条数据流。代价是九个月的自由，换来的是不用建这套系统。",
+    "t_en": "I'd keep the prison places. A tag that reports where someone is at two in the morning is a live feed from inside a home, and the state does not need that feed to punish a non-violent offence; nine months of liberty is the price of not building it."
+   },
+   {
+    "t": "我会把它限定在刑期最后三个月。那十四个百分点其实来自重返社会这个阶段；三个月的标签足够短，位置记录还能算过渡性的工具，而不是一份关于某人行踪的长期档案。",
+    "t_en": "I'd limit it to the final three months of a sentence. Reentry is where the fourteen points actually come from, and a three-month tag is short enough that the location record stays a transitional tool rather than a permanent file on someone's movements."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己定就好。",
+    "t_en": "This doesn't really concern me; let the parties involved decide it themselves."
+   }
+  ]
+ },
+ {
+  "id": 1323,
+  "scene": "某城区年处理16至18岁轻微盗窃案约1200起，现行做法是警察现场罚款并留记录，单案成本约2000元。提案改为首次涉案者进入修复程序：完成80小时社区服务和受害者对话后不留案底，成本降到1200元；程序由社工跟进，半年内未完成则转回原流程，受害者也可拒绝对话。修复期间监护人需签署知情同意，社区服务由街道安排，内容限于公共空间维护。但警方担心少了即时处罚会削弱威慑。该用修复程序替代现场罚款吗？",
+  "scene_en": "A district handles about 1,200 minor theft cases involving 16- to 18-year-olds each year. Current practice is an on-the-spot police fine plus a record, at about 2,000 yuan per case. A proposal would route first-time suspects into a restorative process: after 80 hours of community service and a dialogue with the victim, no record would be kept, and the cost would fall to 1,200 yuan. A social worker would follow the case; if the steps are not finished within six months it would return to the original track, and the victim may decline the dialogue. Guardians must sign informed consent, and the community service would be arranged by the neighborhood office and limited to maintaining public spaces. Police worry that dropping the immediate penalty weakens deterrence. Should the restorative process replace the on-the-spot fine?",
+  "options": [
+   {
+    "t": "我会支持修复程序，因为首犯不留案底能让社工跟进，1200元成本也低于2000元，80小时服务比一张罚单更可能让受害者得到实际补偿。",
+    "t_en": "I would support the restorative track, because leaving no record for first-time cases lets social workers follow up, the 1,200-yuan cost is below 2,000 yuan, and 80 hours of service is more likely than a fine to give victims practical repair."
+   },
+   {
+    "t": "我会保留现场罚款和记录，因为1200起案件若没有即时后果，潜在作案者会把风险估得更低，2000元的单案成本换来的是可预期的威慑。",
+    "t_en": "I would keep the on-the-spot fine and record, because without an immediate consequence in 1,200 cases, potential offenders would price the risk lower, and the 2,000-yuan per-case cost buys predictable deterrence."
+   },
+   {
+    "t": "我会设分层：首次且赃物价值低于500元进修复，重复或带暴力线索的仍走罚款记录，这样既省下800元单案成本，也保住对高风险者的约束。",
+    "t_en": "I would split the tracks: first offenses with stolen goods under 500 yuan go to restoration, while repeat cases or those with violent clues keep the fine and record, saving 800 yuan per case while preserving control over higher-risk individuals."
+   },
+   {
+    "t": "我会反对把对话写成强制流程，因为受害者是否愿意见面不确定，强迫对话可能造成二次伤害，留不留记录该由检察官按个案决定。",
+    "t_en": "I would oppose making the dialogue mandatory, because victims may not want to meet and forced dialogue could cause secondary harm; whether to keep a record should be decided by prosecutors case by case."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1353,
+  "scene": "某地区近三年判处的盗窃类案件中，约四成是六个月以下的短期刑。监狱管理部门测算，这类服刑人员一年内再犯比例约百分之三十，而改为社区服务加赔偿的方案再犯比例约百分之二十，但受害者更常反映没坐牢等于没惩罚。司法部门考虑把六个月以下案件原则上改为社区刑，保留电子定位和定期报到，重罪不受影响。社区方案还要求每周面谈一次、完成八十小时公益劳动，违反安排就恢复原刑。你会怎么选？",
+  "scene_en": "In a region, about forty percent of theft convictions over the past three years carried sentences of six months or less. Prison authorities estimate that roughly thirty percent of these short-term inmates reoffend within a year, compared with about twenty percent under community service plus restitution, though victims more often say that no jail time feels like no punishment. Justice officials are considering making community sentences the default for terms under six months, with electronic monitoring and regular check-ins, leaving serious crimes unchanged. The community option would also require a weekly meeting and eighty hours of public work, with a return to the original sentence if the terms are broken. What would you choose?",
+  "options": [
+   {
+    "t": "我会支持社区刑，因为再犯率从三成降到两成，赔偿也能更早到受害者手里。",
+    "t_en": "I would support community sentences, because reoffending drops from thirty percent to twenty percent and compensation reaches victims sooner."
+   },
+   {
+    "t": "我会坚持短期监禁，因为受害者需要看到明确的代价，否则赔了钱也难觉得公道。",
+    "t_en": "I would keep short prison terms, because victims need to see a real price paid; otherwise even repayment may not feel like justice."
+   },
+   {
+    "t": "我会支持社区刑但加一条违反即收监的规则，因为这样既留改造机会，也不让约束落空。",
+    "t_en": "I would support community sentences with an automatic return to custody for violations, so there is room to reform without letting the conditions mean nothing."
+   },
+   {
+    "t": "我会让受害者和被告自己谈赔偿，国家只在必要时介入，因为当事人谈出的结果更容易被双方接受。",
+    "t_en": "I would let victims and defendants negotiate restitution themselves, with the state stepping in only when needed, because an agreement they reach is easier for both to accept."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ }
+]

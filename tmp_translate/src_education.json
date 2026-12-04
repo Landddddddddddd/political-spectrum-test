@@ -1,0 +1,1185 @@
+[
+ {
+  "id": 61,
+  "scene": "学校打算统一校服，支持者说整齐平等、反对者说压抑个性，也有人提自愿或免收。这是集体规范与个人表达的拉扯。",
+  "scene_en": "The school intends to unify the uniform, with supporters saying that it is neat and equal, opponents saying that it suppresses personality, and some people volunteer or exempt. This is a tug of war between collective norms and individual expression.",
+  "options": [
+   {
+    "t": "应该穿校服，大家一样、不比穿戴、还显整齐，平等感重要。",
+    "t_en": "School uniforms should be worn, everyone is the same, no more than wearing, but also neat, the sense of equality is important."
+   },
+   {
+    "t": "不该统一，校服把孩子的个性都压没了，穿着自由也是自我表达。",
+    "t_en": "They should not be unified. School uniforms depress the child's personality. Wearing freedom is also self-expression."
+   },
+   {
+    "t": "自愿穿，想穿的穿、不想的不强求，不拿规定绑着。",
+    "t_en": "Voluntarily wear, want to wear, do not want to force, do not take regulations tied."
+   },
+   {
+    "t": "家庭困难的免收校服费，别让穷孩子因为买不起而被落下。",
+    "t_en": "Waive school uniform fees for families with difficulties, and don't let poor children be left behind because they can't afford it."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "scene": "学校以运营成本上升为由拟上调学费，家长和学生叫苦，有人要控价、有人认市场。这是教育可及性与办学质量的权衡。",
+  "scene_en": "The school plans to raise tuition fees because of rising operating costs. Parents and students are crying out for hardship. Some people want to control prices and some people recognize the market. This is a trade-off between educational accessibility and school quality.",
+  "options": [
+   {
+    "t": "应该控价保公平，教育是公共品，涨太多普通家庭扛不住。",
+    "t_en": "Prices should be controlled and protected fairly, education is a public good, and too many ordinary families can't bear it."
+   },
+   {
+    "t": "市场定价、提质就好，收高点服务上去，愿意买单的得益。",
+    "t_en": "Pricing and quality improvement in the market are good, the service will be higher, and you are willing to pay for the benefits."
+   },
+   {
+    "t": "用奖学金把困难学生覆盖住，涨跌都别让穷孩子失学。",
+    "t_en": "Covering difficult students with scholarships, do not let poor children drop out of school."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "scene": "关于老师能不能适度体罚违纪学生，家校两派吵得凶。支持者要立规矩、反对者说伤身心。这是管教与权益的边界。",
+  "scene_en": "Regarding whether the teacher can moderately physically punish students who violate discipline, the two parties at home and school are fiercely arguing. Proponents behave and opponents say they are hurt. This is the boundary between discipline and rights.",
+  "options": [
+   {
+    "t": "严禁体罚，无论什么理由都不能动手打学生，身心健康底线不能破。",
+    "t_en": "Corporal punishment is strictly prohibited, students cannot be beaten for any reason, and the bottom line of physical and mental health cannot be broken."
+   },
+   {
+    "t": "适度惩戒有必要，太温吞管不住违纪的，一点威严还是得有。",
+    "t_en": "Moderate discipline is necessary. If you are too warm to control the discipline, you still need to have a little majesty."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "scene": "课堂全面推行平板电脑教学成趋势，有人赞数字化、有人怕沉迷、也有人守书本。这是技术进课堂的尺度。",
+  "scene_en": "The classroom has fully implemented the trend of tablet teaching. Some people praise digitalization, some people are afraid of indulgence, and some people keep books. This is the measure of technology entering the classroom.",
+  "options": [
+   {
+    "t": "全面数字化，平板效率高、资源丰富，教学该跟上时代。",
+    "t_en": "Comprehensive digitalization, tablet efficiency, rich resources, teaching should keep up with the times."
+   },
+   {
+    "t": "适度用、防沉迷，技术是好但不能让孩子陷进屏幕里。",
+    "t_en": "Moderate use, anti-indulgence, technology is good but can not let children fall into the screen."
+   },
+   {
+    "t": "传统书本为主，纸上学习更专注，平板少用为妙。",
+    "t_en": "Traditional books are the mainstay, paper learning is more focused, and tablets are better if they are used less."
+   },
+   {
+    "t": "按家庭条件配设备，不能让买不起的孩子掉队，资源得均衡。",
+    "t_en": "Equipped with equipment according to family conditions, children who can't afford it should not be left behind, and resources should be balanced."
+   },
+   {
+    "t": "教师自己定怎么用，懂学生的人最有发言权，别统一硬推。",
+    "t_en": "The teacher decides how to use it. Those who understand the students have the most say. Don't push unanimously."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "scene": "升学评价长期「唯分数」，有人要多元评价、有人坚持分数最公平。这是评价标准之争。",
+  "scene_en": "For long-term \"score-only\" evaluation, some people want diversified evaluation, and some people insist that the score is the fairest. This is a dispute over the evaluation criteria.",
+  "options": [
+   {
+    "t": "应多元评价，分数之外看特长、实践，孩子不是考试机器。",
+    "t_en": "It should be evaluated in a variety of ways. In addition to scores, it should look at specialties and practices. Children are not examination machines."
+   },
+   {
+    "t": "分数最公平，硬指标面前人人平等，主观评价才容易猫腻。",
+    "t_en": "The score is the fairest, everyone is equal in front of hard indicators, and subjective evaluation is easy to get tired of."
+   },
+   {
+    "t": "加素质分，在分数基础上兼顾其他表现，折中一下。",
+    "t_en": "Add a quality score to take into account other performances on the basis of the score, and make a compromise."
+   },
+   {
+    "t": "考试加面试，既看成绩也看综合，多维一把关。",
+    "t_en": "Examination plus interview, both look at the results and look at the comprehensive, multi-dimensional a check."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "scene": "学校要不要推行双语教学引发讨论，支持者拓视野、反对者保母语。这是语言教育的取向。",
+  "scene_en": "Whether the school should promote bilingual teaching will trigger discussion, and supporters will broaden their horizons, while opponents will keep their mother tongue. This is the orientation of language education.",
+  "options": [
+   {
+    "t": "应推行双语，早点接触第二语言、拓孩子的国际视野。",
+    "t_en": "Bilingualism should be promoted, and children should be exposed to second languages early to broaden their international horizons."
+   },
+   {
+    "t": "母语为主，先把本国语言学扎实，根基比花哨重要。",
+    "t_en": "The mother tongue is the main language, first of all, the linguistics of the country is solid, and the foundation is more important than the fancy."
+   },
+   {
+    "t": "按地区选，多语种地区多推、单一地区少搞，因地制宜。",
+    "t_en": "According to regional selection, multilingual areas push more, single areas do less, according to local conditions."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "scene": "性教育要不要进课堂、怎么进，家长和学校分歧大——有人要系统教、有人留给家长、有人反对。这是成长教育与保守观念的拉锯。",
+  "scene_en": "Whether or not to enter the classroom and how to enter sex education, parents and schools are very different - some people want to teach systematically, some people leave it to parents, and some people object. This is a tug of war between growth education and conservative ideas.",
+  "options": [
+   {
+    "t": "应系统教，科学的性知识进课堂，孩子才不会被误导。",
+    "t_en": "Should be taught systematically, scientific sexual knowledge into the classroom, so that children will not be misled."
+   },
+   {
+    "t": "这种事家长教就行，学校别越俎代庖，家里讲更合适。",
+    "t_en": "This kind of thing can be taught by parents, the school should not be more vigorous, and it is more appropriate to talk at home."
+   },
+   {
+    "t": "设为选修，想学的来、不想的不强求，给选择空间。",
+    "t_en": "Set it as an elective. If you want to learn and don't want to force, give it space to choose."
+   },
+   {
+    "t": "校方统一必修，既然重要就该人人都学，不能看家长脸色。",
+    "t_en": "The school is unified and compulsory. Since it is important, everyone should learn, not see the parents' faces."
+   },
+   {
+    "t": "我反对，这种内容不适合进校园。",
+    "t_en": "I object that this kind of content is not suitable for entering the campus."
+   },
+   {
+    "t": "科学但要保守地讲，既给知识又把分寸拿住，不盲目开放。",
+    "t_en": "But science should be conservatively said, both to give knowledge and to hold the proportion, not to blindly open."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "scene": "关于每天作业量，家长和老师两派——少布多自主 vs 多练出成绩。这是负担与训练的权衡。",
+  "scene_en": "Regarding the daily amount of homework, parents and teachers are two factions - Shaobuduo vs Shaobuduo vs Shaobuduo. This is a trade-off between burden and training.",
+  "options": [
+   {
+    "t": "少布置、多让孩子自主安排，留点空间给兴趣和生活。",
+    "t_en": "Less layout, more independent arrangements for children, leaving some space for interest and life."
+   },
+   {
+    "t": "多练才能出成绩，熟能生巧，作业量得够。",
+    "t_en": "Practice enough to get results, practice makes perfect, and the amount of work is enough."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "scene": "小升初招生，是按房产就近入学、还是考试择优、还是抽签派位，三方各有拥趸。这是公平路径之争。",
+  "scene_en": "Xiao Shengchun enrolls students according to whether they are enrolled according to the nearest real estate, whether they are selective in examinations, or whether they are assigned by lot. Each of the three parties has fans. This is a fair path contest.",
+  "options": [
+   {
+    "t": "就近入学，按片区分配，省去择校焦虑、也稳。",
+    "t_en": "Admission to the nearest school is divided according to the area, eliminating the anxiety and stability of school selection."
+   },
+   {
+    "t": "考试择优，凭成绩上，能力强者得之最公允。",
+    "t_en": "The examination is based on merit. In terms of results, those with strong abilities get the most fairness."
+   },
+   {
+    "t": "抽签派位，全看运气，谁也说不上不公。",
+    "t_en": "The lottery assignment depended on luck, and no one could say that it was unfair."
+   },
+   {
+    "t": "综合积分，看户籍、房产、成绩等加起来排，多维衡量。",
+    "t_en": "Comprehensive points, depending on the sum of household registration, property, results, etc., multi-dimensional measurement."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "scene": "关于私立学校该不该存在、怎么管，争议起——限缩促公平、允许多元、还是严管收费。这是教育多元与公平的张力。",
+  "scene_en": "Regarding whether private schools should exist and how to manage them, disputes have arisen - limiting the promotion of fairness, allowing diversity, or strictly controlling fees. This is the tension between diversity and equity in education.",
+  "options": [
+   {
+    "t": "应限缩私立、促公平，公办才是教育主体的该有的样子。",
+    "t_en": "Private and fair should be limited, and public administration should be the subject of education."
+   },
+   {
+    "t": "允许多元选择，私立给了家庭不同的教育路径，存在有道理。",
+    "t_en": "Allowing multiple choices, private gives families different educational paths, and it makes sense to exist."
+   },
+   {
+    "t": "不管存不存、先把收费严管住，乱涨价坑人不行。",
+    "t_en": "Regardless of whether it is saved or not, the charges will be strictly controlled first, and people with random price hikes will not be able to do it."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 324,
+  "scene": "学校考虑恢复统一校服，称能减少攀比、方便管理。部分学生觉得压抑个性，家长也意见不一。",
+  "scene_en": "The school considers restoring uniforms, saying they can reduce competition and facilitate management. Some students feel that their personalities are suppressed, and parents also have different opinions.",
+  "options": [
+   {
+    "t": "我支持校服，省得孩子比穿戴分心。",
+    "t_en": "I support school uniforms, saving children more distractions than wearing them."
+   },
+   {
+    "t": "我反对校服，穿衣是孩子的自我表达。",
+    "t_en": "I oppose school uniforms, and dressing is a child's self-expression."
+   },
+   {
+    "t": "我建议只重大活动统一，平时自由。",
+    "t_en": "I recommend only major events to be unified and free in normal times."
+   },
+   {
+    "t": "我把决定权交给孩子自己选。",
+    "t_en": "I leave the decision to the child."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 325,
+  "scene": "你孩子班级几乎所有人都报了课外补习，你不报怕掉队，报了又觉得童年被挤占。周围家长都在卷。",
+  "scene_en": "Almost everyone in your child's class has reported for extracurricular tutoring. If you are not afraid of falling behind, you will feel that your childhood has been squeezed. Around the parents are rolling.",
+  "options": [
+   {
+    "t": "我跟着报，不能让孩子掉队。",
+    "t_en": "I followed the newspaper and couldn't leave the children behind."
+   },
+   {
+    "t": "我拒绝补习，留时间给孩子玩和休息。",
+    "t_en": "I refuse to tutor, leaving time for my children to play and rest."
+   },
+   {
+    "t": "我联名家委会呼吁减作业量。",
+    "t_en": "I joined the National Committee to call for a reduction in the workload."
+   },
+   {
+    "t": "我支持学校免费补差，别都推给市场。",
+    "t_en": "I support schools to make up the difference for free, and the difference is pushed to the market."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 326,
+  "scene": "学校拟新开青春期与身体认知课，部分家长担心讲太早，部分认为越早越安全。",
+  "scene_en": "The school plans to start a new adolescence and body cognition class. Some parents are worried about speaking too early, and some think that the sooner the safer.",
+  "options": [
+   {
+    "t": "我支持学校系统教，专业且平等。",
+    "t_en": "I support the school system to teach professionally and equally."
+   },
+   {
+    "t": "我反对，这类事该由家庭自己教。",
+    "t_en": "I object that such matters should be taught by the family itself."
+   },
+   {
+    "t": "我支持开课但允许家长申请免修。",
+    "t_en": "I support classes but allow parents to apply for an exemption."
+   },
+   {
+    "t": "我建议请家长旁听共同决定内容。",
+    "t_en": "I recommend that parents listen to the co-determination."
+   },
+   {
+    "t": "我认为该按年龄分层，不要一刀切。",
+    "t_en": "I think it should be stratified by age, not one size fits all."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 327,
+  "scene": "老师提议上课禁手机，统一锁进柜子。学生说查资料要用，家长怕联系不上孩子。",
+  "scene_en": "The teacher proposed to ban mobile phones in class and lock them in the closet. The student said that the information should be used, and the parents were afraid that they would not be able to contact the child.",
+  "options": [
+   {
+    "t": "我支持禁用，课堂就是该专注。",
+    "t_en": "I support disabling, and the classroom is the place to focus."
+   },
+   {
+    "t": "我反对禁用，工具用得好才关键。",
+    "t_en": "I object to the ban, it's only when the tool is used well that it matters."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 424,
+  "scene": "一所中学在讨论是否按考试成绩把学生分成不同进度的班级。老师认为分层教学更高效，一些家长担心孩子被贴上标签后就再也翻不了身。",
+  "scene_en": "A secondary school is debating whether to split students into classes that move at different paces, based on exam results. Teachers argue that teaching to the level of the group is simply more effective, and that a wide spread of ability in one room helps nobody. Some parents worry that a child placed in the slower stream will be labelled, and that the label will outlast the exam results that produced it.",
+  "options": [
+   {
+    "t": "我支持分班，因材施教效率最高，把差距大的学生放一起谁都吃不好。",
+    "t_en": "I support streaming. Teaching to the level of the class is the most efficient approach; put students of very different levels in one room and nobody gets a good lesson."
+   },
+   {
+    "t": "我反对分班，标签会内化成孩子对自己的判断，代价比效率损失大得多。",
+    "t_en": "I oppose streaming. The label turns into how a child judges themselves, and that costs far more than any loss of efficiency."
+   },
+   {
+    "t": "我支持按科目走班分层，允许随时升降，分的是进度不是人。",
+    "t_en": "I support setting by subject, with movement up and down at any time. What is being divided is the pace, not the person."
+   },
+   {
+    "t": "我支持把方案交给全体家长和学生代表投票决定。",
+    "t_en": "I support putting the decision to a vote of all parents and student representatives."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 425,
+  "scene": "一所学校打算在教室安装带行为分析功能的摄像头，自动统计每个学生的抬头率与专注时长，生成周报发给老师和家长。",
+  "scene_en": "A school plans to install cameras in classrooms that use behavior analysis to automatically tally each student's head-up rate and time spent focused, then generate a weekly report for teachers and parents. The vendor says the system is accurate and unobtrusive. Some teachers are curious to see which stretch of a lesson is losing the room. Some students have already started asking whether they can see their own scores. The school has not yet said whether taking part would be optional.",
+  "options": [
+   {
+    "t": "我支持装，客观数据能帮老师看清哪一段课讲砸了。",
+    "t_en": "I support installing them. Objective data helps teachers see which stretch of a lesson went badly."
+   },
+   {
+    "t": "我反对装，教室里被持续打分的人会不敢走神，也会不敢提蠢问题。",
+    "t_en": "I'm against it. When you're being scored continuously in a classroom, you stop letting your mind wander, and you stop asking stupid questions."
+   },
+   {
+    "t": "我支持只做全班匿名统计，不识别也不记录到具体某个学生。",
+    "t_en": "I support keeping only anonymous class-wide statistics, with no identification and nothing recorded against an individual student."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 426,
+  "scene": "小学在讨论午餐制度：是全校统一供餐，还是允许学生自带便当。统一供餐意味着口味单一但没人被看出家境差别，自带则更灵活。",
+  "scene_en": "A primary school is debating its lunch system: one meal served to everyone, or letting pupils bring their own boxes. A single school meal means monotonous food, but no child is marked out by how well off the family is; packed lunches are more flexible.",
+  "options": [
+   {
+    "t": "我支持统一供餐并全部免费，让每个孩子中午吃到的东西看起来一样。",
+    "t_en": "I support one school meal, free for everyone, so that what every child eats at noon looks the same."
+   },
+   {
+    "t": "我支持自带或自费选餐，每个家庭的口味、体质和预算本来就不同。",
+    "t_en": "I support packed lunches or paying for what you choose. Every family's taste, health needs and budget are different to begin with."
+   },
+   {
+    "t": "我支持统一供餐但按家庭收入分档收费，困难家庭全免。",
+    "t_en": "I support one school meal but with fees scaled to household income, and free for families in difficulty."
+   },
+   {
+    "t": "我支持成立学生和家长共同参与的膳食委员会，菜单由他们定。",
+    "t_en": "I support setting up a meals committee with pupils and parents, and letting them set the menu."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 427,
+  "scene": "一所学校的通识阅读课要定书目。校方想给出统一清单以保证质量，几位老师希望按自己班级的兴趣自主选书。",
+  "scene_en": "A school is drawing up the reading list for its general reading course. The administration wants one common list for every class, on the grounds that a single standard is the only way to guarantee quality and to keep things fair between classes. Several teachers would rather choose books for their own classes, matching what their students are actually interested in. The question is whether consistency or responsiveness matters more here.",
+  "options": [
+   {
+    "t": "我支持统一指定书目，标准一致才谈得上公平和质量把关。",
+    "t_en": "I support one set list. Fairness and quality control only become real once the standard is the same for everyone."
+   },
+   {
+    "t": "我支持老师自主选书，读得杂一点才练得出自己的判断力。",
+    "t_en": "I support letting teachers choose. Reading widely and unevenly is how students develop their own judgement."
+   },
+   {
+    "t": "我支持学校给出核心书目，再留出一半篇幅由师生共同挑选。",
+    "t_en": "I support the school setting a core list and leaving the other half to be chosen by teachers and students together."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 547,
+  "scene": "你是一所公立高中的家长代表，学校正在讨论是否在课程中增加批判性思维与多元价值观选修课，内容包括分析不同政治体制的优缺点、讨论社会争议话题。部分家长热情支持，认为现在的孩子太缺乏独立思考能力；但也有家长强烈反对，担心孩子被洗脑或接触到不适合年龄的内容，要求学校只教正确的知识。校方很为难，想听听家长代表的意见。",
+  "scene_en": "You are a parent representative at a public high school that is debating an elective on critical thinking and value pluralism, covering the strengths and weaknesses of different political systems and discussion of contested social issues. Some parents are enthusiastic, saying children today cannot think for themselves; others are strongly opposed, fearing indoctrination or age-inappropriate material, and want the school to teach only the correct knowledge. The school is torn and wants the parent representatives' views.",
+  "options": [
+   {
+    "t": "我强烈支持开设这门课，教育的目的是培养会思考的公民，不是制造听话的复读机，越不让孩子接触不同观点，他们长大后越容易盲从。",
+    "t_en": "I strongly support the course. Education is meant to produce citizens who can think, not compliant repeaters. The less children encounter different views, the more likely they are to follow blindly as adults."
+   },
+   {
+    "t": "我反对引入：高中生正处在形成判断力的阶段，我认为学校应先聚焦基础学科和稳定的价值引导，把争议性议题留到他们知识储备更充足之后再讨论。",
+    "t_en": "I oppose introducing it. High school students are still forming their judgment, and I think schools should focus first on foundational subjects and stable value guidance, leaving contested issues until their knowledge base is fuller."
+   },
+   {
+    "t": "我支持开设，但应该有年龄分级和内容审核，老师要接受专门培训，确保课堂是理性讨论而不是灌输特定立场。",
+    "t_en": "I support it, but with age grading and content review, and teachers must be specially trained to ensure the classroom is rational discussion rather than instilling a particular position."
+   },
+   {
+    "t": "我觉得这应该是家长的选择权学校可以开，但必须是选修，家长有权决定自己的孩子上不上的课，不能一刀切强制。",
+    "t_en": "I think this should be the parents' choice. The school may offer it, but it must be elective, and parents have the right to decide whether their child takes it; it cannot be made compulsory across the board."
+   },
+   {
+    "t": "我建议把这类课程放到大学再开，高中阶段还是以知识积累和考试准备为主，到了大学学生有更强的辨别能力再接触多元价值观更合适。",
+    "t_en": "I suggest such courses be offered at university instead. The high school stage should focus on accumulating knowledge and preparing for exams; by university students have better discernment and are more ready for value pluralism."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 583,
+  "scene": "市第二实验中学的家长会上，校长提出废除运行多年的快慢班制度：过去按入学成绩分班，快班配骨干教师，慢班的学生被贴上标签后成绩和自尊双双下滑。但快班学生的家长当场炸了锅——他们的孩子正受益于现行制度，有家长威胁转学去私立，也有慢班家长私下承认「至少慢班节奏适合我孩子」。教育局的观察员坐在后排，等着看学校怎么选。",
+  "scene_en": "At a parents' meeting at the city's No. 2 Experimental Middle School, the principal proposed abolishing the long-running fast and slow class system. Under the old arrangement, students were assigned by entrance score, the fast classes got the strongest teachers, and students in the slow classes were labeled and saw both their grades and their self-respect slide. Parents of fast-class students erupted on the spot: their children are benefiting from the current system, and some threatened to transfer to a private school. Some slow-class parents admitted privately that at least the slow pace suits their child. An observer from the education bureau sits at the back, waiting to see which way the school goes.",
+  "options": [
+   {
+    "t": "我会支持彻底废除分班：公立教育的底线是不让十二岁的孩子被一次考试分成两种人生。混编班级里，学得快的解释给学得慢的听，本身就是最好的学习。最好的老师不该只喂给跑在最前面的人。",
+    "t_en": "I would support abolishing it entirely. The floor of public education is that a twelve-year-old should not be split into two kinds of life by one exam. In a mixed class, the faster students explaining things to the slower ones is itself the best learning. The best teachers should not be fed only to the ones out in front."
+   },
+   {
+    "t": "我会支持保留分层教学，但重做规则：按学科而非整体分班，数学快的可以和语文慢的同班；分层名单每学期流动，且慢班获得的辅导课时反而更多。因材施教没错，错的是让分层变成贴上就不撕的标签。",
+    "t_en": "I would keep differentiated teaching, but redo the rules: assign by subject rather than as a whole, so a student who is fast in math can be in the same class as one who is slow in language; move the lists every term; and give the slower group more tutoring hours rather than fewer. Teaching to the level is fine. What is wrong is turning a placement into a label that never comes off."
+   },
+   {
+    "t": "我会主张学校的自由比制度统一更重要：让每所学校按自己的师资和生源决定分不分班，家长用脚投票。教育局该管的是底线标准和信息透明，而不是替两百所学校决定哪种教学组织方式最好。",
+    "t_en": "I would argue that a school's freedom matters more than uniformity. Let each school decide, based on its own teachers and intake, whether to stream at all, and let parents vote with their feet. The education bureau should set the floor standards and require transparency, not decide for two hundred schools which way of organizing teaching is best."
+   },
+   {
+    "t": "我会支持废除，但要求配套跟上来：混编班必须配套助教、课后分层辅导和项目制学习，否则就是拉着快的孩子等、看着慢的孩子沉。废除分班不该是省钱的借口，恰恰应该是投入加大的开始。",
+    "t_en": "I would support abolishing it, but demand that the support come with it: mixed classes need teaching assistants, after-school tutoring at different levels and project-based learning. Otherwise you are dragging the fast kids along while watching the slow ones sink. Ending streaming should not be an excuse to save money; it should be the start of spending more."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 584,
+  "scene": "区青少年图书馆的一本获奖小说被三位家长联合投诉：书中一名十六岁角色的自伤情节和几个粗俗词句，被指「不适合心智未成熟的读者」。馆员按流程调出借阅记录：这本书是近两年青少年借阅量最高的书之一，留言本上有多条写着自己「被这本书接住过」的读者留言。图书馆委员会下周表决，双方都在征集签名，本地论坛已经吵了三轮。",
+  "scene_en": "Three parents have jointly complained about an award-winning novel in the district youth library: a sixteen-year-old character's self-harm and a few crude phrases are said to be unsuitable for immature readers. Following procedure, the librarian pulled the borrowing records: the book is one of the most borrowed by teenagers in the past two years, and the comment book holds several entries from readers saying this book had caught them when they were falling. The library committee votes next week, both sides are collecting signatures, and the local forum has already been through three rounds of argument.",
+  "options": [
+   {
+    "t": "我会投票保留：图书馆不是无菌室，一本诚实地写过少年人暗处的书，可能正是某些少年唯一敢碰的求助入口。我可以接受增加内容提示和家长指引，但把借阅量最高的书下架，等于向吵得最大声的人投降。",
+    "t_en": "I would vote to keep it. A library is not a sterile room; a book that honestly describes the dark places of adolescence may be the only way in that some teenager dares to take. I can accept a content note and guidance for parents, but removing the most borrowed book in the library is capitulating to whoever shouts loudest."
+   },
+   {
+    "t": "我会投票支持移入「家长陪同借阅」区：不是禁绝，而是承认十二岁和十六岁的阅读确实需要不同的分寸。公共资源照顾的是所有家庭，包括那些对内容有明确边界的家庭——分级不是审查，是共存。",
+    "t_en": "I would vote to move it to a borrow-with-a-parent section. This is not a ban but an acknowledgment that reading at twelve and at sixteen really do need different measures. Public resources serve all families, including those with clear boundaries about content; grading is not censorship, it is coexistence."
+   },
+   {
+    "t": "我会投票保留，同时把遴选规则晒出来：哪些书进馆、依据什么标准、投诉走什么程序，全部公开并邀请家长代表参与新一轮选书。让争论回到规则层面，而不是每次都在具体某一本书上肉搏。",
+    "t_en": "I would vote to keep it, and publish the selection rules: which books enter, on what criteria, and how complaints are handled, all disclosed, with an invitation to parent representatives to join a new round of selection. Let the argument return to the level of rules instead of hand-to-hand combat over one particular book each time."
+   },
+   {
+    "t": "我会建议把决定权还给借书的人：在借阅系统里给所有争议书加上内容标注，家长可为未成年子女设置个人借阅偏好，图书馆不做统一裁决。一间图书馆服务的是几千个不一样的家庭，不是一个委员会的口味。",
+    "t_en": "I would suggest giving the decision back to borrowers: add content labels to all contested books in the lending system, let parents set individual borrowing preferences for their minor children, and have the library make no collective ruling. A library serves thousands of different families, not the taste of one committee."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 637,
+  "scene": "你是一所县中的校长。去年你顶着压力砍掉全校的晚自习和周末补课，把时间还给自主学习，还给每个班配了答疑导师——半年下来，学生的睡眠时长和体质监测数据都好看了，心理咨询室的预约也降了。但这次月考后，几位尖子生的家长联名要求恢复培优班：别人市的学校没停，乡下孩子本来就输在起跑线，凭什么让我们的孩子只跑到匀速。县里回你一句自己把握好。",
+  "scene_en": "You are the principal of a county high school. Last year you took the pressure and scrapped evening study sessions and weekend tutoring across the school, giving the time back to independent study and assigning each class a tutor for questions. Half a year on, students' sleep hours and physical fitness data look better, and appointments at the counseling office are down. But after this month's exams, several parents of top students jointly demanded the honors class be restored: schools in other cities never stopped, rural children are already behind at the starting line, so why should our children only ever run at a steady pace. The county told you to use your own judgment.",
+  "options": [
+   {
+    "t": "我会守住改革。教育不是军备竞赛的记账：用孩子的睡眠换十分的排名，十年后会以别的方式被要回去。我会加开面向全体学生的分层答疑，而不是给前二十名单独开小灶。",
+    "t_en": "I would hold the reform. Education is not bookkeeping in an arms race: trading children's sleep for ten places in the rankings will be demanded back in some other form in ten years. I would add tiered question sessions open to all students, rather than setting up a separate track for the top twenty."
+   },
+   {
+    "t": "我会恢复一个自愿的晚间培优班，并严格限制人数与时长。理想我能讲一整晚，但眼前这些具体的孩子只有这一次升学；别人都在跑的时候，让别人单方面停下来的那个人，代价由别人家的孩子付。",
+    "t_en": "I would restore a voluntary evening honors class, with strict limits on numbers and hours. I could talk about ideals all night, but these particular children only get this one shot at the next stage. When everyone else is running, the person who makes only the others stop is spending other people's children to pay for it."
+   },
+   {
+    "t": "我会把争议摆到明面上：开一次全年级家长会，公布这两年的睡眠、体质和成绩分布数据，再让学生自己选择晚自习时段。真正的减负不是减时间，是把选择权还回去一部分。",
+    "t_en": "I would put the dispute out in the open: hold a parents' meeting for the whole year group, publish the last two years of data on sleep, fitness and grade distribution, and then let the students choose their own evening study hours. Real relief is not cutting time; it is giving back part of the choice."
+   },
+   {
+    "t": "我会向县里提议把补课时长做成全县统一的刚性上限并纳入督导。一所学校的单方面自律，只会在升学排名里被惩罚；规则要让所有人一起被约束才有意义。",
+    "t_en": "I would propose to the county that tutoring hours be made a hard, uniform ceiling across the whole county and built into inspection. One school being self-disciplined on its own will only be punished in the rankings. Rules only mean something when they bind everyone at once."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 681,
+  "scene": "某中学拟要求全体学生统一穿校服，校方说能减攀比、增认同，部分学生和家长觉得压抑个性、花钱又不便。这是「集体认同」与「个性表达」之间的校园之争。，不同居民各有各的难处，最后怎么平衡仍没有标准答案。，支持和反对的声音都不少，社区内部一时难以形成共识。",
+  "scene_en": "A secondary school plans to require every student to wear the same uniform. The school says it reduces comparison over clothes and builds a sense of belonging; some students and parents find it stifling, and say it is an extra expense and an inconvenience. It is a school-level argument between collective identity and individual expression, and both sides think the other is missing something obvious about what school is for.",
+  "options": [
+   {
+    "t": "我支持统一校服，少比穿戴、多比成绩，也省得家长天天为孩子穿啥操心。，这最贴合我一贯的想法。",
+    "t_en": "I support uniforms — compare grades not clothes, and spare parents daily wardrobe worries."
+   },
+   {
+    "t": "我反对强制校服，穿衣是个性表达，整齐划一磨掉孩子的自我和创意。，我觉得这样最说得通。",
+    "t_en": "Oppose forced uniforms. Dress is self-expression; uniformity grinds down individuality and creativity."
+   },
+   {
+    "t": "我主张校内统一、校外自由，既保集体感也不剥夺孩子校门外的自我。，毕竟现实里只能两害相权。",
+    "t_en": "Uniforms on campus, freedom off it — keep collective feel without stripping self outside school."
+   },
+   {
+    "t": "我认为该由家长投票决定，是否穿、怎么穿，家庭意愿最该被尊重。，这是我更认可的出路。",
+    "t_en": "Let parents vote on whether and how — family wishes deserve the most respect."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 682,
+  "scene": "小升初评价方式引发讨论：一派坚持分数最公平、好操作，一派主张看综合素质、兴趣与实践。家长怕素质评价变成拼资源、暗箱。这是「唯分数」与「全人发展」的路线分歧。，支持和反对的声音都不少，社区内部一时难以形成共识。",
+  "scene_en": "How students are evaluated for the transition from primary to middle school has set off a debate. One camp insists that scores are the fairest measure and the easiest to administer; the other argues for looking at overall qualities, interests and practice. Parents fear that holistic evaluation will turn into a contest of resources and backroom deals. This is the split between scores as the only measure and educating the whole person. There are plenty of voices on both sides, and the community cannot form a consensus for now.",
+  "options": [
+   {
+    "t": "我支持看综合素质，孩子不能只当考试机器，兴趣和实践同样重要。，权衡之下也只能这么选。",
+    "t_en": "Support holistic assessment. Kids aren't exam machines; interests and practice matter too."
+   },
+   {
+    "t": "我坚持分数最公平，一把尺子谁都看得见，素质评价太易被关系和钱操纵。，说到底还是更合我的脾气。",
+    "t_en": "Stick to scores — one visible ruler for all; holistic review is too easily swayed by connections and money."
+   },
+   {
+    "t": "我主张多元评价加全程监督防作弊，既看能力也堵住操作空间。，照这个思路走最省心。，于情于理我都站这边。",
+    "t_en": "Multiple metrics plus full oversight against cheating — assess ability yet close manipulation gaps."
+   },
+   {
+    "t": "我倾向让每所学校自定评价标准，因校制宜比全市一刀切合理。，于情于理我都站这边。，这最贴合我一贯的想法。",
+    "t_en": "Let each school set its own criteria — fitting local context beats one city-wide rule."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 683,
+  "scene": "城市中产兴起送孩子进私立国际学校，公立学校担心优质生源与资源流失。支持者说多了选择，反对者说加剧教育不公、阶层割裂。这是「教育选择」与「机会公平」的拉锯。，各方都拿得出道理，真要落定却谁也说服不了谁。",
+  "scene_en": "Middle-class city families are rushing to send their children to private international schools, and public schools worry about losing the strongest pupils and resources. Supporters say it widens choice; opponents say it deepens educational inequality and class division. This is the tug-of-war between educational choice and equality of opportunity. Everyone can make a case, yet once it comes to actually deciding, no one can convince anyone else.",
+  "options": [
+   {
+    "t": "我支持多元办学，家长有钱有愿就该有选择，国际校也逼公办提升。，这最贴合我一贯的想法。",
+    "t_en": "Support diverse schooling. Parents with means and wish deserve choice; international schools push public ones to improve."
+   },
+   {
+    "t": "我反对加剧分流，好资源往贵族校聚、薄弱校更弱，阶层鸿沟从娃娃拉开。，我觉得这样最说得通。",
+    "t_en": "Oppose deeper tracking. Good resources pool at elite schools, weakening others — class gaps start in childhood."
+   },
+   {
+    "t": "我主张公办为主、私立作补充，并让公办吸纳国际课程长处。，毕竟现实里只能两害相权。",
+    "t_en": "Public as the core, private as supplement, with public schools borrowing international strengths."
+   },
+   {
+    "t": "我认为家长自费自选就行，教育消费和个人选择不该被统一安排。，这是我更认可的出路。",
+    "t_en": "Let parents pay and choose; education as a personal consumer choice shouldn't be uniformly arranged."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 684,
+  "scene": "是否把性教育与心理健康课纳入中小学必修，引发家长争论。支持者说科学认知能自我保护，保守家长认为这类内容应在家庭教、学校别越界。这是「科学启蒙」与「家庭边界」的碰撞。，利弊明摆在面前，怎样取舍成了绕不开的现实难题。",
+  "scene_en": "Whether sex education and mental health should be compulsory in primary and secondary schools has set parents arguing. Supporters say scientific knowledge is how children learn to protect themselves; more conservative parents hold that this belongs in the family and the school should not overstep. It is a collision between scientific education and the boundary of the family, and the disagreement is as much about who has authority over a child as about the content itself.",
+  "options": [
+   {
+    "t": "我支持进课堂，用科学方式讲身体和情绪，孩子早懂才能更好保护自己。，权衡之下也只能这么选。",
+    "t_en": "Put it in class — teach bodies and emotions scientifically so kids protect themselves early."
+   },
+   {
+    "t": "我认为这类课该由家庭教，学校只管学科，敏感内容交给父母更妥当。，说到底还是更合我的脾气。",
+    "t_en": "These lessons belong at home; school handles academics. Sensitive topics fit parents better."
+   },
+   {
+    "t": "我主张设为家长可自选的选修，愿学的学、顾虑的免，尊重差异。，照这个思路走最省心。",
+    "t_en": "Make it an opt-in elective — those who want it take it, the reluctant opt out; respect difference."
+   },
+   {
+    "t": "我支持国家统一大纲、全员必修，避免各地各校参差不齐、漏掉弱势孩子。，于情于理我都站这边。",
+    "t_en": "A unified national curriculum, mandatory for all, so no region or child is left out unevenly."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 685,
+  "scene": "大量随迁子女进城，其入学是否应与本地户籍生享同城待遇引发讨论。支持者说孩子不应因父母户口被差别对待，反对者担心学位和财政被稀释。这是「同城公平」与「资源边界」的张力。，争论持续发酵，大家都在等一个能服众的收场。",
+  "scene_en": "Large numbers of children of migrant workers have moved into the city, and whether they should get the same treatment as local children with household registration is under discussion. Supporters say a child should not be treated differently because of the parents' registration; opponents worry about school places and the public budget being diluted. This is the tension between equal treatment within the city and the limits of resources. The argument keeps going, and everyone is waiting for an ending that people can accept.",
+  "options": [
+   {
+    "t": "我支持同城同待遇，孩子没选户口的权利，教育公平不该卡在户籍上。，这最贴合我一贯的想法。",
+    "t_en": "Equal treatment in the city. Kids didn't choose their hukou; fairness shouldn't hinge on it."
+   },
+   {
+    "t": "我反对一步放开，本地学位和财政有限，得按户籍循序渐进，否则两边都受损。，我觉得这样最说得通。",
+    "t_en": "Oppose opening at once. Local seats and budgets are finite; phase by hukou or both sides lose."
+   },
+   {
+    "t": "我主张上级财政转移支付、扩班增位，用钱跟人走来解决容量问题。，毕竟现实里只能两害相权。",
+    "t_en": "Higher-level fiscal transfers to add seats — let the money follow the children to fix capacity."
+   },
+   {
+    "t": "我倾向家长自费择校、市场补位，政府保底、之上靠家庭选择。，这是我更认可的出路。，权衡之下也只能这么选。",
+    "t_en": "Parents pay to choose, market fills gaps; government guarantees a floor, choice above it."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 827,
+  "scene": "在一波家长投诉之后，某学区正在修订核心阅读书目。家长称，几本长期列在书单上的作品让低年级学生过早接触了他们尚未准备好面对的内容。教师回应，撤掉这些书也就撤掉了唯一的成人在场的结构化情境——学生本可在其中接触历史暴力与道德含混。也有家长请求改为「替代读物」豁免，让自己的孩子读经批准的替换篇目；还有人希望设立常设委员会逐案处理。董事会只采纳其中一条规则。",
+  "scene_en": "A school district is revising its core reading list after a wave of complaints from parents who say several long-standing titles expose younger students to material they are not ready for. Teachers answer that removing the books removes the only structured setting in which students meet historical violence and moral ambiguity with an adult present. Some parents ask instead for an opt-out letting their child read an approved substitute. Others want a standing committee to handle titles case by case. The board will adopt exactly one rule.",
+  "options": [
+   {
+    "t": "我会保留这些篇目并补充背景导读；对一个十四岁的孩子来说，另一种可能是独自在手机上遇到同样的内容，身边没有能说明它是如何写成、为何存在的老师。",
+    "t_en": "I would keep the titles and add contextual introductions; for a fourteen-year-old the alternative is meeting the same material alone on a phone, without a teacher able to explain how it was written and why."
+   },
+   {
+    "t": "我会允许以经批准的替代篇目申请豁免；家长日常承担着孩子把什么带回家的后果，而为这一个孩子调整一次阅读，并不会把这篇文本从别人的课堂上撤走。",
+    "t_en": "I would grant an opt-out with an approved substitute; parents carry the daily consequences of what their child brings home, and redirecting one reading for one child does not take the text out of anyone else's classroom."
+   },
+   {
+    "t": "我会交给由教师、家长和高年级学生组成的常设委员会，并公开其程序；任何单方裁决者，都会在下一届董事会改组时被换掉。",
+    "t_en": "I would hand this to a standing committee of teachers, parents, and older students operating under a published procedure; whoever decides alone is replaced the moment the next election changes the board."
+   },
+   {
+    "t": "我会保持书单不变并公开记录每一次异议；一旦下架成为可能，教师就会开始剔掉任何可能招来一次投诉的内容，书单将收窄到不冒犯任何人的那一小片。",
+    "t_en": "I would leave the list unchanged and record every challenge publicly; once removal is possible, teachers start excluding anything that might draw one complaint, and the list narrows toward whatever offends nobody."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 853,
+  "scene": "某学区正在修订七至九年级阅读书单。一派主张保留经典：古典史诗、建国时期文献和传统诗歌，认为共同文本能把代际维系在一起。另一派主张把一半书目换成当代移民题材小说和图像小说，认为贴近生活才有阅读动力。委员会请你起草折中方案或直接表态。",
+  "scene_en": "A school district is revising its grade 7-9 reading list. One faction wants the canon kept: classical epics, founding-era texts, and traditional poetry, arguing shared texts bind generations together. Another faction wants half the list replaced with contemporary immigrant-authored fiction and graphic novels, arguing relevance drives reading. The board asks you to draft the compromise or take a side.",
+  "options": [
+   {
+    "t": "我会原样保留经典书单：一代人若没有共同文本，就失去了共同讨论的基础，而经典承载着语言的全部积淀。",
+    "t_en": "I would keep the canon intact: a generation that shares no common texts has nothing left to argue about together, and the classics carry the accumulated weight of the language."
+   },
+   {
+    "t": "我会采纳一半对一半的替换方案：能在书中看到自己家庭的学生读得更多，而旧文本仍可通过选修课读到。",
+    "t_en": "I would adopt the half-and-half replacement: students who see their own families in the books read more, and older texts remain available in electives."
+   },
+   {
+    "t": "我会保留经典作为必修核心，同时把当代作品加入为第二条必修线，接受阅读量增加的代价。",
+    "t_en": "I would keep the canon as the required core and add the contemporary works as a second required strand, accepting the longer reading load."
+   },
+   {
+    "t": "我会把选择权交给各校教师和家长会在固定书单内自行决定，因为一个全区统一书目无法适配每个社区。",
+    "t_en": "I would hand the choice to each school's teachers and parent council within a fixed list of options, since one district-wide canon cannot fit every neighborhood."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 873,
+  "scene": "在某国家庭补习成风，调查显示最高收入十分位家庭在补习上的支出是最低十分位家庭的 9 倍，持续扩大考试分数差距，政府起草法案禁止营利性学科补习。执法难题摆在眼前：在可比司法辖区，家长和补习老师几周内就找到了变通办法。教育部长问：国家是否应当限制家庭的消费选择。",
+  "scene_en": "A country where private tutoring is a national obsession drafts a law banning for-profit tutoring of the school curriculum, after surveys show top-decile-income families outspend bottom-decile families on tutoring by a ratio of 9 to 1, feeding exam-score gaps. Enforcement questions loom: parents and tutors draft workarounds within weeks in comparable jurisdictions. The education minister asks whether the state should restrict what families buy.",
+  "options": [
+   {
+    "t": "我会通过禁令：当财富可以直接兑换成考试排名，考试衡量的就是家庭财力，国家必须保护它赖以运行的信号。",
+    "t_en": "I would pass the ban: when wealth converts directly into exam rank, the exam measures family money, and the state must protect the signal it relies on."
+   },
+   {
+    "t": "我会反对禁令：为孩子购买机会是最古老的家长本能，禁令只会把钱赶进更隐蔽的渠道。",
+    "t_en": "I would oppose the ban: parents purchasing opportunities for their children is the oldest instinct there is, and a ban just reroutes the money to less visible channels."
+   },
+   {
+    "t": "我不设禁令，改为为低收入学生扩免费公立补习，用增加供给而非禁止来缩小差距。",
+    "t_en": "I would skip the ban and expand free state tutoring to low-income students instead, attacking the gap by supply rather than prohibition."
+   },
+   {
+    "t": "我会用登记制度限制每个学生的补习时长而非取缔行业，托高底线的同时不把市场赶入地下。",
+    "t_en": "I would cap tutoring hours per student by registry rather than banning the industry, so the floor rises without driving the market underground."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 903,
+  "scene": "孩子班上要分「快慢班」，校方说能因材施教，你担心一旦分班标签会跟着孩子很久。",
+  "scene_en": "The school wants to split classes by pace, saying it tailors teaching, but you worry the label sticks to children for a long time.",
+  "options": [
+   {
+    "t": "我反对分班，孩子后劲不同，贴快慢标签容易伤自信，不如班内分层作业。",
+    "t_en": "I oppose splitting; kids peak at different times and labels hurt confidence — better differentiated homework within one class."
+   },
+   {
+    "t": "我支持分班，程度相近教得顺，老师不用被两头拖累，效率更高。",
+    "t_en": "I support it; similar levels teach smoothly and teachers aren't pulled both ways — more efficient."
+   },
+   {
+    "t": "我同意分层但要求定期流动、不固定标签，谁进步了就能换班，别一成不变。",
+    "t_en": "I accept grouping but want periodic mobility without fixed labels; those who improve switch — nothing set in stone."
+   },
+   {
+    "t": "我无所谓学校怎么分，反正我会给孩子额外报班补强弱项，校内安排影响有限。",
+    "t_en": "I don't mind how the school groups; I'll get my child extra tutoring for weak spots, so the in-school plan matters little."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 904,
+  "scene": "学校打算每天增加一节体育课、压缩一节文化课，理由是近视和体质下滑。部分家长怕挤占考试复习时间。",
+  "scene_en": "The school plans to add a daily PE class by cutting an academic one, citing falling fitness and rising myopia. Some parents fear lost exam prep.",
+  "options": [
+   {
+    "t": "我支持加体育，身体底子好了学习效率才高，近视眼多了更麻烦。",
+    "t_en": "I support more PE; a stronger body raises study efficiency and myopia is the bigger trouble."
+   },
+   {
+    "t": "我反对占用文化课，考试竞争摆在那，体能可以放学后自己练。",
+    "t_en": "I oppose cutting academics; exam competition is real and fitness can be trained after school."
+   },
+   {
+    "t": "我建议体育进课间和课后、不砍正课，保住复习也动起来，两不误。",
+    "t_en": "I suggest PE in breaks and after-school, not cutting core classes — keep prep and get moving both."
+   },
+   {
+    "t": "我自家给孩子报了傍晚的体能班，学校加不加我都补上，不纠结政策。",
+    "t_en": "I enrolled my child in an evening fitness class; whether school adds it or not, I cover it — I won't fret the policy."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 979,
+  "scene": "你孩子就读的小学准备在三年级开设人工智能通识课，每周一节，占用原来的美术课时间。校长说这是为了让孩子跟上时代，教材由一家科技公司免费提供。几位家长联名要求保留美术，另一些家长建议把 AI 课放到课后社团，由愿意报名的家庭付费。",
+  "scene_en": "Your child's primary school plans an AI literacy class for third graders, one period a week, taking the slot currently used for art. The principal says it keeps pupils current, and a technology company is supplying the materials free. Several parents petition to keep art; others suggest running AI as an after-school club paid for by families who choose to enroll.",
+  "options": [
+   {
+    "t": "我支持占用美术课，孩子早点弄懂 AI 是什么，将来少吃信息差的亏，美术可以自己在家画。孩子班上已经有同学在课外学编程，一年级就开始接触这些。",
+    "t_en": "I support taking the art slot — understanding early what AI is spares kids from being left behind later, and they can draw at home. Some of my child's classmates already study coding outside school, starting in first grade."
+   },
+   {
+    "t": "我签名要求保留美术，三年级的孩子动手画画比听算法原理重要，这个年龄段错过就补不回来。三年级一周只有两节美术，占掉一节就只剩一节了。",
+    "t_en": "I'd sign to keep art — for a third grader, drawing with your hands matters more than hearing how algorithms work, and that window doesn't reopen. Third graders get only two art periods a week; taking one leaves just one."
+   },
+   {
+    "t": "我赞成把 AI 放到课后社团，愿意学的报名，正课表不动，费用由报名的家庭分摊。社团四点开课，双职工家庭刚好赶得上下班接孩子。",
+    "t_en": "I'd favor an after-school club where interested pupils sign up, leaving the timetable untouched and splitting the cost among participating families. A four o'clock club fits neatly with picking up children after work."
+   },
+   {
+    "t": "我提议把 AI 内容并入科学课，不单独设课也不挤掉美术，还得先看清教材由谁编写。科学课本来就有观察记录和实验，把 AI 的常识放进单元里很自然。",
+    "t_en": "I'd fold AI content into science lessons rather than a separate class, so art isn't squeezed out — and I'd want to know who wrote the materials. Science already runs observation and experiments; AI basics fit naturally into a unit."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 998,
+  "scene": "你孩子所在班级的家委会提议统一购买平板电脑用于课堂互动，费用每家一千二，家庭困难的可向家委会申请减免。有家长认为这会加重孩子之间的攀比，也担心每天盯着屏幕伤眼；也有家长说纸质课本早该更新，班上已经有两个班在用平板了。",
+  "scene_en": "Your child's class parents' committee proposes buying tablets for classroom interaction, 1,200 yuan per household, with waivers available on request for families that can't afford it. Some parents say it invites comparison between children and strains their eyes; others say paper textbooks are overdue for replacement, and two other classes already use tablets.",
+  "options": [
+   {
+    "t": "我支持统一购买，减免机制已经有了，设备统一反而看不出谁家条件好，攀比更少。家委会把减免申请做得匿名，孩子之间根本不知道谁没交。",
+    "t_en": "I support buying them — the waiver exists, and uniform devices actually make household means less visible, reducing comparison. The committee keeps waivers anonymous, so children never learn who didn't pay."
+   },
+   {
+    "t": "我反对，学习用品不该由家长凑钱买，这笔钱该由学校或教育经费出。上个月刚交完校服和秋游，这个月又来一笔，家长负担已经不小。",
+    "t_en": "I oppose it — learning equipment shouldn't be pooled from parents; the school or the education budget should pay. Uniforms and the autumn trip were just paid for; another charge this month stretches families."
+   },
+   {
+    "t": "我倾向用学校公用平板在班内轮换使用，不要求每家自购，坏了也不用家长赔。学校有一批三年前采购的平板，一直锁在器材室里。",
+    "t_en": "I'd prefer shared school tablets rotated within the class, without requiring purchases or holding parents liable for damage. The school has a batch of tablets bought three years ago still locked in the equipment room."
+   },
+   {
+    "t": "我想先看那两个班一个学期的使用记录和视力筛查结果，再决定要不要跟着买。那两个班用了一学期，家长群里关于眼睛的抱怨已经不少。",
+    "t_en": "I'd want a semester of usage records and vision-screening results from those two classes before deciding to follow. After one semester in those classes, complaints about eye strain fill the parent chat."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1027,
+  "scene": "你所在的初中改革招生政策，讨论是否按入学成绩分班。试点校数据显示：分班两年后尖子班竞赛获奖翻倍，普通班及格率下降六个百分点，普通班家长的投诉信堆满了校长信箱。",
+  "scene_en": "Your middle school is debating whether to stream students by entrance scores. Pilot data show that after two years of streaming, competition awards in the top classes doubled while pass rates in the ordinary classes fell six points, and parents’ complaints have filled the principal’s inbox.",
+  "options": [
+   {
+    "t": "我会分班。把进度差异大的孩子塞进同一间教室，等于让跑得快的陪跑、跑得慢的拖垮，分层教学对两头都是成全。",
+    "t_en": "I would stream. Packing children of very different paces into one room means the fast ones coast and the slow ones drown; teaching in layers does right by both ends."
+   },
+   {
+    "t": "我会保持混龄混合编班，用课内分层作业替代班级分层。及格率掉的那六个点是真实的孩子，竞赛奖牌不该用他们的初中去换。",
+    "t_en": "I would keep mixed classes and replace class-level streaming with within-class tiered assignments. That six-point pass-rate drop is real children; medals should not be bought with their middle-school years."
+   },
+   {
+    "t": "我会分班，但每学期允许流动，并把最好的教师轮换排进普通班。分层不是判刑，流动通道和资源倾斜才是它和放弃之间的区别。",
+    "t_en": "I would stream, but with term-by-term movement between levels and the strongest teachers rotated into the ordinary classes. Streaming is not a sentence; mobility and tilted resources are what separate it from abandonment."
+   },
+   {
+    "t": "我会把选择权交给家长：同等师资下自愿报名分层班。教育理念不该由校方统一，家庭对自家孩子的判断常常比测验分数准。",
+    "t_en": "I would hand the choice to parents: opt-in streamed classes under equal teaching resources. Educational philosophy should not be set by the school, and a family’s read on its own child is often sharper than a test score."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1057,
+  "scene": "你所在中学拟推行手机统一保管：到校入柜、离校领取。家长会分裂成两派，一派引用课堂注意力研究，另一派引用孩子放学后联系安全的需要；学生自治会提交了反对信。",
+  "scene_en": "Your secondary school plans to lock phones in cabinets during school hours. The parents’ meeting has split — one side cites classroom-attention studies, the other cites after-school safety contact — and the student council has submitted a letter of objection.",
+  "options": [
+   {
+    "t": "我会推行全天保管。注意力研究的结论一致到罕见，课堂上的手机不是工具是干扰；放学出校门就还，安全问题不该由上课时间买单。",
+    "t_en": "I would go ahead with all-day storage. The attention research is unusually consistent — a phone in class is a distraction, not a tool; phones return at the school gate, and after-school safety should not be billed to class time."
+   },
+   {
+    "t": "我会反对统一保管，改为开设自主管理课程。收走的是手机，没收掉的是练习自控的最后机会，总有一天他们要在没人收手机的地方生活。",
+    "t_en": "I would oppose uniform storage and offer self-management courses instead. What gets confiscated with the phone is the last chance to practice self-control; one day they will live somewhere nobody collects phones."
+   },
+   {
+    "t": "我会折中：上课时间锁柜，课间与午休开放使用。注意力保护了，联系权留了，两派要的其实都是边界，不是全部。",
+    "t_en": "I would compromise: phones locked during class, open during breaks and lunch. Attention gets protected and contact stays possible; both sides wanted boundaries, not everything."
+   },
+   {
+    "t": "我会把规则交给各班家长会自定。同一所学校里有的孩子通勤一小时需要手机，有的步行五分钟，统一规则注定对一半人错。",
+    "t_en": "I would let each class’s parents’ meeting decide. In one school, some children commute an hour and need the phone while some walk five minutes; a uniform rule is guaranteed wrong for half of them."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1095,
+  "scene": "一所成绩差距悬殊的中学，须从下学年起在两种模式中做选择。模式 A 按学科把学生分入快班与慢班，承诺进度更贴合、课堂更易管理；模式 B 保留混合班级，把同等预算转投课堂内的助教和面向全体的课后辅导。在一个年级试点的结果显示：模式 A 提高了尖子生的分数，但成绩末位四分之一学生的差距反而扩大。",
+  "scene_en": "A middle school with wide achievement gaps must choose between two models from next year. Model A regroups students into faster and slower classes by subject, promising tailored pacing and easier classroom management. Model B keeps mixed-ability classes and redirects the same budget into in-class teaching assistants and after-school tutoring open to everyone. A pilot in one grade showed Model A raised top-student scores but widened the gap for bottom-quartile students.",
+  "options": [
+   {
+    "t": "我支持分层教学。同一个教室里有人听不懂、有人吃不饱，对两边都是消耗；分层后慢班可以用更合适的节奏把基础补牢，配套定期流动机制，分进慢班不等于被固定在那里。",
+    "t_en": "I support ability grouping. In one classroom some students are lost while others are bored, and that wears on both; after regrouping, the slower classes can rebuild fundamentals at a fitting pace, and with periodic re-placement, landing in a lower group does not mean being stuck there."
+   },
+   {
+    "t": "我支持混合班加助教。试点已经展示了分层对末位四分之一学生做了什么，而学校的职责也包括最难教的学生；课堂里的助教能把所有人托起来，不必在十三岁就按一次考试分数给孩子分类。",
+    "t_en": "I support the mixed classes with tutors. The pilot already showed what tracking does to the bottom quartile, and a school's job includes the students who are hardest to teach; assistants inside the classroom lift everyone without sorting children by a test score at thirteen."
+   },
+   {
+    "t": "我会选第三条路：保留混合班，但给先学完的学生开放跨年级选修和项目制通道。分层解决的是课堂节奏，混班保留的是同伴生态；给进度快的人一个出口，比把班级切开副作用更少。",
+    "t_en": "I would take a third path: keep the mixed classes but open cross-grade electives and project tracks for students who finish early. Grouping solves pacing while mixed classes preserve the peer environment; giving fast learners an outlet has fewer side effects than splitting classes apart."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1115,
+  "scene": "全国教育委员会必须决定年满十八岁学生统一参加的标准化结业考试的存废。一份评估发现，不同学校之间的分数差距已扩大到成绩单无法横向比较的程度，选拔型大学因此越来越倚重这门考试。一项提案主张废除该考试，改由各校通过课程作业、项目与教师评语为学生出具认证。师范院校支持这一改变，认为单一考试把教学压缩成了应试训练；大学招生部门则警告，面对四千所标准各异的学校，他们没有可靠的办法横向比较申请者。",
+  "scene_en": "The national school board must decide the fate of the standardized exit examination taken by all eighteen-year-olds. A review found grade differences between schools have widened so much that transcripts are no longer comparable, and selective universities now weight the exam heavily. A proposal would abolish the exam and let schools certify students through coursework, projects and teacher assessments. Teachers' colleges support the change, saying one exam narrows teaching to test drills; university admissions officers warn they have no reliable way to compare applicants from 4,000 schools with different standards.",
+  "options": [
+   {
+    "t": "我会保留统一考试。它再不完美，也是唯一一把对富裕学区和贫困学区的学生同样使用的尺子；改用各校自评的成绩，反而会让家庭出身和学校名气在录取中占更大的分量。",
+    "t_en": "I will keep the common exam. However imperfect, it is the one measure applied identically to a student from a wealthy district and one from a poor one; replacing it with school-based grades would make family background and school reputation weigh even more heavily."
+   },
+   {
+    "t": "我会废除统一考试。一场定终身的高利害考试衡量的只是谁备考充分，而不是谁会思考，并且把所有课堂拖向刷题。由学校用课程作业和项目来认证学生，本来就更接近成年后真实世界的运作方式。",
+    "t_en": "I will abolish the exam. A single high-stakes test tells you who prepped well, not who can think, and it drags every classroom toward drilling. Schools certifying their own students with coursework and projects is how most of adult life already works."
+   },
+   {
+    "t": "我会保留考试，但把它降为达标线，让课程成绩加一份标准化项目作品集来承担选拔功能，并由外部机构每年抽检各校的评分是否可靠。",
+    "t_en": "I will keep the exam but cut its weight to a passing threshold, letting coursework and a standardised project portfolio carry the selective decisions, with an external auditor sampling school grading each year."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1147,
+  "scene": "一所中学要决定是否在校园内全面禁用智能手机。现行规则是上课期间收进储物柜、课间与午休可以用。教师问卷中七成支持全面禁用，理由是课间冲突、拍摄视频与注意力碎片化；学生会的调查则显示，八成学生在放学后需要联系家长安排接送，而校内公用电话只有两部。已有研究给出互相矛盾的结论：同一份关于成绩的元分析显示禁用与成绩的相关性接近于零，而关于校园欺凌的追踪研究显示，全面禁用后涉及拍摄的欺凌事件下降了一半以上。校方还需要考虑家长一方：多数家长希望在紧急情况下能直接联系到孩子。",
+  "scene_en": "A secondary school must decide whether to ban smartphones on campus outright. Current rules collect them into lockers during lessons and allow use at breaks and lunch. Seventy percent of teachers back a full ban, citing conflicts, filmed incidents and fragmented attention; the student council's survey finds eighty percent need to reach parents after school to arrange pickups, and there are two public phones on site. Research conflicts: one meta-analysis finds the correlation between bans and attainment near zero, while a longitudinal study of bullying finds filmed incidents falling by more than half under full bans. The school also weighs parents, most of whom want to reach a child in an emergency.",
+  "options": [
+   {
+    "t": "我会全面禁用。涉及拍摄的欺凌掉一半以上，这一条就足够；成绩不涨不代表没有收益，课间的注意力与人际冲突才是校园里最日常的部分。",
+    "t_en": "I would ban them outright. Filmed bullying falling by more than half is enough on its own; flat attainment does not mean no benefit, since breaks and conflicts are the most everyday part of school life."
+   },
+   {
+    "t": "我会维持现状。八成学生放学后要联系家长，两部公用电话根本不够；把工具收走不会让人更专注，只会把问题转到校门外。",
+    "t_en": "I would keep the current rules. Eighty percent need to reach parents after school and two phones cannot carry that; taking the tool away does not create focus, it just moves the problem outside the gate."
+   },
+   {
+    "t": "我会做技术性限制而不是物理禁用：在校期间只开放通话与定位白名单，摄像头与社交应用由校方系统级关闭，放学自动恢复。",
+    "t_en": "I would restrict technically rather than ban physically: during school hours only calls and a location whitelist stay open, camera and social apps are disabled at system level by the school, and everything returns at dismissal."
+   },
+   {
+    "t": "我会让每个年级自己定：先补足公用电话与班主任联络通道，再由教师、家长与学生三方投票，各年级可试一学期，学期末比较冲突与欺凌记录再定。",
+    "t_en": "I would let each year group decide: first add public phones and a reliable route to form tutors, then hold a three-way vote of teachers, parents and students, with each year trialling a term and comparing conflict and bullying records at the end."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1187,
+  "scene": "一所有一千二百名学生的中学正在讨论手机管理。现行规定是“上课不得使用”，实际执行靠教师各自把握。教师问卷显示，八成教师认为课堂注意力比五年前差，但同一份问卷里有六成教师反对全面禁止，理由是手机在课堂上也用于查资料、拍实验过程与做即时测验。家长群里最激烈的争论发生在接送与安全上：有家长要求孩子随时能联系到自己。",
+  "scene_en": "A secondary school of twelve hundred students is reviewing its phone policy. The current rule bans use during lessons, enforced at each teacher's discretion. In a staff survey, eight in ten teachers say attention in class is worse than five years ago, yet six in ten oppose an outright ban, citing research tasks, filming experiments and instant quizzes. The sharpest argument in the parents' group is about safety and pickup: some want to reach their child at any moment.",
+  "options": [
+   {
+    "t": "我会推动全面禁止，进校即存入统一柜子，放学取回。课堂注意力的问题不是靠每位教师各自把握能解决的，规则越模糊，越是由最不敢管的那位老师承担后果；紧急联系可以通过校务处转达。",
+    "t_en": "I'd push for a full ban: phones into a locker on arrival, collected at the end of the day. Attention in class is not something individual teachers can settle case by case; the vaguer the rule, the more the burden falls on whoever dares least to enforce it, and urgent messages can come through the office."
+   },
+   {
+    "t": "我会保留教师裁量，但给一份明确的分级指引：讲授课禁用、实验与调研课可用、课间自由，并把班级执行情况纳入学期评估的对话内容。统一禁令会把好的用法一起禁掉。",
+    "t_en": "I'd keep teacher discretion with clear tiered guidance: off during direct instruction, permitted in lab and research lessons, free during breaks, with classroom practice part of the termly review conversation. A blanket ban takes out the uses that work along with the ones that don't."
+   },
+   {
+    "t": "我会采用校园管理应用：上课时段设备自动进入锁定模式，只能打开校内白名单里的工具，紧急电话仍可呼出，使用记录由学校保管并对家长开放。技术上能分时段，就不必靠人去盯。",
+    "t_en": "I'd use a managed device profile: during lessons the phone locks to a school whitelist with emergency calls still allowed, and usage logs held by the school and open to parents. If the technology can separate the hours, nobody has to police it in person."
+   },
+   {
+    "t": "我会把重点放在教学生自己管：每学期一门关于注意力与信息设计的短课，让学生记录自己的使用时长并做一次公开的实验报告，同时把手机在教室里该放哪、什么时候用交给每个班自己议定。",
+    "t_en": "I'd teach the skill instead: a short unit each term on attention and how apps are designed to hold it, with students logging their own usage and presenting one experiment, while each class agrees its own rules on where phones sit and when they may be used."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1222,
+  "scene": "某地区教育局试点了为期一年的「无手机校园日」，学生进校门时把设备锁进收纳袋。试点报告称，记录在案的霸凌事件下降 22%，考试成绩小幅上升，教育局现拟在所有中学强制执行。反对意见来自两类家长：需要靠手机应用查看血糖的糖尿病患儿家长，以及孩子独自通勤两小时、希望随时能联系上的家长。校方表示，收纳袋可到教务处申请开启。",
+  "scene_en": "A regional authority piloted phone-free school days for a year, with pupils locking devices in pouches at the gate. The pilot reports a 22% fall in recorded bullying incidents and a small rise in exam scores, and the authority now wants it mandatory in every secondary school. Two groups object: parents of children with diabetes who watch glucose readings on an app, and parents whose children commute two hours alone and want them reachable. Pouches can be opened on request at the school office.",
+  "options": [
+   {
+    "t": "我会在所有中学强制推行，同时设一份可备案的医疗例外清单，并在教务处提供一部应急电话。试点测的是常规情形，而绝大多数学生过的就是常规情形；少数例外在前台就能处理，不需要为它推翻整条规定。",
+    "t_en": "I'd make it mandatory in all secondary schools, with a documented medical exception and an office phone for commute emergencies. The pilot measured the ordinary case, and the ordinary case is what most pupils live in; the narrow exceptions can be handled at the front desk."
+   },
+   {
+    "t": "我会把这件事交给各校的家长与教师去决定。一条统一规定，会让校车单程两小时的学校和所有人步行到校的学校执行同一套办法，而真正了解那条通勤路线的人，是每天在车上的人。",
+    "t_en": "I'd leave it to each school's parents and staff to decide. A blanket rule puts a school with a two-hour bus route under the same arrangement as a school where everyone walks, and the people who know the route are the ones riding it."
+   },
+   {
+    "t": "我会更进一步，校园内全面禁止个人设备，连课间也不例外，改为发放只能拨打家庭与紧急号码的校方手机。三点钟就打开的收纳袋，只是把群聊原样放在原处，在校时段不过是它中间的一段暂停。",
+    "t_en": "I'd go further and bar personal devices on campus entirely, breaks included, issuing a school handset that only dials home and emergency numbers. A pouch that opens at three o'clock leaves the group chat exactly where it was, and the school day is only a pause in it."
+   },
+   {
+    "t": "我会保留手机，但只在课堂与考试期间禁用，走廊与课间不作限制。伤到学习的是上课时弹出的通知；伤到孩子社交的是被排除在所有人都在的那个群聊之外，学校可以只管前者，不必把后者一起规定掉。",
+    "t_en": "I'd keep phones but ban them in classrooms and during assessments, leaving corridors and breaks alone. What damages learning is a notification during a lesson; what damages a pupil socially is being cut off from the chat everyone else is in, and a school can enforce the first without imposing the second."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1252,
+  "scene": "大学学费上限为每年三千元，只覆盖一个学位成本的两成二，其余由国家承担。一项提案拟把上限提高到六千元，并把增收部分用于把助学金预算翻倍——目前助学金覆盖 18% 的学生。学生会表示，正是这条上限让家里从没有大学生的孩子还能报得上名；校长联席会议则说，经费缺口正是研讨课人数涨到四十人、实验设备还是十年前那一批的原因。",
+  "scene_en": "University tuition is capped at 3,000 a year and covers 22% of the cost of a degree; the rest comes from the state. A proposal would lift the cap to 6,000 and use the proceeds to double the need-based grant budget, which currently reaches 18% of students. The students' union says the cap is what lets a student from a family with no graduates enrol at all; the rectors' conference says the shortfall is why seminar groups have grown to 40 and laboratory equipment is a decade old.",
+  "options": [
+   {
+    "t": "我会保留上限，改为提高国家投入。三千元这个数字，决定的正是父母都没上过大学的高中毕业生敢不敢报名；而四十人的研讨课是政府的经费决策，可以自己撤回，不必把账单放到一个十八岁的人身上。",
+    "t_en": "I'd keep the cap and raise the state contribution instead. A 3,000 fee is the number that decides whether a school-leaver whose parents never went applies at all, and 40-person seminars are a funding decision that a government can reverse without putting the bill on an eighteen-year-old."
+   },
+   {
+    "t": "我会提高上限，同时把助学金翻倍。只从学生那里回收两成二成本，是一套十年来靠扩大研讨课人数悄悄配给的系统；而当学费上涨时，让入学通道继续开着的是那笔覆盖 18% 的助学金。",
+    "t_en": "I'd lift the cap and double the grants. Twenty-two percent of cost recovered from students is a system that has been quietly rationing by seminar size for a decade, and a grant budget that reaches 18% is the part that keeps access open when the fee rises."
+   },
+   {
+    "t": "我只会向毕业后收入最高的那部分人加收，通过税制在毕业后收取，而不是在入学时收。十八岁时交的学费是父母在交；三十五岁时交的那一笔，是拿到学位、也正靠它挣钱的人在交。",
+    "t_en": "I'd lift the cap only for the highest-earning graduates, collected through the tax system after graduation rather than at enrolment. A fee paid at eighteen is paid by the parents; a contribution paid at thirty-five is paid by the person who got the degree and is earning from it."
+   },
+   {
+    "t": "我会保留上限，改为削减招生名额，把补贴集中在更少的学生身上。一个国家为每个学位付 78% 的钱，却供不起研讨课，买的其实是入学名额而不是教育；一个更小的班级配上能用的设备，是更划算的交换。",
+    "t_en": "I'd keep the cap and cut the number of places instead, concentrating the subsidy on fewer students. A state that pays 78% of the cost of every degree and cannot fund the seminars is buying enrolments rather than education, and a smaller cohort with working equipment is the better trade."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1273,
+  "scene": "某学区提议全天禁用手机，包括课间休息，并在校门口设储物柜。十二所学校的试点发现：考试成绩没有变化，上报的冲突事件下降百分之三十，而午休时离校的学生增多了。两位校长说，在一次封锁演练中，手机正是他们联系家长的途径——同一件设备，既是提议要收走的东西，也是一条应急线路。",
+  "scene_en": "A school authority proposes banning phones for the whole school day, including breaks, with lockers at the entrance. A pilot in 12 schools found test scores unchanged, reported fights down 30%, and a rise in students leaving the building at lunch. Two principals say the phones were how they reached parents during a lockdown drill.",
+  "options": [
+   {
+    "t": "我会全天禁用。一条止于教室门口的规矩，学生会用十四分钟就学会怎么绕过去；储物柜的作用，是让这条边界不必每次都靠老师现场判断就能执行。",
+    "t_en": "I'd ban them for the whole day. A rule that stops at the classroom door is a rule students learn to work around by minute fourteen; the locker is the part that makes the boundary enforceable without a teacher's judgement each time."
+   },
+   {
+    "t": "我会不禁手机，改为教怎么用：每周一节课讲注意力、信息溯源与隐私。禁令管六年，到校门口就结束了；而技能是学生十九岁时还带在身上的东西。",
+    "t_en": "I'd keep the phones and teach the use of them, with a lesson a week on attention, sourcing and privacy. A ban runs for six years and then ends at the school gate; the skill is what the student still has at nineteen."
+   },
+   {
+    "t": "我会只在课上禁用、课间放开。试点自己的数字指向的是走廊和食堂，不是教室；而午休收走手机，恰好拿掉了那个让「不必离校」成为可能的东西。",
+    "t_en": "I'd ban them in lessons and allow them at breaks. The pilot's own numbers point at the corridor and the canteen, not the classroom; and removing the phone at lunch takes away the thing that made leaving the building unnecessary."
+   },
+   {
+    "t": "我会让每所学校由家长和学生投票决定，结果两年内有效。12 所学校的试点没法告诉一所城市高中和一所乡村小学该怎么做；而那两位有封锁演练经验的校长，应该坐在定这件事的房间里。",
+    "t_en": "I'd let each school decide by a vote of parents and students, with the result binding for two years. A 12-school pilot cannot tell an urban sixth form and a rural primary what to do, and the two principals with the lockdown experience should be in the room where it is settled."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子问，答案可能不一样。",
+    "t_en": "I hold no fixed position on this; ask me another day and the answer might differ."
+   }
+  ]
+ },
+ {
+  "id": 1274,
+  "scene": "某乡村学区有两百个教师岗位空缺，占编制三成。一项提案提供百分之四十的薪酬补贴与五年住房补贴，资金来自把城市学校的艺术与音乐课程削减五分之一。另一套方案是用视频把乡村课堂连到首都的中心校，而那些中心校的班额已经到了三十四人。",
+  "scene_en": "A rural district has 200 unfilled teaching posts, 30% of its establishment. A proposal offers a 40% salary supplement and subsidised housing for five years, funded by cutting urban schools' arts and music programmes by a fifth. A competing plan links rural classrooms by video to hub schools in the capital, where class sizes are already 34.",
+  "options": [
+   {
+    "t": "我会从一般预算里出这笔补贴，不动艺术课程。缺口在一个学区，钱就该由能在所有学区之间分摊风险的那一级出；从首都的音乐教室里去取，是在两群孩子之间做转移。",
+    "t_en": "I'd pay the supplement out of the general budget and leave the arts programmes alone. The shortage is in one district and the funding should come from the level that can pool risk across all of them; taking it from music rooms in the capital is a transfer between two groups of children."
+   },
+   {
+    "t": "我会对最难招人的六门科目试视频授课，教室里配一名助教。物理和高阶数学正是空缺集中的地方；一块屏幕加一位在场的成年人可以交付这些课，而且不必先找到两百个愿意搬来的人。",
+    "t_en": "I'd try the video link for the six hardest-to-staff subjects, with a teaching assistant in the room. Physics and advanced maths are where the vacancies concentrate; a screen with an adult present can deliver those, and it does not depend on finding 200 people willing to move."
+   },
+   {
+    "t": "我会合并规模最小的学校，用校车把学生送到较大的学校。一所只有四十名学生的学校，无论开多少薪水都排不出完整的课表；把三所并起来，就有了实验室，也有了一份老师真愿意来接聘的课表。",
+    "t_en": "I'd consolidate the smallest schools and bus the students to larger ones. A school with 40 pupils cannot offer a full timetable at any salary; merging three of them gets a science lab and a timetable that a teacher would actually accept a post at."
+   },
+   {
+    "t": "我会面向海外招聘，加快签证并出资办转岗课程。有合格的教师愿意来教五年；障碍是一套要十一个月、且要求一份他们多数人拿不到的文件资格的认定流程。",
+    "t_en": "I'd recruit internationally with a fast-track visa and a paid conversion course. There are qualified teachers willing to move for five years; the barrier is a recognition process that takes eleven months and requires a document most of them cannot obtain."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1331,
+  "scene": "某地区教育部门拟改革高中录取制度：现行全市统一笔试模式下，过去三年城乡考生平均分相差 68 分；备选方案是改为平时成绩加社会实践档案的综合评价，但评审主观性较大，且每年需新增约 2.4 亿元评审与监督经费。另有两个备选：给农村考生统一加 10 分，或发放教育券让家庭携带额度自由择校。四条路线对公平、效率和财政的压力各不相同，需要确定一个方向。",
+  "scene_en": "A regional education authority plans to reform high school admissions: under the current citywide unified written exam, urban and rural candidates' average scores have differed by 68 points over the past three years; one alternative is holistic evaluation based on coursework and social-practice records, but review is fairly subjective and would add about 240 million a year in assessment and oversight costs. Two other options are on the table: a flat 10-point bonus for rural candidates, or school vouchers that let families take their funding and choose freely. The four routes put very different pressure on fairness, efficiency and the budget, and one direction must be chosen.",
+  "options": [
+   {
+    "t": "我会坚持全市统一笔试：分数差距虽然刺眼，但同一把尺子透明可比，能把暗箱和人情操作的空间压到最小，综合评审反而更容易被关系左右。",
+    "t_en": "I would keep the unified written exam: the score gap is uncomfortable, but one transparent yardstick for everyone leaves the least room for favoritism, while fuzzy holistic review is easier to game through connections."
+   },
+   {
+    "t": "我会选择综合评价取代统考，用每年 2.4 亿元的评审投入换取不看家庭补课能力的多元标准，68 分的起点差距不该一次性决定一个孩子的人生。",
+    "t_en": "I would replace the exam with holistic evaluation, spending 240 million a year on review capacity so that multiple criteria, not a family's ability to pay for tutoring, decide outcomes; a 68-point starting gap should not settle a child's future in one sitting."
+   },
+   {
+    "t": "我会保留统考但给农村考生统一加 10 分：规则照旧可预期，又直接对准城乡差距这个具体缺口，比整体换制度的风险小得多。",
+    "t_en": "I would keep the exam and add a flat 10 points for rural candidates: the rules stay predictable, the fix targets the urban-rural gap directly, and it is far less risky than overhauling the whole system."
+   },
+   {
+    "t": "我会发放教育券让家庭自由择校：把钱交到家长手里，倒逼学校竞争提质，统一标准的捆绑反而保护了平庸的学校。",
+    "t_en": "I would hand out school vouchers so families can choose freely: putting the money in parents' hands forces schools to compete on quality, while uniform standards shelter mediocre schools."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ }
+]

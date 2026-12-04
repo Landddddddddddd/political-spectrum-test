@@ -1,0 +1,504 @@
+[
+ {
+  "id": 11,
+  "scene": "Kurz vor dem Start eines Projekts gibt es Probleme: Das Unternehmen verlangt kurzfristig, dass das gesamte Team am Wochenende unbezahlt Überstunden leistet, um den Termin zu halten. Es wird ausdrücklich erklärt, dass es weder Freizeitausgleich noch Überstundenvergütung gibt. Die Führungskraft schreibt im Gruppenchat: „Haben Sie das große Ganze im Blick.“ Sie rechnen nach: Das ist bereits das dritte Mal innerhalb von zwei Monaten. Auf der einen Seite steht das kollektive Interesse des Projekts, auf der anderen Ihr Recht auf Ruhezeit und die Vergütung der unbezahlt in Anspruch genommenen Arbeitszeit.",
+  "opts": [
+   "Ich würde der Anordnung folgen und Überstunden leisten; wenn ein Projekt unter Zeitdruck steht, zählt das kollektive Interesse, und das Team durchzubringen ist wichtiger als mein persönliches Wochenende.",
+   "Ich würde vom Unternehmen die gesetzliche Überstundenvergütung verlangen und unbezahltete Überstunden verweigern, wenn keine angemessene Vergütung zustande kommt — meine Ruhezeit und meine Arbeit sind nicht umsonst.",
+   "Ich würde nach außen nichts sagen, aber insgeheim meinen Lebenslauf aktualisieren und mich still nach anderen Möglichkeiten umsehen; bei einem Unternehmen, das dauerhaft unbezahltete Überstunden verlangt, bleibe ich nicht lange.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 12,
+  "scene": "Die Abteilung soll ein Drittel der Mitarbeitenden abbauen, und die Führungskraft überlässt Ihnen das Recht, eine Liste vorzuschlagen: Wer bleibt, wer geht? Alle, die bleiben, kennen Sie; die, die gehen sollen, sind möglicherweise Kolleginnen und Kollegen, mit denen Sie jahrelang Seite an Seite gearbeitet haben. Wie Sie auch entscheiden, jemand wird verletzt. Es geht darum, „mit welcher Begründung über das Bleiben oder Gehen anderer entschieden wird“: Dienstalter, Leistung, familiäre Situation oder Zufall.",
+  "opts": [
+   "Ich würde vorschlagen, nach Dienstalter zu entscheiden: zuerst die neuen Mitarbeitenden, die langjährigen behalten; Stabilität im Team und die Kontinuität der Erfahrung sind wichtiger.",
+   "Ich würde für eine reine Leistungsauswahl eintreten: Wer die höchste Produktivität hat und unersetzlich ist, bleibt; Sympathie und Dienstalter dürfen nicht über die Effizienz gestellt werden.",
+   "Ich würde vorschlagen, zuerst diejenigen zu schützen, die die einzige Einkommensquelle ihrer Familie sind; Arbeitslosigkeit wäre für deren Familie eine Katastrophe, und Menschlichkeit muss mitzählen.",
+   "Ich würde vorschlagen, einfach das Los zu ziehen: Wer geht und wer bleibt, entscheidet allein der Zufall; das ist am wenigsten umstritten und sieht nicht so aus, als hätte ich jemanden gezielt ausgewählt.",
+   "Ich kann mich davon kaum persönlich angesprochen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 13,
+  "scene": "Eine Kollegin oder ein Kollege in Ihrem Team überlässt Ihnen immer wieder die eigene Arbeit, mit der Begründung „Sie kennen sich besser aus“ oder „Helfen Sie doch kurz aus“. Ihre eigenen Aufgaben sind bereits vollständig verplant, während die andere Seite die Hilfe immer mehr als selbstverständlich ansieht. Wenn Sie ablehnen, fürchten Sie eine verschlechterte Beziehung; wenn Sie zustimmen, überlasten Sie sich selbst. Es ist ein Spannungsfeld zwischen persönlicher Abgrenzung und den Kosten der Gefälligkeit.",
+  "opts": [
+   "Ich würde die Aufgabenteilung direkt mit der betreffenden Person klären: Was ist meine Aufgabe, was sollte sie selbst erledigen? Zusätzliche Aufgaben, die ich ablehnen sollte, würde ich klar verweigern.",
+   "Ich würde es ertragen, ohne es zum Bruch kommen zu lassen, aus Sorge, dass die Zusammenarbeit danach noch schwieriger wird; ich würde einiges mehr übernehmen und den Nachteil stillschweigend hinnehmen.",
+   "Ich kann hier keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 14,
+  "scene": "Das Unternehmen plant die Einführung eines Algorithmus für die Dienstplanung. Er soll anhand des Kundenaufkommens automatisch Schichten planen, die manuelle Planungszeit der Führungskräfte einsparen und „fairer“ sein. Unter den Mitarbeitenden am Kundenkontakt äußern sich manche besorgt, das System sei gefühllos und behandle Menschen wie austauschbare Teile; andere finden, endlich müsse man nicht mehr auf die Laune der Führungskraft achten. Es geht um Effizienz, Menschlichkeit und die Frage, wer die Regeln bestimmt.",
+  "opts": [
+   "Ich würde die Einführung des Algorithmus unterstützen: Die Planung ist schnell, nicht parteiisch und spart Personalkosten — besser als eine Planung nach Bauchgefühl.",
+   "Ich befürchte, dass der Algorithmus gefühllos ist und auf Mutterschutz, Menstruation oder plötzliche familiäre Ereignisse keine Rücksicht nimmt; es muss Spielraum für manuelle Anpassungen bleiben.",
+   "Ich würde verlangen, dass bei der Erstellung der Planungsregeln Mitarbeitendenvertretungen beteiligt werden; die IT-Abteilung darf die Schichten nicht hinter verschlossenen Türen festlegen.",
+   "Ich bin da ganz gleichgültig; Dienstpläne sind ohnehin Sache der Unternehmensleitung, ob das System oder ein Mensch plant, betrifft mich kaum.",
+   "Ich würde vom Unternehmen verlangen, die Logik des Algorithmus offenzulegen und nachvollziehbar zu machen; er darf keine Blackbox sein, und wenn ich Nachtdienst bekomme, muss ich die Begründung erfahren.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 15,
+  "scene": "Bei einer stichprobenartigen Gehaltsabrechnung stellen Sie fest, dass zwischen Ihnen und einem männlichen Kollegen in derselben Position und mit derselben Betriebszugehörigkeit eine Gehaltsdifferenz von etwa 20 % besteht, während Leistung und Ergebnis tatsächlich vergleichbar sind. Sie sind verunsichert, wissen aber nicht, ob Sie das Thema ansprechen oder es hinnehmen sollen. Es geht um Entgeltgleichheit, persönliche Verhandlung und die Sorge vor Nachteilen.",
+  "opts": [
+   "Ich würde die Personalabteilung um eine Erklärung bitten und verlangen, die Gehälter für dieselbe Tätigkeit anzugleichen; für die gleiche Arbeit darf man nicht allein deshalb weniger erhalten, weil man eine Frau ist.",
+   "Ich würde das Thema nicht über das Geschlecht definieren, sondern selbst eine Gehaltserhöhung aushandeln: Ich würde meine Leistung darlegen und von der Führungskraft eine Anpassung verlangen — Kompetenz zählt überall.",
+   "Ich würde schweigen, aus Angst, nach einem Vorstoß an den Rand gedrängt und von guten Projekten ausgeschlossen zu werden; den Nachteil nehme ich vorerst still hin.",
+   "Ich würde gemeinsam mit Kolleginnen und Kollegen auf die Offenlegung von Gehaltsbändern drängen, damit Entgeltgleichheit für dieselbe Tätigkeit institutionell abgesichert ist; alleine zu kämpfen ist zu schwach.",
+   "Für mich ist das eine Scheinwahl; wenn es tatsächlich so weit käme, würde ich es auf ganz andere Weise angehen."
+  ]
+ },
+ {
+  "id": 16,
+  "scene": "In einer wirtschaftlichen Abschwächung hat das Unternehmen das Budget für die Einarbeitung neuer Mitarbeitenden stark gekürzt. Ihre Führungskraft fragt Sie als erfahrenen Mitarbeitenden, was Sie davon halten und ob es kostensparende Alternativen gibt. Manche möchten die zentralen Investitionen in die Weiterentwicklung erhalten, andere finden, dass Unternehmensausgaben sich rentieren müssen. Es ist ein Kompromiss zwischen „Mitarbeiterentwicklung“ und „Kostenbegrenzung“.",
+  "opts": [
+   "Ich würde vorschlagen, auf interne Mentoring-Regelungen umzustellen: Erfahrene Mitarbeitende übernehmen die Einarbeitung, und auch ohne Kosten wird Erfahrung weitergegeben. Das Budget wird gekürzt, aber die Ausbildung darf nicht abreißen.",
+   "Ich würde auf der Erhaltung des zentralen Weiterbildungsanteils bestehen: Das ist eine Investition in die Talente des Unternehmens; wird sie gestrichen, arbeiten neue Mitarbeitende länger ein und der Verlust ist größer.",
+   "Ich würde vertreten, dass das Unternehmen auch in schwierigen Zeiten die Investition in die Weiterentwicklung seiner Mitarbeitenden sichern muss; Weiterbildung ist keine freiwillige Option, sondern eine Verantwortung des Arbeitgebers.",
+   "Ich bin da tatsächlich gleichgültig; die Angelegenheit wirkt sich auf mein Leben kaum aus."
+  ]
+ },
+ {
+  "id": 17,
+  "scene": "In der Branche wird vielfach von einer Kürzung der Sozialleistungen gesprochen, und mehrere Kolleginnen und Kollegen überlegen inoffiziell, ob man im eigenen Unternehmen eine Gewerkschaft gründen und gemeinsam mit dem Arbeitgeber über die Arbeitsbedingungen verhandeln sollte. Manche möchten die Initiative ergreifen, andere würden sich gerne anschließen, wieder andere vertrauen auf die Einzelverhandlung. Es geht um kollektive Verhandlungsmacht und individuelles Taktieren.",
+  "opts": [
+   "Ich würde die Gründung der Gewerkschaft anführen: Wenn alle an einem Strang ziehen, lässt sich über Leistungen mit der Unternehmensleitung auf Augenhöhe verhandeln; als Einzelperson ist man zu leicht zu beeinflussen.",
+   "Ich wäre bereit teilzunehmen und gemeinsam zu verhandeln, aber die Federführung würde ich nicht übernehmen — das Risiko überlasse ich anderen.",
+   "Ich bin gegen die Gründung einer Gewerkschaft: Über Leistungen sollte man mit dem Arbeitgeber selbst und persönlich verhandeln; gemeinsames Auftreten verschlechtert nur das Verhältnis zum Unternehmen.",
+   "Ich habe etwas Sorge, ins Visier des Unternehmens zu geraten und benachteiligt zu werden; ich würde zunächst abwarten und mich nicht vorschnell festlegen.",
+   "Ich würde lieber der Unternehmensleitung direkt Vorschläge schreiben und über interne Kanäle auf eine Verbesserung der Bedingungen hinwirken; ich möchte nicht auf Konfrontation setzen.",
+   "Ich bin da ganz gleichgültig; ich richte mich nach der Mehrheit — ob jemand die Federführung übernimmt oder nicht, ist mir gleich.",
+   "Ich kann mich davon kaum persönlich angesprochen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 18,
+  "scene": "Eine Quartalsprüfung steht bevor, und die Führungskraft deutet an, Sie sollten die ungünstigen Zahlen im Bericht „schönrechnen“, um die Prüfung zu bestehen. Sie wissen, dass dies eine Compliance-Grenze überschreitet, doch die direkte Führungskraft hat es selbst angesprochen, und eine Ablehnung könnte Nachteile nach sich ziehen. Es ist ein Dilemma zwischen Integrität, Compliance und Gehorsam gegenüber Vorgesetzten.",
+  "opts": [
+   "Ich würde verweigern und der Führungskraft die rechtlichen und Reputationsrisiken einer Fälschung klar erläutern; man darf zum Bestehen der Prüfung keine versteckten Risiken einbauen.",
+   "Ich würde der Anweisung folgen und die Zahlen in ihrem Sinne „schönrechnen“; was von oben verlangt wird, liefere ich, ohne eigenmächtig zu entscheiden.",
+   "Ich würde die Situation anonym an die Compliance- oder Revisionsabteilung melden — ohne direkt den Bruch zu suchen, aber auch ohne das Problem zu vertuschen.",
+   "Ich würde einen Kompromiss vorschlagen: Die Zahlen mit vager Formulierung so darstellen, dass die Anforderung erfüllt ist, ohne offen zu fälschen — einfach ein wenig beschwichtigen.",
+   "Ich schwanken hier ständig; keine Richtung fühlt sich für mich wirklich richtig an."
+  ]
+ },
+ {
+  "id": 19,
+  "scene": "In dem Arbeitsvertrag, den Sie bei Einstellung unterzeichnet haben, steht eine Klausel, wonach Sie während des Beschäftigungsverhältnisses keine Nebentätigkeit ausüben dürfen. Abends und am Wochenende möchten Sie jedoch tatsächlich ein eigenes kleines Projekt betreiben und etwas hinzuverdienen. Ob Sie den Vertrag einhalten oder die Zeit nach Feierabend als Ihre eigene betrachten, ist eine Abwägung. Es geht um Vertragstreue und die Verfügungsgewalt über private Zeit.",
+  "opts": [
+   "Ich würde den Vertrag einhalten und keine Nebentätigkeit aufnehmen; was schwarz auf weiß unterschrieben ist, gilt es zu respektieren, um Ärger wegen Vertragsbruch zu vermeiden.",
+   "Ich bin der Ansicht, dass die Zeit nach Feierabend mir gehört und der Vertrag nichts außerhalb der Arbeitszeit zu sagen hat; eine stille Nebentätigkeit geht niemanden etwas an.",
+   "Das hängt von Details ab, die das Szenario nicht nennt; ich kann mich deshalb für keine der Aussagen festlegen."
+  ]
+ },
+ {
+  "id": 20,
+  "scene": "Das Unternehmen holt Meinungen dazu ein, ob künftig dauerhaft remote gearbeitet oder wieder im Büro gesessen werden soll. Beide Seiten haben Anhänger: Die einen klagen über den anstrengenden Arbeitsweg, die anderen finden die Zusammenarbeit im Büro reibungsloser. Wie man sich entscheidet und ob das Unternehmen einen Zuschuss zahlen sollte, wird unterschiedlich gesehen. Es ist eine Abwägung zwischen Effizienz, Zusammenarbeit und Flexibilität.",
+  "opts": [
+   "Ich würde Remote-Arbeit bevorzugen: weniger Pendeln und die eigene Rhythmusgestaltung machen mich tatsächlich effizienter, und von zu Hause aus kann ich die Arbeit gut erledigen.",
+   "Ich würde die Büroarbeit bevorzugen: persönliche Gespräche laufen reibungsloser, das Team ist leichter zu führen, und die Atmosphäre der Zusammenarbeit ist durch Remote-Arbeit nicht zu erreichen.",
+   "Ich würde vertreten, die Entscheidung den Teams selbst zu überlassen; die Verhältnisse unterscheiden sich von Gruppe zu Gruppe, daher sollte man nicht alle über einen Kamm scheren.",
+   "Ich würde vom Unternehmen einen Zuschuss für Internet, Strom und den Arbeitsplatz zu Hause verlangen; Homeoffice ist immer noch Arbeit für das Unternehmen, und die Kosten sollte nicht allein ich tragen.",
+   "Ich bin da ganz gleichgültig; ich richte mich nach den Vorgaben des Unternehmens, Remote-Arbeit oder Büroarbeit — beides ist mir recht.",
+   "Ich kann hier keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 305,
+  "scene": "In dem Unternehmen hat sich eingebürgert, dass Führungskräfte nach Feierabend im Gruppenchat Aufgaben verteilen; wer nicht antwortet, gilt als wenig engagiert. Sie bemerken, dass viele Kolleginnen und Kollegen eigentlich gar nicht dazu bereit sind, aber niemand traut sich, als Erster oder Erste zu stoppen.",
+  "opts": [
+   "Ich würde mit gutem Beispiel vorangehen, pünktlich offline gehen und in der Wochenbesprechung vorschlagen, Kontakte außerhalb der Arbeitszeit zu begrenzen.",
+   "Ich würde wie gewohnt antworten; schließlich erhalte ich ein Gehalt und sollte den Anordnungen entsprechen.",
+   "Ich würde insgeheim mit Kolleginnen und Kollegen vereinbaren, geschlossen pünktlich zu gehen, und die Kultur durch gemeinsames Handeln verändern.",
+   "Ich würde mich an die Personalabteilung wenden und verlangen, das Recht auf Nicht-Erreichbarkeit in den Betriebsregeln zu verankern.",
+   "Das betrifft mich eigentlich nicht; ich würde die Beteiligten das untereinander klären lassen."
+  ]
+ },
+ {
+  "id": 306,
+  "scene": "Sie stellen fest, dass eine Kollegin oder ein Kollege im selben Team regelmäßig Arbeit an andere delegiert und selbst pünktlich geht. Die Teamleitung scheint es nicht zu bemerken, und die übrigen Teammitglieder helfen stillschweigend aus.",
+  "opts": [
+   "Ich würde der Führungskraft die Situation sachlich schildern; so etwas sollte nicht allein unter uns geklärt werden.",
+   "Ich würde selbst ein wenig mehr übernehmen, um die äußere Harmonie im Team zu wahren.",
+   "Ich würde mit der betreffenden Person direkt sprechen und die Grenzen der Aufgabenteilung klar abstecken.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung scheint mir eine Haltung zu erzwingen, die ich tatsächlich nicht vertrete."
+  ]
+ },
+ {
+  "id": 307,
+  "scene": "Das Unternehmen plant die Einführung einer Gehaltsgeheimhaltungsregelung, bei der Verstöße sanktioniert werden. Ob Kolleginnen und Kollegen die Gehälter der anderen kennen sollten, wirkt sich unmittelbar auf das Gefühl für Fairness aus.",
+  "opts": [
+   "Ich würde für Gehaltstransparenz eintreten; offen sichtbare Gehälter machen Diskriminierung leichter erkennbar.",
+   "Ich wäre gegen Offenlegung; Einkommen sind privat und sollten nicht ständig miteinander verglichen werden.",
+   "Ich habe dazu keine feste Haltung; von einem Tag auf den anderen könnte meine Antwort anders aussehen."
+  ]
+ },
+ {
+  "id": 308,
+  "scene": "Das Unternehmen hat allen Mitarbeitenden mitgeteilt, dass sie ab dem nächsten Monat wieder ins Büro kommen und die Remote-Arbeit entfällt. Sie wohnen weit entfernt und haben festgestellt, dass Sie remote effizienter arbeiten, doch die Unternehmensleitung betont, dass Zusammenarbeit persönlich stattfinden müsse.",
+  "opts": [
+   "Ich würde die Anordnung akzeptieren; das Unternehmen hat das Recht, die Arbeitsform zu bestimmen.",
+   "Ich würde flexible Arbeitszeiten beantragen und wäre bereit, mich über Ergebnisse statt über Büroanwesenheit zu beweisen.",
+   "Ich würde gemeinsam mit Kolleginnen und Kollegen eine Petition unterzeichnen und fordern, die Remote-Option zu erhalten.",
+   "Ich würde über einen Wechsel in ein Team nachdenken, das Remote-Arbeit erlaubt.",
+   "Ich würde Überwachungs- und Zeiterfassungssoftware installieren und so die Vorgaben mittragen; die Effizienz sollte durch Zahlen belegt werden.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 405,
+  "scene": "Das Unternehmen hat angekündigt, auf allen Bürocomputern eine Software zur Verhaltensüberwachung zu installieren, die Bildschirmfotos, Tastaturaktivität und die Nutzungsdauer von Programmen aufzeichnet; wie lange die Daten gespeichert werden, ist nicht angegeben. Manchen Kolleginnen und Kollegen ist es gleichgültig, andere fühlen sich dadurch beleidigt.",
+  "opts": [
+   "Ich würde die Installation wie gewohnt zulassen; die Geräte gehören dem Unternehmen und die Arbeitszeit ist bezahlt, da liegt eine Aufzeichnung im vertretbaren Rahmen.",
+   "Ich würde gemeinsam mit mehreren Kolleginnen und Kollegen vom Unternehmen eine schriftliche Erläuterung verlangen, welche Daten erfasst, wofür sie verwendet und wann sie gelöscht werden.",
+   "Ich würde alle privaten Angelegenheiten auf mein eigenes Mobilgerät verlagern; wenn Privates und Dienstliches getrennt sind, besteht kein Grund, mit dem Unternehmen zu streiten.",
+   "Ich würde mich an eine Beratungsstelle für Arbeitsrecht wenden und klären, ob diese Überwachung zulässig ist; nötigenfalls würde ich den förmlichen Weg beschreiten.",
+   "Das hängt von Details ab, die das Szenario nicht nennt; ich kann mich deshalb für keine der Aussagen festlegen."
+  ]
+ },
+ {
+  "id": 406,
+  "scene": "In einem Sechser-Team gibt es zum Jahresende nur zwei Auszeichnungsplätze. Eine Kollegin oder ein Kollege hat deutlich geringere Leistungen erbracht, ist aber aufrichtig und hilft anderen oft bei Restarbeiten. Die Teamleitung bittet alle um eine vertrauliche Einschätzung.",
+  "opts": [
+   "Ich würde empfehlen, nach messbaren Leistungsdaten zu reihen: Wer mehr leistet, bekommt den Platz; vage Kriterien verletzen am meisten.",
+   "Ich würde empfehlen, die Prämie gleichmäßig aufzuteilen; bei einem Projektergebnis lässt sich ohnehin nicht mehr sagen, wessen Verdienst es allein war.",
+   "Ich würde empfehlen, der betreffenden Person zunächst eine betreute Verbesserungsphase zu geben; vor einer Bewertung sollte man die Chance auf Entwicklung einräumen.",
+   "Das betrifft mich eigentlich nicht; ich würde die Beteiligten das untereinander klären lassen."
+  ]
+ },
+ {
+  "id": 407,
+  "scene": "Ein mittelständisches Unternehmen erörtert, ob Remote-Arbeit dauerhaft beibehalten werden soll. Die Unternehmensleitung sorgt sich um Effizienz und Disziplin bei der Zusammenarbeit, während jüngere Mitarbeitende die Zeit für den Arbeitsweg genau kalkuliert haben und nicht zur täglichen Büroarbeit zurückkehren möchten.",
+  "opts": [
+   "Ich würde vollständige Remote-Arbeit unterstützen: bewertet wird allein das Ergebnis, und wie man den Tag gestaltet, entscheidet jede und jeder selbst.",
+   "Ich würde ein hybrides Modell unterstützen: an zwei festen Tagen pro Woche im Büro für Aufgaben, die persönlich erforderlich sind, ansonsten remote.",
+   "Ich würde die Rückkehr zu einheitlicher Büroarbeit mit strikter Zeiterfassung unterstützen; Disziplin ist die Voraussetzung für effiziente Zusammenarbeit.",
+   "Ich würde die Erfassung von Online-Zeiten und Aktivität unterstützen, um anhand von Daten zu beurteilen, ob Remote-Arbeit tatsächlich wirkt.",
+   "Ich würde vertreten, dass jedes Team die Regeln nach eigenem Rhythmus festlegt; die Zentrale sollte nicht alle über einen Kamm scheren.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung scheint mir eine Haltung zu erzwingen, die ich tatsächlich nicht vertrete."
+  ]
+ },
+ {
+  "id": 408,
+  "scene": "Lokale Lieferfahrer möchten eine selbstverwaltete Interessenvertretung gründen, um mit der Plattform über Stückpreise, Zuschläge bei schlechtem Wetter und Beschwerdeverfahren zu verhandeln. Die Plattform erklärt, die Annahme von Aufträgen sei vollständig freiwillig, und lehnt kollektive Verhandlungen ab.",
+  "opts": [
+   "Ich würde die Gründung einer selbstverwalteten Vertretung unterstützen; wenn eine Seite den Preis allein festlegt und die andere ihn nur akzeptieren kann, ist das von Grund auf unausgewogen.",
+   "Ich bin der Ansicht, dass die Annahme von Aufträgen freiwillig ist: Wer den Preis für zu niedrig hält, kann die Plattform oder die Branche wechseln — das ist die Wahl.",
+   "Ich bin der Ansicht, dass branchenweite verbindliche Regeln einen Mindestpreis je Auftrag und eine Höchstgrenze für ununterbrochene Arbeitszeiten festlegen sollten.",
+   "Ich habe dazu keine feste Haltung; von einem Tag auf den anderen könnte meine Antwort anders aussehen."
+  ]
+ },
+ {
+  "id": 542,
+  "scene": "Sie sind Führungskraft auf mittlerer Ebene in einem Technologieunternehmen, das kürzlich ein 996-Arbeitsmodell eingeführt hat (neun Uhr morgens bis neun Uhr abends, sechs Tage pro Woche), mit dem Argument, man wolle dem Wettbewerb bei der Veröffentlichung eines neuen Produkts zuvorkommen. Manche Mitarbeitende beklagen im Stillen Erschöpfung, andere aktualisieren heimlich ihren Lebenslauf; wieder andere zeigen Verständnis und finden, das sei nun einmal so in einem Start-up, und wer durchhalte, gehöre später zur alten Garde. Die Geschäftsführung hat angedeutet, dass die Jahresbeurteilung und Beförderungen denen zugutekommen, die sich stärker engagieren. In Ihrem Team gibt es frisch verheiratete Mitarbeitende mit Kinderwunsch und ledige junge Kolleginnen und Kollegen, die gerne alles geben.",
+  "opts": [
+   "Ich würde die Unternehmensregeln strikt umsetzen: Der Arbeitsmarkt ist ein Wettbewerbsfeld, wer hohe Erträge will, muss hohe Leistungen erbringen. Wer das nicht aushält, kann gehen; wer bleibt, wird dadurch automatisch leistungsstärker.",
+   "Ich würde der höheren Ebene die Erschöpfung der Mitarbeitenden melden und wenigstens einen völlig freien Tag pro Woche vorschlagen; langfristig senkt Überlastung die Produktivität und erhöht die Fluktuation, was Unternehmen und Beschäftigten gleichermaßen schadet.",
+   "Ich würde im Team so flexibel wie möglich vorgehen: nicht dringende Aufgaben in die reguläre Arbeitszeit verschieben, Überstunden nach Möglichkeit vermeiden und einen Teil der Verantwortung selbst übernehmen, wenn von oben nachgefragt wird.",
+   "Ich bin der Ansicht, dass der Staat Gesetze gegen übermäßige Überstunden erlassen sollte; man kann dies nicht allein der Selbstdisziplin der Unternehmen überlassen. Beschäftigte haben zu wenig Verhandlungsmacht, und externe Regelungen sind nötig, um grundlegende Rechte zu schützen.",
+   "Ich würde das Prinzip „Mehr leisten, mehr verdienen“ unterstützen, aber freiwillig: Das Unternehmen kann großzügige Überstundenzuschläge anbieten, um Freiwillige zu gewinnen, während andere nach regulärer Arbeitszeit gehen; der Markt soll die unterschiedlichen Wahlmöglichkeiten zusammenbringen.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung scheint mir eine Haltung zu erzwingen, die ich tatsächlich nicht vertrete."
+  ]
+ },
+ {
+  "id": 573,
+  "scene": "Die Gründerin oder der Gründer eines Technologieunternehmens hat ein „271“-Leistungssystem angekündigt: Einmal pro Quartal werden alle Mitarbeitenden einer erzwungenen Rangfolge unterzogen, die unteren zehn Prozent kommen in eine Verbesserungsphase, und wer zweimal hintereinander am unteren Ende steht, erhält die Kündigung. Er oder sie verweist auf Vorbilder in der Branche und erklärt: „Wer hohe Gehälter zahlt, muss hohe Maßstäbe setzen.“ Die Personalabteilung hat inoffiziell ausgewertet, dass von den Ausgeschiedenen meist Mitarbeitende mit weniger als zwei Jahren Betriebszugehörigkeit und Mittelalte mit Kinderbetreuungspflichten betroffen sind, während mehrere langjährige Beschäftigte mit mittelmäßigen Leistungen unbehelligt bleiben. Als Mitglied der Geschäftsführungssitzung müssen Sie Stellung beziehen.",
+  "opts": [
+   "Ich würde die Einführung unterstützen: Der Wettbewerb kennt keine Rücksichtnahme, die erzwungene Verteilung hat die Effizienz der Vorbilder hervorgebracht, und die Vitalität einer Organisation entsteht gerade durch Fluktuation. Das eigentliche Problem ist eine faire Umsetzung: Kriterien offenlegen, Beschwerdewege offen halten und dafür sorgen, dass diejenigen mit schwacher Leistung ausscheiden, nicht die mit kurzer Betriebszugehörigkeit.",
+   "Ich würde gegen erzwungene Ranglisten eintreten: Teamleistung beruht auf Vertrauen und gegenseitiger Hilfe; wenn Kolleginnen und Kollegen zu Konkurrenten werden, wer teilt dann noch Erfahrungen oder springt ein? Die teuer eingestellten Fachkräfte würden einander misstrauisch beäugen. Leistungssteuerung sollte sich auf die Sache beziehen, nicht auf eine Rangliste; der Preis für eine zerstörte Zusammenarbeit ist weit höher als jene zehn Prozent „Vitalität“.",
+   "Ich würde eine Reform des Leistungssystems unterstützen, aber eine andere: Erzwungene Verteilung abschaffen, stattdessen transparente Ziele und häufiges Feedback, und wer dauerhaft unter den Erwartungen bleibt, durchläuft ein Versetzungs- oder Ausstiegsverfahren. Gewollt ist „keine Ecke, in der man sich durchschummeln kann“, nicht die Pflicht, jedes Quartal eine Gruppe an das untere Ende zu setzen.",
+   "Ich würde vertreten, zuerst die Grenzen des Arbeitnehmerschutzes zu klären: Leistungsbedingte Kündigungen verlagern unternehmerische Risiken auf die Beschäftigten. Ich würde Gespräche mit der Gewerkschaft vorantreiben und fordern, dass die Verbesserungsphase Weiterbildung, Vorrang bei Versetzungen und eine angemessene Abfindung umfasst; ein System darf wettbewerblich sein, aber die Mindeststandards gehören in den Kollektivvertrag.",
+   "Ich habe dazu keine feste Haltung; von einem Tag auf den anderen könnte meine Antwort anders aussehen."
+  ]
+ },
+ {
+  "id": 574,
+  "scene": "Eine Plattform hat im vergangenen Monat den Preis pro Kilometer für innerstädtische Aufträge um 14 % gesenkt, mit der Begründung, die „Zuweisungseffizienz und die Wettbewerbsfähigkeit zu verbessern“. Unter den mehr als 3.000 Fahrern haben manche zu einem gemeinsamen Offlinegehen während einer Morgen-Hauptverkehrszeit aufgerufen; der Aufruf verbreitet sich schnell. Die Leitung des Plattformbetriebs warnt, dass Ablehnung von Aufträgen und Offlinezeiten den Service-Score verschlechtern und dauerhaft inaktive Konten womöglich von der Auftragsvergabe ausgeschlossen werden; in den Fahrer-Chatgruppen kursiert eine Tabelle mit den Preisen der verschiedenen Plattformen. Ein Cousin von mir fährt seit sechs Jahren und hat noch neun Jahre Hypothek abzuzahlen; er fragt mich, was er tun soll.",
+  "opts": [
+   "Ich würde die Fahrer in ihrer Organisation unterstützen: Ein einzelner Fahrer hat gegenüber dem Algorithmus keine Verhandlungsmacht, nur gemeinsames Handeln ist ein echtes Druckmittel. Man sollte diesen Moment nutzen, um die Anerkennung einer Fahrergewerkschaft voranzutreiben und Preisregeln, die Obergrenze für Provisionen und das Verfahren bei Kontosperrungen auf den Verhandlungstisch zu bringen — das ist weit wichtiger als ein einzelner Tag offline.",
+   "Ich würde ihm raten, wie gewohnt zu fahren: Die Preissenkung dürfte vor allem aus stärkerem Wettbewerb und verschobenen Angebot-Nachfrage-Verhältnissen resultieren; der Preis ist ein Marktsignal. Wenn die Provision tatsächlich unangemessen ist, wechseln Fahrer zu Wettbewerbsplattformen und der Algorithmus korrigiert sich von selbst; kollektiver Widerstand gegen die Preislogik könnte am Ende auf beiden Seiten verlieren.",
+   "Ich würde vertreten, dass die Aufsicht in die Regeln selbst eingreift: Plattformen müssen die Logik von Zuweisungs- und Preisalgorithmen offenlegen, Obergrenzen für Provisionen festlegen und vor einer Kontosperrung eine menschliche Überprüfung von Widersprüchen vorschreiben. Fahrer können schwankende Einkommen akzeptieren, aber keine Blackbox, deren Regeln sie nicht einmal sehen können — das ist Arbeitnehmerschutz im digitalen Zeitalter.",
+   "Ich würde den Fahrern raten, langfristig zu denken: Das Offlinegehen kann eine Willensbekundung sein, aber der eigentliche Ausweg ist der Aufbau von Verhandlungsdaten — Fahrtkosten, Stundenlohn, Unfallraten — und die Bündelung von Informationen mit Werkzeugen, wie sie die Plattform selbst einsetzt, damit jede Verhandlungsrunde auf Belegen statt auf Emotionen beruht.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 632,
+  "scene": "Sie leiten das Vertriebsteam einer Region in einem Unternehmen für Medizinprodukte. Ein Mitarbeiter trägt allein fast 40 % des Umsatzes der Gruppe, und die Beziehungen zu mehreren führenden Krankenhäusern sind so fest wie Anlagevermögen; doch in zwei Jahren sind nacheinander fünf neue Mitarbeitende aus seinem Team ausgeschieden, und in den Exit-Interviews taucht immer wieder dasselbe Wort auf: Demütigung. Er hat niemanden geschlagen und gegen keine Bestimmung des Mitarbeiterhandbuchs verstoßen; er gibt lediglich die schwierigsten Aufgaben an Neulinge und macht die Ergebnisse vor der gesamten Gruppe lächerlich. Am Monatsende ist die Leistungsbesprechung, und die Vorgabe der Zentrale lautet, die Ergebnisse zählen. Die beiden anderen Teamleiter sagen im Vertraulichen: Wenn man nichts gegen ihn unternimmt, müssen wir weiter einstellen.",
+  "opts": [
+   "Ich würde ihm einen klaren, schriftlichen Verbesserungsplan geben: konkretes Verhalten benennen, drei Monate Kommunikationstraining anbieten und ihn bei Wiederholung in eine Einzelposition ohne Personalverantwortung versetzen. Seine Ergebnisse hat die Bühne des Teams für ihn gebaut; wie er auf dieser Bühne mit Menschen umgeht, darf nicht durch Leistung entschuldigt werden.",
+   "Ich würde ihn unangetastet lassen: Das Unternehmen bezahlt Ergebnisse, nicht Charakter; wenn ein erwachsener Neuling wegen einiger Bemerkungen geht, hätte die Personalauswahl die Belastbarkeit prüfen müssen. Den stärksten Ertragsträger auszutauschen verteilt den Verlust auf die Prämientöpfe aller im Team — wer gleicht das den beiden anderen Teamleitern aus?",
+   "Ich würde bei der Zentrale beantragen, ihn in eine selbstständige Position für strategische Großkunden zu versetzen: seine Kontakte und seinen Umsatz erhalten, ihn aber von der Position am Karriereeinstieg für Neulinge entfernen. Personalverantwortung kann man entbehren; der Output muss nicht mitverloren gehen.",
+   "Ich würde zunächst eine Abrechnung in den Bericht aufnehmen: fünf Neulinge in zwei Jahren, Personalkosten der Rekrutierung, die versunkenen Kosten der dreimonatigen Einarbeitung, Verluste bei der Übergabe von Kundenbeziehungen und die Anlaufzeit des letzten Nachfolgers. Um seinen Vorgesetzten zu überzeugen, braucht es kein Argument — die Rechnung genügt.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung scheint mir eine Haltung zu erzwingen, die ich tatsächlich nicht vertrete."
+  ]
+ },
+ {
+  "id": 656,
+  "scene": "In einem Internet-Start-up ist eine 996-Überstundenkultur verbreitet; die Geschäftsführung sagt in der Morgenbesprechung, junge Menschen sollten sich anstrengen, und das Unternehmen zahle auch Überstundenzuschläge. Mitarbeitende mit Ehe und Kindern leiden erheblich, ledige Kolleginnen und Kollegen finden dagegen, man könne so mehr verdienen. Es ist das anhaltende Ringen zwischen „Ertrag für Einsatz“ und „Recht auf Ruhe“; beide Ansprüche haben Fürsprecher, und eine Einigung ist deshalb besonders mühsam.",
+  "opts": [
+   "Ich würde maßvollem Engagement zustimmen, solange das Unternehmen die Überstunden tatsächlich ausreichend bezahlt und niemand gezwungen wird: „Mehr arbeiten, mehr verdienen“ — und in jungen Jahren zusätzlich zu sparen ist durchaus vernünftig.",
+   "Ich bin gegen erzwungene lange Arbeitszeiten: Das Arbeitsrecht schützt das Recht auf Ruhe, und OUTPUT durch Überstunden zu erkaufen bedeutet, Menschen zu überziehen; das Unternehmen muss die Grenze wahren.",
+   "Ich würde vertreten, dass Gewerkschaftsvertreter und Unternehmensleitung über Arbeitszeiten und Vergütung verhandeln; kollektive Verhandlung gibt mehr Rückendeckung und Verhandlungsmacht als die Einzelkonfrontation mit der Geschäftsführung.",
+   "Ich bin der Ansicht, dass der Staat gesetzlich eine maximale Wochenarbeitszeit festlegen und Verstöße streng ahnden sollte; sich allein auf die Beschwerden einzelner Beschäftigter zu verlassen ist zu schwach.",
+   "Ich schwanken hier ständig; keine Richtung fühlt sich für mich wirklich richtig an."
+  ]
+ },
+ {
+  "id": 657,
+  "scene": "Ein Einzelhandelsunternehmen hat ein System für algorithmische Dienstplanung und Leistungsbewertung eingeführt; jeder Auftrag und jeder Arbeitsschritt wird in Echtzeit bewertet, und wer am unteren Ende der Rangliste steht, bekommt automatisch weniger Lohn. Die Mitarbeitenden klagen, die Bewertungskriterien seien unbekannt und Beschwerden führten ins Leere; die Unternehmensleitung erklärt, die Daten seien am objektivsten. Es ist der Gegensatz zwischen „Effizienz um jeden Preis“ und „Transparenz von Algorithmen“; alle Beteiligten haben ihre eigenen Schwierigkeiten, und wie man am Ende abwägt, bleibt ohne Standardantwort.",
+  "opts": [
+   "Ich würde die Datenbewertung unterstützen: Algorithmen kennen keine Gefälligkeiten und wenden einheitliche Maßstäbe an, das ist fairer als die Einschätzung durch Führungskräfte und außerdem deutlich effizienter.",
+   "Ich bin gegen Blackbox-Algorithmen: Wenn die Bewertungslogik nicht offengelegt wird, muss es eine Stelle für menschliche Nachprüfung geben; Beschäftigte haben das Recht zu erfahren, warum Punkte abgezogen wurden.",
+   "Ich bin der Ansicht, dass Mitarbeitende ihre Bewertung einsehen und Widerspruch einlegen müssen; nur ein transparenter Prozess überzeugt, nicht die Systementscheidung allein.",
+   "Ich würde vertreten, dass der Staat Algorithmen reguliert und Unternehmen verpflichtet, Bewertungsmodelle offenzulegen und Diskriminierung zu verhindern; Maschinen sollten nicht über Menschen entscheiden.",
+   "Das hängt von Details ab, die das Szenario nicht nennt; ich kann mich deshalb für keine der Aussagen festlegen."
+  ]
+ },
+ {
+  "id": 658,
+  "scene": "Ein Produktionsbetrieb will wegen saisonaler Schwankungen bei den Aufträgen einen Teil der Festangestellten durch Leiharbeit ersetzen, um Personalkosten zu senken und flexibel zu disponieren. Die Festangestellten fürchten, an den Rand gedrängt zu werden, während Leiharbeitende den Vorteil sehen, überhaupt ins Unternehmen zu kommen. Es ist die realistische Abwägung zwischen „flexibler Beschäftigung“ und „Beschäftigungsstabilität“; es gibt viele Stimmen dafür und dagegen, und die Gemeinschaft findet vorerst keinen Konsens.",
+  "opts": [
+   "Ich würde flexible Beschäftigung unterstützen: Die Aufträge schwanken deutlich, und Leiharbeit senkt Kosten und erhält die Wettbewerbsfähigkeit — nur wenn das Unternehmen überlebt, haben alle Arbeit.",
+   "Ich bin gegen den Missbrauch von Leiharbeit: Wer dieselbe Arbeit wie Festangestellte leistet, sollte nicht weniger Rechte haben; Beschäftigte verdienen sichere Arbeitsplätze.",
+   "Ich würde Leiharbeit zulassen, aber per Gesetz Entgeltgleichheit und eine Quote für die Übernahme in Festanstellung vorschreiben, damit sie kein Schlupfloch für billige Arbeitskräfte wird.",
+   "Ich bin der Ansicht, dass die Wahl zwischen Leiharbeit und Festanstellung zur unternehmerischen Entscheidungsfreiheit gehört; der Markt wird Unternehmen mit unsinnigen Beschäftigungsmodellen aussortieren.",
+   "Das betrifft mich eigentlich nicht; ich würde die Beteiligten das untereinander klären lassen."
+  ]
+ },
+ {
+  "id": 659,
+  "scene": "Nach der Verbreitung von Remote-Arbeit verlangt ein Unternehmen von Mitarbeitenden im Homeoffice die Installation einer Überwachungssoftware, die Bildschirmaktivitäten in Echtzeit protokolliert und Tastatur- und Mausbewegungen zählt; dies diene der Sicherung der Effizienz. Die Mitarbeitenden haben das Gefühl, zu Hause sei eine Überwachungskamera installiert worden, während die Unternehmensleitung erklärt, die Daten dienten allein der Leistungsbewertung. Es ist die Spannung zwischen „Effizienz der Unternehmenssteuerung“ und „Privatsphäre im eigenen Zuhause“; jede Seite kann Argumente anführen, doch bei der tatsächlichen Entscheidung überzeugt man einander nicht.",
+  "opts": [
+   "Ich würde die Installation unterstützen: Im Homeoffice wird leicht die Arbeitszeit verkürzt, und das Unternehmen, das Löhne zahlt, hat ein Recht, den Arbeitsprozess zu sehen — andernfalls wäre Remote-Arbeit ein Schlupfloch.",
+   "Ich bin dagegen: Das Zuhause ist ein privater Raum, Bildschirmüberwachung verletzt die Lebensprivatsphäre, und für die Bewertung genügt das Ergebnis; man darf keine Grenze überschreiten.",
+   "Ich würde eher nur die Ergebnisse betrachten statt des Prozesses und den Mitarbeitenden Selbstbestimmung über Zeitplan und Rhythmus geben — das steigert die Produktivität.",
+   "Ich würde vertreten, dass Mitarbeitendenvertretungen und das Unternehmen eine Liste mit Grenzen der Überwachung aushandeln: Was darf protokolliert werden, was ist tabu — schwarz auf weiß festgelegt.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung scheint mir eine Haltung zu erzwingen, die ich tatsächlich nicht vertrete."
+  ]
+ },
+ {
+  "id": 660,
+  "scene": "Zahlreiche Stellenausschreibungen enthalten den Hinweis „bevorzugt unter 35 Jahren“, und Bewerbungen älterer Menschen bleiben unbeantwortet. Junge Personalverantwortliche sprechen von einer Abwägung zwischen Erfahrung und Kosten; die Abgelehnten sehen darin Altersdiskriminierung. Es ist ein Konflikt zwischen „freier Personalauswahl“ und „Fairness auf dem Arbeitsmarkt“; die Vor- und Nachteile liegen offen zutage, und die Abwägung wird zur unvermeidlichen praktischen Aufgabe.",
+  "opts": [
+   "Ich kann die Entscheidungsfreiheit des Unternehmens verstehen: Wer über 35 ist, hat höhere Gehaltsvorstellungen und mehr familiäre Verpflichtungen — die Personalkosten sind ein realer Faktor.",
+   "Ich bin gegen Altersgrenzen — das ist offene Diskriminierung; man sollte sie gesetzlich verbieten und Meldewege einrichten, um Fairness zu sichern.",
+   "Ich bin der Ansicht, dass der Markt Vorurteile selbst aussortiert: Unternehmen, die nach Alter filtern, verlieren Talente und werden langfristig benachteiligt.",
+   "Ich würde vertreten, dass sich Beschäftigte organisieren, um die Einstellung zu kontrollieren und offensichtlich diskriminierende Ausschreibungen zu melden — mit kollektivem Druck.",
+   "Ich habe dazu keine feste Haltung; von einem Tag auf den anderen könnte meine Antwort anders aussehen."
+  ]
+ },
+ {
+  "id": 816,
+  "scene": "Ihr Unternehmen hat angekündigt, ab dem nächsten Monat auf den Computern aller Remote-Mitarbeitenden Software für Tastaturprotokolle und regelmäßige Bildschirmaufnahmen zu installieren; Begründung ist ein Rückgang der Produktivitätskennzahlen nach der Remote-Arbeit. Manche Kolleginnen und Kollegen sehen das als Preis für das Arbeiten von zu Hause; andere haben das Gefühl, dass ihr häusliches Büro damit zu einem Überwachungsbereich wird und das Vertrauen zerstört wird. Die Unternehmensleitung erklärt, die Daten würden nur bei auffälliger Leistung geprüft, die Regel gelte aber für alle gleich. Sie haben die Möglichkeit, zur Vermeidung der Überwachung vollzeitig ins Büro zurückzukehren — das würde jedoch einen längeren Arbeitsweg und weniger Zeit mit der Familie bedeuten. Die Entscheidungsfrist ist Freitag.",
+  "opts": [
+   "Ich würde die Überwachung akzeptieren und remote weiterarbeiten; das Unternehmen bezahlt meine Zeit und hat das Recht, die Produktivität zu überprüfen, und wenn ich fleißig arbeite, habe ich nichts zu verbergen.",
+   "Ich würde die Installation verweigern und ins Büro zurückkehren; Überwachung in meinem eigenen Zuhause überschreitet eine Grenze, die ich nicht akzeptieren möchte, selbst wenn ich dadurch Arbeitsweg und Flexibilität einbüße.",
+   "Ich würde auf ein kollektives Verhandlungsmodell drängen: Das Team verhandelt ergebnisbasierte Kennzahlen statt Überwachung und bewertet Ergebnisse statt Tastatureingaben.",
+   "Ich würde mir eine andere Stelle mit einer auf Vertrauen basierenden Remote-Regelung suchen; der Markt bietet Alternativen, und ich würde lieber mit den Füßen abstimmen als Bedingungen zu akzeptieren, die ich als entwürdigend empfinde.",
+   "Ich habe mich noch nicht entschieden; beide Optionen haben reale Nachteile, und ich wäge sie noch ab."
+  ]
+ },
+ {
+  "id": 851,
+  "scene": "Sie sind Mitglied des Personalausschusses eines Softwareunternehmens. Im vergangenen Quartal ist die Produktivität gesunken, und die operative Leitung schlägt vor, für alle 2.000 Mitarbeitenden ein Analysewerkzeug einzusetzen, das Tastaturaktivität, Sprechzeit in Besprechungen und die Einhaltung von Terminkalendern protokolliert und ein Dashboard mit Team-Ranglisten erzeugt. Die Teamleitungen sind geteilter Meinung: Manche argumentieren, die Daten würden eine bislang verborgene Überlastung sichtbar machen; andere halten es für eine Überwachungsebene, die das Vertrauen vergiftet. Vor der Abstimmung müssen Sie Ihre Position darlegen.",
+  "opts": [
+   "Ich würde für die vollständige Einführung des Werkzeugs eintreten: teamübergreifend vergleichbare Daten sind der einzige Weg herauszufinden, wer tatsächlich überlastet ist und wer sich durchschummelt, und Fairness lässt sich nur durch Messung aufrechterhalten.",
+   "Ich würde der Einführung nur zustimmen, wenn die Rohdaten bei den Mitarbeitenden selbst bleiben und Führungskräfte nur aggregierte Belastungsindikatoren statt individueller Ranglisten sehen.",
+   "Ich würde den Vorschlag ablehnen und stattdessen die Teams eigene Ergebnisziele festlegen und in offenen Retrospektiven den Fortschritt prüfen lassen — bewertet wird das Ergebnis, nicht die Tastatur.",
+   "Ich würde eine Abstimmung aller Mitarbeitenden durchsetzen und zuvor die vollständige Dokumentation des Werkzeugs veröffentlichen: Wer gemessen wird, sollte die Regeln selbst festlegen.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 871,
+  "scene": "Eine Wirtschaftsprüfungsgesellschaft mit 1.200 Mitarbeitenden erhält von der Personalvertretung den Antrag, eine Viertagewoche bei vollem Gehalt zu erproben. Das Modell der Partner fällt zweigeteilt aus: Entweder sinkt der Umsatz um 4 %, oder die Produktivität steigt um 10 % — je nachdem, wie Besprechungen und Übergaben neu gestaltet werden. Zwei Kundinnen oder Kunden, die jeweils ein Fünftel des Umsatzes ausmachen, haben bereits angekündigt, bei langsameren Reaktionszeiten ihre Konten zu verlegen. Sie sitzen im Vorstand und müssen entscheiden.",
+  "opts": [
+   "Ich würde ein einjähriges Pilotprojekt mit einem begleitenden Projekt zur Prozessumgestaltung zustimmen: Wenn der Produktivitätseffekt real ist, werden es die Daten zeigen, und die Kosten des Wettbewerbs um Fachkräfte sind bereits eingepreist.",
+   "Ich würde ablehnen und stattdessen ein Modell mit vier Tagen und 40 zusammengedrückten Stunden vorschlagen: gleiche Arbeitszeit, gleiche Kundenbetreuung, kein Experiment mit einem Fünftel des Umsatzes.",
+   "Ich würde den Versuch auf ein Büro mit 150 Personen beschränken und nur aufgrund gemessener Ergebnisse ausweiten, damit die beiden Ankerkunden vollständig vom Experiment unberührt bleiben.",
+   "Ich würde die Regelung ohne Pilotprojekt dauerhaft einführen: Wissensarbeitende haben ohnehin weniger als vier wirklich produktive Tage, und so zu tun, als sei es anders, bläht nur die Kalender auf.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 893,
+  "scene": "Ihr Team arbeitet seit zwei Monaten bis in die Nacht an einem Projekt, und die Führungskraft deutet an, dies sei eine „Phase besonderen Einsatzes“, in der Urlaub nicht befürwortet werde. Sie selbst leiden inzwischen unter Schlaflosigkeit, und Ihre Familienzeit wird verdrängt.",
+  "opts": [
+   "Ich würde im Vier-Augen-Gespräch mit der Führungskraft meine Belastung und meine Schlafprobleme offenlegen und eine Neuplanung oder zusätzliche Mitarbeitende vorschlagen — zuerst den Zeitplan klären.",
+   "Ich würde die hohe Belastung hinnehmen, aber Arbeitszeiten dokumentieren; wenn meine Gesundheit leidet, würde ich mit den Belegen Überstundenvergütung geltend machen — zuerst das Projekt abschließen.",
+   "Ich würde in der Abteilung die Einführung eines „sitzungs- und überstundenfreien Tages“ und von Freizeitausgleich anregen, damit alle einmal durchatmen können, und den Druck über eine kollektive Vereinbarung abbauen.",
+   "Ich würde einfach die vertraglich vereinbarte Arbeitszeit einhalten und pünktlich gehen, Notwendiges am nächsten Tag erledigen und die Grenze an der schriftlichen Vereinbarung festmachen.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 894,
+  "scene": "Ein neuer Kollege ist sehr leistungsfähig, hat aber eine sehr direkte Art zu kommunizieren und lehnt in Besprechungen oft die Vorschläge anderer rundweg ab. Sie sollen mit ihm an einem wichtigen Ergebnis zusammenarbeiten und befürchten, dass Reibungen das Resultat beeinträchtigen.",
+  "opts": [
+   "Ich würde ihn unter vier Augen auf unsere Arbeitsweisen ansprechen und klar sagen, dass ich offene Kritik schätze, aber mir wünsche, zuerst den ganzen Gedanken gehört zu haben, und unsere Zusammenarbeit früh abstimmen.",
+   "Ich würde der Führungskraft eine andere Aufgabenteilung vorschlagen, bei der jede und jeder ein eigenes Modul verantwortet, um direkte Reibungen zu reduzieren — die Struktur löst den Konflikt der Temperamente.",
+   "Ich würde innerhalb des Teams eine „Feedback-Vereinbarung“ anregen: Kritik erst nach dem Zusammenfassen der Punkte der anderen äußern — mit einer Regel den Gesprächsablauf glätten.",
+   "Ich würde meinen Ärger hinunterschlucken und mich nach seinem Rhythmus richten, um das Ergebnis gut abzuschließen; persönliche Gefühle zuerst beiseitestellen — das Ergebnis zählt mehr als das Miteinander.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 974,
+  "scene": "Ihr Softwareunternehmen erprobt eine Viertagewoche bei unverändertem Gehalt, geschlossen am Freitag. Nach drei Monaten sind die Ergebnisse des Produktteams unvermindert und die Fehlerrate sogar gesunken; das Kundenserviceteam ist jedoch unter Druck geraten, weil Kundinnen und Kunden weiterhin an fünf Tagen erreichbar sein wollen, und zwei Mitarbeitende haben bereits gekündigt. Die Unternehmensleitung muss entscheiden, ob die Regelung für alle beibehalten, auf fünf Tage zurückgekehrt oder pro Team unterschiedlich gehandhabt wird.",
+  "opts": [
+   "Ich würde die Viertagewoche für alle beibehalten; im Kundenservice kann man Personal aufstocken oder Schichten versetzen — die Schwierigkeit eines einzelnen Teams darf die gesamte Regelung nicht zurückrollen. Dem Kundenservice fehlt Personal, nicht die Regelung ist das Problem; zuerst den Dienstplan ergänzen, dann urteilen.",
+   "Ich würde zu fünf Tagen zurückkehren: Die Reaktionszeit für Kundinnen und Kunden ist wichtiger als die Ruhetagsregelung der Mitarbeitenden, und die Kündigungen im Service haben das Problem gezeigt. Wer am Freitag niemanden erreicht, vergibt den Auftrag an einen Lieferanten, der erreichbar ist.",
+   "Ich würde die Regelung pro Team gestalten: vier Tage im Produktteam, fünf im Kundenservice — jedes Team wählt nach eigenem Rhythmus. Vier Tage sind im Produktteam möglich, weil sich die Ergebnisse über ein Quartal bemessen; im Service zählt die Stunde, und der Rhythmus ist ein anderer.",
+   "Ich würde drei Monate Daten zu Ergebnissen, Fehlern und Fluktuation verlangen und dann über die Beibehaltung abstimmen; nur wenn man die Daten beider Teams nebeneinander sieht, lässt sich unterscheiden, ob es ein Problem der Regelung oder der Dienstplangestaltung ist.",
+   "Ich würde vorschlagen, im Kundenservice auf vier Tage bei längerer Tagesarbeitszeit überzugehen und eine Übergabezeit einzuplanen: Die Erreichbarkeit bleibt erhalten, die Mitarbeitenden gewinnen einen freien Tag. Von acht bis neunzehn Uhr mit einer Stunde Übergabe lassen sich die meisten Anrufe abdecken.",
+   "Für mich ist das eine Scheinwahl; wenn es tatsächlich so weit käme, würde ich es auf ganz andere Weise angehen."
+  ]
+ },
+ {
+  "id": 995,
+  "scene": "Ihre Fabrik plant eine automatisierte Fertigungslinie, die 30 Montagearbeitsplätze ersetzt. Die Werksleitung verspricht keine Kündigungen und bietet Versetzungen in die Qualitätsprüfung und das Lager an, doch die neuen Stellen zahlen 20 % weniger, erfordern eine dreimonatige Weiterbildung, während der nur das Grundgehalt gezahlt wird. Unter den Betroffenen sind die Hälfte über vierzig, und die meisten haben bisher nur einen einzigen Montageschritt ausgeführt.",
+  "opts": [
+   "Ich würde die Forderung der Gewerkschaft unterstützen: Eine Versetzung darf nicht mit einer Gehaltskürzung einhergehen; die Beschäftigten haben sie nicht gewählt, deshalb sollte das bisherige Gehalt erhalten bleiben. Hinter dreißig Menschen stehen dreißig Haushalte; 800 Yuan weniger im Monat machen die Hypothekenrate knapp.",
+   "Ich würde die Gehaltskürzung bei Versetzung akzeptieren: Wenn sich die Tätigkeit ändert, folgt das Entgelt der Stelle — das ist üblich, und im Betrieb zu bleiben ist sicherer als eine Stellensuche. Es gibt dieses Jahr wenig vergleichbare Montagejobs, und Bewerbungen von Vierzigjährigen bleiben zumeist unbeantwortet.",
+   "Ich würde eine dreijährige Übergangsbeihilfe mit jährlich sinkendem Betrag vorschlagen, wobei während der Weiterbildung 80 % des Gehalts gezahlt werden, damit die Versetzten Zeit haben, sich anzupassen. Drei Monate nur Grundgehalt bedeutet ein Vierteljahr mit 40 % weniger Einkommen — das hält ein Haushalt kaum durch.",
+   "Ich würde eine Aufstellung von Alter und Qualifikation der betroffenen Beschäftigten verlangen; wer über vierzig ist, braucht eine eigene Versetzungsregelung. Ein Kollege ist neunundvierzig; das Wiedererlernen von Zeichnungen dauert bei ihm viel länger als bei jüngeren Beschäftigten.",
+   "Ich habe Sorge, dass die neuen Stellen in ein paar Jahren erneut automatisiert werden, und würde vor der Zustimmung einen Fünfjahresplan zur Personalentwicklung verlangen. Die Prüfausrüstung wurde erst letztes Jahr gekauft; wenn sie in drei Jahren wieder ersetzt wird, haben wir die neuen Fähigkeiten umsonst gelernt.",
+   "Ich bin da tatsächlich gleichgültig; die Angelegenheit wirkt sich auf mein Leben kaum aus."
+  ]
+ },
+ {
+  "id": 1022,
+  "scene": "Ihr Unternehmen mit 300 Mitarbeitenden hat die KI-gestützte Vorauswahl von Lebensläufen eingeführt; der Einstellungszyklus ist von sechs Wochen auf neun Tage gesunken. Abgelehnte Bewerberinnen und Bewerber haben beim Vergleich ihrer Unterlagen festgestellt, dass Bewerbende mit einer zweijährigen Berufspause systematisch niedriger bewertet werden; die Ablehnungsschreiben sind automatisch erzeugte Vorlagen ohne Kontaktmöglichkeit.",
+  "opts": [
+   "Ich würde das System beibehalten, aber die Bewertungskriterien veröffentlichen und jeder abgelehnten Person einen Weg zur menschlichen Überprüfung offen halten. Effizienz ist erstrebenswert, aber eine Entscheidung, die niemand hinterfragen kann, darf nicht dazu dienen, Menschen die Tür zu schließen.",
+   "Ich würde die Nutzung ausweiten: Neun Tage für die Vorauswahl bedeuten, dass Bewerbende nicht weiter zuwarten müssen; die Verzerrung bei Berufspausen lässt sich durch Parameteranpassung korrigieren, und insgesamt ist das System beständiger als eine ermüdete Personalbearbeitung.",
+   "Ich würde zur manuellen Vorauswahl zurückkehren: Das Sichten von Lebensläufen ist ein Personalaufwand, den ein Unternehmen dieser Größe tragen kann; für zwei Wochen Ersparnis die Entscheidung an ein Modell abzugeben, das Berufspausen nicht versteht, rechnet sich nicht.",
+   "Ich würde die KI nur für die Sortierung des Bewerberpools einsetzen; jede Ablehnung muss von einer namentlich genannten Personalverantwortlichen oder einem namentlich genannten Personalverantwortlichen gegengezeichnet werden. Die Maschine darf sortieren, aber die Tür muss von einem Menschen geschlossen werden, damit im Fehlerfall jemand benannt werden kann.",
+   "Ich kann mich davon kaum persönlich angesprochen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1052,
+  "scene": "Ein Pilotprojekt zur Viertagewoche in vier Unternehmen des Landes ist nach einem Jahr beendet: Die Produktivität ist unverändert, die Fluktuation um 22 % gesunken, die Kundenbeschwerden um 8 % gestiegen. Der Gewerkschaftsverband drängt auf gesetzliche Verallgemeinerung, der Arbeitgeberverband auf Freiwilligkeit.",
+  "opts": [
+   "Ich würde eine gesetzliche Verallgemeinerung befürworten: Unveränderte Produktivität bedeutet, dass dieses Fünftel der Arbeitszeit ohnehin zerrieben wurde, und 22 % weniger Fluktuation sind eingesparte Rekrutierungskosten in barem Geld.",
+   "Ich würde an der Freiwilligkeit festhalten: Vier Unternehmen können nicht die Dienstpläne von tausenden Firmen bestimmen; in kundenintensiven Branchen ist die Viertagewoche eine andere Rechnung, und ein pauschales Gesetz würde die Flexibilität mitstreichen.",
+   "Ich würde über sektorale Kollektivverhandlungen vorangehen, wobei das Gesetz nur den Rahmen setzt: Vier Tage im Bergbau und vier Tage in einer Werbeagentur sind nicht dieselben vier Tage; die Menschen, die dem Dienstplan am nächsten sind, sollten ihre eigene Version aushandeln.",
+   "Ich würde die Arbeitszeitregelung unangetastet lassen: Wer vier Tage will, nimmt eine Vier-Tage-Stelle, wer fünf Tage Gehalt will, behält eine Fünf-Tage-Stelle; der Arbeitsmarkt verzweigt sich von selbst, ohne dass ein Gesetz für alle eine Wahl treffen muss.",
+   "Ich kann mich davon kaum persönlich angesprochen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1091,
+  "scene": "Sie haben die abschließende Runde für zwei Stellen in demselben Logistiklager erreicht. Vertrag A bietet ein festes Monatsgehalt und Schichtpläne, die zwei Wochen im Voraus veröffentlicht werden. Vertrag B zahlt einen höheren Grundlohn, koppelt aber Dienstplan und Stundenlohn an einen Algorithmus zur Nachfrageprognose: An prognostizierten Spitzentagen können Sie 60 % mehr verdienen, an ruhigen Tagen werden Sie nach zwei Stunden unbezahlt nach Hause geschickt. Zwei Kolleginnen und Kollegen mit Vertrag B berichten, ihr Monatseinkommen schwanke zwischen ausreichend und kaum zum Überleben.",
+  "opts": [
+   "Ich würde den Festvertrag unterschreiben: Nur wenn ich weiß, was im nächsten Monat auf der Gehaltsabrechnung steht, kann ich Miete, Raten und familiäre Verpflichtungen planen; die Spitzenprämie klingt verlockend, aber das Risiko schwankender Einkommen lastet am Ende auf den Beschäftigten mit der geringsten Verhandlungsmacht.",
+   "Ich würde den Algorithmusvertrag annehmen und mich voll einsetzen: Ich bin jung und habe keine Angehörigen zu versorgen, und 60 % mehr an Spitzentagen sind genau das, was ich brauche; die Schwankung ist ein Preis, den ich nach eigener Kalkulation tragen möchte, und wenn ich verliere, räume ich es selbst auf.",
+   "Ich würde keinen der beiden Verträge allein aufgrund des Textes unterschreiben und zuerst gemeinsam mit Kolleginnen und Kollegen verlangen, dass das Unternehmen Preis- und Zuweisungsregeln des Algorithmus veröffentlicht. Solange die Kriterien intransparent sind, kann die versprochene Prämie jederzeit neu definiert werden; überprüfbare Maßstäbe kommen vor der Wahl.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 1111,
+  "scene": "In dem Logistikunternehmen, in dem Sie arbeiten, wurde ein KI-System eingeführt, das Mitarbeitende im Lager kontinuierlich anhand von Scannerprotokollen, Kamerabildern und Aufgabenzeitmessungen bewertet. Jeden Freitag erhalten die unteren zehn Prozent automatisch Abmahnungen; die Werte fließen auch in Beförderungen und Schichtzuweisungen ein. Die Gewerkschaft fordert, die Bewertungskriterien zu veröffentlichen und jeder Mitarbeiterin und jedem Mitarbeiter das Recht zu geben, innerhalb von 48 Stunden eine menschliche Überprüfung zu beantragen. Die Unternehmensleitung antwortet, der Algorithmus sei fairer als das persönliche Urteil von Führungskräften, die Offenlegung der Kriterien lasse manche Beschäftigte das System ausnutzen, und ein 48-Stunden-Widerspruchsrecht überfordere die Führungskräfte vor Ort. Sie wurden von Ihren Kolleginnen und Kollegen als eine der Vertretungen der Beschäftigten in der Verhandlung gewählt.",
+  "opts": [
+   "Ich würde auf der vollständigen Forderung der Gewerkschaft beharren: Wer die Kriterien nicht sieht, kann sich nicht verteidigen, deshalb müssen sie veröffentlicht werden, und jeder Wert muss innerhalb weniger Tage von einem Menschen überprüfbar sein. Wenn das das System verlangsamt, ist das ein Preis, den das Unternehmen akzeptiert hat, als es sich für die automatische Bewertung von Menschen entschied.",
+   "Ich würde der Gewerkschaft raten, das System zu akzeptieren: Eine transparente Regel, die für alle gilt, behandelt Langjährige und Neulinge gleich und ist damit fairer als die frühere Praxis, bei der Führungskräfte nach Sympathie Dienstpläne machten. Die genauen Gewichte intern zu behalten, halte ich für einen angemessenen Preis für diese Gleichmäßigkeit.",
+   "Ich würde auf eine Kompromissregelung drängen: Das Unternehmen veröffentlicht die erfassten Dimensionen und die ungefähren Gewichte, aber nicht das Modell selbst; außerdem wird ein Widerspruchsausschuss aus zwei Mitarbeitenden und einer Führungskraft eingerichtet, der umstrittene Bewertungen monatlich prüft. Zeigen sich dieselben Fehler wiederholt, geht die Beweispflicht zur Korrektur des Modells an das Unternehmen über.",
+   "Ich kann mich davon kaum persönlich angesprochen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1142,
+  "scene": "Ein Unternehmen mit 2.000 Mitarbeitenden muss sein Arbeitsmodell für das nächste Jahr festlegen. Die Daten zeigen, dass die Produktivität pro Remote-Tag um 4 % geringer ist, dafür aber die Fluktuation um 30 % niedriger, die Einstellungszyklen um ein Drittel kürzer und Kandidaten außerhalb des Pendelbereichs erreichbar sind. Die Unternehmensleitung schlägt mindestens vier Tage im Büro vor und begründet dies damit, dass Einarbeitung, abteilungsübergreifende Abstimmung und die Bearbeitung unerwarteter Probleme aus der Ferne deutlich langsamer liefen; einer internen Umfrage zufolge stimmen 60 % der Führungskräfte zu. Die Mitarbeitendenumfrage zeigt, dass bei einer Pflicht von vier Bürotagen 20 % mit der Stellensuche beginnen würden, insbesondere Menschen mit Kinderbetreuung und einem Arbeitsweg von mehr als einer Stunde. Die Finanzabteilung rechnet vor, dass jeder vermiedene Prozentpunkt Fluktuation Einsparungen bei Rekrutierung und Einarbeitung in Höhe von dreißig Jahresgehältern pro Jahr bedeutet.",
+  "opts": [
+   "Ich würde vier Tage im Büro verlangen: 4 % weniger Produktivität ist kein kleiner Betrag, und die Kosten langsameren Einarbeitung und Abstimmung erscheinen nie in einer Abrechnung; Fluktuation lässt sich durch bessere Steuerung senken, verlorene Zusammenarbeit dagegen ist schwer wieder aufzubauen.",
+   "Ich würde die Flexibilität der Remote-Arbeit erhalten: Die Rekrutierungs- und Einarbeitungskosten, die sich aus 30 % weniger Fluktuation ergeben, sind mehr wert als jene 4 % Produktivität; das Problem liegt darin, die Einarbeitung für Remote-Arbeit neu zu gestalten, nicht darin, Menschen ins Büro zurückzurufen.",
+   "Ich würde nach Tätigkeiten unterscheiden: Stellen mit intensiver Zusammenarbeit und Einarbeitung kommen an vier Tagen ins Büro, Stellen mit selbstständiger Ergebnisverantwortung wählen frei; die Ergebnisse dieser Wahl würden gemeinsam mit dem Teamergebnis veröffentlicht, damit sich die Regelung von selbst stabilisiert.",
+   "Ich würde die Entscheidung an die Teams delegieren: Das Unternehmen legt nur Ergebniskennzahlen und einen Mindestumfang an Besprechungen fest, jedes Team stimmt selbst über seine Bürotage ab und trägt sowohl die Kosten als auch den Nutzen.",
+   "Ich kann mich davon kaum persönlich angesprochen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1182,
+  "scene": "Ein Unternehmen mit 2.000 Mitarbeitenden verlangt ab dem nächsten Monat vier Tage pro Woche im Büro, nachdem drei Jahre lang vollständig remote gearbeitet wurde. Die Unternehmensleitung verweist auf interne Daten: Neue Mitarbeitende brauchen fünf Wochen länger, um eingearbeitet zu sein als vor der Pandemie, und abteilungsübergreifende Projekte überschreiten häufiger Fristen. Die Mitarbeitendenumfrage zeigt, dass sechs von zehn Menschen mit einem Arbeitsweg von mehr als 50 Minuten an eine Kündigung denken, überproportional viele davon Frauen und Eltern schulpflichtiger Kinder. Die Personalabteilung schätzt, dass eine Neubesetzung dieser Stellen etwa 2 % des Jahresumsatzes kosten würde.",
+  "opts": [
+   "Ich würde die vier Tage im Büro durchsetzen: Fünf Wochen zusätzliche Einarbeitung lassen sich nicht per Videokonferenz ausgleichen, weil das Fehlende gerade das Nebensitzen ist, wenn jemand ein unerwartetes Problem löst; das Unternehmen kann nicht jede neue Kohorte sich den Ablauf selbst beibringen lassen, nur um eine Gruppe zufriedenzustellen.",
+   "Ich würde die einheitliche Regelung aufheben und jedes Team selbst bestimmen lassen: Quartalsweise legt die Teamleitung die Bürotage nach Projektphase und Wohnort der Mitglieder fest, das Unternehmen bewertet nur das Ergebnis. Anwesenheit als Steuerungsinstrument statt als Disziplinregel zu behandeln ist der Weg, Zusammenarbeit zu erhalten, ohne Menschen mit 50 Minuten Arbeitsweg zu vertreiben.",
+   "Ich würde vollständig remote bleiben und die eingesparte Miete in Kollaborationstools und eine Konzentrationswoche pro Quartal investieren: Alle fliegen für fünf Tage in eine Stadt, um zu planen, zu bewerten und einzustellen. Persönliche Treffen sind tatsächlich wertvoll, aber vier Wochen pro Jahr sind ein besserer Anreiz zum Reisen als vier Tage pro Woche.",
+   "Ich würde einen Mittelweg wählen: zwei verbindliche Kerntage pro Woche für alle, der Rest frei wählbar, dazu ein Pendelzuschuss und flexible Arbeitszeiten in den Betriebsregeln. Meine Sorge gilt den 50 Minuten Arbeitsweg und dem Konflikt mit der Kinderbetreuung; die Anzahl der Bürotage ändert diese beiden Dinge nicht, Zuschuss und Flexibilität setzen genau dort an.",
+   "Ich bin da tatsächlich gleichgültig; die Angelegenheit wirkt sich auf mein Leben kaum aus."
+  ]
+ },
+ {
+  "id": 1221,
+  "scene": "Das Engineering-Team eines mittelständischen Exportunternehmens nimmt Anrufe von Kundinnen und Kunden aus drei Kontinenten entgegen. Ein Gesetzentwurf würde es Arbeitgebern verbieten, Beschäftigte außerhalb der vertraglichen Arbeitszeit zu kontaktieren, außer bei förmlich erklärten Notfällen; jeder Verstoß würde einzeln bußgeldbewehrt. Die Unternehmensleitung erklärt, die zwei größten Auftraggeber erwarteten Antworten noch am selben Tag, und bei einem Gesetzesbeschluss würden zwei Produktlinien an einen Partner im Ausland vergeben. Die örtliche Gewerkschaftsvertretung unterstützt den Entwurf, möchte aber eine Ausnahme für „bezahlte Bereitschaftsdienste“: Nach Schichtplan vergütete Nachtarbeit sei etwas anderes als eine Nachricht um elf Uhr nachts.",
+  "opts": [
+   "Ich würde das Verbot ohne Ausnahmen unterstützen: Jederzeit außerhalb der Arbeitszeit erreichbar zu sein, ist im Lohn nicht abgegolten, und die Kosten tragen Menschen mit Kindern oder einem zweiten Job; wenn eine Stelle tatsächlich nächtliche Reaktionen erfordert, sollte man Nachtschichten in den Plan aufnehmen und sie bezahlen, statt in den Abend anderer hineinzugreifen.",
+   "Ich würde gegen das Gesetz eintreten: Arbeitszeit und Vergütung sind gerade Gegenstand des Arbeitsvertrags, und zwei Menschen im selben Team können gegensätzliche Wünsche haben — der eine will die Bereitschaftszulage, der andere Ruhe. Eine einheitliche gesetzliche Linie nimmt demjenigen die Wahl, der sie haben wollte.",
+   "Ich würde den Entwurf mit der Ausnahme der Gewerkschaft verabschieden: Bereitschaftsdienste nur bei einem Monat im Voraus veröffentlichtem Plan, höchstens sechs Nächte im Monat, doppelter Vergütung und für alle Mitarbeitenden sichtbarem Schichtplan. Geplante und bezahlte Verfügbarkeit ist eine Schicht; eine Nachricht ohne Eintrag im Plan ist ein Eingriff — beides lässt sich in Regeln trennen.",
+   "Ich würde auf Gesetzgebung verzichten und die Branche über Kollektivverhandlungen entscheiden lassen: Arbeitgeber und Gewerkschaften jeder Branche verhandeln Reaktionszeiten und Entschädigung, und die Einigung gilt für die gesamte Branche. Branchenspezifische Regeln passen besser zur Nachtschicht im Krankenhaus und zur Veröffentlichungswoche eines Softwareteams als eine nationale Standardlösung.",
+   "Ich kann mich davon kaum persönlich angesprochen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1251,
+  "scene": "Eine Einzelhandelskette mit 260 Filialen hat vor zwei Jahren die algorithmische Dienstplanung eingeführt; das System gleicht die Personalstärke an stündliche Umsatzprognosen an. Seitdem werden 34 % der Schichten weniger als 72 Stunden vor Beginn veröffentlicht, und die wöchentliche Arbeitszeit schwankt nach Angaben der Mitarbeitenden zwischen zwei aufeinanderfolgenden Wochen im Durchschnitt um 11 Stunden. Das Unternehmen erklärt, das System habe die Überstundenkosten um 19 % gesenkt. Ein Gesetzentwurf würde verlangen, Schichtpläne 14 Tage im Voraus zu veröffentlichen, bei weniger als einem Tag Vorankündigung abgesagte Schichten mit vier Stunden Lohn zu vergüten und Mitarbeitenden, die es wünschen, eine Mindestwochenstundenzahl zu garantieren.",
+  "opts": [
+   "Ich würde alle drei Regelungen befürworten: Ein Schichtplan, der erst 72 Stunden vorher veröffentlicht wird, ist eine Woche, in der man Kinderbetreuung, eine Ausbildung oder einen zweiten Job nicht planen kann; und die vier Stunden Entschädigung lassen die Kosten einer Absage bei demjenigen anfallen, der sie verursacht.",
+   "Ich würde die Pflicht zur Vorankündigung ablehnen und das Prognosesystem behalten: Eine Filiale, die Personal nach dem Durchschnitt des Vormonats statt nach der Wettervorhersage für morgen einsetzt, hat Menschen im leeren Regalgang stehen; die eingesparten 19 % Überstundenvergütung wären ohnehin an anderer Stelle von der Lohnsumme abgezogen worden.",
+   "Ich würde die 14 Tage und die vier Stunden Entschädigung vorschreiben, die Mindeststundengarantie aber freiwillig stellen, mit einer Prämie für diejenigen, die darauf verzichten. Zwei Menschen in derselben Filiale wollen hier genau das Gegenteil; eine Regel, die beiden denselben Vertrag gibt, nimmt einem von ihnen die Wahl.",
+   "Ich würde verlangen, dass das Unternehmen seine Planungsdaten einem Mitarbeitendenausschuss übermittelt, der die Ankündigungsfrist je Filiale festlegt. Eine bundeseinheitliche Frist passt weder zu einer Filiale in einem Touristenort noch zu einer neben einem Büropark; und wer weiß, hinter welchem Tresen man steht, sind die Menschen hinter dem Tresen.",
+   "Für mich ist das eine Scheinwahl; wenn es tatsächlich so weit käme, würde ich es auf ganz andere Weise angehen."
+  ]
+ },
+ {
+  "id": 1263,
+  "scene": "Ein Logistikunternehmen mit 400 Mitarbeitenden installiert eine Software, die Tastatureingaben protokolliert, alle zehn Minuten einen Bildschirmausdruck erstellt und die Aktivität jeder Mitarbeiterin und jedes Mitarbeitenden bewertet. Die Unternehmensleitung verweist auf Daten aus zwei Teams, wonach zwischen erfasster Arbeitszeit und erledigten Aufträgen eine Differenz von 22 % besteht. Die Mitarbeitenden weisen darauf hin, dass 60 von ihnen Kundengespräche führen, bei denen das Tippen naturgemäß unterbrochen wird. Der Dienstleister speichert 90 Tage Bildschirmausdrucke auf einem Server, den das Unternehmen selbst kontrolliert.",
+  "opts": [
+   "Ich würde die Installation ablehnen und stattdessen nach Ergebnissen steuern: abgeschlossene Aufträge, Fehlerquote, Beschwerden je 100 Anrufe. Ein Bildschirmausdruck zeigt nur, dass jemand an der Tastatur saß, nicht ob eine Palette pünktlich hinausging; die Kennzahl, die über das Gehalt entscheidet, sollte die sein, die der Kunde spürt.",
+   "Ich würde einen 90-tägigen Versuch in den beiden genannten Teams erlauben und die Ergebnisse diesen Teams zuerst vorlegen, bevor irgendeine Entscheidung fällt. Wenn die Differenz ein Planungsproblem ist, zeigt sich das in einem Monat; wenn nicht, hat das Unternehmen nur ein Quartal gebraucht, um einen Verdacht zu widerlegen.",
+   "Ich würde die Installation in der gesamten Firma erlauben, aber mit einer Bedingung: Führungskräfte werden nach denselben Kennzahlen bewertet, und ihre Werte werden gemeinsam mit allen anderen veröffentlicht. Eine Messgröße, die nur nach unten angewendet wird, ist ein Überwachungssystem; auf jede Ebene angewendet, wird sie zu einem Produktionsbericht, über den man streiten kann.",
+   "Ich würde jedes Team geheim abstimmen lassen, und das Ergebnis gilt für ein Jahr. Die beiden Teams mit der Differenz dürften zustimmen, das Kundenserviceteam dagegen — und genau dieser Unterschied ist eine Information, die dem Unternehmen derzeit fehlt.",
+   "Ich bin da tatsächlich gleichgültig; die Angelegenheit wirkt sich auf mein Leben kaum aus."
+  ]
+ },
+ {
+  "id": 1264,
+  "scene": "In einem Ingenieurunternehmen mit 900 Mitarbeitenden besteht innerhalb derselben Entgeltgruppen eine Gehaltslücke von 14 % zwischen Männern und Frauen, die sich weder mit Betriebszugehörigkeit noch mit der Position erklären lässt. Der Betriebsrat schlägt vor, die Gehaltsbandbreite und die Stufe jeder Mitarbeiterin und jedes Mitarbeitenden in einem internen Wiki zu veröffentlichen. Der Finanzvorstand möchte nur die Bandbreiten veröffentlichen, weil einzelne Werte es Wettbewerbern erlaubten, die gesamte Gehaltsstruktur zu rekonstruieren. Personalverantwortliche sagen, Bewerbende fragten schon vor der Bewerbung nach den Bandbreiten.",
+  "opts": [
+   "Ich würde die einzelnen Gehälter veröffentlichen: Eine 14-%-Lücke, die niemand erklären kann, existiert nur deshalb weiter, weil die Zahlen im Aktenschrank liegen; sobald eine Kollegin oder ein Kollege die über der eigenen liegende Stufe sieht, muss jemand die Erklärung liefern.",
+   "Ich würde Bandbreiten und Stufen veröffentlichen, dazu eine jährliche Prüfung durch ein externes Büro, deren Ergebnisse an den Betriebsrat gehen. Erst die Prüfung macht aus „Veröffentlichung“ eine „Korrektur“: Eine Lücke, die drei Jahre sichtbar bleibt, ist keine Nachlässigkeit mehr.",
+   "Ich würde das Gehalt weiterhin geheim halten und einzeln aushandeln: Jede veröffentlichte Struktur wird zu einer Obergrenze, auf die sich Personalverantwortliche bei Bewerbenden berufen; und am schlechtesten ergeht es dabei gerade jenen, die gut verhandeln.",
+   "Ich würde Bandbreiten veröffentlichen, das Fragen nach dem bisherigen Gehalt von Bewerbenden untersagen und jede Gehaltserhöhung einer Entgeltgruppenprüfung unterziehen. Wer nur veröffentlicht, aber keine Regel aufstellt, wie sich der Wert bewegt, macht die Lücke bloß sichtbarer, nicht kleiner.",
+   "Ehrlich gesagt spricht keine dieser Aussagen für mich; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 1326,
+  "scene": "In einer Dienstleistungsbranche mit etwa 800.000 Beschäftigten werden 60 % nach Projekt bezahlt, und das Monatseinkommen kann um bis zu 40 % schwanken. Die Aufsichtsbehörde plant eine Mindestvergütung von 28 Yuan pro Stunde, gestaffelt nach Städten mit einem Aufschlag von 10 % in teuren Städten; die Plattformen sollen den Differenzbetrag nach Auftragsvolumen ergänzen und monatlich veröffentlichen; wer in drei aufeinanderfolgenden Monaten weniger als 60 Stunden Aufträge annimmt, ist ausgenommen. Verweigert eine Plattform die Zahlung, können Beschäftigte bei einer Schiedsstelle der Branche innerhalb von 15 Werktagen ein Schlichtungsverfahren beantragen. Die alternative Lösung wäre nur eine freiwillige Berufsunfallversicherung mit Jahreskosten von etwa 300 Millionen Yuan, einer Abdeckung von unter der Hälfte der Beschäftigten und ohne Deckung von Einkommensverlusten. Soll die Stundengarantie als verbindliche Regel festgeschrieben werden?",
+  "opts": [
+   "Ich würde die verbindliche Untergrenze unterstützen: Bei 60 % der Beschäftigten schwankt das Einkommen um 40 %, und 28 Yuan pro Stunde sichern auch in schwachen Monaten ein Grundeinkommen; 1,2 Milliarden Yuan, auf die Aufträge verteilt, sind keine allzu hohe Belastung.",
+   "Ich würde gegen verbindliche Vorgaben eintreten und stattdessen freiwillige Versicherung plus Informationstransparenz wählen: Viele Beschäftigte wählen ihre Zeiten flexibel, und die 28-Yuan-Untergrenze könnte die Plattformen veranlassen, weniger Aufträge zu vergeben; die 1,2 Milliarden Yuan würden am Ende in die Preise durchgereicht.",
+   "Ich würde eine sechsmonatige Übergangsphase festlegen, zuerst die 28-Yuan-Untergrenze für Vielbeschäftigte erproben und dann über eine Ausweitung entscheiden; die 1,2 Milliarden Yuan sind eine Schätzung, und ein schrittweises Vorgehen zeigt die tatsächlichen Veränderungen bei der Auftragsvergabe.",
+   "Ich würde die Entscheidung den Gewerkschaften der Branche und den Unternehmen überlassen, statt 28 Yuan direkt festzulegen: Die Lebenshaltungskosten unterscheiden sich zwischen den Städten um das Doppelte, und eine einheitliche Untergrenze könnte Beschäftigten in günstigeren Städten die Aufträge nehmen.",
+   "Ich schwanken hier ständig; keine Richtung fühlt sich für mich wirklich richtig an."
+  ]
+ },
+ {
+  "id": 1356,
+  "scene": "Ein Kundenservicunternehmen bewertet seine Mitarbeitenden automatisch: 80 Anrufe pro Tag und eine Zufriedenheit von über 95 % gelten als Zielerfüllung, und die unteren 10 % der Rangliste landen automatisch auf einer Bereitschaftsliste. Die Unternehmensleitung erklärt, dadurch habe sich die durchschnittliche Bearbeitungszeit um 15 % verringert; Mitarbeitendenvertretungen fordern, die Bewertungsgewichte offenzulegen und Fehlentscheidungen über einen Widerspruch mit Prüfung durch eine Führungskraft anfechtbar zu machen. Das Unternehmen befürchtet, dass veröffentlichte Regeln zum Ausnutzen einladen; in der Bereitschaftszeit wird nur 60 % des Grundgehalts gezahlt, und wer nach drei Monaten noch immer die Ziele verfehlt, erhält die Kündigung. Sie sollen zwischen der bisherigen algorithmischen Steuerung mit reiner Ergebnisveröffentlichung und offengelegten Gewichten plus menschlicher Nachprüfung wählen.",
+  "opts": [
+   "Ich würde die Veröffentlichung der Gewichte plus menschliche Nachprüfung unterstützen: Wegen einer einzigen Fehlbewertung den Arbeitsplatz zu verlieren, ist zu hart, und eine Führungskraft kann mit einem Blick auf den Zusammenhang korrigieren.",
+   "Ich würde den Algorithmus unverändert unterstützen: Die Bearbeitungszeit ist um 15 % gesunken, und sobald die Gewichte öffentlich sind, richten alle ihr Verhalten nach den Kennzahlen aus und die Servicequalität leidet.",
+   "Ich würde die Offenlegung der Bewertung unterstützen, aber die Gewichte unter Beteiligung der Gewerkschaft festlegen; eine einzelne Beschwerde ist zu schwach, die Beschäftigten müssen gemeinsam am Verhandlungstisch sitzen.",
+   "Ich würde dem Unternehmen überlassen, wie es bewertet, solange es nach Vertrag bezahlt; unzufriedene Mitarbeitende können sich eine andere Stelle suchen, denn Bewertungsmethoden gehören zur unternehmerischen Entscheidungsfreiheit.",
+   "Ich schwanken hier ständig; keine Richtung fühlt sich für mich wirklich richtig an."
+  ]
+ }
+]

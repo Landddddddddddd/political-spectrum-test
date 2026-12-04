@@ -1,0 +1,1197 @@
+[
+ {
+  "id": 161,
+  "scene": "一条假消息在群里疯传，害得一家公司股价跳水，平台说“我们只是通道”，监管说“该管”，读者则一脸懵。假新闻这球该踢给谁。",
+  "scene_en": "A fake news spread wildly in the crowd, causing a company's stock price to plunge, the platform said \"we are just a channel\", the supervision said \"the pipe\", and the reader was bewildered. Who should the ball be kicked to in the Fake News.",
+  "options": [
+   {
+    "t": "我认为平台对假新闻该担责、主动删，既然你靠流量赚钱，就得对内容负责。",
+    "t_en": "I think the platform should take responsibility for fake news and take the initiative to delete it. Since you make money from traffic, you must be responsible for the content."
+   },
+   {
+    "t": "我支持独立的第三方事实核查，不依附平台也不依附政府，由它来证伪。",
+    "t_en": "I support independent third-party fact-checking, which does not depend on the platform or the government to falsify."
+   },
+   {
+    "t": "我觉得提高读者媒介素养、自己分辨最实在，管来管去不如让人人会看。",
+    "t_en": "I think that improving the reader's media literacy and self-identification is the most real, and it is better to let everyone see it."
+   },
+   {
+    "t": "我主张由政府出面权威辟谣，公信力在那，能最快止血。",
+    "t_en": "I advocate that the government come forward to authoritatively dispel the rumors. The credibility is there, and it can stop the bleeding as soon as possible."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 162,
+  "scene": "一家全国性媒体要改制，是收归公有、还是私营化、还是混合，争论背后是“话语权该握在谁手里”。",
+  "scene_en": "A national media should be restructured, whether it should be publicly owned, privatized, or mixed. Behind the debate is \"who should hold the right to speak\".",
+  "options": [
+   {
+    "t": "我支持公营但保持多元编辑独立，让媒体既不被资本绑架也不被权力指挥。",
+    "t_en": "I support the public sector but maintain pluralistic editorial independence, so that the media is neither kidnapped by capital nor directed by power."
+   },
+   {
+    "t": "我认为媒体私营、自由竞争最好，市场会淘汰不靠谱的，也最不容易一家独大。",
+    "t_en": "I think that private media and free competition are the best, and the market will eliminate the unreliable ones, and it is also the least easy for a family to be alone."
+   },
+   {
+    "t": "我倾向公有私营混合，各有侧重、互相补充，比单一结构更稳。",
+    "t_en": "I tend to mix public and private, each with its own focus, complementary to each other, and more stable than a single structure."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 163,
+  "scene": "一位记者掌握了一起弊案的内幕，线索人要求保密，但司法机关为破案想逼记者交出名字。保不保线人，成了新闻自由的试金石。",
+  "scene_en": "A journalist has uncovered details of a corruption case. The informant requests confidentiality, but the judicial authorities, eager to solve the case, try to force the journalist to reveal his name. The question of whether or not to protect the informant becomes a litmus test for press freedom.",
+  "options": [
+   {
+    "t": "我认为记者的消息源必须受保护，否则再没人敢爆料，监督就死了。",
+    "t_en": "I think that journalists' sources must be protected, otherwise no one will dare to break the news, and supervision will die."
+   },
+   {
+    "t": "我主张若线索涉及严重犯罪，司法机关在法定程序下可以查，保密不是包庇犯罪的盾牌。",
+    "t_en": "I advocate that if the clues involve serious crimes, the judicial organs can investigate them under the statutory procedures, and confidentiality is not a shield to cover crimes."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 164,
+  "scene": "你发现新闻App越推越合你口味，慢慢别的立场几乎看不见了。有人警觉“信息茧房”，有人觉得“我乐意看喜欢的”。",
+  "scene_en": "You find that the news app pushes more and more to your taste, and slowly other positions are almost invisible. Some people are alert to the \"information cocoon house\", and some people feel that \"I would like to see what I like\".",
+  "options": [
+   {
+    "t": "我选择关掉算法、改用订阅，自己挑媒体和话题，把主动权拿回来。",
+    "t_en": "I chose to turn off the algorithm, switch to subscriptions, pick my own media and topics, and take back the initiative."
+   },
+   {
+    "t": "我支持平台在推送里强制混入不同立场，故意打破茧房、让人看见对立面。",
+    "t_en": "I support the platform to force different positions in the push, deliberately breaking the cocoon room and making people see the opposite."
+   },
+   {
+    "t": "我要求算法对用户透明、可手动调节权重，让我决定想被推什么。",
+    "t_en": "I ask the algorithm to be transparent to the user, manually adjust the weights, and let me decide what I want to be pushed."
+   },
+   {
+    "t": "我觉得推送省心就好，刷着顺就完了，茧房不茧房无所谓。",
+    "t_en": "I think pushing is fine, brushing is the end, Cocoon House does not matter."
+   },
+   {
+    "t": "我主张监管出手防止算法把人关进茧房，这关乎整个社会的认知健康。",
+    "t_en": "I advocate supervision to prevent the algorithm from locking people into the cocoon room, which is related to the cognitive health of the whole society."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 165,
+  "scene": "一家公共电台靠收年费运转，有人觉得该全民交、有人觉得凭什么强制、还有人说干脆市场化。",
+  "scene_en": "A public radio station runs on an annual fee. Some people think that it should be paid by the whole people, some people think that it is mandatory, and some people say that it is simply market-oriented.",
+  "options": [
+   {
+    "t": "我认为公共广播该收强制视听费，像基础设施一样人人分摊，才保得住质量。",
+    "t_en": "I think that public broadcasting should be mandatory audio-visual fees, like infrastructure, shared by everyone, in order to maintain quality."
+   },
+   {
+    "t": "我支持靠听众自愿捐赠维持，不愿交的人不该被强收。",
+    "t_en": "I support voluntary donations from listeners, and those who do not want to pay should not be forcibly collected."
+   },
+   {
+    "t": "我主张由财政拨款，公共广播是公共服务，用税收养理所应当。",
+    "t_en": "I advocate the allocation of funds by the government. Public broadcasting is a public service, and the use of taxation is a matter of course."
+   },
+   {
+    "t": "我认为公共广播也可以走商业化、自己造血，少伸手要钱。",
+    "t_en": "I think public broadcasting can also be commercialized, make your own blood, and ask for money with less hands."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 166,
+  "scene": "同一件事，两家媒体写出截然相反的稿子，读者骂“你们都不客观”。媒体到底该中立还是放飞自我，吵个不停。",
+  "scene_en": "In the same matter, the two media wrote the opposite manuscript, and the readers yelled that \"you are not objective\". Whether the media should be neutral or self-releasing and keep arguing.",
+  "options": [
+   {
+    "t": "我认为媒体就该中立客观，把事实摆清、评论分开，别夹带立场。",
+    "t_en": "I think the media should be neutral and objective, clear up the facts, separate the comments, and do not take a stand."
+   },
+   {
+    "t": "我支持立场多元并存，读者自己挑合胃口的，市场会自然平衡。",
+    "t_en": "I support the coexistence of multiple positions, and the market will naturally balance if readers pick their own appetites."
+   },
+   {
+    "t": "我倾向把选择权交给读者，媒体各有角度无所谓，你不爱看换一家。",
+    "t_en": "I tend to leave the choice to the reader. It doesn't matter if the media has different perspectives. You don't like to change houses."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 167,
+  "scene": "一位明星的私生活被狗仔跟拍，报道点击爆棚，编辑说“读者爱看”，律师说“侵犯隐私”。公众人物的私事，媒体能挖多深。",
+  "scene_en": "A celebrity's private life was followed by a paparazzi, the report clicked on the shed, the editor said \"readers love to see\", and the lawyer said \"invasion of privacy\". How deeply the media can dig into the private affairs of public figures.",
+  "options": [
+   {
+    "t": "我主张对公众人物的纯私生活报道应设限，名气大也不等于隐私清零。",
+    "t_en": "I advocate that reports on the purely private life of public figures should be limited, and fame does not mean privacy clearance."
+   },
+   {
+    "t": "我认为媒体对公众人物有更宽的报道空间，关注度本身就是新闻价值。",
+    "t_en": "I think the media has a wider coverage space for public figures, and attention is itself a newsworthy value."
+   },
+   {
+    "t": "我支持“与公共利益有关”的私事可报、无关的别碰，划清这条线。",
+    "t_en": "I support \"public interest related\" personal matters can be reported, irrelevant, do not touch, draw this line."
+   },
+   {
+    "t": "我认为私人生活应被严格保护，媒体不该拿别人的家事当流量。",
+    "t_en": "I believe that private life should be strictly protected, and the media should not take other people's housework as traffic."
+   },
+   {
+    "t": "说实话这种八卦我爱看，点击我也贡献了，有人看就有人写。",
+    "t_en": "To tell you the truth, I love to watch this kind of gossip. I also contributed by clicking on it, and if someone reads it, someone writes it."
+   },
+   {
+    "t": "我倾向靠行业自律，媒体自己把好分寸，比外部硬管更可持续。",
+    "t_en": "I tend to rely on the self-discipline of the industry, and the media puts it in a good position to be more sustainable than the external hard tube."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 168,
+  "scene": "一个段子号把真实新闻改得面目全非来搞笑，有人笑到转发，有人气得说“这是在误导人”。讽刺和误导的边界在哪。",
+  "scene_en": "A segment number changed the real news into something more than funny. Some people laughed and forwarded it, and some people were so angry that they said, \"This is misleading people.\" Where are the boundaries of irony and misinformation?",
+  "options": [
+   {
+    "t": "我认为讽刺恶搞该受表达自由保护，幽默和批评本就是社会的疫苗。",
+    "t_en": "I think satire should be protected by freedom of expression, and humor and criticism are the vaccines of society."
+   },
+   {
+    "t": "我主张对容易让人信以为真的恶搞设限，搞笑不能踩过误导的线。",
+    "t_en": "I advocate setting limits on spoofing that is easy to believe, and funny people can't step on misleading lines."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 169,
+  "scene": "山区的孩子靠手机流量查资料、城里的孩子用千兆宽带，同一张试卷背后是信息条件的落差。怎么补这道沟。",
+  "scene_en": "Children in mountainous areas rely on mobile phone traffic to check data, and children in the city use gigabit broadband. Behind the same test paper is the gap in information conditions. How to fill this ditch.",
+  "options": [
+   {
+    "t": "我支持政府出钱把网络和信息设备普及到薄弱地区，知识获取不能看家境。",
+    "t_en": "I support the government to pay for the spread of network and information equipment to weak areas, and the acquisition of knowledge can not be seen at home."
+   },
+   {
+    "t": "我觉得这类服务市场提供就行，发达地区先享受、再慢慢扩散。",
+    "t_en": "I think that this kind of service market can be provided, and developed regions enjoy it first and then slowly spread."
+   },
+   {
+    "t": "我主张建免费公共图书馆和上网点，给没条件的人一个落脚点。",
+    "t_en": "I advocate building free public libraries and Internet access to give people without conditions a foothold."
+   },
+   {
+    "t": "我看好公益项目进山区，捐设备、教用法，补上市场不愿去的盲区。",
+    "t_en": "I am optimistic about public welfare projects entering the mountainous areas, donating equipment, teaching usage, and making up for the blind spots that the market is unwilling to go to."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 170,
+  "scene": "一家媒体发错了一篇稿，读者要求更正，编辑部内部对“该不该强制更正、由谁裁”有分歧。",
+  "scene_en": "A media outlet sent a wrong manuscript, and readers asked for corrections. There was a disagreement within the editorial department about whether to force corrections and who should make them.",
+  "options": [
+   {
+    "t": "我认为媒体发错就必须强制更正，错了不认比错本身更伤信任。",
+    "t_en": "I think that if the media makes a mistake, it must be forced to correct it. Wrong denial hurts trust more than wrong itself."
+   },
+   {
+    "t": "我倾向让媒体自己决定更不更正，外部强逼反而容易变成工具。",
+    "t_en": "I tend to let the media decide for themselves to be more uncorrected, and external coercion is easy to turn into a tool."
+   },
+   {
+    "t": "我支持由独立第三方仲裁纠错争议，既给读者出口、也不让媒体被随意指使。",
+    "t_en": "I support the arbitration of error correction disputes by an independent third party, both for export to the reader and without the media being arbitrarily directed."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 357,
+  "scene": "本地资讯平台被指充斥标题党和谣言，运营方说要加人工审核。用户担心审核会变成删帖。",
+  "scene_en": "The local information platform was accused of being full of headline parties and rumors, and the operator said that it should be manually reviewed. The user is concerned that the moderation will result in a post deletion.",
+  "options": [
+   {
+    "t": "我支持严格审核，谣言太害人。",
+    "t_en": "I support strict scrutiny, and rumors are too harmful."
+   },
+   {
+    "t": "我反对严审，宁可乱点也别被替你删。",
+    "t_en": "I oppose strict scrutiny, I would rather not be deleted for you."
+   },
+   {
+    "t": "我支持算法降权而非删除。",
+    "t_en": "I support algorithm reduction rather than deletion."
+   },
+   {
+    "t": "我主张用户可自助屏蔽并标注存疑。",
+    "t_en": "I advocate that users can self-block and flag suspicions."
+   },
+   {
+    "t": "我建议设独立事实核查公示。",
+    "t_en": "I recommend setting up an independent fact-checking publicity."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 358,
+  "scene": "你平时只看一两个常看的消息源，朋友提醒你信息太单一。你承认但觉得省心。",
+  "scene_en": "You usually only look at one or two common sources, and a friend reminds you that the information is too single. You acknowledge but feel secure.",
+  "options": [
+   {
+    "t": "我主动加几个不同立场的源对照。",
+    "t_en": "I proactively added a few source controls for different positions."
+   },
+   {
+    "t": "我懒得换，顺手就好。",
+    "t_en": "I'm too lazy to change, just do it."
+   },
+   {
+    "t": "我支持平台强制混入异见内容。",
+    "t_en": "I support platforms that force dissent."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 359,
+  "scene": "网上出现以假乱真的合成视频，有人拿它当真转发。平台讨论是否强制打上合成标记。",
+  "scene_en": "There is a fake and scrambled real composite video on the Internet, and some people take it seriously and forward it. The platform discusses whether to impose a composite marker.",
+  "options": [
+   {
+    "t": "我支持强制标注，真假必须分得清。",
+    "t_en": "I support mandatory labeling, and true and false must be clearly divided."
+   },
+   {
+    "t": "我反对强制，标不标由发布者定。",
+    "t_en": "I oppose compulsion, and the label is not determined by the publisher."
+   },
+   {
+    "t": "我支持由第三方检测后标注。",
+    "t_en": "I support labeling after inspection by a third party."
+   },
+   {
+    "t": "我主张对恶意造假追责而不是只标注。",
+    "t_en": "I advocate accountability for malicious counterfeiting and not just labeling."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 458,
+  "scene": "某内容平台准备给流传较广的消息加上真实性核查标签，标签由外部机构给出。有人认为这能减少谣言，有人认为判断真假本身就是一种权力。",
+  "scene_en": "A content platform is preparing to attach fact-check labels to widely circulated claims, with the labels supplied by outside organizations. Some people think this will cut down on rumors. Others think that deciding what is true and what is false is itself a form of power, and that whoever holds it will eventually use it for something other than accuracy. The platform has not yet said how an organization gets approved, or whether a labeled post can be appealed.",
+  "options": [
+   {
+    "t": "我支持加标签，交给多家独立机构交叉核查，总比什么都不做强。",
+    "t_en": "I support the labels, provided several independent organizations cross-check each other. That is still better than doing nothing."
+   },
+   {
+    "t": "我反对加标签，谁有资格给别人的话盖章，这个位置本身就危险。",
+    "t_en": "I oppose the labels. Who is qualified to stamp someone else's words as false? The position itself is the danger."
+   },
+   {
+    "t": "我支持只展示信息来源、发布时间和修改记录，判断留给读者自己做。",
+    "t_en": "I support showing only the source, the time of publication and the edit history, and leaving the judgment to readers."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 459,
+  "scene": "一座城市讨论要不要用公共资金供养一家不以盈利为目标的新闻机构。反对者说这会造出一个不接受市场检验的机构，支持者说不赚钱的调查报道正在消失。",
+  "scene_en": "A city is debating whether to fund a non-profit newsroom from the public purse. Opponents say it would create an outlet that never faces a market test; supporters say investigative reporting that does not turn a profit is disappearing.",
+  "options": [
+   {
+    "t": "我支持公共资助，纯市场化的媒体一定会先放弃那些没人买单的选题。",
+    "t_en": "I support public funding. A purely market-driven media will always abandon, first, the stories nobody will pay for."
+   },
+   {
+    "t": "我反对，读者愿不愿意订阅就是最直接的检验，养不活说明没人真的需要。",
+    "t_en": "I oppose it. Whether readers subscribe is the most direct test; if it cannot survive, nobody really needed it."
+   },
+   {
+    "t": "我支持资助，但必须设立独立编辑委员会并公开全部资金流向。",
+    "t_en": "I support funding, but only with an independent editorial board and full public disclosure of where the money goes."
+   },
+   {
+    "t": "我支持改由读者共同出资成立合作社性质的媒体，钱从谁那来对谁负责。",
+    "t_en": "I support a reader-funded cooperative instead, so that the outlet answers to the people who pay for it."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 460,
+  "scene": "一个公共议题讨论区收到大量匿名爆料，其中确实揭出了一些问题，也出现过恶意捏造。平台在考虑是否取消匿名。",
+  "scene_en": "A public discussion board has received a flood of anonymous tip-offs. Some of them turned out to expose real problems that nobody would have raised under their own name; others turned out to be deliberate fabrications aimed at particular people. The platform is now weighing whether to remove anonymity altogether, and everyone involved can see that whichever way it goes, something real gets lost.",
+  "options": [
+   {
+    "t": "我支持保护匿名，很多话只有在不用报上名字时才说得出口。",
+    "t_en": "I support protecting anonymity. A great many things only get said when there is no name attached to them."
+   },
+   {
+    "t": "我支持全面实名，说话要有人负责，捏造才有代价。",
+    "t_en": "I support full real-name registration. Speech has to have someone behind it, or fabrication costs nothing."
+   },
+   {
+    "t": "我支持对公众匿名、向平台留存身份，出事能追溯但日常不暴露。",
+    "t_en": "I support staying anonymous to the public while identity is kept on file with the platform: traceable if something goes wrong, not exposed in ordinary use."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 508,
+  "scene": "你经常使用的新闻平台最近全面改用算法推荐系统，根据你的点击历史推送内容。你发现信息流越来越同质化，难以接触到不同观点。平台负责人解释这是为了提升用户体验，但公共传播学者警告算法正在制造\"信息茧房\"，削弱公共讨论的基础。作为用户代表，你被邀请参加平台治理听证会。",
+  "scene_en": "The news platform you use most has switched entirely to algorithmic recommendations, feeding you stories based on what you have clicked on before. You have noticed your feed growing more and more uniform, and it is now hard to come across a view you do not already hold. The platform's head explains that this is simply about improving the user experience. Public communication scholars warn that the algorithm is building an information cocoon that erodes the ground public debate stands on. As a user representative you have been invited to a platform governance hearing.",
+  "options": [
+   {
+    "t": "我会要求平台强制加入一定比例的对立观点和公共事务内容，打破茧房，媒体有社会责任。",
+    "t_en": "I will require the platform to include a fixed proportion of opposing views and public affairs reporting, to break the cocoon. Media carry a social responsibility."
+   },
+   {
+    "t": "我认为用户完全自主，平台只是响应需求，如果我不想被局限，我自己会去主动搜索不同内容。",
+    "t_en": "I think users are entirely free to choose and the platform is only responding to demand. If I do not want to be boxed in, I will go and search for other content myself."
+   },
+   {
+    "t": "我会支持用编辑推荐和算法推荐结合，恢复专业编辑的把关角色，不完全由数据驱动。",
+    "t_en": "I will support combining editorial curation with algorithmic recommendation, restoring the gatekeeping role of professional editors so that it is not driven purely by data."
+   },
+   {
+    "t": "我要求平台公开推荐算法的基本逻辑，让用户理解为何看到某些内容，透明度是信任的前提。",
+    "t_en": "I want the platform to publish the basic logic of its recommendation algorithm, so users understand why they are seeing certain things. Transparency is the precondition of trust."
+   },
+   {
+    "t": "我会提议建立公共资助的独立新闻聚合平台，不以点击率为目标，专门提供多元视角。",
+    "t_en": "I will propose a publicly funded independent news aggregator, not aimed at click-through rates, dedicated to offering a plurality of perspectives."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 528,
+  "scene": "你是一名内容创作者，经营着一个有十万订阅者的频道，主要讨论社会议题。最近，你注意到平台算法明显倾向于推送情绪化、标题夸张的内容，而理性分析的长视频流量持续下滑。一位同行建议你调整风格：缩短时长、增加争议性话题、使用更耸动的标题，否则很难维持收入。与此同时，你看到平台正在试点「信息可信度评分」系统，由算法和第三方事实核查机构共同评定内容。",
+  "scene_en": "You are a content creator running a channel with a hundred thousand subscribers, mostly on social issues. Lately you have noticed that the platform's algorithm clearly favors emotional, heavily hyped content, while your long, carefully reasoned videos keep losing reach. A fellow creator suggests you change style: shorter, more controversial topics, more sensational titles, or you will struggle to keep the income. At the same time, you see the platform piloting a credibility score for content, rated jointly by an algorithm and third-party fact-checkers.",
+  "options": [
+   {
+    "t": "我会坚持原有风格，不向算法妥协，内容创作者的职责是提供有价值的思考，而不是制造情绪垃圾，短期的流量损失换长期的信誉积累。",
+    "t_en": "I would stick to my existing style and not compromise with the algorithm. A creator's job is to offer thinking worth something, not to manufacture emotional garbage. A short-term loss in reach buys a long-term accumulation of credibility."
+   },
+   {
+    "t": "我会适度调整表达方式，在保持核心观点的前提下优化标题和节奏，这是适应媒介环境的生存策略，清高不能当饭吃。",
+    "t_en": "I would adjust how I express things moderately, improving titles and pacing while keeping the core argument. That is a survival strategy for the media environment; you can't eat integrity."
+   },
+   {
+    "t": "我支持平台的信息可信度评分系统，但必须由多元独立的事实核查机构组成，而非单一平台垄断判定权，算法辅助但人工终审。",
+    "t_en": "I support the platform's credibility scoring, but it has to be made up of multiple independent fact-checking bodies rather than one platform holding a monopoly on judgment: algorithm-assisted, with humans making the final call."
+   },
+   {
+    "t": "我不赞成平台给信息打可信度评分：由平台来判定「真实」等于让它握有筛选内容的权力，我倾向让用户自行辨别、保持开放竞争，而不是用算法预先干预。",
+    "t_en": "I don't support the platform scoring information for credibility. A platform deciding what is true amounts to giving it the power to filter content. I would rather let users judge for themselves and keep the competition open than have an algorithm intervene in advance."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 557,
+  "scene": "一家已拥有本市最大报纸、三家电视台和主流新闻网站的传媒集团，提议收购最后一家独立本地电台。合并后该集团将控制本地约80%的新闻生产。反垄断监管机构必须决定：为维护媒体多元化而否决、为效率而批准、还是有条件批准。",
+  "scene_en": "A media group that already owns the city's largest newspaper, three television stations and the leading news website has proposed buying the last independent local radio station. After the merger the group would control roughly eighty percent of local news production. The antitrust regulator has to decide: block it to protect media pluralism, clear it on efficiency grounds, or approve it with conditions.",
+  "options": [
+   {
+    "t": "我会直接否决——当一个声音控制了一座城市80%的信息渠道，民主本身就处于危险之中，任何效率收益都不值得这个代价。",
+    "t_en": "I will block it outright. When one voice controls eighty percent of a city's information channels, democracy itself is in danger, and no efficiency gain is worth that price."
+   },
+   {
+    "t": "我会批准——消费者想要多元声音，互联网提供了无穷的替代选择。阻止合并只是用监管保护低效的在位者免受市场力量冲击。",
+    "t_en": "I will clear it. Consumers who want a plurality of voices have an endless range of alternatives online. Blocking the merger is just using regulation to protect inefficient incumbents from market forces."
+   },
+   {
+    "t": "我会附条件批准：要求集团剥离至少一家主要媒体 outlet，并为电台设立独立编辑委员会。",
+    "t_en": "I will approve it with conditions: require the group to divest at least one major media outlet, and set up an independent editorial board for the radio station."
+   },
+   {
+    "t": "我支持用公共资金扶持新的独立本地媒体来参与竞争，而不只是堵住合并——真正的问题是本地新闻在商业上活不下去。",
+    "t_en": "I support using public money to help new independent local outlets compete, rather than only blocking the merger. The real problem is that local news cannot survive commercially."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 603,
+  "scene": "公共广播机构的年度预算审议又成焦点：它每天覆盖数千万听众，深度调查报道屡屡推动政策修正；但在流量平台上被商业媒体与自媒体的算法推荐打得节节败退，年轻受众流失严重。财政部方案拟削减其预算三成，「让市场检验内容价值」；编辑部则回击称，碎片化时代恰恰更需要一个不靠流量喂养的新闻底座。预算听证上，各方都在等你这一票。",
+  "scene_en": "The public broadcaster's annual budget review is the focus again. It reaches tens of millions of listeners every day, and its investigative reporting has repeatedly pushed policy corrections. Yet on the platform giants it is being beaten back by the algorithms of commercial and independent media, and it is losing younger audiences badly. The finance ministry proposes cutting its budget by thirty percent, to let the market test the value of content. The newsroom answers that in a fragmentary age, what is needed is precisely a news foundation that is not fed by traffic. At the budget hearing, everyone is waiting for your vote.",
+  "options": [
+   {
+    "t": "我会投票反对削减、反而增加预算：商业媒体的天性是喂给受众想听的，而公共讨论的运转依赖一个所有人共享的事实底座。公共媒体的价值恰恰体现在它「无聊」的地方——没人想看的听证会、不带货的调查报道。",
+    "t_en": "I will vote against the cut and for an increase. Commercial media are built to feed audiences what they want to hear, and the functioning of public debate depends on one shared foundation of facts. A public broadcaster's value shows precisely where it is boring: the hearings nobody wants to watch, the investigations that sell nothing."
+   },
+   {
+    "t": "我会投票支持削减：用全体纳税人的钱供养一个受众越来越少的机构，本身就是问题。新闻的价值由读者用注意力投票，公共媒体若真有价值，靠会员、赞助与付费订阅同样可以活——不少地方的公共台已在这么做。",
+    "t_en": "I will vote for the cut. Keeping an institution with a shrinking audience alive on the taxes of everyone is a problem in itself. The value of news is decided by readers spending their attention; if public media are genuinely valuable, they can survive on membership, sponsorship and subscriptions, as public stations in many places already do."
+   },
+   {
+    "t": "我会投票反对削减，但附带改革条件：理事会改由跨党派的公民提名委员会产生、总编辑任期与政治周期错开、季度报告全部公开。问题不是公共媒体这个制度，而是任何机构垄断了「公共」的解释权——先把治理修好。",
+    "t_en": "I will vote against the cut, but with reform conditions attached: the board chosen by a cross-party citizens' nomination committee, the editor-in-chief's term offset from the political cycle, and quarterly reports fully published. The problem is not the institution of public media, but any body monopolising the right to interpret what public means. Fix the governance first."
+   },
+   {
+    "t": "我会主张把钱换一种花法：预算的三分之一下沉为地方与社区媒体的公共基金，任何编辑独立的非营利媒体——包括小型网络电台和县域调查团队——都可申请。要保卫的是公共性，不是某个特定的机构。",
+    "t_en": "I will argue for spending the money differently: move a third of the budget down into a public fund for local and community media, open to any editorially independent non-profit outlet, including small online stations and county-level investigative teams. What needs defending is publicness, not one particular institution."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 604,
+  "scene": "一段深度伪造的视频让某企业家「亲口承认」了从未发生的行贿，两小时内冲上热搜，其公司市值蒸发数十亿；虽在一天内被多家鉴定机构证伪并全网撤下，但一个月后抽样显示仍有近三成受访者「记得看过那段视频」。平台方称其已尽「通知—删除」义务；受害者则主张平台应在传播前拦截。立法研讨会上，法学家们把这称为「真实感的地基正在被抽走」。",
+  "scene_en": "A deepfaked video had an entrepreneur confessing, in his own apparent voice, to bribery that never happened. It trended within two hours and wiped billions off his company's market value. Within a day several forensic firms had debunked it and it was taken down across the platforms, yet a month later a sample survey found that nearly thirty percent of respondents still remembered seeing the video. The platform says it fulfilled its notice-and-takedown duty. The victim argues that platforms should intercept before distribution. At the legislative seminar, legal scholars call this the ground under our sense of reality being pulled away.",
+  "options": [
+   {
+    "t": "我会主张平台事前拦截义务：对高度仿真的人物视频，平台在推流放大前必须核验来源与合成标记，「事后删除」在传播速度面前等于不作为。你既然靠算法赚取了传播的收益，就要承担算法踩油门前的查验责任。",
+    "t_en": "I would argue for a duty to intercept in advance. For highly realistic videos of real people, platforms must verify the source and any synthetic markers before amplifying them. Takedown after the fact, against the speed of distribution, is doing nothing. If you profit from distribution through your algorithm, you carry the duty to check before the algorithm steps on the gas."
+   },
+   {
+    "t": "我会主张以受害者救济为核心的司法路线：伪造视频的本质是诽谤与欺诈，应强化快速禁令、举证责任倒置、平台信息披露义务和惩罚性赔偿。把「造假的成本」抬到高于「造假的收益」，比要求平台当全知裁判更可执行。",
+    "t_en": "I would argue for a judicial route centered on relief for the victim. A forged video is essentially defamation and fraud, so strengthen fast injunctions, reversal of the burden of proof, platform disclosure duties and punitive damages. Making the cost of forgery higher than its reward is more workable than asking platforms to be all-knowing judges."
+   },
+   {
+    "t": "我会主张公共投资建设「真实性基础设施」：统一的出处签名标准、开放的检测工具、给每条官方影像加盖可验证的时间戳。与其在事后追杀假视频，不如让真视频自带证明——防伪的成本公共化，是数字时代的基础工程。",
+    "t_en": "I would argue for public investment in truth infrastructure: a common provenance and signing standard, open detection tools, and verifiable timestamps on every official image. Rather than hunting fake videos after the fact, let real videos carry their own proof. Socializing the cost of authentication is basic infrastructure for the digital age."
+   },
+   {
+    "t": "我会主张最小干预：平台自愿标注、媒介素养教育进课堂、让专业鉴定机构在市场竞争中建立信誉。历史上每一次「伪照恐慌」最后都靠社会的免疫系统消化——立法者跑不过技术，但一个怀疑而多源的读者跑得过谣言。",
+    "t_en": "I would argue for minimal intervention: voluntary labeling by platforms, media literacy in schools, and professional forensic bodies building reputations through market competition. Every past panic over forged photographs was eventually digested by society's immune system. Legislators cannot outrun technology, but a skeptical reader with multiple sources can outrun a rumor."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 647,
+  "scene": "你们城市唯一一家还养着独立市政报道团队的日报，被一家投资集团收购。新东家的方案很直白：裁掉包括市政版在内的二十二名采编，内容转向可规模化的流量选题，并撤回已经排期的两篇本地大型项目环评报道。编辑部提出另一条路：转为读者会员制加新闻信托基金，采编权归理事会。但过渡资金只够撑四个月，而你是这张报的主编。",
+  "scene_en": "The only daily in your city that still funds an independent municipal affairs desk has been bought by an investment group. The new owner's plan is blunt: cut twenty-two editorial jobs including the municipal desk, pivot to scalable traffic-driven content, and pull two already scheduled investigations into the environmental review of a large local project. The newsroom has proposed another route: convert to reader membership plus a journalism trust, with editorial control vested in a board. But the bridge funding lasts only four months, and you are the editor.",
+  "options": [
+   {
+    "t": "我会推动会员制与信托方案并立刻启动筹资。能够盯住开发者的本地新闻是一种公共品，交给流量逻辑，最先被砍掉的往往是成本最高的调查报道。四个月够吗？不够，但不试就一定没有。",
+    "t_en": "I would push the membership and trust plan and start fundraising immediately. Local journalism that can hold developers to account is a public good, and under the traffic logic the first thing cut is usually the most expensive investigative work. Is four months enough? No, but not trying guarantees nothing."
+   },
+   {
+    "t": "我会接受投资集团的重组，同时尽量把手下的人争取留下。新闻作为一门生意已经撑不住了，与其让整张报纸关门，不如保住一份薪水和可以继续做内容的空间。清高换不到明天的头条。",
+    "t_en": "I would accept the investment group's restructuring while fighting to keep as many of my people as possible. News as a business can no longer hold up, and rather than let the whole paper close it is better to keep a salary and some space to keep making content. High-mindedness does not buy tomorrow's front page."
+   },
+   {
+    "t": "我会先把两篇环评报道做完发出去再谈其他的。由谁出钱来决定哪些事实不发表，这是我们答应读者的反面；如果这会让谈判破裂，那就说明这个价格从来就不只是收购。",
+    "t_en": "I would finish and publish the two environmental review stories first, then talk about everything else. Letting whoever pays decide which facts are not published is the opposite of what we promised readers; if that breaks the negotiation, then the price was never only about an acquisition."
+   },
+   {
+    "t": "我会主张由市政以购买公共服务的方式输血：按常住人口购买一定规模的公共议题报道，报纸保持编辑独立。公共财政买的可以是看门人而不是喉舌，这一条写清楚就能用。",
+    "t_en": "I would argue for the municipality to fund it by purchasing a public service: buy a set amount of public-interest reporting per resident, with the paper keeping editorial independence. Public money can buy a watchdog rather than a mouthpiece, and once that clause is written clearly it works."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 731,
+  "scene": "市里一家地方新闻网报道了某化工企业排污的线索，但未经第三方检测就抢先发布，引发居民连夜抢购矿泉水、相关企业股价也跟着剧烈波动。企业坚称报道不实，要求平台撤稿并公开道歉；平台则犹豫是否该替用户做删留决定。作为该平台的内容审核员，你要在新闻自由、公众知情权与企业名誉受损之间做出艰难的取舍与权衡。",
+  "scene_en": "A local news site in the city reported a lead about a chemical firm's discharge, but published before third-party testing, setting off a night-time rush to buy bottled water among residents and sharp swings in the company's share price. The company insists the report is false and demands that the platform retract it and apologise publicly; the platform is torn over whether it should make the keep-or-delete decision for its users. As a content moderator on that platform, you must weigh press freedom and the public's right to know against damage to the company's reputation in a genuinely difficult trade-off.",
+  "options": [
+   {
+    "t": "我倾向于保留报道并加注「待核实」提示，真相不该被捂住，公众有知情权，平台不该替企业压下可能有价值的线索，沉默只会助长猜测。",
+    "t_en": "I lean toward keeping the report with a 'unverified' note; the truth shouldn't be suppressed, the public has a right to know, and the platform shouldn't bury a possibly valuable lead for the company."
+   },
+   {
+    "t": "我认为平台应主动撤下无检测依据的报道，避免引发恐慌和损害企业名誉，不实信息造成的连锁损失往往比漏报一条新闻更现实也更严重。",
+    "t_en": "I think the platform should proactively remove the report lacking test basis to avoid panic and reputational harm; the damage from false info is more real than a missed story."
+   },
+   {
+    "t": "我支持让企业走法律途径起诉媒体，由法院判定真伪，平台保持中立不预先删稿，让司法程序而非算法来最终决定孰对孰错。",
+    "t_en": "I support letting the company sue the media in court to determine truth; the platform stays neutral and doesn't pre-delete, letting the judiciary rather than algorithms decide."
+   },
+   {
+    "t": "我更愿意用算法把这类未核实报道降权、仅推送给主动关注环保的用户，既保留讨论空间又减少误伤普通大众的可能，把判断权留给人。",
+    "t_en": "I'd rather downrank such unverified reports via algorithm, showing them only to users who actively follow environmental topics—preserving space while reducing collateral harm."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 732,
+  "scene": "一段看起来逼真的深度伪造视频在社交平台疯传，画面中本市市长收受现金并点头示意。技术团队确认是AI合成，但辟谣速度远远赶不上传播。作为平台治理委员会成员，你需要决定对这类已经技术证伪的伪造内容采取什么样的处置姿态与限度，既不能放任也不能滥权。",
+  "scene_en": "A convincing deepfake is spreading fast on social platforms, showing the city's mayor taking cash and nodding. The technical team has confirmed it is AI-generated, but the correction travels far more slowly than the clip. As a member of the platform governance committee, you have to decide what posture and what limits to adopt towards forgeries that have already been technically disproved, without either letting them run or overreaching your authority.",
+  "options": [
+   {
+    "t": "我主张对经技术确认的伪造视频直接下架并标注「AI合成」水印，防止误导选举与公共秩序，平台有责任主动拦截明显的造假与 manipulation。",
+    "t_en": "I advocate taking down technically confirmed fakes and labeling them 'AI-generated' to prevent misleading elections and public order; platforms have a duty to block clear fraud."
+   },
+   {
+    "t": "我认为应以滚动辟谣和降低推荐权重为主、谨慎删除，过度下架会助长「平台封口」的猜疑，反而损害平台与公众之间的长久信任。",
+    "t_en": "I think rolling corrections and lower recommendation weight, with cautious deletion, is better; over-removal fuels 'platform censorship' suspicion and hurts trust."
+   },
+   {
+    "t": "我建议强制所有政治类视频携带可验证的数字来源证书，无证内容不予推荐，从技术源头遏制深度伪造的流通与对民主的侵蚀。",
+    "t_en": "I propose mandating verifiable digital source certificates for all political videos; unverified content won't be recommended, curbing deepfakes at the technical source."
+   },
+   {
+    "t": "我觉得应由独立第三方事实核查机构而非平台内部裁决，政府也不宜直接指令，把判定权交给社会公认的民间组织更让人信服。",
+    "t_en": "I think independent third-party fact-checkers, not internal platform panels or direct government orders, should decide—handing judgment to widely trusted civil groups."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 733,
+  "scene": "国家广播公司面临经费削减，政府提议把它转为广告驱动的商业化媒体以减轻财政负担。支持者说纳税人不该长期养媒体，反对者担心公共媒体编辑独立性的丧失与多元声音被资本挤压。你是财政与文教联席会的列席市民代表，需要对这条改革明确表态并承担后果。",
+  "scene_en": "The national broadcaster faces budget cuts, and the government proposes turning it into an advertising-driven commercial media outlet to ease the fiscal burden. Supporters say taxpayers should not be supporting media indefinitely; opponents worry about the loss of editorial independence in public media and about diverse voices being squeezed by capital. You are a citizen representative attending the joint finance and education committee, and you need to take a clear position on this reform and accept the consequences.",
+  "options": [
+   {
+    "t": "我反对全面商业化，公共媒体应保留国家拨款以维持编辑独立、不被广告主和大资本裹挟，这也是一国文化主权不可或缺的一部分。",
+    "t_en": "I oppose full commercialization; public media should keep state funding to preserve editorial independence from advertisers and big capital—it's part of cultural sovereignty."
+   },
+   {
+    "t": "我支持转商业化，纳税人不必长期供养媒体，让其靠内容和订阅自谋生路，反而更能贴近真实的市场需求与读者偏好。",
+    "t_en": "I support commercialization; taxpayers shouldn't permanently fund media—let it survive on content and subscriptions, which better fits market demand."
+   },
+   {
+    "t": "我主张折中：保留基础公共拨款但引入多元基金会与社会捐助，减少单一政府控制也避免过度依赖广告收入而软化监督。",
+    "t_en": "I favor a middle path: keep basic public funding but add diverse foundations and donations, reducing single-government control yet avoiding over-reliance on ads."
+   },
+   {
+    "t": "我认为应交给市场彻底私有化、出售给民间资本，公共媒体的历史角色可由独立新闻机构自然承接与延续，政府不必亲自办媒体。",
+    "t_en": "I think it should be fully privatized and sold to private capital; independent news outlets can naturally take over the public media's historic role."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 734,
+  "scene": "某短视频平台因仇恨言论泛滥遭舆论批评，运营方考虑引入更严格的内容审核规则，但创作者担心「误伤」正常表达与讽刺内容。你作为平台用户顾问，要在社区安全与表达自由之间给出可操作的具体建议，并说明你更看重哪一边。",
+  "scene_en": "A short-video platform has been criticised publicly over a flood of hate speech, and its operator is considering stricter content rules, while creators worry that ordinary expression and satire will be caught in the crossfire. As an adviser to the platform on user issues, you must give concrete, workable suggestions on community safety versus freedom of expression, and explain which side you weight more heavily.",
+  "options": [
+   {
+    "t": "我支持扩大审核并明确禁止煽动性仇恨内容，线上空间也该有底线，受害者群体的安全优先于绝对的、不加约束的发言自由。",
+    "t_en": "I support broader moderation with clear bans on inciteful hate content; online spaces need red lines, and the safety of targeted groups comes before absolute speech freedom."
+   },
+   {
+    "t": "我担心审核越界会变成思想审查，宁可依赖用户举报和透明度报告，也不愿让平台替所有人定义什么话能说、什么话不能。",
+    "t_en": "I worry expanded moderation becomes thought censorship; I'd rather rely on user reports and transparency reports than let the platform define for everyone what can be said."
+   },
+   {
+    "t": "我建议用AI先筛明显违规、人工复核争议内容，并公开审核标准，既提速又保留可被质疑的弹性空间，减少黑箱操作。",
+    "t_en": "I suggest AI pre-filters clear violations with human review of disputed cases and public standards—speeding up while keeping challengeable flexibility."
+   },
+   {
+    "t": "我认为社区应自己制定公约、自管自清，平台只提供工具不替用户裁决，把治理权交还给使用者群体才是长久之道。",
+    "t_en": "I think communities should write their own rules and self-police; the platform only provides tools, handing governance back to user groups."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 735,
+  "scene": "地震灾区通讯中断，官方通报与民间志愿者在社交群里的现场视频互相矛盾，恐慌情绪不断蔓延。你是前方临时信息协调组的成员，要决定对外信息发布究竟以谁为准、如何兼顾时效与可信，不让谣言跑在救援前面。，面对这类没有明确对错的分歧，不同立场各有其道理，最终如何取舍只能由处在其中的人按自身处境与价值排序去认真掂量。",
+  "scene_en": "Communications are down in the earthquake zone, official bulletins contradict the videos volunteers are posting in group chats, and panic keeps spreading. You are on the temporary information coordination team in the field, and you have to decide whose word the public releases should rest on, and how to balance speed against credibility so that rumour does not outrun the rescue. On a disagreement with no clear right answer, each position has its reasons, and only the people inside it can weigh the trade-offs by their own circumstances and priorities.",
+  "options": [
+   {
+    "t": "我坚持以官方统一通报为准，混乱时期需要权威口径避免谣言误导救援，民间片段难免以偏概全、放大局部的焦虑与误判。",
+    "t_en": "I insist on official unified bulletins; in chaos we need an authoritative voice to avoid rumor-driven rescue mistakes, and civilian clips are inevitably partial."
+   },
+   {
+    "t": "我认为应并行发布民间现场视频并标注时间地点，多渠道互证比单一信源更可信，也倒逼官方更及时、更透明地回应。",
+    "t_en": "I think we should also publish civilian on-site videos with timestamps; multi-source cross-checking beats a single feed and pushes officials to be timely."
+   },
+   {
+    "t": "我主张由独立记者和救援机构组成联合信息发布池，政府提供数据但不垄断解释权，以此提升整体公信力与救援效率。",
+    "t_en": "I propose a joint pool of independent journalists and rescue groups; government supplies data but doesn't monopolize interpretation, boosting credibility."
+   },
+   {
+    "t": "我建议优先用卫星和无人机技术核实关键画面，再对外发布，用技术背书替代立场之争从而降低误传风险与次生灾害。",
+    "t_en": "I suggest verifying key footage first with satellites and drones, then publishing—letting technical evidence replace position-fighting and cut misreporting."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 824,
+  "scene": "一家公共资助的广播机构正在敲定选举报道方案。一个民调逼近入门门槛的运动反复发表国家统计部门已证伪的说法，并回应称这些更正来自它所不承认的机构。编辑部分为三派：按民调得票分配时段并配字幕核查；行使编辑裁量、限制未经证实的说法；或者播出未经剪辑的长访谈，让观众在完整语境中听到这些主张。你须选定该机构将预先公开发布的规则。",
+  "scene_en": "A publicly funded broadcaster is settling its election coverage plan. A movement polling near the qualifying threshold has repeatedly made claims that the national statistics office has documented as false, and it answers that those corrections come from institutions it does not recognise. The newsroom is split three ways: airtime allocated by poll standing with on-screen fact-checks; editorial curation that limits uncorroborated claims; or unedited long-form interviews so viewers hear the claims in their full context. You must choose the rule the broadcaster publishes in advance.",
+  "options": [
+   {
+    "t": "我会按民调得票分配时段并配字幕核查；观众由此能看到该国真实存在的政治力量，编辑室也不必逐案裁决谁的说法算得上证据。",
+    "t_en": "I would allocate by poll standing with on-screen fact-checks; viewers can then see the forces that actually exist in the country, and nobody in the newsroom has to rule case by case on whose claims count as evidence."
+   },
+   {
+    "t": "我会支持编辑裁量；取自强制性收费的资金负有义务，不用公共频道反复播出已被证伪的说法，即便这会招来该运动支持者的投诉。",
+    "t_en": "I would adopt editorial curation; funding drawn from a compulsory levy carries an obligation not to spend the public spectrum repeating claims already documented as false, even if that brings complaints from the movement's supporters."
+   },
+   {
+    "t": "我会改为播出未经剪辑的长访谈；短片断会把说法从其周围的论证中剥离出来，而长对话让采访者当场追问，不必让剪辑画面自行立论。",
+    "t_en": "I would publish unedited long interviews instead; short clips detach claims from whatever reasoning surrounded them, whereas a long exchange lets the interviewer press on the spot rather than leaving spliced footage to argue for itself."
+   },
+   {
+    "t": "我会采用统一的固定时段，所有达标团体获得完全相同的时长，不剪辑、不设主持人；无论选哪种形式，规则在竞选开始前公布，才让失利方无法宣称报道被动了手脚。",
+    "t_en": "I would adopt one fixed block that every qualifying group receives identically, with no edits and no anchors; whichever format wins, publishing the rule before the campaign starts is what stops the losing side from calling the coverage rigged."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 848,
+  "scene": "一家公共广播机构的章程到期待续。它的新闻触达率全国最高，监管机构发现其报道在 96% 的抽样条目中符合公正性标准。一个议会委员会提出了四种经费与治理模式：转为订阅制，同时保留一个公共资助的新闻核心；保留牌照费但增设立法机关任命的董事；维持现有保持距离的董事会并把费用与通胀挂钩；或改由一般税收供款、配以五年固定预算。有一种模式将被采用十年。",
+  "scene_en": "A public broadcaster's charter is up for renewal. Its news reach is the highest in the country, and the regulator found its coverage met impartiality standards in 96 percent of sampled items. A parliamentary committee has proposed four funding and governance models: convert it to a subscription service with a publicly funded news core; keep the licence fee but add board members appointed by the legislature; keep the current arm's-length board and index the fee; or fund it from general taxation with five-year fixed budgets. One model will be adopted for ten years.",
+  "options": [
+   {
+    "t": "我会转为订阅制并保留公共资助的新闻核心：看娱乐内容的人为其付费，而新闻不依赖这笔收入。",
+    "t_en": "I would convert it to subscription with a publicly funded news core; those who watch the entertainment catalogue pay for it, and the news does not depend on that revenue."
+   },
+   {
+    "t": "我会增设由立法机关任命的董事：一个花着强制收费的机构，公正性达到 96%，却不必对任何当选者负责。",
+    "t_en": "I would add legislature-appointed board members; a body spending compulsory fees reaches 96 percent on impartiality but still answers to no one elected."
+   },
+   {
+    "t": "我会维持保持距离的董事会并把费用与通胀挂钩：正是这套在续期时无人质疑的治理，产出了监管抽样的那些数字。",
+    "t_en": "I would keep the arm's-length board and index the fee; governance that survived renewal unchallenged is what produced the figures the regulator sampled."
+   },
+   {
+    "t": "我会改由一般税收供款、配五年固定预算：跨过一届议会任期才到期的安排，取消了把年度表决当作报道杠杆的可能。",
+    "t_en": "I would fund it from general taxation on five-year fixed budgets; a settlement that outlasts one parliament removes the annual vote as an instrument over coverage."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 923,
+  "scene": "你常看的新闻聚合 App 首页全是让你「越看越上头」的同类内容，难得刷到不同观点。",
+  "scene_en": "Your news aggregator's front page is all same-leaning content that hooks you deeper, rarely showing different views.",
+  "options": [
+   {
+    "t": "我手动关注几个对立信源、每天换着看，自己拼出全貌，不交给算法。",
+    "t_en": "I manually follow several opposing sources and rotate daily, assembling the full picture myself, not leaving it to the algorithm."
+   },
+   {
+    "t": "我支持平台给个「换换口味」开关，主动推点不同立场，别把人困在回声里。",
+    "t_en": "I support a 'mix it up' toggle that actively pushes differing stances, not trapping people in an echo."
+   },
+   {
+    "t": "我无所谓偏不偏，看着解气就行，不同观点我刷到也划走，不费那神。",
+    "t_en": "I don't mind the lean; as long as it's satisfying I swipe past opposing views anyway — not worth the effort."
+   },
+   {
+    "t": "我联合同好向平台提「信息多样性」公约，要求公开推荐逻辑、留自定义入口。",
+    "t_en": "I'd join others pressing for an 'information diversity' charter —disclose recommendation logic and a custom entry."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 924,
+  "scene": "一个本地民生号发了篇「某菜市场要拆」的稿子，配图像是旧图，评论区已炸。你刚好知道目前只是调研。",
+  "scene_en": "A local account posted 'a market will be demolished' with what looks like an old photo; comments are erupting. You happen to know it's only under study.",
+  "options": [
+   {
+    "t": "我就在评论区补一句「目前只是调研、没定」，把已知事实摆出来平息误读。",
+    "t_en": "I'd comment 'only under study, not decided' to put the known facts out and calm the misreading."
+   },
+   {
+    "t": "我私信号主核实后再发，不跟风传，宁可慢一点也要准。",
+    "t_en": "I'd message the account to verify before reposting; better slow than wrong."
+   },
+   {
+    "t": "我举报该稿标注不清、易引恐慌，请平台加「待核实」标，别让旧图当新闻。",
+    "t_en": "I'd report the vaguely sourced post as panic-inducing, asking the platform to tag it 'unverified' — no old photo as news."
+   },
+   {
+    "t": "我当八卦看一眼就划走，拆不拆跟我买菜关系不大，懒得掺和。",
+    "t_en": "I glance as gossip and swipe on; whether it's demolished barely affects my shopping, so I won't meddle."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 957,
+  "scene": "你关注的调查记者账号发文指认某供应链存在造假，涉事企业发律师函否认并要求平台下架，文章被限流，粉丝群在争论该信谁。",
+  "scene_en": "An investigative journalist you follow publishes evidence of fraud in a supply chain. The implicated company sends lawyer letters denying it and demands the platform take the article down; the post's reach is throttled, and your fan group is arguing over whom to believe.",
+  "options": [
+   {
+    "t": "我要求平台公开限流和下架的具体依据，暗箱处置比错误报道更伤信任。",
+    "t_en": "I'd demand the platform publish the exact grounds for throttling and takedown — opaque handling corrodes trust more than a mistaken report."
+   },
+   {
+    "t": "我倾向等司法或监管结论再站队，律师函和爆料都只是各自的秤。",
+    "t_en": "I'd wait for a court or regulator's finding before picking sides — lawyer letters and exposés each carry their own weight."
+   },
+   {
+    "t": "我自己动手核查原始单据和报关数据，证据链看得见我才转。",
+    "t_en": "I'd dig into the original documents and customs data myself — I share only what I can trace."
+   },
+   {
+    "t": "我支持平台对未证实的指控加显著标记并限流，谣言跑得比核实快。",
+    "t_en": "I support prominent unverified-claim labels and throttling — rumors outrun fact-checks."
+   },
+   {
+    "t": "我建议读者众筹设独立核查基金，请第三方机构逐条验证双方说法。",
+    "t_en": "I'd pitch a reader-funded independent verification fund, having a third party test each side's claims item by item."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 983,
+  "scene": "你在一家地方报社做编辑，案头放着一份关于本地养老院护理事故的调查线索：一名老人夜间跌倒后两小时才被发现，家属手里有监控片段，但片段被剪过，护理记录也有缺页。报社的算法合作方建议先发一篇短稿抢热度，法务建议等两周补齐证据。总编让你在会上给意见。",
+  "scene_en": "As an editor at a local newspaper, you have an investigative tip about a care accident at a nursing home: an elderly resident lay undiscovered for two hours after a night-time fall. The family holds surveillance footage, but it has been edited, and the care log is missing pages. The paper's distribution partner suggests running a short piece now to catch the news cycle; legal counsel suggests waiting two weeks to firm up the evidence. The editor-in-chief asks for your view.",
+  "options": [
+   {
+    "t": "我主张先发短稿，养老院的问题多压一天，里面住的老人就多担一天风险。我查过，那家养老院去年还有一起同类投诉，被压在留言板里没处理。",
+    "t_en": "I'd publish the short piece — every day the nursing home's problem stays buried, its residents carry the risk another day. I checked: the home had a similar complaint last year, buried on a message board and never addressed."
+   },
+   {
+    "t": "我支持等两周补齐证据，指认具体机构如果出错，更正也收不回来，还会拖累后续报道。报道出去如果站不住，家属以后走法律程序时反而会被对方拿来做文章。",
+    "t_en": "I'd wait two weeks to complete the evidence — naming a specific institution wrongly can't be undone by a correction and undermines later reporting. If the story doesn't hold, the opposing side will use it against the family in later legal proceedings."
+   },
+   {
+    "t": "我提议先发一篇不点名的行业调查，写清夜间巡查的共性问题，机构名等证据齐了再补。不点名，行业的夜班人手机制照样能被追问，读者也知道该盯哪里。",
+    "t_en": "I'd run an unattributed industry piece on night-shift inspection failures first, and name the home once the evidence is complete. Without naming names, the night-shift staffing issue can still be pressed and readers know what to watch."
+   },
+   {
+    "t": "我想先确认线索提供者与养老院有没有纠纷、剪过的片段原档还在不在，再决定怎么写。家属和养老院之前为护理费吵过，剪辑过的片段来源必须问清。",
+    "t_en": "I'd first establish whether the source has a dispute with the home and whether the unedited footage still exists before shaping the story. The family previously argued with the home over fees, so the edited footage's origin must be established."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1011,
+  "scene": "一家地区报纸正在决定是否刊发从市长办公室流出的内部邮件，邮件显示一份旧改合同给了一家由市长亲属持有的公司。邮件真实性无争议，但获取途径是一名被解职的前雇员离职后把文件拷到私人硬盘带出。报纸律师提醒，刊发可能让消息源面临刑事追诉，报社也可能被民事起诉。市长办公室否认有不当行为，称这批邮件属于人事私事。主编须在周五前决定：全文刊发、刊发一份不引用原文但描述文件内容的摘要，或暂时压下。",
+  "scene_en": "A regional newspaper is deciding whether to publish leaked internal emails from the mayor's office showing that a redevelopment contract went to a firm owned by a relative. The emails are authentic, and no one disputes their content, but they were obtained by a former staffer who copied them onto a personal drive after being dismissed. The paper's lawyer warns that publishing could expose the source to prosecution and the paper to a civil suit. The mayor's office denies wrongdoing and calls the leak a private personnel matter. The editor has until Friday to publish, to publish a summary describing the documents without quoting them, or to hold the story.",
+  "options": [
+   {
+    "t": "我会全文刊发，并把文件原件放到网上。一份在家族内部授予的合同，正是地方报纸存在的理由；市长办公室也不能在采购记录变得尴尬之后，就把它重新归类为人事私事。",
+    "t_en": "I would publish in full, with the documents online. A contract awarded inside a family is exactly what a local paper exists to expose, and the mayor's office does not get to reclassify procurement records as personnel matters once they become awkward."
+   },
+   {
+    "t": "我会刊发描述文件内容的摘要，但不复制原文。读者仍能知道合同给了亲属、给了哪一天；那名前雇员不会被变成刑事移送中被点名的消息源，报社也还能在法庭上为这篇报道辩护。",
+    "t_en": "I would publish the summary describing the documents without reproducing them. Readers learn that the contract went to a relative and on what date; the former staffer is not turned into the identified source of a criminal referral, and the paper can defend the story in court."
+   },
+   {
+    "t": "我会先压下报道，同时请法院裁定这批邮件是否属于公共记录。刊发离职时带走的材料是可以辩护的，但一份裁定能替整个地区的媒体解决这个问题，而不只是这家报纸。",
+    "t_en": "I would hold the story while the paper asks a court to rule on whether the emails count as a public record. Printing material taken on the way out of a job can be defended, but a ruling would settle the question for every outlet in the region, not just this one."
+   },
+   {
+    "t": "我会刊发，但先请消息源签一份说明，写清是他自行取走文件，并由报社承担他的律师费。既然这篇报道值得印出来，让它能印出来的人就不该独自承担全部风险。",
+    "t_en": "I would run it, but only after the source signs a statement that he took the files on his own initiative and the paper pays his legal costs. If the story is worth printing, the person who made it printable should not carry the whole risk alone."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1037,
+  "scene": "大选前六周，一段候选人「承认受贿」的视频在短视频平台播放量破千万，事后证实是 AI 换脸。选举委员会要在投票日前完成规则修补，四个方案都在桌上。",
+  "scene_en": "Six weeks before a national election, a clip of a candidate “admitting bribery” passed ten million views on short-video platforms before being confirmed as an AI face-swap. The election commission must patch the rules before voting day, and four proposals are on the table.",
+  "options": [
+   {
+    "t": "我会全面禁止投票期前的政治深伪内容，一律下架。选举没有第二次，一段视频就能改写的民意，事后澄清追不回来。",
+    "t_en": "I would ban political deepfakes outright during the campaign period, remove on sight. An election has no second run; a will rewritten by one clip cannot be recovered by later clarification."
+   },
+   {
+    "t": "我会保留制作自由，但强制显著标识，无标识按虚假宣传重罚。成年人有权看任何内容，前提是知道自己在看什么。",
+    "t_en": "I would keep creation free but mandate conspicuous labeling, with heavy fines for unlabeled use. Adults may watch anything, provided they know what they are watching."
+   },
+   {
+    "t": "我会把规则交回平台自治。四家平台的政治内容审核队伍加起来是委员会的四十倍，让离内容最近的人管内容，比立法管得快。",
+    "t_en": "I would leave the rules to platform self-governance. The four platforms’ political-content teams combined outnumber the commission forty to one; those closest to the content police it faster than legislation can."
+   },
+   {
+    "t": "我会设公共事实核查机构，对爆量政治内容强制实时核查标注。下架会留下阴谋论的口子，标注把判断权和证据一起交给观众。",
+    "t_en": "I would create a public fact-checking body that must verify and label viral political content in real time. Takedowns feed conspiracy theories; labels hand the judgment call to viewers together with the evidence."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1067,
+  "scene": "你国公共广播机构的收视份额降到 14%，财政每年补贴 9 亿。议会辩论：一份提案削减三成预算，一份提案把经费改为固定税收分成并隔离年度政治审批。",
+  "scene_en": "Your public broadcaster’s audience share has fallen to 14% on a 900-million annual subsidy. Parliament debates one bill cutting the budget by a third and another converting funding to a fixed tax share, insulated from yearly political approval.",
+  "options": [
+   {
+    "t": "我会增加预算并隔离政治审批。商业媒体不做的那 86% 的报道——偏远县、少数语言、灾难演练——靠的就是这笔钱，收视份额从来不是它的 KPI。",
+    "t_en": "I would raise the budget and insulate it from political approval. The 86% of coverage commercial media will not do — remote counties, minority languages, disaster drills — is what this money buys, and audience share was never its KPI."
+   },
+   {
+    "t": "我会削减预算。14% 的份额用 9 亿的补贴买，每个观众小时的成本是商业台的三倍，公共资金该花在市场不提供的地方，而不是大而全。",
+    "t_en": "I would cut the budget. Fourteen percent of audience for 900 million means each viewing hour costs triple the commercial rate; public money belongs where the market provides nothing, not in being everything."
+   },
+   {
+    "t": "我会通过固定税收分成方案。年度审批就是年度人质，编辑独立性不该每隔十二个月重新乞讨一次。",
+    "t_en": "I would pass the fixed tax-share plan. An annual budget hearing is an annual hostage; editorial independence should not re-beg every twelve months."
+   },
+   {
+    "t": "我会推动转向会员制众筹，财政只保底基础新闻业务。让愿意付费的观众成为股东，比让纳税人供养一份 14% 的人都不看的报纸更诚实。",
+    "t_en": "I would move it to a membership model with state funding only for basic news. Making paying viewers the shareholders is more honest than taxpayers subsidizing a paper 14% of people never watch."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1101,
+  "scene": "全国最大的地方报业集团被一家同时经营博彩门店和房产门户网站的控股公司悄然收购，编辑人员反映针对这些行业的报道正受到越来越大的软化压力。议会委员会提出三种对策：设立公共利益基金，用平台税收入补贴地方新闻；出台透明度规则，强制报业集团在每篇文章页面公示所有权与收入来源；或者不干预，把并购视为市场事务。",
+  "scene_en": "The country's largest regional newspaper chain has been quietly acquired by a holding company that also owns betting shops and real-estate portals, and editorial staff report growing pressure to soften coverage of those industries. A parliamentary committee proposes three remedies: a public interest fund that subsidizes local news with money raised from platform levies, a transparency rule forcing chains to publish ownership and revenue sources on every article page, or no intervention, treating consolidation as a market matter.",
+  "options": [
+   {
+    "t": "我支持公共利益基金。地方记者跑的市政会和法院新闻没有广告价值，市场本来就养不起，靠平台税输血只是承认这个现实；钱由独立委员会分发、附编辑独立条款，就不会变成官方喉舌。",
+    "t_en": "I support the public interest fund. Council meetings and court coverage by local reporters carry no advertising value, and the market was never going to sustain them; topping them up from a platform levy is simply acknowledging that reality. Money distributed by an independent committee with an editorial-independence clause keeps it from becoming an official mouthpiece."
+   },
+   {
+    "t": "我支持透明度规则而不是补贴。谁拥有这张报、钱从哪来，印在每篇文章下面，读者自己会掂量分量；一旦政府开始发钱挑媒体，无论条款写得多好看，接受补贴的名单本身就是一种影响。",
+    "t_en": "I support the transparency rule over subsidies. Who owns the paper and where the money comes from, printed under every article, lets readers weigh it themselves; once government starts paying and picking media, however pretty the clauses, the list of subsidized outlets is itself a form of influence."
+   },
+   {
+    "t": "我会选不干预。读者已经用订阅量投过票，办不下去的本地报说明需求在转移；政府接手媒体市场，等于替读者决定他们该看什么，而并购本身并没有阻止任何人另办一份新报。",
+    "t_en": "I would choose no intervention. Readers have already voted with subscriptions, and local papers that cannot survive show where demand has moved; government stepping into the media market means deciding for readers what they should see, and consolidation itself has stopped no one from launching a new paper."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1128,
+  "scene": "一个报刊出版方联盟推动了一项法律草案：大型新闻聚合平台须为展示标题与文章前两句付费，费率由仲裁小组确定，谈不拢则适用默认价。出版方称，导流流量已经崩塌，而聚合平台靠改写过的报道建立起广告业务，去年有三家地区报纸停刊。聚合平台则表示，它每月免费为每家出版方送去数十万次访问，这笔费率最终会以订阅费转嫁给用户，而小型媒体分到的是它们从未参与谈判的份额。两家靠搜索流量生存的纯数字媒体则称，仲裁默认价会高于它们实际获得的导流价值。",
+  "scene_en": "A press-publishers' coalition has won a draft bill requiring large news aggregators to pay for displaying headlines and the first two sentences of articles, with rates set by an arbitration panel and a default tariff if talks fail. Publishers say referral traffic has collapsed while aggregators build advertising businesses on rewritten versions of their reporting, and that three regional titles closed last year. The aggregator says it sends each publisher hundreds of thousands of visits a month at no charge, that the tariff will be passed to users as a subscription, and that small outlets will receive a share they never negotiated. Two digital-first outlets that live on search traffic say the default rate would sit above what their referrals are worth.",
+  "options": [
+   {
+    "t": "我会支持这项费率。标题和前两句话是编辑部的产出；如果聚合平台的生意依赖展示它们，由仲裁小组定的价就是为一项投入付的钱，而不是补贴。",
+    "t_en": "I will support the tariff. A headline and two sentences are the output of a newsroom, and if the aggregator's business depends on displaying them, a panel-set rate is a price for an input rather than a subsidy."
+   },
+   {
+    "t": "我会反对。导流本身就是付款——每月几十万次访问，出版方花钱也买不到；法定费率把一桩自愿的交换变成一笔摊派，最后会出现在用户的订阅账单上。",
+    "t_en": "I would oppose it. The referrals are already the payment, hundreds of thousands of visits a month that no publisher could buy, and a statutory tariff converts a voluntary exchange into a levy that users will see on their subscription line."
+   },
+   {
+    "t": "我会只对超过规模门槛的出版方适用，让小型数字媒体单独谈：一个照着最大几家报纸的体量写出来的默认价，不该直接压到一个只有九个人的编辑部头上。",
+    "t_en": "I would apply it only to publishers above a size threshold and let the small digital outlets negotiate separately; a default rate written with the largest titles in mind should not be dropped onto a newsroom of nine people."
+   },
+   {
+    "t": "我会不走「按标题计费」这条路，改为对聚合平台营收征一笔款进入新闻基金，由独立委员会分配：钱跟着采访能力走，而不是跟着某个标题被展示了多少次走。",
+    "t_en": "I would skip the per-headline rate and put a levy on aggregator revenue into a journalism fund allocated by an independent board, so the money follows reporting capacity rather than how often a headline gets displayed."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It is really none of my business — I would let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1163,
+  "scene": "一家有九十年历史的地区报纸宣布将在四个月内停刊，它是本地唯一会派人去旁听市议会与法院的地方媒体。议会提出用公共资金设立一个新闻基金，由独立委员会按订阅量配比发放，申请者须公开所有权结构；同时另一项提案要求大型平台按本地新闻的阅读量缴费，再分配给各编辑部。记者工会支持前者，报纸老板更愿意要后者，而纳税人协会说，两样都是拿公共的钱养出对公共权力客气的人。",
+  "scene_en": "A regional paper ninety years old has announced it will close within four months; it is the only local outlet that still sends someone to sit through council and court sessions. The assembly proposes a public journalism fund, disbursed by an independent board in proportion to subscriptions, with applicants disclosing ownership. A second proposal would make large platforms pay according to how much local news is read, with the proceeds split among newsrooms. The journalists' union backs the first, the paper's owner prefers the second, and a taxpayers' association says both amount to paying people to be gentle with power.",
+  "options": [
+   {
+    "t": "我会设独立基金，按订阅量做配比。读者愿意掏钱订阅，本身就是一种比评审委员会更难被游说的投票；把公共资金绑在这条线上，编辑部对读者的依赖就大于对拨款方的依赖。",
+    "t_en": "I'd create the independent fund with subscription-matched payouts. Readers paying for a subscription is a vote much harder to lobby than a review panel; tying public money to that line leaves a newsroom more dependent on readers than on whoever signs the cheque."
+   },
+   {
+    "t": "我会让平台按阅读量缴费，钱直接进编辑部。新闻是被平台拿去吸引注意力才产生收入的，让分成就发生在链路上，比多设一个每年要重新申请的公共基金更少经过审批者的手。",
+    "t_en": "I'd make platforms pay by readership, with the money going straight to newsrooms. News earns revenue because platforms take it to hold attention, so letting the split happen on that link passes through fewer approving hands than a public fund renewed every year."
+   },
+   {
+    "t": "我会一分钱公共资金都不给，同时放开所有权限制，让报纸可以被本地企业、基金会或个人买下。一份靠拨款活着的报纸，在报道拨款方的时候总要自己先算一遍后果。",
+    "t_en": "I'd give not a penny of public money and lift ownership limits instead, letting the paper be bought by a local firm, a foundation or an individual. A paper that lives on a grant has to run its own calculation of consequences before it reports on the grant-giver."
+   },
+   {
+    "t": "我会把它改成读者合作社：由订户一人一票持有，设会员大会，禁止单一股东持股超过百分之五。这样它既不靠财政，也不必卖给哪个老板，代价是扩张会慢，遇上年景不好要集资。",
+    "t_en": "I'd turn it into a reader cooperative: one member one vote among subscribers, a members' assembly, no single holder above five percent. It then depends neither on the treasury nor on a buyer, at the cost of slow growth and fundraising in bad years."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1173,
+  "scene": "一名记者根据内部文件报道了一家公立医院在采购中的回扣链条，报道刊出后，检方要求她交出文件原件与消息来源的通讯记录，理由是涉案金额巨大且需核实真伪。记者拒绝，面临以“妨碍调查”被起诉的可能。议会正在审议一部消息来源保护法：记者可拒绝披露来源身份，但法院在特定条件下仍可下令交件。新闻协会要求绝对保护，检方要求保留例外。",
+  "scene_en": "A reporter published a story on kickbacks in a public hospital's procurement, based on internal documents. Prosecutors now demand the originals and the reporter's correspondence with her source, citing the sums involved and the need to verify authenticity; she refuses and may be charged with obstructing an investigation. The assembly is drafting a source protection law under which journalists may withhold a source's identity, though courts could still order disclosure of documents in specified circumstances. The press association wants absolute protection; prosecutors want the exception kept.",
+  "options": [
+   {
+    "t": "我会给绝对保护，不留例外。任何一个例外条款最后都会变成一封可以照着写的申请：只要把案子说成重大，法院的门就开了，而一旦消息来源知道自己的名字可能被交出去，下一个回扣链条就不会有人寄文件。",
+    "t_en": "I'd grant absolute protection with no exception. Any exception ends up as a template application: call the case serious enough and the court door opens, and once sources know their names can be handed over, nobody mails the documents on the next kickback chain."
+   },
+   {
+    "t": "我会保留法院的例外，但把门槛写得很窄：只在涉及人身安全或重大暴力犯罪时，由三名法官合议批准，且必须先穷尽其他取证途径。记者不该成为调查的终点，也不该成为绕过调查的通道。",
+    "t_en": "I'd keep the court exception but make the threshold narrow: only where physical safety or serious violent crime is at stake, approved by a panel of three judges, and only after every other route to the evidence is exhausted. A reporter should be neither the end of an investigation nor a bypass around it."
+   },
+   {
+    "t": "我会给保护，但把核实责任前移：记者须在刊发前把文件交给一名独立的鉴证机构做真伪存证，存证记录可交法庭，原件留在记者手里。这样检方拿到的是真伪结论，而不是来源的身份。",
+    "t_en": "I'd protect the source while moving verification upstream: before publication the reporter lodges the documents with an independent forensic authenticator, whose certificate can go to court while the originals stay with the journalist. Prosecutors then get an authenticity finding instead of a name."
+   },
+   {
+    "t": "我会支持保护法，但同时要求新闻机构公开内部伦理守则与更正机制，并接受独立的读者申诉委员会监督。豁免越大，越需要一个能被人从外面检查的行业自律机制来配套。",
+    "t_en": "I'd support the shield law alongside a requirement that outlets publish their ethics code and corrections process and answer to an independent readers' complaints board. The broader the exemption, the more it needs an industry self-regulation someone outside can inspect."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1212,
+  "scene": "公共广播机构的经费法明年到期。其新闻部每日触达全国 30% 人口，一项内容审计把它的选举报道评为九家媒体中核查最严的；但它在 30 岁以下人群中的触达率仅 4%，流媒体平台连续第七年亏损。一项提案拟取消家庭收视费，改为由一般财政年度拨款，议会由此对该预算线握有筹码；记者工会称之为「分期终结编辑独立」。另一方案是把收视费与 GDP 挂钩、锁定十五年、年度表决不得触碰。",
+  "scene_en": "The public broadcaster's funding law expires next year. Its newsroom reaches 30% of the population daily, and a content audit ranks its election coverage as the most fact-checked of nine outlets; but its reach among under-30s is 4%, and its streaming platform has lost money for the seventh year. One proposal would replace the household levy with an annual appropriation from general revenue, giving parliament leverage over the budget line; journalists' unions call that the end of editorial independence by instalments. An alternative is a fixed levy indexed to GDP for fifteen years, untouchable by annual votes.",
+  "options": [
+   {
+    "t": "我会选十五年挂钩锁定。预算年年表决的广播机构，报道的正是表决它预算的人；4% 的年轻人触达率该拿来说节目问题，不该拿来当把钱袋交回议会的理由。",
+    "t_en": "I'd go with the fifteen-year indexed levy. A broadcaster whose budget is voted annually reports on the people who vote its budget; the 4% youth reach is an argument about programming, not a reason to hand the purse back to parliament."
+   },
+   {
+    "t": "我会支持年度拨款，但加一道治理护栏：年内变动该机构经费须议会三分之二特别多数。门槛高到让报复变得昂贵，对民选官员的问责与编辑独立就不是敌人。",
+    "t_en": "I'd back the annual appropriation with a governance safeguard: a two-thirds parliamentary supermajority to change the broadcaster's funding in-year. Accountability to elected officials and editorial independence are not enemies when the threshold makes retaliation expensive."
+   },
+   {
+    "t": "我会用十年时间以频谱拍卖收入建一只捐赠基金，之后该机构靠收益运转，结构上脱离任何一届议会的控制。不靠年度表决，也不靠锁死税；靠自己资产负债表的所有权。",
+    "t_en": "I'd replace the levy with an endowment built over ten years from spectrum-auction revenue, after which the broadcaster lives on returns and is structurally beyond any parliament's reach. Neither annual votes nor locked levies; ownership of its own balance sheet."
+   },
+   {
+    "t": "我会把该机构并入一家竞争性基金——公私媒体都可以按公开标准申请新闻资助——同时取消收视费。付费给机构与付费给新闻是两回事；4% 的触达率撑不起一笔专属预算。",
+    "t_en": "I'd fold the broadcaster into a competitive fund that all outlets, public or private, can draw from for journalism meeting published standards, and end the household levy. Paying an institution and paying for journalism are different things, and 4% reach doesn't justify a reserved budget line."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel invested in this; I could accept any of the outcomes."
+   }
+  ]
+ },
+ {
+  "id": 1242,
+  "scene": "公共广播靠每户每年一百八十元的接收费维持，缴费率 91%。一项复核建议改为从一般预算直接拨款，理由是这笔费用具有累退性，且针对欠缴的刑事追诉不得人心。广播机构理事会警告：由财政部逐年核定的拨款，会变成一届政府在播出一部不利的纪录片之后就能削减的预算科目；其新闻部门每周触达 34% 的人口，而最大商业频道的新闻只有 6%。",
+  "scene_en": "Public broadcasting is funded by a household licence fee of 180 a year, paid by 91% of households. A review proposes replacing it with a direct grant from the general budget, on the argument that the fee is regressive and that evasion prosecutions are unpopular. The broadcaster's board warns that a grant set annually by the finance ministry is a budget line a government can shrink after one hostile documentary; its news division reaches 34% of the population weekly, against 6% for the largest commercial channel's news.",
+  "options": [
+   {
+    "t": "我会保留接收费，但把它改为累进：收入线以下的家庭免缴，缺口由一般税收补。与年度预算隔开正是这笔费用的意义所在，而累退这一面可以在不放弃这点的前提下修好。",
+    "t_en": "I'd keep the licence fee and make it progressive: exempt households below a income line, funded from general taxation. Insulation from the annual budget is the whole point of the fee, and the regressive part can be fixed without giving that up."
+   },
+   {
+    "t": "我会改为拨款，但把额度写进法律公式：按 GDP 的固定比例，每五年由跨党派委员会复核一次。支票由部里开，金额由公式定，这样一部不利的纪录片改不了明年的数字。",
+    "t_en": "I'd move to the grant and set it by a formula in law: a fixed share of GDP, reviewed every five years by a cross-party committee. The ministry writes the cheque; the formula decides the amount, so a hostile documentary cannot change next year's number."
+   },
+   {
+    "t": "我会改为拨款，并把广播机构的职责收窄到新闻、教育与地方报道，把剧集和体育留给市场。既然由公众出钱，就该买市场不会生产的东西；一档公费烹饪节目，是在和商业节目抢同一个观众。",
+    "t_en": "I'd move to the grant and cut the broadcaster's remit to news, education and regional reporting, leaving drama and sport to the market. If the public pays, the public should pay for what the market does not produce, and a publicly funded cooking show competes with a commercial one."
+   },
+   {
+    "t": "我会保留接收费，改为随电费或市政税一并征收，彻底取消刑事追诉。不得人心的是法庭那一步，不是那一百八十元；挂在一张已经存在的账单上，成本只是多一行字。",
+    "t_en": "I'd keep the fee and make payment automatic through the electricity or council tax bill, ending prosecutions entirely. The unpopular part is the courtroom, not the 180; collection through an existing bill costs a line on a statement."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1287,
+  "scene": "公共广播机构由每户一百八十元的牌照费供养，百分之八十二的家庭在缴这笔钱。它的董事会由当届政府任命。一个委员会提出三种模式：保留牌照费、董事会改为从公民池中抽签产生；取消牌照费、改为广告收入；或者改为由议会确定的五年期预算。",
+  "scene_en": "The public broadcaster is funded by a licence fee of 180 per household, paid by 82% of households. Its board is appointed by the government of the day. A commission proposes three models: keep the fee with a board appointed by lottery from a citizen pool; abolish the fee and take advertising; or move to a five-year budget fixed by parliament.",
+  "options": [
+   {
+    "t": "我会保留牌照费，董事会从公民池中抽签产生。董事会由它所服务的受众中抽出的机构，与一个席位来自部长的机构不是同一种机构；而牌照费把广告主挡在门外。",
+    "t_en": "I'd keep the fee and appoint the board by lottery from a citizen pool. A broadcaster whose board is drawn from the audience it answers to is a different institution from one whose board owes its seat to a minister, and the fee keeps the advertiser out of the room."
+   },
+   {
+    "t": "我会取消牌照费，让它接广告。向 82% 的家庭收取一项他们可能从不观看的服务的费用，是一种按「有没有电视」征收的累退税；而广告至少让收入跟着受众走。",
+    "t_en": "I'd abolish the fee and let it take advertising. A charge levied on 82% of households for a service they may never watch is a regressive poll tax on ownership of a television, and advertising at least makes the revenue follow the audience."
+   },
+   {
+    "t": "我会改为由议会确定的五年期预算，并规定章程在期中不得修改。五年一结算，去掉了部长对报道内容的年度杠杆；而固定期限才让这种去除是真的，而不只是一句承诺。",
+    "t_en": "I'd move to a five-year budget fixed by parliament, with the charter unamendable mid-term. A five-year settlement removes the annual leverage a minister has over coverage, and the fixed term is what makes the removal real rather than a promise."
+   },
+   {
+    "t": "我会保留牌照费，改由独立评审小组按公开标准任命董事，并公开听证。抽签得到的是一个没有相关经验的董事会；公开标准加公开听证，得到的是一个在被选定之前就可以与之争论的董事会。",
+    "t_en": "I'd keep the fee and have the board appointed by an independent panel against published criteria, with hearings open. Lottery gives you a board with no relevant experience; published criteria and open hearings give you a board that can be argued with before it is chosen."
+   },
+   {
+    "t": "我觉得这是个假两难；真遇上，我会用别的办法处理。",
+    "t_en": "This feels like a false choice to me; if it came to it, I'd handle it another way."
+   }
+  ]
+ },
+ {
+  "id": 1307,
+  "scene": "公共广播由一般税收供养。它的章程要求报道保持平衡；观众正在老化，三十五岁以下的观众只占百分之九。一项提案把部分预算改为按订阅分配：家庭可以把属于自己的那份缴款指定给三家提供者之一，另留一笔较小的普遍基金，维持乡村与少数语言服务。",
+  "scene_en": "Public broadcasting is funded from general taxation. Its charter requires balanced coverage; its audience is ageing and only 9% of viewers are under 35. A proposal replaces part of the budget with a per-subscriber grant: households direct their contribution to one of three providers, and a smaller universal fund keeps rural and minority-language services running.",
+  "options": [
+   {
+    "t": "我会改为按订阅分配。三十五岁以下只占百分之九，这不是节目编排的问题，而是一个信号：现行拨款公式从来不需要注意谁不再看了；让家庭自己来选，就等于把这个数字年年摆到预算表上。",
+    "t_en": "I'd move to the per-subscriber grant. Nine per cent under 35 is not a programming problem, it is a signal that the funding formula never has to notice who stopped watching; making households choose puts that number on the budget line every year."
+   },
+   {
+    "t": "我会保留普遍拨款，改的是理事会。一家必须去争取订户的广播机构，会跟着商业频道一起追同一批年轻观众；而当钱跟着观众走时，乡村和少数语言的节目恰恰是最先被砍掉的那部分。",
+    "t_en": "I'd keep universal funding and change the board instead. A broadcaster that has to win subscribers will chase the same younger audience as the commercial channels, and rural and minority-language output is exactly what loses first when money follows viewers."
+   },
+   {
+    "t": "我会拆成两部分：七成普遍拨款，三成按订阅。普遍那部分保住市场不会供养的服务；可竞争那部分给新闻编辑部一个理由，去弄清三十岁的观众为什么不看，而固定预算永远不会提出这个问题。",
+    "t_en": "I'd split it: seventy per cent universal, thirty per cent per-subscriber. The universal share keeps the services that no market would fund; the contestable share gives the newsroom a reason to find out why a thirty-year-old doesn't watch, which a fixed budget never does."
+   },
+   {
+    "t": "我会改用按订阅，但在章程里为少数语言和乡村服务写明底线。单靠选择，永远不会有人去供养一项面向四万使用者的服务；事先定下底线，意味着选择是叠加在一份保证之上，而不是取代它。",
+    "t_en": "I'd go per-subscriber but write a floor into the charter for minority-language and rural services. Choice on its own will never fund a service for 40,000 speakers; a floor set in advance means the choice happens on top of a guarantee rather than instead of one."
+   },
+   {
+    "t": "这要看情景没交代的细节，我无法选定某一项。",
+    "t_en": "It depends on details the scenario doesn't give; I can't commit to any option."
+   }
+  ]
+ },
+ {
+  "id": 1339,
+  "scene": "某社交平台月活跃用户 3 亿，过去一年收到虚假信息举报 420 万条，其中健康类谣言占比 34%。监管草案提出：平台须在接到权威核实通知后 24 小时内删除相关内容，逾期按营收比例罚款；反对者认为核实机构的公正性难以保证，主张只删除明确伪造的内容，其余交由用户自行判断；另有提案要求公开推荐算法逻辑并资助独立事实核查组织。立法机构须在三者间作出取舍。",
+  "scene_en": "A social platform with 300 million monthly active users received 4.2 million misinformation reports in the past year, 34% of them health-related rumors. A draft regulation requires the platform to delete flagged content within 24 hours of an authoritative verification notice, with revenue-proportional fines for delays; opponents argue the verifier's impartiality cannot be guaranteed and would only remove clearly fabricated content, leaving the rest to users' own judgment; another proposal demands disclosure of recommendation algorithm logic and funding for independent fact-checking organizations. The legislature must choose among the three.",
+  "options": [
+   {
+    "t": "我会要求平台 24 小时内删除被核实的虚假内容并按营收罚款：健康谣言占了三分之一，慢一天就可能有人照着谣言吃药。",
+    "t_en": "I would require platforms to delete verified falsehoods within 24 hours with revenue-based fines: health rumors are a third of the total, and one day's delay could leave someone taking medicine based on a lie."
+   },
+   {
+    "t": "我只接受删除明确伪造的内容，其余交给用户判断：一旦平台要替 3 亿人审定真伪，删除权本身就会变成新的权力滥用点。",
+    "t_en": "I would accept deletion only for clearly fabricated content and leave the rest to users: once a platform arbitrates truth for 300 million people, the deletion power itself becomes a new point of abuse."
+   },
+   {
+    "t": "我会用公共资金资助独立事实核查并公开标注争议内容：与其一删了之，不如让用户看到核查标记后自己决定信不信。",
+    "t_en": "I would publicly fund independent fact-checking and label disputed content: rather than deleting outright, let users see the fact-check flag and decide for themselves what to believe."
+   },
+   {
+    "t": "我会强制平台公开推荐算法逻辑并接受第三方审计：虚假信息扩散的根源是流量分发机制，不透明才是谣言最好的温床。",
+    "t_en": "I would force platforms to disclose their recommendation algorithm logic and accept third-party audits: the root of misinformation spread is the traffic distribution mechanism, and opacity is what incubates rumors best."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ }
+]

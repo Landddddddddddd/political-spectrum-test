@@ -1,0 +1,1197 @@
+[
+ {
+  "id": 191,
+  "scene": "养老金池子快见底，决策者在“提高缴费、划国资、转个人账户、延退”之间反复权衡，每动一项都牵动一代人。",
+  "scene_en": "The pension pool is about to run out, and policymakers have repeatedly weighed between \"increasing contributions, transferring state assets, transferring personal accounts, and retreating\", each of which affects a generation.",
+  "options": [
+   {
+    "t": "我支持适当提高缴费率，池子要续上、当代人得共同扛。",
+    "t_en": "I support an appropriate increase in the contribution rate, the pool should be continued, and the contemporary people must carry it together."
+   },
+   {
+    "t": "我主张把部分国资收益划进养老池，这是上一代积累、本就该反哺。",
+    "t_en": "I advocate that some of the state-owned capital gains be allocated to the pension pool, which is the accumulation of the previous generation and should be reversed."
+   },
+   {
+    "t": "我倾向更多转入个人账户、自己存自己用，权责清晰。",
+    "t_en": "I tend to transfer more to personal accounts, save for myself, and have clear responsibilities."
+   },
+   {
+    "t": "我认为延迟退休能减负又多缴，是一举两得的现实解。",
+    "t_en": "I think that delayed retirement can reduce the burden and overpay, which is a realistic understanding of one-two gains."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 192,
+  "scene": "经济下行，失业的人变多，失业金发高还是发低吵开了：高了保生活却怕人不找工作，低了逼就业却让人熬不住。",
+  "scene_en": "The economy is down, the number of unemployed people has increased, and the number of unemployed blondes is still low and noisy: they are afraid of not looking for work when their life is high and they are afraid of not looking for work when their employment is low, but they can't keep up.",
+  "options": [
+   {
+    "t": "我认为失业金该够人基本体面生活，落难时社会得托住底。",
+    "t_en": "I think that unemployment benefits should be enough for people to live a basic and decent life, and society must hold the bottom when it falls."
+   },
+   {
+    "t": "我主张失业金低一点，保留找工作的动力，太高反而养懒。",
+    "t_en": "I advocate lower unemployment benefits, retain the motivation to look for work, too high but lazy."
+   },
+   {
+    "t": "我支持按原薪资一定比例发，收入高时多缴、失业时多补，更公平。",
+    "t_en": "I support paying a certain proportion of the original salary, overpaying when the income is high, and supplementing when unemployed, which is more equitable."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 193,
+  "scene": "一位重度残障者每月开销远超常人，家庭不堪重负，补贴该给多少、是不是该普惠，引发讨论。",
+  "scene_en": "A severely disabled person's monthly expenses are far more than normal, and his family is overwhelmed. How much subsidy should be given and whether it should be included triggered discussion.",
+  "options": [
+   {
+    "t": "我认为残障补贴该充足且普惠，身体不便不是个人的错，社会得兜住。",
+    "t_en": "I think that the disability allowance should be sufficient and inclusive, and the inconvenience is not the fault of the individual, and the society has to hold back."
+   },
+   {
+    "t": "我主张给基本保障就行，资源有限、不能无上限，也得讲可持续。",
+    "t_en": "I advocate basic security, limited resources, not unlimited, but also sustainable."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 194,
+  "scene": "社保基金是收归全国统筹、还是留给地方、还是以个人账户为主，各地收支不均，模式之争背后是“钱怎么统”。",
+  "scene_en": "Whether the social security fund is integrated into the country, left to the local area, or dominated by personal accounts, the income and expenditure are uneven everywhere. Behind the dispute over the model is \"how to unify the money\".",
+  "options": [
+   {
+    "t": "我支持全国统筹，富省帮穷省、pool风险，制度才稳。",
+    "t_en": "I support the overall planning of the whole country. Rich provinces help poor provinces and pool risks, and the system is only stable."
+   },
+   {
+    "t": "我主张留给地方自管，各地情况不同，自己最清楚自己。",
+    "t_en": "I advocate leaving it to the local self-management. The situation is different in different places, and I know myself best."
+   },
+   {
+    "t": "我倾向以个人账户为主，自己缴自己用、产权在自己手里。",
+    "t_en": "I tend to focus on personal accounts, and pay for my own use and property rights in my own hands."
+   },
+   {
+    "t": "我认为统筹加个人账户的混合最稳，互济和激励都顾到。",
+    "t_en": "I think the mix of co-ordination plus personal accounts is the most stable, with mutual aid and incentives in mind."
+   },
+   {
+    "t": "我支持在基本盘之外用商业保险补充，多层次才扛得住。",
+    "t_en": "I support supplementing with commercial insurance outside the basic market, which can be handled on multiple levels."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 195,
+  "scene": "一片贫困山区要脱贫，是直接发钱、还是上产业、还是教技能、还是兜底低保，四种路子各有拥趸。",
+  "scene_en": "If a poor mountainous area needs to be lifted out of poverty, whether it is to directly send money, go to industry, teach skills, or have a low guarantee, there are fans in each of the four ways.",
+  "options": [
+   {
+    "t": "我支持直接发现金给穷人，他们最知道自己缺什么，尊严也在选择权里。",
+    "t_en": "I support the direct discovery of gold to the poor, who know best what they lack and whose dignity is in their choices."
+   },
+   {
+    "t": "我认为上产业、造血式扶贫最持久，给人饭碗比给钱管用。",
+    "t_en": "I think that the upper industry and hematopoietic poverty alleviation are the most lasting, and it is more useful to give people jobs than money."
+   },
+   {
+    "t": "我主张投教育、教技能，把人自己的能力建起来，断穷根。",
+    "t_en": "I advocate investing in education, teaching skills, raising people's own abilities, and eliminating the roots of poverty."
+   },
+   {
+    "t": "我支持对最弱的一层直接兜底低保，保命的钱不能省。",
+    "t_en": "I support the direct protection of the weakest layer, and the money for life preservation cannot be saved."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 196,
+  "scene": "政府想给有孩子的家庭发钱减负，是普发、按收入发、还是折成服务发，方案之争关乎公平和效率。",
+  "scene_en": "The government wants to give families with children money to reduce their burdens, whether it is universal, according to income, or converted into service. The dispute over the program is about fairness and efficiency.",
+  "options": [
+   {
+    "t": "我支持儿童津贴普发，养孩子是社会共同的事，不分贫富都该帮。",
+    "t_en": "I support the universal payment of child allowances. Raising children is a common thing in society, and everyone should help regardless of whether they are rich or poor."
+   },
+   {
+    "t": "我主张按家庭收入发，钱花在真正困难的孩子身上才值。",
+    "t_en": "I advocate paying according to family income, and spending money on really difficult children is worth it."
+   },
+   {
+    "t": "我认为不发现金、改提供托育教育等服务，更防挪用也更对症。",
+    "t_en": "I think that it is better to prevent misappropriation and be more symptomatic if no gold is found and services such as childcare and education are provided instead."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 197,
+  "scene": "企业喊社保费太重、员工怕待遇降，缴费率降不降、怎么降，各方拉锯：企业活下去和百姓晚年都得顾。",
+  "scene_en": "Enterprises shouted that the social insurance premiums were too heavy, employees feared that the treatment would be reduced, the payment rate would not drop, how to drop, and all parties saw that the enterprise would survive and the people would have to take care of it in their old age.",
+  "options": [
+   {
+    "t": "我认为该降费率给企业减负，企业活了、就业和税基才保得住。",
+    "t_en": "I think that the reduction rate reduces the burden on the enterprise, and the enterprise is alive, and the employment and tax base can be maintained."
+   },
+   {
+    "t": "我主张费率稳住、先保住大家将来的待遇，降了眼前苦了老后。",
+    "t_en": "I advocate that the rate should be stabilized and that everyone's future treatment should be preserved first, which reduces the current suffering of the elderly."
+   },
+   {
+    "t": "我支持按收入分档、富人高费率穷人低，调节式更公平。",
+    "t_en": "I support income stratification, higher rates for the rich, lower rates for the poor, and fairer regulation."
+   },
+   {
+    "t": "我倾向统一比例，简单透明、人人一个标准最不惹争议。",
+    "t_en": "I prefer unified proportions, simple and transparent, and one standard for everyone is the least controversial."
+   },
+   {
+    "t": "我认为该给个人灵活自选档位，愿意多缴多拿自己定。",
+    "t_en": "I think it is time to give individuals the flexibility to choose their own gear, and be willing to pay more and decide for themselves."
+   },
+   {
+    "t": "我对费率高低没啥偏好，只要别悄悄挪用我的钱就行。",
+    "t_en": "I don't have a preference for high or low rates, as long as I don't quietly misappropriate my money."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 198,
+  "scene": "低保名单里被发现有开豪车却领补助的，是严查还是宽进，社区在“防骗保”和“别漏掉真穷人”间为难。",
+  "scene_en": "In the low insurance list, it was found that there was a luxury car driving but receiving subsidies. Whether it was strict inspection or broad access, the community was embarrassed between \"anti-fraud insurance\" and \"don't miss the real poor\".",
+  "options": [
+   {
+    "t": "我支持严格、动态地核查，骗保的清出去、池子才留给该帮的人。",
+    "t_en": "I support strict and dynamic verification, and it is only for the people of the gang that the cheating insurance is cleared out and the pool is left."
+   },
+   {
+    "t": "我主张宽进保底，宁可多覆盖也别漏掉真困难的，错一点比漏一个代价小。",
+    "t_en": "I advocate wide access to guarantee, preferring to cover more than miss. It is really difficult to miss, and the cost of missing a little is less than the cost of missing one."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 199,
+  "scene": "基本养老不够花，政府想鼓励大家买商业养老险，是税优引、还是公为主、还是自己买、还是强制第二支柱，路子不一。",
+  "scene_en": "The basic pension is not enough. The government wants to encourage everyone to buy commercial pension insurance. Whether it is tax preferential, the principals are the mainstay, buy it by themselves, or force the second pillar, the path is different.",
+  "options": [
+   {
+    "t": "我支持用税收优惠鼓励买商业养老险，撬动个人给自己存。",
+    "t_en": "I support the use of tax incentives to encourage the purchase of commercial pension insurance and encourage individuals to save for themselves."
+   },
+   {
+    "t": "我认为以公共养老为主、私人险作补充，兜底还得靠公家。",
+    "t_en": "I think that with public old-age care as the mainstay and private insurance as the supplement, we still have to rely on the public."
+   },
+   {
+    "t": "我倾向个人自己买、自己规划，别指望谁来安排晚年。",
+    "t_en": "I tend to buy and plan by myself, don't expect someone to arrange my later life."
+   },
+   {
+    "t": "我主张强制建第二支柱，像公积金一样人人缴，老了才真有双保险。",
+    "t_en": "I advocate the compulsory construction of the second pillar. Like the provident fund, everyone pays, and only when they are old can they really have double insurance."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 200,
+  "scene": "老龄化加剧，养老医保长期吃紧，怎么让制度可持续：扩面增收、控支出、还是多元筹资，三派各有账本。",
+  "scene_en": "Aging has intensified, and pension and medical insurance have been tight for a long time. How to make the system sustainable: expanding income, controlling expenditure, or diversifying financing, the three schools have their own ledgers.",
+  "options": [
+   {
+    "t": "我支持把更多人纳进制度、做大蛋糕，缴费基数广了才撑得久。",
+    "t_en": "I support including more people into the system and making the cake bigger, and the payment base is broad enough to last for a long time."
+   },
+   {
+    "t": "我认为该控支出、提质效，钱花在刀刃上、别铺张。",
+    "t_en": "I think the control of spending, quality and efficiency, money spent on the blade, do not spread."
+   },
+   {
+    "t": "我主张多元筹资，政府、企业、个人、市场一起扛，单一来源太脆。",
+    "t_en": "I advocate diversified financing. The government, enterprises, individuals, and the market shoulder it together. A single source is too fragile."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 366,
+  "scene": "有专家提议给每位居民发一笔无条件基本生活金，钱来自统一税收。支持者说托底，反对者说养懒人。",
+  "scene_en": "Some experts propose to give each resident an unconditional basic living money, which comes from a unified tax. Supporters say Teddy, opponents say lazy.",
+  "options": [
+   {
+    "t": "我支持发放，底线安全让人敢试错。",
+    "t_en": "I support distribution, and bottom-line safety makes people dare to try and make mistakes."
+   },
+   {
+    "t": "我反对，白给会削弱干活动力。",
+    "t_en": "I object. White giving will weaken stem activity."
+   },
+   {
+    "t": "我支持只给真正困难者而非人人有。",
+    "t_en": "I support giving only to those who are truly in need, not everyone."
+   },
+   {
+    "t": "我主张先小范围试点再扩。",
+    "t_en": "I advocate a small-scale pilot before expanding."
+   },
+   {
+    "t": "我认为该由社区评议发放对象。",
+    "t_en": "I think it's up to the community to decide who to send it to."
+   },
+   {
+    "t": "我担心税收转嫁最终还是普通人扛。",
+    "t_en": "I am worried that the tax transfer will eventually be borne by ordinary people."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 367,
+  "scene": "养老金讨论是由全市统收统支，还是留在各区自管。统则均衡，分则灵活，两类居民各有算盘。",
+  "scene_en": "Pension discussions are governed by the city's revenue collection and expenditure, or remain under the control of each district. The system is balanced, the rules are flexible, and each of the two types of residents has an abacus.",
+  "options": [
+   {
+    "t": "我支持全市统筹，富区帮穷区。",
+    "t_en": "I support the city's overall planning, rich areas and poor areas."
+   },
+   {
+    "t": "我支持各区自管，自己的钱自己定。",
+    "t_en": "I support the autonomy of each district, and I decide my own money."
+   },
+   {
+    "t": "我主张设最低统一、之上可自选。",
+    "t_en": "I advocate for a minimum unity, above which you can choose."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 368,
+  "scene": "失业救济该发多久引发争论：长一点给人缓冲，短一点促人找工作，也省公共开支。",
+  "scene_en": "How long unemployment relief should be caused by the debate: longer to give people a cushion, shorter to promote people to find work, but also to save public spending.",
+  "options": [
+   {
+    "t": "我支持延长，让人找到合适的而非将就。",
+    "t_en": "I support lengthening so that people find the right one, not the right one."
+   },
+   {
+    "t": "我支持缩短，久领易生依赖。",
+    "t_en": "I support shortening, and I can rely on it for a long time."
+   },
+   {
+    "t": "我主张按缴费年限长短浮动。",
+    "t_en": "I advocate fluctuating according to the length of the payment period."
+   },
+   {
+    "t": "我支持配职业培训而非纯发钱。",
+    "t_en": "I support vocational training rather than pure money."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 467,
+  "scene": "失业救济金的领取条件正在修订。一种意见是无条件按月发放，另一种是必须定期提交求职记录并参加培训，否则停发。",
+  "scene_en": "The conditions for receiving unemployment benefits are being revised. One view is that payments should go out monthly with no strings attached. The other is that recipients must regularly submit a record of job applications and attend training, or the payments stop. Officials point out that the current system already requires paperwork many people fail to complete, and that the people most likely to be cut off are those who find the forms hardest to navigate.",
+  "options": [
+   {
+    "t": "我支持无条件发放，附加一堆证明只会把最需要的人挡在门外。",
+    "t_en": "I support unconditional payments. Piling on paperwork just shuts out the people who need it most."
+   },
+   {
+    "t": "我支持附带求职与培训义务，公共资金要有对应的努力。",
+    "t_en": "I support attaching job search and training obligations. Public money should come with a corresponding effort."
+   },
+   {
+    "t": "我支持基础部分无条件发，额外部分由社区互助基金按实际困难追加。",
+    "t_en": "I support paying the basic part unconditionally, with a community mutual-aid fund topping it up according to actual hardship."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 468,
+  "scene": "养老金制度改革方案争论不下：是严格按缴费多少领取，还是设置保底并压缩差距，抑或更多依靠家庭和个人账户。",
+  "scene_en": "The pension reform is stuck: pay out strictly in proportion to contributions, set a floor and compress the gap, or lean more on families and individual accounts.",
+  "options": [
+   {
+    "t": "我支持多缴多得，缴得多的人拿得多才谈得上公平。",
+    "t_en": "I support getting out what you paid in. It is only fair that those who contribute more receive more."
+   },
+   {
+    "t": "我支持设保底并压缩上下差距，老年阶段的体面不该差出几十倍。",
+    "t_en": "I support a floor and a narrower gap. Dignity in old age should not differ by a factor of tens."
+   },
+   {
+    "t": "我认为应以家庭赡养为主、公共资金只兜最底层，这样负担才可持续。",
+    "t_en": "I think family support should be the mainstay and public money should cover only the very bottom. That is what makes the burden sustainable."
+   },
+   {
+    "t": "我支持完全个人账户自主投资，盈亏自己承担，也别指望别人。",
+    "t_en": "I support fully individual accounts with self-directed investment. You bear your own gains and losses, and expect nothing from anyone else."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 469,
+  "scene": "一栋老商务楼没有无障碍通道，改造需要一笔不小的费用。业主说租户里没人需要，需要的人则说正因为进不去所以才没人来。",
+  "scene_en": "An old office building has no step-free access at all. Retrofitting a ramp or a lift would cost a substantial sum, and the owner says none of the current tenants need one, so there is no case for spending it. The answer comes back that nobody in a wheelchair has ever moved in precisely because the building cannot be entered, and that the absence of demand is being used as proof that demand does not exist.",
+  "options": [
+   {
+    "t": "我支持由公共财政统一出资改造，通行权不该由是否有人提出来决定。",
+    "t_en": "I support public funds covering the retrofit. Whether people can get in should not depend on whether someone happens to have asked for it."
+   },
+   {
+    "t": "我支持强制业主限期达标并自行承担费用，这本来就是建筑的基本条件。",
+    "t_en": "I support obliging the owner to meet the standard by a deadline and pay for it. Step-free access is a basic condition of a building, not an optional upgrade."
+   },
+   {
+    "t": "我支持由业主与使用者协商分担，公共资金补贴一部分。",
+    "t_en": "I support the owner and the users agreeing how to split the cost, with public funds covering part of it."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 511,
+  "scene": "你所在的城市正在试点改革：原本「全民普发、人人有份」的月度现金补贴，将被改为「只有收入低于门槛的家庭才能申领」的定向补助。支持者称这样能省下预算、把钱集中给最需要的人；反对者认为门槛审查会羞辱领取者、制造「贫困陷阱」，而且行政成本不低。你是社区服务站的工作人员，需要在居民说明会上解释这项改革并收集意见。",
+  "scene_en": "Your city is piloting a reform: a monthly cash benefit that was once universal—paid to everyone equally—is being converted into a targeted subsidy that only households below an income threshold can apply for. Supporters say this saves budget and concentrates money on those who need it most; opponents argue that means-testing humiliates recipients, creates a 'poverty trap,' and carries high administrative costs. You are a community service worker who must explain the reform and collect opinions at a residents' meeting.",
+  "options": [
+   {
+    "t": "我会支持定向补助：有限的公共资金应当精准流向最困难的家庭，而不是给高收入家庭发同样多的钱，普发其实是在变相补贴富人。",
+    "t_en": "I will support the targeted subsidy: limited public funds should flow precisely to the households in greatest need, rather than paying the same amount to high-income families—universal payments effectively subsidize the rich."
+   },
+   {
+    "t": "我会反对取消普发：全民平等领取是社会保障的尊严底线，任何审查都会把人分成三六九等，还可能因为标准设定不当而漏掉真正困难的人。",
+    "t_en": "I will oppose scrapping the universal benefit: everyone receiving it equally is the baseline of dignity in social security. Any means-testing sorts people into tiers and may miss the truly needy when the criteria are poorly set."
+   },
+   {
+    "t": "我会建议保留普发、但提高高收入者的累进税来补足成本，既保住「人人有份」的象征意义，又用税收实现再分配。",
+    "t_en": "I will suggest keeping the universal benefit but raising progressive taxes on high earners to cover the cost—preserving the symbolic value of 'everyone has a share' while redistributing through taxation."
+   },
+   {
+    "t": "我认为应当干脆取消现金补贴、减少公共支出，把资源交还给市场和个人自行安排，靠促进就业而非救济来改善贫困。",
+    "t_en": "I think we should simply cancel the cash benefit and cut public spending, returning resources to the market and individuals to manage on their own, improving poverty through employment rather than relief."
+   },
+   {
+    "t": "我会推动用数据和自动化简化审查流程、降低行政成本，在「精准帮扶」与「体面领取」之间找平衡，而不是在普发与定向之间非此即彼。",
+    "t_en": "I will push to simplify the review process with data and automation to cut administrative costs, finding a balance between targeted help and dignified receipt instead of treating universal and targeted as an either-or."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 531,
+  "scene": "你所在的城市近期失业率攀升，政府财政紧张。市议会提出两套方案：一套是削减失业救济金发放时长，认为过长的补助会降低人们找工作的动力；另一套是维持甚至小幅提高救济标准，理由是经济下行期失业者并非不愿工作，而是岗位确实稀缺，削减救济会让更多家庭陷入贫困。你作为市民代表被邀请在听证会上发表意见。",
+  "scene_en": "Unemployment in your city has risen and the government's finances are tight. The city council has proposed two options. One is to shorten how long unemployment benefits are paid, on the theory that overly long support reduces the incentive to look for work. The other is to keep the current level, or raise it slightly, on the grounds that in a downturn the unemployed are not unwilling to work but that jobs are genuinely scarce, and cutting benefits would push more families into poverty. As a citizen representative you have been invited to speak at the hearing.",
+  "options": [
+   {
+    "t": "我会支持削减救济时长并附加严格的求职证明要求——福利不该成为懒散的温床，只有让人感受到不工作的代价，才能真正激励大家重返职场。",
+    "t_en": "I would support shortening the benefit period and attaching strict proof-of-job-search requirements. Welfare shouldn't be a breeding ground for idleness; only when people feel the cost of not working will they really be pushed back into the workforce."
+   },
+   {
+    "t": "我会主张维持现有救济标准，同时政府应投入资金创造公共就业岗位，让人有尊严地获得收入，而不是在饥饿边缘被迫接受低薪压榨。",
+    "t_en": "I would argue for keeping the current benefit level, while the government invests in creating public jobs, so people can earn with dignity instead of being forced to accept low-paid exploitation on the edge of hunger."
+   },
+   {
+    "t": "我觉得救济可以发，但必须引入社区互助审核机制，由本地志愿者评估申请者是否真的在努力找工作，避免资源被滥用。",
+    "t_en": "I think benefits can be paid, but a community mutual-review mechanism has to be brought in, with local volunteers assessing whether applicants are genuinely trying to find work, so that resources aren't abused."
+   },
+   {
+    "t": "我倾向于用负所得税替代现行救济，收入越低补贴比例越高，但绝不取消——这样既保留激励，也守住底线。",
+    "t_en": "I lean toward replacing the current benefits with a negative income tax, where the lower your income the higher the subsidy rate, but never abolishing it. That keeps the incentive and holds the floor."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 560,
+  "scene": "一种新型基因疗法可以治愈一种罕见遗传病，但每次治疗费用相当于一年平均工资。公共卫生系统必须决定：是否对全部约500名患者实行全民报销、只报销付不起的患者、还是留给商业保险和个人储蓄。全民覆盖将显著挤压现有医疗预算，但拒绝意味着有患者将因经济原因无法获得治愈。",
+  "scene_en": "A new gene therapy can cure a rare inherited disease, but each treatment costs the equivalent of an average year's salary. The public health system has to decide whether to cover all of the roughly five hundred patients, cover only those who cannot afford it, or leave it to private insurance and personal savings. Universal coverage would visibly squeeze the existing health budget; refusing means some patients will go without a cure for reasons of money alone.",
+  "options": [
+   {
+    "t": "我会支持全民公费报销——任何人都不该因为价签而被拒绝治愈，集体医疗保障的意义恰恰在于为这种情况池化资源。",
+    "t_en": "I will support full public coverage. Nobody should be denied a cure because of the price tag, and pooling resources for exactly this kind of case is what collective health cover is for."
+   },
+   {
+    "t": "我会反对全民报销——这笔开支会挤占影响远多人群的常见病经费，艰难的预算取舍无法回避，不能为了500人牺牲数十万人的基本保障。",
+    "t_en": "I will oppose universal coverage. This spending would take money away from common conditions that affect far more people, and hard budget trade-offs cannot be avoided. We cannot sacrifice the basic cover of hundreds of thousands for five hundred."
+   },
+   {
+    "t": "我会支持按经济能力报销：公费系统为付不起的人买单，能支付的人走商业保险，把公共资金用到最需要的人身上。",
+    "t_en": "I will support covering according to means: the public system pays for those who cannot afford it, those who can go through private insurance, so public money reaches the people who need it most."
+   },
+   {
+    "t": "我会推动厂商谈判批量折扣，并探索国际联合采购把价格降下来，然后再谈覆盖方案——在定价合理之前不应仓促决定。",
+    "t_en": "I will push for negotiating volume discounts with the manufacturer and exploring joint international procurement to bring the price down, and then talk about coverage. Nothing should be rushed before the price is reasonable."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 609,
+  "scene": "一个工业转型城市的试验区获得授权，对辖区内全体成年居民发放无条件基本收入试点：每月固定金额、不审核、不要求求职，为期三年。支持者称自动化正在掏空传统岗位，社会安全网必须前置；反对者警告它将侵蚀工作伦理、引爆财政赤字，且「给富人发钱」在道义上说不过去。试点的评估委员会向社会公开招募成员，你提交的申请里要写清自己的立场。",
+  "scene_en": "A pilot zone in an industrial city that is restructuring has been authorised to run an unconditional basic income for every adult resident in its area: a fixed monthly sum, no means test, no job-seeking requirement, for three years. Supporters say automation is hollowing out traditional jobs and the social safety net has to be put in place in advance. Opponents warn that it will erode the work ethic and blow up the deficit, and that handing money to rich people is indefensible morally. The pilot's evaluation committee is recruiting members from the public, and your application has to state your position clearly.",
+  "options": [
+   {
+    "t": "我会支持全面铺开：无条件性正是力量所在——有审核就有羞辱、有漏掉的人、有吓退的申请者。自动化时代的就业是幸存者偏差，社会分红的逻辑应当像空气一样不问出身。至于财政，那是税制要回答的问题，不是穷人的饭碗要回答的。",
+    "t_en": "I will support rolling it out fully. Its unconditionality is exactly where the strength lies: any test brings humiliation, people who fall through the gaps, and applicants scared off. Employment in the age of automation is survivorship bias, and a social dividend should be as unconditional as the air. As for the fiscal question, that is for the tax system to answer, not for poor people's dinners."
+   },
+   {
+    "t": "我会支持，但理由是自由而非分配：现有的救济体系是一台由官僚、表格和盘查组成的机器，受助者被训练成永远自证清白的嫌疑人。一笔无条件的钱，同时废掉乞求的伦理和管制的成本——这是最体面的福利，也是最便宜的国家。",
+    "t_en": "I will support it, but on grounds of freedom rather than distribution. The existing relief system is a machine of bureaucrats, forms and interrogations, and it trains recipients to be suspects forever proving their innocence. An unconditional sum abolishes both the ethics of begging and the cost of policing. It is the most dignified form of welfare and the cheapest kind of state."
+   },
+   {
+    "t": "我会反对铺开、支持严格试点：先搞清楚它对劳动供给、家庭结构、社区互助的真实影响，三年数据出来再谈。把整个社会保障体系押在一个思想实验上，无论左右，都是用穷人当赌注。",
+    "t_en": "I will oppose rolling it out and support a strict pilot. First establish what it actually does to labour supply, household structure and mutual help in the community, and talk again when three years of data are in. Staking the whole social security system on a thought experiment, from left or right, is gambling with poor people's lives as the stake."
+   },
+   {
+    "t": "我会反对，主张资源应定向：同样的预算，花在最穷的三分之一身上可以是翻倍的收入、免费的教育和托育。全民均发是政治上讨喜的对称美，伦理上却是给不需要的人递烟、给快饿死的人递杯水。",
+    "t_en": "I will oppose it and argue that resources should be targeted. The same budget spent on the poorest third could mean double their income, plus free education and childcare. Paying everyone the same is a symmetrical beauty that is politically appealing and ethically hollow: a cigarette for the person who does not need one, a glass of water for the person who is starving."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 610,
+  "scene": "灵活就业者已占城市劳动人口的近五分之一：外卖骑手、设计接单者、网约司机与零工写手。他们不缴失业保险，也没有雇主替缴——收入中断时，社保体系的回答是「没有记录，无法认定」。新草案提出两个方向：强制平台按流水代扣代缴纳入统一失业保险；或建立自愿参保、财政补贴一半的开放账户。平台方对两者都反对，骑手代表则在座谈会上问：「我们到底是员工还是空气？」",
+  "scene_en": "Flexible workers now make up nearly a fifth of the city's labor force: food delivery riders, freelance designers, ride-hailing drivers, gig writers. They pay no unemployment insurance and have no employer paying on their behalf, so when their income stops the social insurance system answers that there is no record and no way to determine eligibility. A new draft proposes two directions: require platforms to withhold and pay contributions based on turnover into a unified unemployment scheme, or create an open account with voluntary enrollment and half the cost subsidized by the state. Platforms oppose both. At the roundtable a riders' representative asks whether they are employees or thin air.",
+  "options": [
+   {
+    "t": "我会支持强制平台代缴：劳动就是劳动，不因合同叫「合作」而消失。平台从每一单里抽成，就该为每一单的社会成本买单——按流水比例计入失业、工伤与职业伤害保险，这是平台经济该付的成人票价。",
+    "t_en": "I would support mandatory withholding by platforms. Work is work, and it does not disappear because the contract calls it a partnership. A platform takes a cut of every order, so it should pay the social cost of every order: contribute a share of turnover to unemployment, work injury and occupational injury insurance. That is the adult ticket price of the platform economy."
+   },
+   {
+    "t": "我会支持自愿参保加补贴：零工群体的收入形态千差万别，有以此为生的骑手，也有贴补家用的退休教师——统一强制只会伤其一端。开放账户、可携带、财政补贴一半，把选择权还给劳动者自己。",
+    "t_en": "I would support voluntary enrollment with a subsidy. The income situations of gig workers vary enormously: there are riders who live on it and retired teachers topping up a pension, and one mandated model only hurts one end. An open, portable account with half the cost subsidized by the state gives the choice back to the worker."
+   },
+   {
+    "t": "我会支持强制，但换个主体：不是平台代扣，而是把平台缴费义务并入按单计提的职业伤害与社会保险基金，由中立的公共机构管理、跨平台累计。骑手不该因为换个平台接单就清零——保障跟人走，不跟合同走。",
+    "t_en": "I would support compulsion, but with a different payer. Not platform withholding, but folding the platform's contribution obligation into a per-order occupational injury and social insurance fund, managed by a neutral public body and accumulated across platforms. A rider should not be reset to zero because he switches to another platform. Protection should follow the person, not the contract."
+   },
+   {
+    "t": "我会主张先回答那个更根本的问题：他们到底是员工还是空气？我会推动「第三类劳动者」的法定身份——介于雇员与个体户之间，享有最低安全标准、集体谈判权与按比例的社会保障。保险只是症状，身份才是病灶。",
+    "t_en": "I would argue for answering the more fundamental question first: are they employees or thin air? I would push for a legal status of third-category worker, between employee and self-employed, with minimum safety standards, collective bargaining rights and proportional social protection. Insurance is the symptom. Status is the disease."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 650,
+  "scene": "你们市的廉租房轮候家庭已排到八年，而财政手上有笔专项资金，只能选一个方向：给轮候家庭发货币补贴让他们自己去市场上租；集中新建一批保障房；还是收购存量二手房改造后配租。房价正在下行，三种做法的单位成本和见效时间差别很大。你是财政局外聘的政策顾问，明天要给意见。",
+  "scene_en": "Families on your city's waiting list for low-rent housing are now queued eight years deep, and the finance bureau holds a special fund that can go in only one direction: cash allowances so that waiting families rent on the open market, building a batch of new social housing, or buying up existing second-hand flats, renovating them and allocating them. Prices are falling, and the three options differ sharply in unit cost and time to delivery. You are an outside policy adviser to the finance bureau and must give your view tomorrow.",
+  "options": [
+   {
+    "t": "我会主张货币补贴，钱直接到家庭手里。八年等待不是因为他们怀念某种户型，而是因为没有支付能力；现金是最尊重他们自己处境的形式，也最不容易在中间环节沉淀损耗。",
+    "t_en": "I would argue for cash allowances, with the money going straight to families. The eight-year wait is not because they miss a particular floor plan but because they cannot pay; cash is the form that most respects their own circumstances and is least likely to silt up in intermediate hands."
+   },
+   {
+    "t": "我会主张收储存量二手房并分散配租：交付最快，学校、菜场和医疗现成，还能把一家人放进已经熟起来的社区。现金涌进租赁市场只会抬高租金，因为房子的总数并没有变。",
+    "t_en": "I would argue for buying existing second-hand flats and allocating them across scattered locations: fastest delivery, schools, markets and clinics already there, and a family placed in a community that is already alive. Cash flooding into the rental market only pushes rents up, because the total number of homes does not change."
+   },
+   {
+    "t": "我会主张集中新建：只有握在政府手里的房子，十年后还服务于同一个群体；货币补贴是年度开支，房价一涨就前功尽弃。队伍已经排到第三代了，总得给后代留下资产。",
+    "t_en": "I would argue for concentrated new build: only housing held in public hands will still serve the same group in ten years, whereas a cash allowance is an annual expense and is wiped out the moment prices rise. The queue already runs to a third generation, so we owe the next generation some assets."
+   },
+   {
+    "t": "我会先要求把准入核验与补贴公式修好再谈形式：核验松散、骗租查处不到位的情形下，任何一种形式都会被人消耗掉一半。工具可以讨论，但当篮子漏了，装什么都一样。",
+    "t_en": "I would first demand that eligibility checks and the subsidy formula be fixed before discussing the form. With loose verification and weak enforcement against fraudulent tenancies, any instrument will be half consumed. The tool can be debated, but when the basket leaks it makes no difference what you put in it."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 746,
+  "scene": "市政府试点全民基本收入，每月无条件给每位成年市民发固定金额，财源来自新增的数字服务税。支持者说能托底，反对者忧养懒人、推高物价。你是试点评估市民小组的成员，须给出判断。，局面里的两难远非一句对错能概括，真正要紧的是厘清自己究竟把哪一方的诉求放在更靠前的位置。",
+  "scene_en": "The city government is piloting a universal basic income, paying every adult citizen a fixed sum each month unconditionally, funded by a new tax on digital services. Supporters say it provides a floor; opponents fear it breeds idleness and drives up prices. As a member of the citizens' panel evaluating the pilot, you must give a judgment. The dilemma here cannot be reduced to a question of right or wrong; what matters is being clear about whose claim you place further forward.",
+  "options": [
+   {
+    "t": "我支持无条件发钱，给人免遭生存焦虑的底气，也能释放创业与照护等不被市场计价的劳动价值，社会整体更从容。",
+    "t_en": "I support unconditional cash; it gives people freedom from survival anxiety and unleashes unpaid labor like caregiving and startups."
+   },
+   {
+    "t": "我反对养懒人式发钱，福利应绑定就业或培训，否则财政不可持续还会进一步推高通胀，最终伤到普通人。",
+    "t_en": "I oppose lazy-making handouts; welfare should tie to work or training, or it's fiscally unsustainable and inflates prices."
+   },
+   {
+    "t": "我主张负所得税式托底：收入越低补越多，既保基本又不削弱工作动力，比一刀切更精准，也更能服众。",
+    "t_en": "I favor a negative-income-tax floor: more aid the lower the income—protecting basics without killing work incentives, more precise than flat grants."
+   },
+   {
+    "t": "我担心数字税最终转嫁给消费者、小商家吃亏，发钱来源应先算清再谈，别制造新的不公与阶层间的怨气。",
+    "t_en": "I worry the digital tax lands on consumers and hurts small shops; clarify the funding before talking, don't create new unfairness."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 747,
+  "scene": "医保改革方案二选一：全民公立医疗免费但排队久，或公立保基本、商业险补优质。患者与医院立场不一。你是医改公众咨询团的成员，须权衡公平与效率的两端。，面对这类没有明确对错的分歧，不同立场各有其道理，最终如何取舍只能由处在其中的人按自身处境与价值排序去认真掂量。",
+  "scene_en": "Health reform comes down to two options: free public care for all, with long queues, or public cover for the basics with commercial insurance for the better tier. Patients and hospitals do not line up on the same side. You are a member of the public consultation panel and have to weigh fairness against efficiency. Faced with a disagreement where there is no clear right answer, each position has its reasons, and only those living inside it can decide by their own circumstances and priorities.",
+  "options": [
+   {
+    "t": "我支持全民公立免费医疗，健康是基本权利不应看钱，税收统筹比商业保险更显公平，也兜住最脆弱的人。",
+    "t_en": "I support free universal public care; health is a right beyond wealth, and tax-pooling is fairer than commercial insurance."
+   },
+   {
+    "t": "我倾向公立保底、商保提质，用市场竞争提升服务效率，愿意多花钱买更快更好的诊治体验，选择本就该多元。",
+    "t_en": "I prefer public as floor, private for quality; market competition lifts efficiency, and I'll pay more for faster, better care."
+   },
+   {
+    "t": "我主张基本医疗全包、高额费用共保，设封顶线防因病致贫，兼顾公平与制度的可持续，不让家庭被医疗费拖垮。",
+    "t_en": "I propose fully covering basic care with co-insurance on big bills and a cap to prevent poverty from illness—fair and sustainable."
+   },
+   {
+    "t": "我担心公立独大导致资源错配和官僚低效，应保留多元办医、让民众用脚投票选服务，竞争才能逼出好医疗。",
+    "t_en": "I fear a monolithic public system misallocates resources and turns bureaucratic; keep plural providers so people vote with their feet."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 748,
+  "scene": "经济下行期失业金申领人数激增，劳动部门考虑把最长领取期从半年延长到一年，企业界担心助长不就业。你是就业政策听证会的市民代表，要给出立场并解释。，相关各方的利益与原则在此相互拉扯，并不存在显而易见的标准答案，只能结合具体情境权衡轻重。",
+  "scene_en": "During a downturn the number of people claiming unemployment benefits has surged, and the labor department is considering extending the maximum claim period from six months to a year. Business groups worry it will encourage people not to work. You are a citizen representative at the employment policy hearing, and you have to give a position and explain it. The interests and principles of the parties involved pull against each other here, and there is no obviously correct answer; the weight can only be judged in context.",
+  "options": [
+   {
+    "t": "我支持延长领取期，找工作需要时间，断保让人走投无路反而更易陷入长期贫困的循环，也加剧社会不稳定。",
+    "t_en": "I support extending benefits; job-hunting takes time, and cutting off aid pushes people into desperate, chronic poverty."
+   },
+   {
+    "t": "我反对久领，应配套强制职业培训与岗位推介，福利是跳板不是躺平的长椅与终点，否则养出依赖难回头。",
+    "t_en": "I oppose long draw-down; pair it with mandatory training and job placement—welfare is a springboard, not a bench to lie on."
+   },
+   {
+    "t": "我主张阶梯式递减发放：初期全额、越往后越少，既托底又保留找工作的经济压力，比一直发或一刀切断更稳。",
+    "t_en": "I favor a declining scale: full early, less later—a floor that still keeps the economic pressure to find work."
+   },
+   {
+    "t": "我认为关键在创造岗位而非调补贴，应减税降费鼓励企业扩招，从源头减少失业总量，让有活干胜过有钱领。",
+    "t_en": "I think the key is creating jobs, not tweaking benefits; cut taxes and fees to spur hiring, reducing unemployment at its source."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 749,
+  "scene": "人口老龄化加速，养老基金承压，人社部门拟把法定退休年龄逐步延后并拉长缴费年限。体力劳动者叫苦，白领多能接受。你是养老改革座谈会的公众代表，要平衡两类劳动者。，这场争论没有轻易的胜负，每一种选择都附带代价，关键看你认为哪一端的价值更值得优先守护。",
+  "scene_en": "With the population ageing fast and the pension fund under pressure, the human resources department plans to raise the statutory retirement age gradually and lengthen the contribution period. Manual workers are crying foul; white-collar workers mostly accept it. As a public representative at the pension reform forum, you must balance the two kinds of workers. This argument has no easy winner; every choice carries a cost, and what matters is which value you think deserves protecting first.",
+  "options": [
+   {
+    "t": "我支持延退，寿命延长了、基金得平衡，多缴几年也合理，况且许多岗位经验十分可贵，年长者的价值不该被低估。",
+    "t_en": "I support raising the age; lifespans grew and the fund needs balance—paying longer is fair, and experience in many jobs is valuable."
+   },
+   {
+    "t": "我反对一刀切延退，建筑工、护工等重体力者该早退，应按工种分档而非统一的一条年龄线，否则苦了干粗活的人。",
+    "t_en": "I oppose a flat raise; builders and carers do heavy labor and deserve earlier exit—tie it to occupation, not one age line."
+   },
+   {
+    "t": "我主张弹性退休：早退少领、晚退多领，把选择权交个人，国家只设可领的底线年龄，尊重每个人不同的身体与意愿。",
+    "t_en": "I favor flexible retirement: retire early for less, late for more—hand choice to individuals, with the state setting only a floor age."
+   },
+   {
+    "t": "我认为应从国资划转与提高征缴率补缺口，别总让普通职工靠延退来为基金买单，也要动存量而非只压个人。",
+    "t_en": "I think we should fill the gap via state-asset transfers and better collection, not always making ordinary workers pay through delayed retirement."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 750,
+  "scene": "中心城区房价高企，住建局推出只租不售的保障性住房并优先照顾低收入家庭，开发商抱怨挤压利润、纳税人质疑补贴对象。你是住房保障委员会的市民成员，须表态。，局面里的两难远非一句对错能概括，真正要紧的是厘清自己究竟把哪一方的诉求放在更靠前的位置。",
+  "scene_en": "With prices in the central districts out of reach, the housing bureau has launched rent-only subsidised housing, giving priority to low-income families. Developers complain their margins are being squeezed; taxpayers question who exactly is being subsidised. You are a citizen member of the housing security committee, and have to state a position. The dilemma resists a one-line verdict; what matters is being clear about whose claim you place in front.",
+  "options": [
+   {
+    "t": "我支持扩大保障房，住有所居是底线，市场房价再高也不该让任何人无家可归，安居才能谈得上其他权利。",
+    "t_en": "I support expanding public housing; shelter is a floor, and no one should be homeless no matter how high market prices climb."
+   },
+   {
+    "t": "我反对政府深度介入供房，应靠放宽土地与审批让市场多建租赁房，补贴不如直接松绑，让供需自己把价格压下来。",
+    "t_en": "I oppose deep state involvement in housing; ease land and permitting so the market builds rentals—deregulation beats subsidies."
+   },
+   {
+    "t": "我主张保障房只给本地缴纳社保一定年限者，避免福利被迁入人口挤占，先紧着贡献者，也算对纳税人和老居民公平。",
+    "t_en": "I say public housing only for those who paid local social insurance for years—avoid newcomers crowding out the benefit, prioritizing contributors."
+   },
+   {
+    "t": "我建议以购房补贴券代替新建，让受助家庭在普通小区自主租房，减少集中贫困与标签化，融入社区也更利于稳定。",
+    "t_en": "I suggest housing vouchers instead of new builds, letting aided families rent in normal neighborhoods—reducing concentrated poverty and stigma."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 836,
+  "scene": "某现收现付制养老金体系预计将在十二年后出现缺口。改革办公室已测算出四项调整：退休年龄提高两岁；在职者缴费率提高 1.5 个百分点；降低指数化幅度，使养老金增速低于工资增速；或者把体系的一部分转为由个人持有、可继承的积累制账户。工会与雇主代表各自否决了其中两项，三轮谈判下来分歧并未缩小。",
+  "scene_en": "A pay-as-you-go pension system is projected to run short in twelve years. The reform office has costed four changes: raise the retirement age by two years; raise contribution rates on current workers by 1.5 points; reduce indexation so that pensions grow more slowly than wages; or shift part of the system into funded accounts that workers own individually and can pass on. Union and employer representatives have each rejected two of the four, and the gap between them has not closed in three rounds.",
+  "options": [
+   {
+    "t": "我会把退休年龄提高两岁：这样每一代人用自己更长的缴费期来供款，而不是从下一代人的工资里支取。",
+    "t_en": "I would raise the retirement age by two years; each cohort then funds its own longer contribution period rather than drawing it from the next one's wages."
+   },
+   {
+    "t": "我会把在职者缴费率提高 1.5 个百分点：缺口属于整个体系，费率调整把它摊到今天所有在职者身上。",
+    "t_en": "I would raise contribution rates on current workers by 1.5 points; the shortfall is a system-wide one, and a rate change spreads it across everyone in work today."
+   },
+   {
+    "t": "我会降低指数化幅度使养老金增速低于工资：退休者与在职者的差距会逐步收窄，而不是通过一次性削减实现。",
+    "t_en": "I would reduce indexation so pensions grow more slowly than wages; the gap between pensioners and workers then closes gradually instead of through a single cut."
+   },
+   {
+    "t": "我会把体系的一部分转为个人持有且可继承的积累制账户：一个人缴进去的钱仍然是他的，国家承担的长寿风险也不再增长。",
+    "t_en": "I would move part of the system into funded accounts workers own and can pass on; what a person has paid in then stays theirs, and the state's exposure to longevity stops growing."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 862,
+  "scene": "某国福利部的资金只够推进一项旗舰改革：要么向每位成年居民发放普惠月度现金，要么把最底层 20% 收入者的定向补助翻倍。精算模型显示，普惠方案能降低 8% 的极端贫困并大幅缓解中产焦虑；定向翻倍能削减 19% 的极端贫困，但会带来污名化和官僚审查。你为部长提供建议。",
+  "scene_en": "A national welfare ministry has funding for one flagship reform: a universal monthly payment to every adult resident, or a doubling of targeted benefits for the bottom 20% of earners. Actuaries model that the universal payment reduces extreme poverty by 8% and middle-class anxiety substantially; the targeted doubling cuts extreme poverty by 19% but adds stigma and bureaucratic screening. You advise the minister.",
+  "options": [
+   {
+    "t": "我会选普惠发放：没有财产审查的机器，没有窗口前的羞辱，每位公民在体系中持有同样的份额。",
+    "t_en": "I would pick the universal payment: no means-testing machinery, no stigma at the counter, and every citizen holds the same stake in the system."
+   },
+   {
+    "t": "我会选定向翻倍：钱是固定的，就要先救最深的贫困，哪怕要填表排队。",
+    "t_en": "I would pick the targeted doubling: with fixed money, the deepest poverty first, even at the cost of forms and queues."
+   },
+   {
+    "t": "我会在两个省做五年随机对照试点，两者并行，让实测结果来决定全国推广。",
+    "t_en": "I would run both as a five-year randomized pilot in two provinces and let the measured outcomes decide the national rollout."
+   },
+   {
+    "t": "我会选普惠发放，但对中位收入以上部分渐进征税回收，既保住底线又不建官僚机器。",
+    "t_en": "I would pick the universal payment but tax it back progressively above the median income, keeping the floor without the bureaucracy."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 882,
+  "scene": "养老金部预测：法定退休年龄固定在 65 岁，而 65 岁时预期寿命已提高 7 岁，体系将在 11 年内陷入赤字。可选方案：逐步提高至 68 岁；工资税加征 2 个百分点；或全面削减 9% 的待遇。体力劳动者 65 岁时的预期寿命比办公室职员低 4 岁。你是改革委员会主席。",
+  "scene_en": "The pensions ministry projects that the state retirement age, fixed at 65 while life expectancy at 65 has risen seven years, will push the system into deficit within 11 years. Options: raise the age to 68 gradually; raise payroll contributions 2 points; or cut benefits 9% across the board. Manual workers' life expectancy at 65 is four years lower than office workers'. You chair the reform commission.",
+  "options": [
+   {
+    "t": "我会逐步提高退休年龄：寿命的增益是真实的，多工作两年能让每一代人的待遇原封不动。",
+    "t_en": "I would raise the age gradually: longevity gains are real, and working two more years keeps every cohort's benefit intact."
+   },
+   {
+    "t": "我会加征缴费：削待遇或延工龄，惩罚的是身体早已透支的劳动者，而工资税本就是这个体系的立身之本。",
+    "t_en": "I would raise contributions: cutting benefits or extending work years taxes the workers whose bodies already gave out, and payroll funding is how the system was built."
+   },
+   {
+    "t": "我会提高年龄但按职业设置例外：20 岁前就参加体力工作的劳动者 66 岁退休，办公室职员 68 岁。",
+    "t_en": "I would raise the age with an occupation-based exception: manual workers who started before 20 retire at 66, office workers at 68."
+   },
+   {
+    "t": "我会把退休年龄设为 62 到 70 岁之间按月精算调整的弹性区间，让每个人给自己的取舍定价。",
+    "t_en": "I would make the age flexible between 62 and 70 with actuarial adjustment per month, letting each person price their own trade-off."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 929,
+  "scene": "你老家县城的养老院床位紧张、排队久，县里讨论是把钱投在机构养老还是上门居家养老。",
+  "scene_en": "Your county's nursing-home beds are tight with long queues; the county debates funding institutional vs in-home care.",
+  "options": [
+   {
+    "t": "我支持钱先投上门居家养老，多数老人恋家，在家也能把人照顾到。",
+    "t_en": "I support funding in-home care first; most elders cling to home and can be cared for there too."
+   },
+   {
+    "t": "我认为机构养老更专业、能集中资源，居家散养反而难兜底。",
+    "t_en": "I think institutional care is more professional and pools resources; scattered home care is harder to cover."
+   },
+   {
+    "t": "我主张两者按比例配比，按老人失能程度分流向，钱花在刀刃上。",
+    "t_en": "I propose a balanced mix routing by disability level, spending where it counts."
+   },
+   {
+    "t": "我家老人还能自理，暂时用不上，先把名额给更急需的家庭。",
+    "t_en": "My elder is still independent and doesn't need it yet; give the slots to more urgent families."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 930,
+  "scene": "灵活就业的亲友没有单位缴社保，自己交压力不小。市里在摸排是否设「灵活就业社保补贴」。",
+  "scene_en": "Your gig-worker relatives pay social insurance themselves under real strain. The city is polling a 'gig-worker insurance subsidy.'",
+  "options": [
+   {
+    "t": "我支持设补贴，灵活务工也是干活，别让保障只挂在单位名下的那拨人。",
+    "t_en": "I support the subsidy; gig work is still work and security shouldn't only cover those under employers."
+   },
+   {
+    "t": "我担心补贴变长期包袱，更想先把参保手续和档次做简单、让人交得起。",
+    "t_en": "I fear a permanent burden; I'd rather simplify enrollment and tiers so people can afford to pay."
+   },
+   {
+    "t": "我主张按收入浮动缴费、低收入少交多补，制度得接住 bottom 的人。",
+    "t_en": "I propose income-linked premiums — low earners pay less and get more — the system must catch those at the bottom."
+   },
+   {
+    "t": "我自家亲友能自缴就自缴，补贴领不领随政策，先把当下保费凑齐。",
+    "t_en": "My relatives pay what they can; whether the subsidy comes, I'll just cover the premium for now."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 966,
+  "scene": "你所在城市的灵活就业人员参保方案正在公开征求意见。外卖骑手、网约车司机可以自选缴费档次，从每月三百到一千二不等。运行一年后发现七成人只选最低档，社保部门测算，按此缴费三十年后的养老金替代率不足三成。财政愿意补贴一部分，但要求把最低缴费额提到每月四百五。",
+  "scene_en": "Your city is consulting on a social-insurance scheme for gig workers. Delivery riders and ride-hailing drivers may choose a monthly contribution tier from 300 to 1,200 yuan. After a year, seven in ten picked the lowest tier, and the social-insurance office projects that pensions at that level would replace under thirty percent of prior earnings after thirty years. The treasury will subsidize part of the cost but wants the minimum contribution raised to 450 yuan.",
+  "options": [
+   {
+    "t": "我支持提高最低缴费额并同步加大财政补贴，晚年不至于只能靠低保过日子。多缴一百五，三十年后每月多领的可能就是几百块，这笔账划得来。",
+    "t_en": "I support raising the minimum contribution alongside larger subsidies, so old age doesn't rest on means-tested assistance alone. Paying 150 more a month may return several hundred a month after thirty years; the arithmetic works."
+   },
+   {
+    "t": "我反对强制提高，骑手这个月收入不稳，多缴的那一百五就是眼下的饭钱。平台算法派单的月份，一个月跑满三百单才勉强够本。",
+    "t_en": "I oppose a mandatory increase — riders' monthly income is unstable, and the extra 150 yuan is this month's grocery money. In months when the platform's dispatch is thin, running three hundred orders barely covers costs."
+   },
+   {
+    "t": "我提议按当月实际流水自动分档扣缴，旺季多缴、淡季少缴，但全年平均下来不低于原先的最低档。旺季多缴、淡季少缴，年底结算不至于让谁为了省钱退保。",
+    "t_en": "I'd propose automatic tiering by that month's actual earnings — more in peak season, less in slow months, with the yearly average not below the old minimum. More in peak season and less in slow months means no one drops out just to save money."
+   },
+   {
+    "t": "我想先看到一份不同档次下三十年后具体能领多少的测算表，再决定支不支持提额。我今年三十四，交三十年才能领，得先算明白划不划得来。",
+    "t_en": "I'd want a concrete projection table showing what each tier pays out in thirty years before taking a position on the increase. I'm thirty-four and would need thirty years of contributions; I want the numbers before committing."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1014,
+  "scene": "某省正在重新设计失业保险。目前替代率为原工资的 45%、最长领取十二个月，且与正式劳动合同绑定，把外卖骑手、季节性农工和家政清洁工排除在外。备选方案有三个：替代率提高到 60%、领取期缩短为八个月；以每月固定缴费加等额财政配比的方式把非正规劳动者纳入；或保留现行方案，另设一项只面向零缴费者的经济状况审查最低收入底线。精算显示，现行规则下基金九年后将出现赤字。",
+  "scene_en": "A province is redesigning unemployment insurance. Today benefits replace 45% of prior wages for up to twelve months and are tied to formal employment contracts, which excludes delivery riders, seasonal farmhands and domestic cleaners. Reform options on the table: raise the replacement rate to 60% and cut duration to eight months; extend coverage to informal workers by having them contribute a flat monthly amount with a matching state payment; or keep the current scheme and add a separate means-tested minimum-income floor for people with no contributions at all. Actuaries project the fund runs a deficit in nine years under current rules.",
+  "options": [
+   {
+    "t": "我会把替代率提高到 60%，领取期缩到八个月。失业后的头几个月正是房租和学费到期的时候，一笔摊薄到全年的小钱，帮不了人撑过真正压垮他的那一个月。",
+    "t_en": "I would raise the replacement rate to 60% and shorten the window to eight months. The first months after a job loss are when rent and school fees come due, and a thin payment spread over a year helps nobody through the month that actually breaks them."
+   },
+   {
+    "t": "我会用固定缴费加等额财政配比把非正规劳动者纳进来。骑手崴了脚，房租和文员一样要付；一个只认合同的体系，恰好漏掉了劳动力市场中增长最快的那一部分。",
+    "t_en": "I would extend coverage to informal workers with a flat contribution and a matching state payment. A rider who breaks an ankle has the same rent as a clerk, and a system that only recognizes contracts leaves out the fastest-growing part of the labor market."
+   },
+   {
+    "t": "我会维持现有缴费方案，另为零缴费者加一道经济状况审查底线。把基金摊到覆盖所有人、替代率 60%，十年内要么被迫加征工资税，要么削减给付，而这两样最重的都是它本来要保护的那些劳动者。",
+    "t_en": "I would keep the contribution scheme as it is and add a means-tested floor for people who never contributed. Stretching the fund to cover everyone at 60% would force either a payroll tax rise or a benefit cut within a decade, and both fall hardest on the workers it is meant to protect."
+   },
+   {
+    "t": "我会把部分基金转为随人流动的个人账户，另留一个较小的公共池应对长期失业。十年里换四份雇主的人，在现行制度下根本搞不清自己该拿多少。",
+    "t_en": "I would shift part of the fund into individual accounts that workers carry between jobs, with a smaller shared pool for long spells. People who change employers four times in a decade lose track of what they are owed under the current scheme."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1040,
+  "scene": "养老金精算报告显示：按现行参数，基金将于十一年后出现年度缺口，规模相当于当年财政支出的 6%。改革方向四个：延迟退休、提高缴费、降低替代率、财政注入。",
+  "scene_en": "The pension actuarial report shows the fund tipping into annual deficit in eleven years at current parameters, equal to 6% of that year’s budget. Four reform directions are on the table: raise retirement age, raise contributions, cut replacement rates, or general-budget infusions.",
+  "options": [
+   {
+    "t": "我会延迟退休，并按工种设弹性区间。预期寿命比制度设计时多了七年，领取年限不调整，缺口只会一年比一年大。",
+    "t_en": "I would raise the retirement age with flexible ranges by occupation. Life expectancy is seven years longer than when the system was designed; without adjusting claiming years, the deficit only grows."
+   },
+   {
+    "t": "我会提高高收入群体的缴费上限。工资单上已经贴着上限的缴费，等于让最需要保障的人补贴最有能力缴费的人，方向反了。",
+    "t_en": "I would lift the contribution cap for high earners. A payroll cap means those who most need the security subsidize those most able to pay — the direction is backwards."
+   },
+   {
+    "t": "我会温和下调替代率并推开个人养老金账户，让每个人为自己的第二支柱负责。制度的长寿不该建立在下一代更高的缴费单上。",
+    "t_en": "I would trim replacement rates moderately and roll out personal pension accounts, making each person responsible for their second pillar. The system’s longevity should not rest on the next generation’s payslips."
+   },
+   {
+    "t": "我会用财政逐年注入填补缺口。养老承诺是国家开出的支票，用今天 6% 的支出换十一年后的制度信用，是所有选项里唯一不用动千万人的。",
+    "t_en": "I would close the gap with phased budget infusions. The pension promise is a check the state already wrote; spending 6% today to keep the system credible in eleven years is the only option that leaves millions of paychecks untouched."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1070,
+  "scene": "你国失业金替代率为 45%，领取期十二个月。劳动部数据显示：强制参加培训的领取者再就业率高出 9 个百分点，但其中三成完成的是与原职业无关的短期课程。改革方案四个。",
+  "scene_en": "Your unemployment benefit replaces 45% of wages for up to twelve months. Labor-department data show mandatory training raises re-employment by nine points, but a third of completions are short courses unrelated to the claimant's former occupation. Four reform options are on the table.",
+  "options": [
+   {
+    "t": "我会维持并扩大培训捆绑。九个百分点的再就业率就是九万个重回职场的人，课程是否对口可以优化，捆绑本身不能松。",
+    "t_en": "I would keep and expand the training requirement. Nine points of re-employment is ninety thousand people back at work; course matching can be tuned, but the linkage itself should not loosen."
+   },
+   {
+    "t": "我会取消捆绑，无条件发放。失业的第一个人月该用来找工作而不是坐教室，用断粮威胁人去上不适配的课程，是拿保障当教鞭。",
+    "t_en": "I would scrap the requirement and pay unconditionally. The first month of unemployment should go to job hunting, not a classroom; threatening benefits to fill courses is turning a safety net into a whip."
+   },
+   {
+    "t": "我会改成完成培训有奖金，不参加不扣发。把惩戒换成激励，自选课程的人留下来了，搭便车的人也挑不出制度的毛病。",
+    "t_en": "I would switch to a completion bonus without cutting benefits for non-attendance. Swap the stick for a carrot: the self-selected stay in their seats, and free riders have no rule to hide behind either."
+   },
+   {
+    "t": "我会把培训预算改成再就业服务券，由失业者自购职业介绍与技能服务。政府选课的命中率三成不够看，把钱和选择权一起交回找工作的人。",
+    "t_en": "I would convert the training budget into re-employment vouchers for job-seekers to spend on placement and skills services. A one-in-three hit rate for government-chosen courses is not a record to defend; hand back both the money and the choice."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1102,
+  "scene": "养老金精算报告预测十四年后出现缺口：要么退休年龄提高两岁，要么缴费率上调 2.5 个百分点并由雇主与员工均摊，要么把定额普享养老金改为对最高四分之一领取者做资产审查。从事重体力、预期寿命更短的农村劳动者在听证中陈情：延退对他们打击最重。",
+  "scene_en": "The state pension fund's actuary projects a shortfall in fourteen years: either the retirement age rises by two years, contribution rates rise by 2.5 points split evenly between employers and workers, or the flat universal pension becomes means-tested for the top quartile of retirees. Rural workers with physically heavy jobs and shorter life expectancy have testified that a later retirement age falls hardest on them.",
+  "options": [
+   {
+    "t": "我会选提高缴费率。缺口是钱的问题，就该用钱解决，让现在工作的人多缴一点比让砌砖工多搬十年砖公平；分摊到雇主和员工两头，账面痛苦最小，也不会出现长寿者领得多、短寿者领不到的分层。",
+    "t_en": "I would raise contribution rates. If the shortfall is a money problem, solve it with money; asking today's workers to chip in a bit more is fairer than making bricklayers haul for ten extra years. Splitting it between employers and workers spreads the pain thinly and avoids a tiered system where the long-lived collect and the short-lived never do."
+   },
+   {
+    "t": "我支持资产审查。让高退休金的富裕老人继续拿全额普享金，等于让年轻缴费者给不需要的人输血；把省下的钱集中给手头真正拮据的人，同样的预算能多兜住一倍的底。",
+    "t_en": "I support means-testing. Having affluent pensioners keep full universal benefits amounts to young contributors transfusing people who do not need it; concentrating the savings on those who actually lack money lets the same budget catch twice as many at the bottom."
+   },
+   {
+    "t": "我会支持延退，但给重体力劳动者留提前退休通道。寿命在延长，十四年前定的方案撑不到今天；问题不在延退本身，而在一刀切——按职业和缴费年限分档，比在缴费率和待遇之间反复摇摆更可持续。",
+    "t_en": "I would raise the retirement age, with an early-retirement track for heavy physical jobs. Life expectancy has grown, and a scheme designed fourteen years ago cannot carry today; the problem is not the later age itself but the one-size-fits-all — tiering by occupation and contribution years is more sustainable than oscillating between rates and benefits."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1131,
+  "scene": "本市要在下一财年确定社会救助的形态。一个方案把现有七项定向补助合并成一笔按月发放的统一基本收入，发给全部成年居民，不再审查收入与就业状况；测算显示可省下约三成行政与核查成本，但有孩子的家庭实际到手会少于现行组合。另一个方案保留定向补助、提高复核频率，把省下的钱集中给收入最低的百分之十，覆盖面从现在的百分之二十二收窄到百分之十四。财政研究所指出，两案总支出相同，真正的差别在于钱先发给谁、以及多少钱花在审核上。",
+  "scene_en": "The city must settle the shape of social assistance for the next fiscal year. One proposal merges seven targeted benefits into a single monthly basic income paid to every adult resident, with no income or employment test; costing suggests it would save about thirty percent of the administrative and verification overhead, but households with children would receive less in cash than under the current mix. The other keeps targeted benefits with more frequent re-verification and concentrates the savings on the poorest ten percent, narrowing coverage from twenty-two percent to fourteen. The finance institute notes that both cost the same, and the real difference is who is paid first and how much is spent on checking.",
+  "options": [
+   {
+    "t": "我会选统一基本收入。不审查就没有漏发，也没有为了保住资格而不敢多接一份活的人；省下的三成行政成本本身，就是把钱从表格挪到人身上。",
+    "t_en": "I would take the basic income. No test means nobody is missed, and nobody turns down an extra shift to protect eligibility; the thirty percent saved on administration is itself money moved from forms to people."
+   },
+   {
+    "t": "我会保留定向补助。同一笔钱集中给最低的百分之十，才能让缺口最大的人拿到足够数额；普发是把钱摊薄，有孩子的家庭反而拿得更少。",
+    "t_en": "I would keep the targeted benefits. Concentrating the same money on the poorest ten percent is what gets a meaningful amount to the people with the largest gap; flat payments spread it thin, and households with children end up with less."
+   },
+   {
+    "t": "我会两边都不选，把同样的钱做成按收入递减的税收抵免：由报税表自动算出额度，不用另设机构，也不用养一支核查队伍。",
+    "t_en": "I would choose neither, and turn the same money into an income-tapered tax credit: the return works out the amount automatically, so no new agency and no verification corps."
+   },
+   {
+    "t": "我会先跑一次有对照的试点再定：把本市划成两片，各跑两年，比漏发率、就业率和儿童贫困的实际数字，再决定全市用哪一套。",
+    "t_en": "I would run a controlled pilot first: split the city in two, run each system for two years, compare actual take-up, employment and child poverty numbers, then pick one for the whole city."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1166,
+  "scene": "一个地区准备用一笔无条件月度现金取代现有的五项条件性补助：育儿津贴、住房补贴、失业救济、单亲补助与冬季取暖补贴。方案测算显示，八成领取者到手金额会略有增加，但如果一个家庭同时符合三项以上，总额会下降。残疾人组织最担心的是：现行的失能附加金会被并入统一金额，而失能带来的额外开支——护理、改装、交通——并不会因为发放方式改变而减少。",
+  "scene_en": "A region plans to replace five conditional benefits — child allowance, housing support, unemployment assistance, single-parent supplement and winter heating — with one unconditional monthly cash payment. Modelling shows four in five recipients end up slightly better off, but any household qualifying for three or more currently loses money. Disability organisations are most alarmed that the existing incapacity supplement would fold into the flat amount, while the extra costs of disability — care, home adaptation, transport — do not shrink because the payment method changed.",
+  "options": [
+   {
+    "t": "我会支持这个方案。五项补助各有各的申请表、各有一套审核员，最需要钱的人往往在最急着用钱的那几周里等审批；把钱直接发下去，等于把决定权从窗口交回给家庭自己。",
+    "t_en": "I'd support it. Five benefits mean five forms and five sets of caseworkers, and the people who need money most are often waiting for a decision in the weeks they need it most; paying the cash out hands the decision back from the counter to the household."
+   },
+   {
+    "t": "我会投反对，除非失能附加金单独保留在外。失能带来的护理、改装与交通开支是每月固定的账单，把它并进一个统一金额，实际是把这部分成本转给了家庭里那位本来已经在无偿照护的人。",
+    "t_en": "I'd vote no unless the incapacity supplement stays outside the flat payment. Care, home adaptation and transport are fixed monthly bills, and folding them into one amount shifts that cost onto the family member who is already providing unpaid care."
+   },
+   {
+    "t": "我会支持，但要求分三年过渡并写一条“不低于原额”的保障：任何一个家庭在过渡期内领取总额不得低于改革前，差额由财政补足。先让制度跑起来，再谈怎么省下行政成本。",
+    "t_en": "I'd support it with a three-year phase-in and a hold-harmless clause: no household receives less than before during the transition, with the treasury covering the gap. Let the system start running first, and argue about administrative savings afterwards."
+   },
+   {
+    "t": "我会反对整个方向，改把五项补助合并成两项并降低总税负。统一发现金听起来简单，但钱从财政出，财政从税收来；把税率降下来，让家庭自己决定怎么分配收入，比多发一笔再抽回去更干净。",
+    "t_en": "I'd oppose the direction and merge the five into two while cutting the overall tax burden. A universal payment sounds simple, but the money comes from the treasury and the treasury from taxes; lowering rates and letting households allocate their own income is cleaner than paying out more and clawing it back."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1176,
+  "scene": "养老金体系的精算报告显示，按现行规则，基金将在十二年后出现当年收不抵支。政府提出把法定退休年龄从六十二岁逐步提高到六十七岁，每年延长四个月，同时把提前退休的减发比例从每年百分之五提高到百分之七。建筑、护理与制造业工会联合反对，指出这些行业的从业者在六十岁前后已普遍出现关节与腰椎问题；而白领行业的平均实际退休年龄本来就在六十五岁左右。",
+  "scene_en": "Actuarial projections show the pension fund running a cash deficit within twelve years under current rules. The government proposes raising the statutory retirement age from sixty-two to sixty-seven in steps of four months a year, and increasing the early-retirement reduction from five to seven percent per year. Construction, care and manufacturing unions are jointly opposed, noting that workers in those trades commonly have joint and spinal problems by sixty, while in white-collar occupations the effective retirement age is already around sixty-five.",
+  "options": [
+   {
+    "t": "我会支持提高退休年龄。人均寿命比上一次修订时多了六年，而缴费年限没变，缺口不是靠口号补上的；逐步延长、每年四个月，已经给了每个人调整储蓄与职业规划的时间。",
+    "t_en": "I'd support the increase. Life expectancy is six years longer than at the last revision while contribution years are unchanged, and the gap will not close on slogans; four months a year is gradual enough for people to adjust savings and career plans."
+   },
+   {
+    "t": "我会反对统一提高，改为按职业分档：重体力与夜班岗位维持六十二岁，并允许用最后的缴费年限折算；管理与专业岗位提高到六十七岁。让人均寿命的差别体现在规则里，而不是让所有人在同一个年份停下。",
+    "t_en": "I'd oppose a uniform rise and differentiate by occupation instead: heavy manual and night-shift jobs keep sixty-two with credit for the final contribution years, while managerial and professional roles move to sixty-seven. Let the difference in life expectancy show up in the rule rather than making everyone stop in the same year."
+   },
+   {
+    "t": "我会接受提高年龄，但把减发比例维持原状，并把省下来的钱定向用于职业病认定与再培训。让提前退休的人少扣一点，比让他们硬撑到六十七岁更接近这套制度当初的意图。",
+    "t_en": "I'd accept the higher age but keep the reduction rate as it is, directing the savings to occupational illness recognition and retraining. Taking less from those who leave early is closer to what the scheme was for than pushing them to hold on until sixty-seven."
+   },
+   {
+    "t": "我会把问题拆开：法定年龄不动，改为逐步降低替代率并扩大第二支柱的个人账户，同时把最低养老金提高到贫困线以上。让第一支柱回归保基本，剩下的交给个人与雇主共同缴。",
+    "t_en": "I'd separate the issues: leave the statutory age alone, phase down the replacement rate, expand second-pillar individual accounts, and lift the minimum pension above the poverty line. Let the first pillar go back to guaranteeing a floor, with the rest split between individuals and employers."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1215,
+  "scene": "按现行缴费率，精算师预计国家养老基金储备将于 2043 年耗尽。三个改革方向在案：2040 年前把退休年龄从 65 岁提至 67 岁（65 岁预期寿命自 1990 年以来延长了四岁，但增量集中在收入分布的上半段）；缴费率上调 1.5 个百分点，由雇主与雇员分摊；或首次将投资收益税划入养老基金——可覆盖 80% 缺口，但需做资本外流的风险评估。农村地区已出现体力耗竭工人在 60 岁前实际退休的现象。",
+  "scene_en": "The state pension fund's actuaries project reserves exhausted in 2043 at current contribution rates. Three reform paths are on the table: raise the retirement age from 65 to 67 by 2040 (life expectancy at 65 has risen four years since 1990, but the gain is concentrated in the top half of the income distribution); lift the contribution rate by 1.5 points, split between employer and employee; or, for the first time, direct investment-income tax into the fund, which covers 80% of the gap but requires a capital-flight risk assessment. Rural regions already show effective retirement before 60 among physically exhausted workers.",
+  "options": [
+   {
+    "t": "我会把退休年龄提到 67 岁。一套在 65 岁接近工作寿命终点时设计的养老金，如今有三分之一的退休支出由仍在工位上的人供养；体力劳动者的例外可以用职业类别条款处理，不必为所有人按住不动。",
+    "t_en": "I'd raise the age to 67. A pension designed when 65 sat near the end of the working life now pays a third of its retirement years from people still at their desks; the physical-work problem can be handled with a manual-labour carve-out rather than by holding the line for everyone."
+   },
+   {
+    "t": "我会上调缴费率。精算缺口是 1.5 个百分点，摊到每张工资单上近乎四舍五入的零头；而提高退休年龄，恰恰是从身体最先耗竭的那批工人身上拿走两年退休时光，数据已经显示同一批农村劳动者 58 岁就退了。",
+    "t_en": "I'd lift the contribution rate. The actuarial gap is 1.5 points, a rounding error per pay slip, while raising the age takes two years of retirement precisely from the workers whose bodies ran out first, the same rural cohort the data already show retiring at 58."
+   },
+   {
+    "t": "我会把投资收益税划入基金、设五年过渡期与年度资本外流评估。涨缴费与涨年龄都落在工资单上；基金缺口扩得最快的那些年，恰是资产组合回报最丰的年头。评估条款让外流风险变成被监测的变量，而不是一句口号。",
+    "t_en": "I'd direct investment-income tax into the fund with a five-year phase-in and an annual capital-flight review. Contribution and age increases both land on pay packets; the fund's shortfall grew fastest in the same decades that portfolio returns did, and the review clause makes flight risk a monitored variable rather than a slogan."
+   },
+   {
+    "t": "我会各用小剂量：年龄提到 66 岁、缴费涨 0.75 个百分点、投资税最多覆盖缺口的四成。单独动哪根杠杆，都是让一个群体独自吞下全部调整；三个部分措施把成本摊开，正如缺口本身也是跨几十年、由所有人累积出来的。",
+    "t_en": "I'd combine small doses: the age to 66, contributions up 0.75 points, and investment tax capped at 40% of the gap. Each lever alone asks one group to absorb the whole adjustment; three partial moves spread the cost the way the shortfall itself accumulated, across decades and across everyone."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I genuinely don't mind; this wouldn't change much in my life."
+   }
+  ]
+ },
+ {
+  "id": 1245,
+  "scene": "一个一百二十万人口的地区拟开展为期三年的基本收入试点：向每位成年人无条件发放每月九百元，取代现行每月六百四十元的家计审查补助，住房补贴另行保留。财政部门测算净成本为该地区预算的 2.1%，拟通过将最高一档所得税率上调四个百分点来筹措。一个更小规模试点的劳动供给研究发现，平均工时下降 6%，主要集中在家有幼儿的父母与学生身上。",
+  "scene_en": "A region of 1.2 million proposes a three-year basic income pilot: 900 a month to every adult, unconditional, replacing the existing means-tested benefit of 640 but keeping housing allowance separate. The finance department projects the net cost at 2.1% of the regional budget, to be met by raising the top income tax rate by four points. A work-incentive study from a smaller pilot found average hours fell 6%, concentrated among parents of young children and students.",
+  "options": [
+   {
+    "t": "我会做这个试点。幼儿父母与学生群体工时下降 6%，正是这笔钱要达到的效果：有人选择少排三个班留在家里，而一项禁止这种选择的补助，是在替他们做决定。",
+    "t_en": "I'd run the pilot. A 6% fall in hours among parents of small children and students is what the money is for: someone chose three fewer shifts to be at home, and a benefit that forbids that choice is a benefit that decides for them."
+   },
+   {
+    "t": "我会否决，把这 2.1% 用在托位与最低收入三分之一人群的工资补贴上。给所有人发九百元，也包括最不需要它的家庭；而少掉的那些工时，是照护行业里没有人补上的工时。",
+    "t_en": "I'd reject it and spend the 2.1% on childcare places and a wage top-up for the lowest-paid third. Nine hundred to everyone includes the households that need it least, and the hours that fell are hours in the care sector that nobody replaced."
+   },
+   {
+    "t": "我会连同最高税率上调一起推行，并在第十八个月公布评估，且预先设定决策规则：若就业下降超过 4%，第三年的金额降至七百。一个结果改变不了政策的试点，就是一份广告。",
+    "t_en": "I'd run it with the top rate rise and a published evaluation at eighteen months, with a pre-committed decision rule: if employment falls more than 4%, the amount drops to 700 in year three. A pilot whose result cannot change the policy is an advertisement."
+   },
+   {
+    "t": "我会改为负所得税：收入在上半段的家庭一分不发，下半段按递减比例发放，不必另行申请。向收入不错的家庭无条件发现金，是把钱从租客手里转到房东手里；而成本落在哪里，取决于那条递减曲线画得多陡。",
+    "t_en": "I'd run it as a negative income tax instead: nothing to the top half, a tapered payment to everyone below, no separate application. Unconditional cash to a household earning well is a transfer from the region's renters to its landlords, and the taper is where the cost actually goes."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1290,
+  "scene": "失业保险为二十六周、按原工资的百分之六十发放。去年有百分之四十的领取者在找到工作之前就用完了，此后的中位额外等待是十一周。一项提案把它延长到五十二周，后半年改为定额发放，成本为 GDP 的百分之零点二；雇主缴费率将上升零点三个百分点。",
+  "scene_en": "Unemployment insurance runs 26 weeks at 60% of previous pay. Last year 40% of claimants exhausted it before finding work, and the median additional wait was 11 weeks. A proposal extends it to 52 weeks at a flat rate for the second half, costing 0.2% of GDP; employer contributions would rise 0.3 points.",
+  "options": [
+   {
+    "t": "我会按提案延长到 52 周。四成人在找到工作前就用完，这不是一个边缘群体；而十一个星期没有收入，正是人们随便接下一份到明年春天就结束的工作、然后重新开始这个循环的时候。",
+    "t_en": "I'd extend it to 52 weeks as proposed. Forty per cent running out before finding work is not a marginal group, and eleven weeks with no income is when people take a job that ends the following spring and start the cycle again."
+   },
+   {
+    "t": "我会保留 26 周，另加工资保险：任何接受较低薪酬工作的人，两年内可获补差。要保的风险不只是失业，还有失业之后那次永久的降薪；26 周的收入，对一份长期低 20% 的工资起不了作用。",
+    "t_en": "I'd keep 26 weeks and add wage insurance: a top-up for two years for anyone who takes a job at lower pay. The risk being insured is not only joblessness but the permanent pay cut after it, and 26 weeks of income does nothing about a wage that stays 20% lower."
+   },
+   {
+    "t": "我会只在失业率高于 8% 的地区延长，触发条件按季度公布。全国一律 52 周，会在「岗位在等人」的市场上付出一整笔再培训基金的钱，而在「根本没有岗位」的地方不多给一分。",
+    "t_en": "I'd extend only in regions where unemployment is above 8%, with the trigger published quarterly. A flat national 52 weeks pays a retraining fund's worth of money into labour markets where a job is waiting, and nothing extra where it is not."
+   },
+   {
+    "t": "我会改为个人账户：按工资的 4% 存入个人基金，失业时自取。一个账户不会因为别人用完了而用完；它也不需要一种每逢周期转向就上调的缴费率。",
+    "t_en": "I'd replace it with individual accounts: 4% of pay into a personal fund that the worker draws on between jobs. An account cannot run out because someone else did, and it does not need a contribution rate that rises every time the cycle turns."
+   },
+   {
+    "t": "这要看情景没交代的细节，我无法选定某一项。",
+    "t_en": "It depends on details the scenario doesn't give; I can't commit to any option."
+   }
+  ]
+ },
+ {
+  "id": 1310,
+  "scene": "一项儿童津贴向每个有孩子的家庭每月发放一百八十元。一项提案把它收窄到收入低于中位数的家庭，同样的预算便能把金额提高到三百一十元。官员估计会有一成二的合格家庭不去申领，主要原因是手续繁琐；而普惠版本的领取率是九成六。",
+  "scene_en": "A child benefit pays 180 a month to every household with a child. A proposal narrows it to households below median income, which would let the same budget pay 310 to those households. Officials estimate 12% of eligible families would not claim, mostly because of the paperwork; the universal version has a 96% take-up rate.",
+  "options": [
+   {
+    "t": "我会保留普惠。不需要申请就到账的那笔钱，才真正能到那个父母打两份工、表格一直没拆开的家里；会流失的那一成二不是一个舍入误差，它恰恰是这件事的关键。",
+    "t_en": "I'd keep it universal. A payment that arrives without an application is the only kind that reaches the household where the parent works two shifts and the form sits unopened; the twelve per cent who would drop out are not a rounding error, they are the point."
+   },
+   {
+    "t": "我会收窄，但用税务和福利记录自动登记，不设表格。只要政府动用手上已有的数据，更高的金额就值得争取；人们反对定向发放，真正反对的是要人自己去证明自己穷。",
+    "t_en": "I'd target it, but enrol people automatically from tax and benefit records, with no form. The higher amount is worth having if the state uses data it already holds; the objection to targeting is really an objection to making people prove they are poor."
+   },
+   {
+    "t": "我会取消津贴，改为提高儿童税收抵免。向每个家庭按月发钱——包括双职工还请得起保姆的家庭——等于把一大块预算花在本来也会要孩子的人身上；用抵税的方式，钱才会落到成本真正吃紧的地方。",
+    "t_en": "I'd scrap it and raise the child tax credit instead. A monthly cheque to every household, including ones with two incomes and a nanny, is a lot of budget spent on people who would have had children anyway; a credit against tax puts the money where the cost actually bites."
+   },
+   {
+    "t": "我会保留普惠，同时对收入高于八成位的人通过税收追回。柜台那一端仍然无条件发放，这正是领取率能保持在九成六的原因；追回在一年之后随报税完成，没有人需要为这件事单独填一张表。",
+    "t_en": "I'd keep it universal and claw it back through tax above the eightieth percentile. The payment stays unconditional at the counter, which is what keeps take-up at ninety-six per cent, and the recovery happens a year later on a return nobody has to fill in for this purpose."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子问，答案可能不一样。",
+    "t_en": "I hold no fixed position on this; ask me another day and the answer might differ."
+   }
+  ]
+ },
+ {
+  "id": 1340,
+  "scene": "某地区养老金精算报告显示：按现行制度，人口抚养比将从目前的 3.2 降至 15 年后的 1.8，基金累计结余将在 12 年后耗尽。备选方案包括：将法定领取年龄逐步延迟三年并小幅提高缴费率；维持退休年龄不变，对高收入群体加征社保税；或改革为名义个人账户制，使待遇与终身缴费更紧密挂钩、弱化再分配功能。各方案在不同年龄与收入群体间的得失分布差异显著，决策部门须确定首选方案。",
+  "scene_en": "An actuarial report on a region's pension system shows that under current rules the dependency ratio will fall from today's 3.2 to 1.8 in fifteen years, and the fund's accumulated balance will be exhausted in twelve. Options on the table: gradually raise the statutory claiming age by three years with a small contribution-rate increase; keep the retirement age unchanged and levy an extra social-security tax on high earners; or switch to notional individual accounts, tying benefits more tightly to lifetime contributions and weakening redistribution. The gains and losses fall very differently across age and income groups, and the decision body must pick a preferred plan.",
+  "options": [
+   {
+    "t": "我会把领取年龄逐步延迟三年并小幅提高缴费率：抚养比从 3.2 掉到 1.8 是算得出来的账，越晚调整，每代人承受的冲击越大。",
+    "t_en": "I would gradually raise the claiming age by three years with a small contribution increase: a dependency ratio sliding from 3.2 to 1.8 is simple arithmetic, and the later the adjustment, the harder the shock each generation absorbs."
+   },
+   {
+    "t": "我会维持退休年龄、对高收入群体加征社保税：让多挣的人多担一份，不能靠推迟普通劳动者的退休来填精算缺口。",
+    "t_en": "I would keep the retirement age and levy an extra social-security tax on high earners: those who earn more should carry more; you do not fill an actuarial hole by postponing ordinary workers' retirement."
+   },
+   {
+    "t": "我会改成名义个人账户、待遇与终身缴费挂钩：多缴多得让制度可信，模糊的再分配反而让年轻人觉得缴了也是白缴。",
+    "t_en": "I would switch to notional individual accounts with benefits tied to lifetime contributions: more paid in, more paid out makes the system credible, while vague redistribution just convinces young people their payments vanish."
+   },
+   {
+    "t": "我会建立统一标准的全民基础养老金并与缴费脱钩：养老是公民权利而不是精算产品，缺口用一般税收补上。",
+    "t_en": "I would create a flat universal basic pension decoupled from contributions: old-age security is a citizen's right, not an actuarial product, and the shortfall should be covered by general taxation."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1216 @@
+[
+ {
+  "id": 41,
+  "scene": "本地一家老牌工厂被外来低价货挤垮、订单锐减面临关门，上千工人可能失业。有人主张保护、有人主张让它死。这是产业保护与优胜劣汰的拉锯。",
+  "scene_en": "Thousands of workers could lose their jobs as an old local factory is squeezed by cheap imports and orders dwindle to the brink of closure. Some advocate protection, some advocate letting it die. This is a pulling saw for industrial protection and survival of the fittest.",
+  "options": [
+   {
+    "t": "政府该设关税挡一挡，给本地产业喘息空间，不能眼睁睁看工人失业。",
+    "t_en": "The government should set tariffs as a barrier to give the local industry room to breathe, and can't wait to see workers unemployed."
+   },
+   {
+    "t": "放开竞争、逼它升级，保护只会养懒，挨打说明产品得改造。",
+    "t_en": "Let go of competition, force it to upgrade, protection will only lazy, be beaten to show that the product has to be transformed."
+   },
+   {
+    "t": "给补贴助它转型而不是保护落后，扶上马送一程、让它自己硬起来。",
+    "t_en": "Subsidies subsidize its transformation rather than protect it from backwardness, help it up and give it a ride, and let it harden itself."
+   },
+   {
+    "t": "让它倒闭、资源重组，市场淘汰低效产能，长痛不如短痛。",
+    "t_en": "Let it go out of business, reorganize resources, and eliminate inefficient production capacity in the market. Long-term pain is not as good as short-term pain."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "scene": "采购和招商时，要不要给本土小品牌倾斜？支持者说要扶本土、反对者说该质量优先不论出处。这关乎本土偏好与开放竞争。",
+  "scene_en": "When purchasing and attracting investment, should we give preference to small local brands? Supporters said to support the local, opponents said that the quality priority regardless of the source. It's about local preferences and open competition.",
+  "options": [
+   {
+    "t": "应优先采购本土品牌，肥水不流外人田，先顾自家的产业和就业。",
+    "t_en": "Priority should be given to purchasing local brands, fertilizer and water will not flow to foreigners, and their own industries and employment should be considered first."
+   },
+   {
+    "t": "质量优先、不论产地，谁的东西好就用谁的，地方保护只会惯坏企业。",
+    "t_en": "Quality first, regardless of the origin, whose goods are good will be used by whoever, and local protection will only habitually be bad for the enterprise."
+   },
+   {
+    "t": "给本土小品牌减税扶持，降低它们的起跑门槛，但不强买强卖。",
+    "t_en": "Give small local brands tax cuts and support to lower their starting thresholds, but do not force them to buy and sell."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "scene": "你所在的企业打算把工厂迁到成本更低的地区，本地员工面临失业、地方税收也要缩水。企业说要优化布局，员工和地方则不愿它走。这是资本自由与本地责任的冲突。",
+  "scene_en": "Your business plans to move factories to lower-cost areas, with local workers facing job losses and shrinking local taxes. Companies say to optimize the layout, employees and places do not want it to go. This is a conflict between capital freedom and local responsibility.",
+  "options": [
+   {
+    "t": "企业该留在本地为工人保住岗位，不能只为省钱就抛弃在这扎根的员工。",
+    "t_en": "Enterprises should stay local to save jobs for workers, not just to save money and abandon employees who are rooted here."
+   },
+   {
+    "t": "企业有权选成本最优的厂址，这是正常的经营优化，拦着才不合理。",
+    "t_en": "Enterprises have the right to choose the factory site with the best cost. This is normal business optimization, and it is unreasonable to stop it."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "scene": "某个行业里跑出一家独大的公司，市占率超过七成，小玩家几乎活不下去，消费者和监管都开始担心它滥用地位。怎么对待这个巨头，各方思路不同。这是垄断与竞争的老问题。",
+  "scene_en": "An industry has emerged as a monopoly company with a market share of more than 70%. Small players can hardly survive, and consumers and regulators have begun to worry about its abuse of position. Different parties have different ideas on how to treat this giant. It's an old question of monopoly and competition.",
+  "options": [
+   {
+    "t": "政府该出手拆分、反垄断，一家独大早晚会滥用市场力量，得早早管住。",
+    "t_en": "The government should take action to break up and antitrust, and a family will abuse market power in the morning and evening, and have to control it early."
+   },
+   {
+    "t": "让市场自然竞争，巨头若服务差、价格高，消费者自会用脚投票。",
+    "t_en": "Let the market compete naturally. If giants have poor services and high prices, consumers will vote with their feet."
+   },
+   {
+    "t": "不强拆但加强监管，防它滥用支配地位、搞二选一那套。",
+    "t_en": "Do not forcibly dismantle but strengthen supervision to prevent it from abusing its dominant position and engaging in the alternative."
+   },
+   {
+    "t": "消费者用脚投票，不爽就别用它的产品，市场自有制约。",
+    "t_en": "Consumers vote with their feet. If they are unhappy, don't use its products. The market has its own restrictions."
+   },
+   {
+    "t": "直接国有化，关键行业不该被私人巨头把控。",
+    "t_en": "Direct nationalization, key industries should not be controlled by private giants."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "scene": "工厂引入机器人产线，效率翻倍但一批工人被顶替、面临下岗。社会在争：该向机器征税补贴人，还是让人再培训适应？这关乎技术进步与就业保障。",
+  "scene_en": "The factory introduced a robot production line, doubling its efficiency, but a group of workers were replaced and faced layoffs. Society is competing: should machines be taxed to subsidize people, or should people be retrained to adapt? It's about technological progress and job security.",
+  "options": [
+   {
+    "t": "应向部署机器人的企业征「机器人税」，用这笔钱补贴被替代的失业工人。",
+    "t_en": "A “robot tax” should be levied on companies deploying robots to subsidize displaced workers."
+   },
+   {
+    "t": "技术进步必然、挡不住，重点是把下岗工人再培训、转岗，而不是拦技术。",
+    "t_en": "Technological progress is inevitable and unstoppable, and the focus is on retraining and transferring laid-off workers, rather than blocking technology."
+   },
+   {
+    "t": "限制自动化的速度、保住岗位，不该为了效率让普通人轻易失去饭碗。",
+    "t_en": "Limiting the speed of automation and preserving jobs should not make it easy for ordinary people to lose their jobs in order to be efficient."
+   },
+   {
+    "t": "我接受自动化，但主张同步缩短工时，让技术红利变成大家少干活、多休息。",
+    "t_en": "I accept automation, but advocate shortening working hours synchronously, so that the technology dividend becomes less work and more rest for everyone."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "scene": "海外农产品比本地便宜三成，超市里消费者用脚投票买进口的，本地农民叫苦、呼吁限制进口。这是消费者实惠与农民生计的冲突。",
+  "scene_en": "Overseas agricultural products are 30% cheaper than local ones. If consumers in supermarkets use their feet to vote for imports, local farmers cry for hardship and call for restrictions on imports. This is a conflict between consumer affordability and farmers' livelihoods.",
+  "options": [
+   {
+    "t": "应该保护农民、限制进口，不然本地农业垮了、饭碗攥在别人手里。",
+    "t_en": "Farmers should be protected and imports restricted, otherwise local agriculture will collapse and jobs will be held by others."
+   },
+   {
+    "t": "消费者得了实惠就该开放，谁便宜买谁，贸易自由对老百姓最划算。",
+    "t_en": "Consumers should be open when they get affordable, who buys cheaply, and trade freedom is the most cost-effective for the people."
+   },
+   {
+    "t": "保住战略性的基本自给，其余的放开进口，安全和实惠两头兼顾。",
+    "t_en": "Maintain strategic basic self-sufficiency, and liberalize the rest of the imports for both safety and affordability."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "scene": "在关键行业和民生领域，国有还是民营为主导，向来争论不休。有人要国有把控、有人要全面民营、也有人主张混合。这是所有制选择的根本分歧。",
+  "scene_en": "In key industries and areas of people's livelihood, whether state-owned or private-owned is dominant and has always been debated. Some people want state control, some people want full private ownership, and some people advocate mixing. This is a fundamental divergence in the choice of ownership.",
+  "options": [
+   {
+    "t": "关键领域必须国有，涉及命脉和公共利益的得握在国家手里才稳。",
+    "t_en": "Key areas must be state-owned, and those involving lifelines and public interests must be in the hands of the state."
+   },
+   {
+    "t": "全面民营最高效，竞争出活力，国企能做的民营也能做、还更灵活。",
+    "t_en": "Comprehensive private enterprises are the most efficient and competitive, and private enterprises that can be done by state-owned enterprises can also do it and be more flexible."
+   },
+   {
+    "t": "混合所有制最好，国资民资各取所长，不非此即彼。",
+    "t_en": "Mixed ownership is the best, and the state-owned and privately-owned assets have their own strengths, which are either one or the other."
+   },
+   {
+    "t": "竞争中立，不管国有民营用同一套规则比，谁行谁上。",
+    "t_en": "Competition is neutral, regardless of who uses the same set of rules as the state-owned private sector."
+   },
+   {
+    "t": "战略领域国有、一般民生民营，分而治之。",
+    "t_en": "In the strategic field, state-owned and ordinary people's livelihood and private enterprises are divided and governed."
+   },
+   {
+    "t": "看效率定，哪样效率高就选哪样，不先验站队。",
+    "t_en": "See if the efficiency is fixed, choose the one that is as efficient as possible, and do not stand in the team a priori."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "scene": "某外卖或网约车平台把抽成提到近三成，司机和商户抱怨赚的还不够平台拿的，呼吁管一管。是立法限价还是交给市场，争论起。",
+  "scene_en": "A certain takeaway or online ride-hailing platform mentioned nearly 30%. Drivers and merchants complained that the platform did not make enough money to take it, and called for management. Whether to legislate a price limit or leave it to the market is debated.",
+  "options": [
+   {
+    "t": "应当立法限制平台抽成比例，不能让它凭垄断地位随意榨取。",
+    "t_en": "Legislation should be enacted to restrict the platform from drawing proportionally and not allowing it to be squeezed arbitrarily based on its monopoly position."
+   },
+   {
+    "t": "这是平台和市场博弈的事，让双方自己谈、自治就好，政府别伸手。",
+    "t_en": "This is a game between the platform and the market. Just let the two sides talk and autonomy, and don't reach out to the government."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "scene": "一批消费者买了某品牌问题产品，维权群里几百人，有人想集体告、有人想等监管、也有人自认倒霉。怎么维权各有路数。这关乎个体维权与集体行动。",
+  "scene_en": "A group of consumers bought a brand problem product, and there were hundreds of people in the rights protection group. Some people wanted to collectively sue, some wanted to wait for supervision, and some people thought that they were unlucky. How to defend rights has its own number of ways. It's about individual activism and collective action.",
+  "options": [
+   {
+    "t": "我牵头组织集体诉讼，大家抱团维权，单个消费者根本拼不过大公司。",
+    "t_en": "I took the lead in organizing a class-action lawsuit, and everyone held a group to defend their rights. Individual consumers could not compete with large companies."
+   },
+   {
+    "t": "我主张监管重罚，让执法部门出手整治这种坑消费者的行为。",
+    "t_en": "I advocate regulating heavy penalties and letting law enforcement deal with the behavior of such pit consumers."
+   },
+   {
+    "t": "我自认倒霉，下次不买这个牌子就是，懒得为维权耗时间精力。",
+    "t_en": "I consider myself unlucky. The next time I don't buy this brand, I won't bother to spend time and energy defending rights."
+   },
+   {
+    "t": "我建个黑名单把问题商家公示出来，提醒别人别踩坑，也算一种维权。",
+    "t_en": "I made a blacklist to publicize the business in question, reminding others not to step in the pit, which is also a kind of protection of rights."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "scene": "不少制造企业把产线往海外低成本地区搬，国内相关产业链出现空洞化担忧。有人主张守住自主、有人主张融入全球。这是产业安全与效率的全球权衡。",
+  "scene_en": "Many manufacturing enterprises have moved production lines to low-cost areas overseas, and there are concerns about the hollowing out of relevant domestic industrial chains. Some advocate autonomy, some advocate integration into the world. This is a global trade-off between industrial safety and efficiency.",
+  "options": [
+   {
+    "t": "要保住产业链自主可控，关键环节不能全出去，否则被人卡脖子。",
+    "t_en": "To ensure that the industrial chain is autonomous and controllable, the key links cannot all go out, otherwise they will be stuck in the neck."
+   },
+   {
+    "t": "融入全球分工就好，哪成本低去哪，效率最大化对各方都好。",
+    "t_en": "It is good for all parties to integrate into the global division of labor, where the cost is low and the efficiency is maximized."
+   },
+   {
+    "t": "关键环节自主、其余外包，安全和效率各取一半。",
+    "t_en": "The key links are autonomous, the rest are outsourced, and the safety and efficiency are halved."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 317,
+  "scene": "你家楼下开了第二家全国连锁便利店，挤压了经营多年的本地小杂货店。你每天买东西更方便了，也心疼老店主。",
+  "scene_en": "Your home opens a second national convenience store chain downstairs, squeezing out small local grocery stores that have been in business for years. It's more convenient for you to buy things every day, and you're also worried about the old shopkeeper.",
+  "options": [
+   {
+    "t": "我尽量去本地小店买，保住街坊生意。",
+    "t_en": "I try to go to local small shops to buy and keep the neighborhood business."
+   },
+   {
+    "t": "我哪便宜去哪，消费者不必替店铺操心。",
+    "t_en": "Wherever I go cheaply, consumers don't have to worry about the store."
+   },
+   {
+    "t": "我建议社区给老店减免租金扶持。",
+    "t_en": "I recommend the community to give the old shops rent-free support."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 318,
+  "scene": "本地一种传统手工业面临低价机器产品的冲击，有人提议政府给手艺人发补贴和订单。",
+  "scene_en": "A local traditional handicraft industry is facing the impact of low-priced machine products, and it has been proposed that the government issue subsidies and orders to craftsmen.",
+  "options": [
+   {
+    "t": "我支持补贴，传统技艺值得被保护。",
+    "t_en": "I support subsidies and traditional skills deserve to be protected."
+   },
+   {
+    "t": "我反对补贴，让市场自然选择更有效率。",
+    "t_en": "I oppose subsidies to make market natural selection more efficient."
+   },
+   {
+    "t": "我建议只补培训转型，不保落后产能。",
+    "t_en": "I suggest only making up for the transformation of training and not keeping backward production capacity."
+   },
+   {
+    "t": "我主张帮手艺人对接高端定制打开销路。",
+    "t_en": "I advocate helping craftsmen connect with high-end customization to open up sales."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 319,
+  "scene": "超市同款商品有本地产和外地产两种，价格差不多。你注意到包装上标了产地，朋友说要优先支持本地。",
+  "scene_en": "There are two types of supermarket products, local and foreign, with similar prices. You notice that the packaging is labeled with the place of origin and a friend says to prioritize local support.",
+  "options": [
+   {
+    "t": "我优先买本地产，钱留在本乡更踏实。",
+    "t_en": "I prefer to buy local properties, and the money is more solid in my hometown."
+   },
+   {
+    "t": "我无所谓产地，哪个好用买哪个。",
+    "t_en": "I don't care where it comes from, which one is good to buy."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 417,
+  "scene": "本地几家手工木器作坊被外地机械化生产的同类商品冲击，价格差近一半。街区居民在讨论要不要发起优先购买本地货的倡议。",
+  "scene_en": "Several local hand-carved woodworking shops are being undercut by machine-made goods from elsewhere at roughly half the price. Residents on the street are debating whether to launch a buy-local-first campaign.",
+  "options": [
+   {
+    "t": "我会优先买本地作坊的东西，保住的是街区的手艺和熟人的饭碗。",
+    "t_en": "I would buy from the local workshops first. What I am keeping alive is the street's craft and my neighbours' livelihoods."
+   },
+   {
+    "t": "我会买更便宜的那个，普通人省下来的钱同样是实实在在的价值。",
+    "t_en": "I would buy whichever is cheaper. The money an ordinary family saves is real value too."
+   },
+   {
+    "t": "我支持用公共资金补贴作坊做设计和转型，而不是去限制外地商品进来。",
+    "t_en": "I support using public money to help the workshops with design and retooling, rather than blocking goods from elsewhere from coming in."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 418,
+  "scene": "一个虚构岛屿社区八成粮食靠外部输入。议事会讨论是否对进口食品加征关税，用税收扶持本地农场，代价是短期内食品价格上涨。",
+  "scene_en": "In a fictional island community, about eighty percent of the food comes in from outside. The island council is debating whether to place a tariff on imported food and use the revenue to support local farms, knowing that the cost will land as higher food prices in the short term. Those in favour talk about what happens if the ships stop coming; those against talk about which households will feel the price rise first.",
+  "options": [
+   {
+    "t": "我支持加征关税，粮食能不能自己种出来是安全底线，不能全押在外部。",
+    "t_en": "I support the tariff. Whether we can grow our own food is a basic security line, and we cannot stake all of it on the outside."
+   },
+   {
+    "t": "我反对加税，涨价最终由收入最低的家庭承担，代价分摊得极不公平。",
+    "t_en": "I oppose the tax. The price increase will end up on the lowest-income households, and the burden is spread deeply unfairly."
+   },
+   {
+    "t": "我支持零关税，并与邻近岛屿签订长期互供协定，把风险分散出去。",
+    "t_en": "I support a zero tariff, together with long-term mutual supply agreements with neighbouring islands, so the risk is spread rather than concentrated."
+   },
+   {
+    "t": "我支持税率随季节浮动，本地收获季保护农场，淡季完全放开。",
+    "t_en": "I support a rate that moves with the seasons: protect the farms during the local harvest, and open up completely in the off season."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 419,
+  "scene": "一家老工厂排放全部达标，但单位能耗远高于同行。关停它可以腾出配额给新产业，但会让几百名年纪偏大的工人失业。",
+  "scene_en": "An old factory is fully within emissions limits, but its energy consumption per unit of output is far above what its competitors use. Shutting it down would free up quota for newer industries, but it would put several hundred older workers out of a job. Most of them are close to retirement and have skills that transfer poorly elsewhere. The factory's managers argue that compliance is compliance, while the workers ask why they should pay for a number they never chose.",
+  "options": [
+   {
+    "t": "我支持限期关停，高能耗的代价其实一直在由所有人替它承担。",
+    "t_en": "I support shutting it down on a set timeline. The cost of that high energy use has been carried by everyone else all along."
+   },
+   {
+    "t": "我支持继续运营，先保住这几百个家庭的收入，转型可以慢慢来。",
+    "t_en": "I support keeping it running. Protect the income of those few hundred families first; the transition can take its time."
+   },
+   {
+    "t": "我支持设立转型基金，边逐步减产边免费培训工人转岗。",
+    "t_en": "I support setting up a transition fund: wind production down gradually while retraining workers for new jobs at no cost to them."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 501,
+  "scene": "你所在的城市有一家百年历史的传统纺织厂，雇佣了约2000名本地工人，但近年因无法与低成本进口产品竞争而濒临倒闭。市政府正在讨论是否对进口纺织品加征高额关税以保护本土产业，但经济学家警告这会导致消费品价格上涨，并可能引发贸易伙伴的报复性关税。你作为市民代表参与了这场公开听证会。",
+  "scene_en": "Your city has a century-old traditional textile mill employing about two thousand local workers, and it is close to collapse because it cannot compete with low-cost imports. The municipal government is debating whether to impose a high tariff on imported textiles to protect local industry, while economists warn that consumer prices would rise and trading partners might retaliate. You are a citizen representative at the public hearing.",
+  "options": [
+   {
+    "t": "我会支持加征关税，优先保护本地工人的就业和家庭的生计，产业安全比短期物价波动更重要。",
+    "t_en": "I would support the tariff, putting local workers' jobs and families' livelihoods first. Industrial security matters more than short-term price swings."
+   },
+   {
+    "t": "我会反对关税壁垒，支持开放竞争，让消费者享受更低价格，同时相信市场会引导工人向更有竞争力的行业转型。",
+    "t_en": "I would oppose tariff barriers and support open competition, letting consumers enjoy lower prices and trusting the market to guide workers into more competitive industries."
+   },
+   {
+    "t": "我会建议用税收补贴帮助企业技术升级，而非直接限制贸易，既保护产业又避免贸易战。",
+    "t_en": "I would propose tax-funded subsidies to help the company upgrade its technology rather than restricting trade outright, protecting the industry while avoiding a trade war."
+   },
+   {
+    "t": "我会主张什么都不做，让市场竞争自然淘汰低效企业，这是经济进化的必然过程。",
+    "t_en": "I would argue for doing nothing and letting competition naturally eliminate inefficient firms. That is the inevitable process of economic evolution."
+   },
+   {
+    "t": "我会提议与贸易伙伴谈判建立公平贸易协定，要求对方提高劳工标准，而非单方面征收关税。",
+    "t_en": "I would propose negotiating a fair trade agreement with trading partners that requires them to raise labour standards, rather than imposing tariffs unilaterally."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 521,
+  "scene": "你经营一家小型电子零件制造厂，主要生产精密连接器。最近，你收到一份来自某发展中国家大型代工厂的订单，对方希望以低于市场价30%的价格长期采购，承诺每年翻倍增长。若接下订单，你需临时扩招工人、加班赶工，利润空间被压缩到极限；若拒绝，工厂产能将闲置40%，已有老员工可能面临降薪或裁员。同时，你听说同行业的竞争对手已经接了类似低价订单，靠走量勉强维持。",
+  "scene_en": "You run a small factory making precision electronic components, mainly connectors. A large contract manufacturer in a developing country has offered you a long-term order at thirty percent below the market price, promising to double the volume every year. Taking it means hiring temporary workers and running overtime, with your margin squeezed to almost nothing. Refusing it means leaving forty percent of your capacity idle, and possibly cutting pay or laying off workers who have been with you for years. You also hear that a competitor has already taken a similar low-price order and is surviving on volume alone.",
+  "options": [
+   {
+    "t": "我会接下这个订单，走量保本、保住现有员工岗位，市场经济下现金流比利润率更重要，先活下来再谈转型。",
+    "t_en": "I will take the order. Volume keeps us at break-even and keeps the existing jobs, and in a market economy cash flow matters more than margin: survive first, then talk about moving up the value chain."
+   },
+   {
+    "t": "我会拒绝这种压榨性定价，宁可减产转型做高端定制，靠技术和品质溢价而不是靠低价竞争，卷价格没有出路。",
+    "t_en": "I will refuse this kind of predatory pricing. I would rather cut output and move into high-end custom work, earning a premium on technology and quality instead of competing on price. A race to the bottom on price leads nowhere."
+   },
+   {
+    "t": "我会要求政府或行业协会介入，对这种明显压低本土制造业利润空间的订单设定最低价格保护或反不正当竞争审查，不能让企业单打独斗。",
+    "t_en": "I will ask the government or the industry association to step in, setting a floor price or an unfair-competition review for orders that so obviously squeeze the margin of domestic manufacturing. A single firm should not have to fight this alone."
+   },
+   {
+    "t": "我会与对方重新谈判，要求逐步提升价格或共同分摊模具开发成本，同时寻找其他海外客户分散风险，不把鸡蛋放一个篮子。",
+    "t_en": "I will go back and renegotiate, asking for prices to rise step by step or for the tooling development cost to be shared, while looking for other overseas customers to spread the risk. You do not put all your eggs in one basket."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 545,
+  "scene": "你是一家出口制造企业的负责人，主要生产电子元件。最近本国政府为了保护本土产业，对进口的关键原材料加征高额关税，宣称要把产业链留在国内。结果你企业的生产成本上涨了约25%，而主要竞争对手在邻国设厂、不受影响。你的大客户已经开始询价替代供应商。同时，政府推出了一些补贴本土企业的政策，但审批流程复杂、到位缓慢。",
+  "scene_en": "You run an export manufacturer making electronic components. To protect domestic industry, the government has just put a heavy tariff on imported key raw materials, saying it wants the supply chain kept inside the country. The result is that your production costs have risen by about twenty-five percent, while your main competitor, with a plant in a neighbouring country, is unaffected. Your biggest customer has already started asking other suppliers for quotes. The government has announced subsidies for domestic firms, but the approval process is complicated and the money arrives slowly.",
+  "options": [
+   {
+    "t": "我支持政府的保护主义政策，产业链安全比短期利润重要，哪怕现在苦一点，也要把关键产能留在国内，不能依赖外国。",
+    "t_en": "I support the government's protectionist policy. Supply chain security matters more than short-term profit, and even if it hurts now, key capacity has to stay at home rather than depend on other countries."
+   },
+   {
+    "t": "我反对关税保护，成本上升会让我们在国际市场上失去竞争力，客户跑了就很难回来；政府应该减税降本而不是加税。",
+    "t_en": "I oppose tariff protection. Rising costs will cost us our competitiveness in international markets, and once customers leave they rarely come back. The government should be cutting taxes and costs, not adding to them."
+   },
+   {
+    "t": "我理解保护本土产业的初衷，但政策应该更精准比如只补贴真正关键的战略产业，而不是一刀切加关税伤害下游制造企业。",
+    "t_en": "I understand the intention of protecting domestic industry, but the policy should be far more precise, for example subsidising only the genuinely strategic sectors, instead of a blanket tariff that damages downstream manufacturers."
+   },
+   {
+    "t": "我会考虑把部分产能转移到邻国去规避关税，企业首先要活下来，全球化分工是效率最优的选择，逆流而动只会被淘汰。",
+    "t_en": "I will consider moving part of my capacity to a neighbouring country to get around the tariff. A company has to survive first, and the global division of labour is the most efficient arrangement; going against that only gets you eliminated."
+   },
+   {
+    "t": "我认为政府应该在加关税的同时加快补贴落地，并且帮助企业做技术升级转型，而不是让企业独自承担政策成本。",
+    "t_en": "I think the government should speed up delivery of the subsidies at the same time as imposing the tariff, and help firms upgrade their technology and restructure, instead of leaving them to carry the cost of the policy on their own."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 579,
+  "scene": "进口光伏组件的价格在过去三年下跌了近一半，本地新能源安装量随之大涨，但三家本土组件厂中的两家已宣布停产，剩下的一家申请贸易救济。支持加征关税的产业联盟称关键制造能力是战略资产，不能重蹈「设计留在本地、制造流向海外」的覆辙；安装商和环保组织则警告，涨价将让数百个社区的清洁能源计划推迟数年。贸易政策听证会临近，你在咨询委员会名单上。",
+  "scene_en": "The price of imported solar modules has fallen by nearly half in three years, and local installations of renewables have surged. But two of the three domestic module plants have announced they are shutting down, and the last one has applied for trade relief. The industry coalition backing a tariff calls critical manufacturing capacity a strategic asset, and says we must not repeat the mistake of keeping design at home while manufacturing drifts overseas. Installers and environmental groups warn that higher prices would push clean energy plans in hundreds of communities back by years. The trade policy hearing is coming up, and your name is on the advisory committee list.",
+  "options": [
+   {
+    "t": "我会支持加征关税：清洁能源产业链的每个环节都涉及就业、标准与供应安全，等市场教会我们教训时，制造能力和工程师队伍已经散了。短期的装机放缓可以接受，完整的产业生态买不回来。",
+    "t_en": "I will support the tariff. Every link in the clean energy supply chain carries jobs, standards and supply security, and by the time the market has taught us the lesson, the manufacturing capacity and the engineering workforce will already have dispersed. A short-term slowdown in installations is acceptable; a complete industrial ecosystem cannot be bought back."
+   },
+   {
+    "t": "我会反对关税：应对气候变暖的时间窗口不等人，最便宜的组件装上屋顶就是最直接的减排。用关税保护低效产能，等于让所有纳税人替落后产能买单；产业升级的鞭子，恰恰是竞争本身。",
+    "t_en": "I will oppose the tariff. The window for tackling climate change will not wait, and the cheapest module on a roof is the most direct emissions cut there is. Protecting inefficient capacity with a tariff means making every taxpayer pay for the laggards, when competition itself is the whip that drives an industry to upgrade."
+   },
+   {
+    "t": "我会支持有时间表的阶梯关税：首年高、逐年递减，倒逼本土厂在明确期限内把成本降到位；同时把关税收入直接补贴分布式光伏的居民安装。既不让产业猝死，也不让保护变成永久拐杖。",
+    "t_en": "I will support a stepped tariff with a timetable: high in the first year, falling each year after, forcing domestic plants to get their costs down within a fixed deadline, while the tariff revenue goes straight into subsidising rooftop systems for households. It keeps the industry from dying overnight without letting protection become a permanent crutch."
+   },
+   {
+    "t": "我会反对关税，但支持另一种产业政策：放弃在组件组装这种产能过剩环节竞争，把钱投向下一代电池技术的研发和中试。与其在别人的成熟赛道上筑墙，不如在下一赛道上领跑——贸易开放和技术押注并不矛盾。",
+    "t_en": "I will oppose the tariff, but support a different industrial policy: stop competing in module assembly, where there is already too much capacity, and put the money into research and pilot production for the next generation of battery technology. Rather than building a wall on someone else's mature track, lead on the next one. Open trade and a technology bet are not in contradiction."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 580,
+  "scene": "两国共享的澜沧海渔场，带鱼与鲳鱼资源量已不足历史峰值的四分之一。科研委员会建议两国联合休渔两年并分配可捕配额，但本国船东协会指出：邻国船队的监管松散、禁用网具屡禁不止，单方面守约等于把渔场拱手让人；本地水产市场八成货源和上万个加工岗位也系于此。外交部门在征询各方意见后将于下月谈判，你在渔业政策圆桌上。",
+  "scene_en": "In the Lan Cang Sea fishery shared by two countries, stocks of hairtail and pomfret are below a quarter of their historical peak. A scientific committee recommends that both countries close the fishery for two years and divide a catch quota. But the domestic boat owners' association points out that the neighboring country's fleet is loosely regulated and that banned nets are still in use, so honoring the agreement alone amounts to handing the fishery over. Eighty percent of the supply for the local seafood market and thousands of processing jobs hang on it. The foreign ministry will negotiate next month after consulting all parties, and you are at the fisheries policy roundtable.",
+  "options": [
+   {
+    "t": "我会支持联合配额协议，哪怕本国要先吃点亏：渔业崩溃没有赢家，先恢复资源才有分配问题。协议里应加入联合巡航、登船核查和卫星定位共享——把互信建立在互相看得见的基础上，而不是赌对方的善意。",
+    "t_en": "I would support the joint quota agreement, even if my own country takes a loss at first. A fishery collapse has no winners; only once the stock recovers is there anything to divide. The agreement should include joint patrols, boarding inspections and shared satellite tracking. Build trust on the basis of being able to see each other, not on betting on the other side's goodwill."
+   },
+   {
+    "t": "我会主张本国单方面延长休渔并补贴渔民转产，但拒绝把执法权交给任何联合机制：我们管得住自己的船队就行，邻国怎么捕捞是他们的事。把资源恢复的希望寄托在别国守约上，是把自己的饭碗交到别人手里。",
+    "t_en": "I would argue that my country extend its own closed season and subsidize fishermen into other work, but refuse to hand enforcement authority to any joint mechanism. We can manage our own fleet; how the neighbor fishes is their business. Betting the recovery of the resource on another country's compliance is putting your own livelihood in someone else's hands."
+   },
+   {
+    "t": "我会主张强硬护渔：增派海警船伴随本国船队作业，在争议水域先行划设本国执法线，把事实摆在谈判前面。资源分配从来是实力问题，单方面守约只会让守法者出局——先确立存在，再谈共享。",
+    "t_en": "I would argue for hardline fishery protection: send more coast guard vessels to accompany our fleet, draw our own enforcement line in the disputed waters first, and put facts on the table before the negotiations. Allocation of resources has always been a question of strength, and honoring an agreement alone only takes the law-abiding out of the game. Establish presence first, then talk about sharing."
+   },
+   {
+    "t": "我会支持联合管理，但要把渔民请进谈判代表团：配额怎么分、休渔期怎么补、转产基金怎么发，规则制定者里应该有闻得到柴油味的人。没有渔民的协议签得再漂亮，也会在执行的第一夜被撕破。",
+    "t_en": "I would support joint management, but insist that fishermen be brought into the negotiating delegation. How the quota is divided, how the closed season is compensated, how the transition fund is paid out: the people who can smell diesel should be among the rule-makers. A treaty signed without fishermen, however elegant, will be torn up on the first night of enforcement."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 635,
+  "scene": "你是市陶瓷行业协会的秘书长。本地三百多家中小窑口的日用瓷，正被一批到岸价低于你们泥料成本的进口产品挤到墙角——两年关了六十多家，一批能拉出薄胎、会配釉的师傅开始转行送外卖。会员大会给了你三个待选方案：申请为期五年的保障措施（配额或附加税）；用行业基金补贴窑口改做高端文创与非遗体验；或者干脆不动，让效率低的企业出清，资源流向活下来的那批。",
+  "scene_en": "You are secretary-general of the city ceramics association. Daily-use porcelain from more than three hundred small and mid-sized local kilns is being squeezed into a corner by imports whose landed price is below the cost of your own clay; over sixty workshops have closed in two years, and the craftsmen who can throw eggshell-thin bodies and mix glazes are starting to deliver food. The members' meeting has given you three options: apply for five-year safeguard measures in the form of quotas or a surcharge, use an industry fund to help kilns move into high-end design and heritage craft experiences, or do nothing and let inefficient firms exit so that resources flow to those that survive.",
+  "options": [
+   {
+    "t": "我会推动保障措施。这不是保护落后，是给转型期定价：一个能拉出薄胎的师傅要十年养出来，散了就再也拼不回来。让价格先替竞争做决定，赔掉的是整整一代人和一座城市的辨识度。",
+    "t_en": "I would push for safeguard measures. This is not protecting backwardness; it is pricing the transition period. A craftsman who can throw an eggshell body takes ten years to train, and once dispersed cannot be reassembled. Let price decide the competition now, and what is lost is a whole generation and a city's distinctiveness."
+   },
+   {
+    "t": "我会反对保护。便宜的碗进来了，直接受益者是每一个要买碗的家庭；用附加税把这份便宜收回去，等于向全体消费者征税去养一批不肯变的窑口。竞争本来就会伤人，这正是它在做的事。",
+    "t_en": "I would oppose protection. Cheap bowls have arrived, and the direct beneficiaries are every household that needs to buy a bowl; clawing that cheapness back with a surcharge is taxing all consumers to keep a batch of kilns that will not change. Competition hurts, and that is precisely what it is doing."
+   },
+   {
+    "t": "我会把钱花在人身上而不是窑口上：给转岗师傅发技能再培训补贴、给学徒付生活津贴，再挑几家有设计能力的窑口扶持做高端与文旅。护住手艺人的饭碗，不必把整条低端产品线一起护住。",
+    "t_en": "I would spend the money on people rather than on kilns: retraining subsidies for craftsmen changing roles, living allowances for apprentices, and support for a few kilns with design capability to go high-end and into cultural tourism. Protect the craftsmen's livelihoods without protecting the entire low-end product line."
+   },
+   {
+    "t": "我会主张行业自组联合体：统一品牌的海外渠道、共享釉料实验室与设计资源，让小窑口抱团够到自己去不了的市场。外力给的护栏会过期，自己长出来的能力不会。",
+    "t_en": "I would argue for the industry forming its own consortium: a shared brand for overseas channels, shared glaze laboratories and design resources, so that small kilns can band together to reach markets they could not reach alone. Guardrails given by others expire; capability grown from within does not."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 671,
+  "scene": "国产高端芯片遭国外制裁，产业链吃紧。一种声音主张国家全力补贴、搞全产业链自主可控；另一种说融入全球分工更划算。这是「技术自立」与「全球协作」的路线选择。，各方都拿得出道理，真要落定却谁也说服不了谁。，利弊明摆在面前，怎样取舍成了绕不开的现实难题。",
+  "scene_en": "Domestic high-end chips have been hit by foreign sanctions and the supply chain is under strain. One voice calls for the state to subsidise at full force and build a self-sufficient chain end to end; another says it is cheaper to stay embedded in the global division of labour. This is the choice of route between technological self-reliance and global cooperation. Everyone can make a case, yet once it comes to actually deciding, no one can convince anyone else, and with the pros and cons laid out plainly, how to weigh them has become an unavoidable practical problem.",
+  "options": [
+   {
+    "t": "我支持举国补贴、把设计制造全链条自主搞起来，关键命脉不能捏在别人手里。，这最贴合我一贯的想法。",
+    "t_en": "I back national subsidies to build the whole chain domestically — critical lifelines can't sit in others' hands."
+   },
+   {
+    "t": "我反对全自主，全球分工才高效，砸钱重复造轮子不如买来集成更划算。，我觉得这样最说得通。",
+    "t_en": "I oppose full autonomy. Global division is efficient; rebuilding every wheel wastes money better spent integrating."
+   },
+   {
+    "t": "我主张关键设备与材料自主、周边环节继续开放合作，抓牛鼻子、不闭门。，毕竟现实里只能两害相权。",
+    "t_en": "Keep core equipment and materials domestic, stay open on peripheral links — grip the key, don't shut the door."
+   },
+   {
+    "t": "我认为研发该由企业主导、政府少干预，市场导向比行政指派更出成果。，这是我更认可的出路。",
+    "t_en": "R&D should be enterprise-led with less government meddling; market direction beats administrative orders."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 672,
+  "scene": "跨境电商的小额包裹长期享受免税额度，冲击了本土实体零售。本土商家呼吁取消免税门槛，消费者则担心涨价、选择变少。这是「保护本土」与「消费红利」之间的拉扯。，利弊明摆在面前，怎样取舍成了绕不开的现实难题。",
+  "scene_en": "Small cross-border e-commerce parcels have long enjoyed a tax-free allowance, and that has hit local bricks-and-mortar retail. Local shopkeepers are calling for the threshold to be scrapped; consumers worry about higher prices and fewer choices. It is a pull between protecting domestic business and preserving the benefits consumers get, and the argument is really about who should absorb the cost of the adjustment.",
+  "options": [
+   {
+    "t": "我支持取消小额免税，给本土商家公平环境，不能让进口包裹长期占便宜。，权衡之下也只能这么选。",
+    "t_en": "Cancel the small-parcel exemption for a fair field; imported parcels shouldn't get a permanent free ride."
+   },
+   {
+    "t": "我反对取消，免税让消费者买到便宜进口货，好处实打实落在老百姓手里。，说到底还是更合我的脾气。",
+    "t_en": "Keep it. The exemption lets consumers buy cheap imports — a real benefit in ordinary people's hands."
+   },
+   {
+    "t": "我主张设一个合理门槛，小额自用保留、批量代购才征税，平衡两边。，照这个思路走最省心。",
+    "t_en": "Set a sensible threshold: keep small personal use duty-free, tax bulk reselling — balance both sides."
+   },
+   {
+    "t": "我倾向由市场定价、政府不设这个优惠，让内外商品在同一起跑线竞争。，于情于理我都站这边。",
+    "t_en": "Let the market price it; government should drop the perk so domestic and foreign goods compete evenly."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 673,
+  "scene": "城里一家几十年老字号点心铺，被连锁咖啡和网红烘焙品牌抢走客流，老师傅担心手艺失传。有人呼吁政府扶持老字号，也有人认为该让它优胜劣汰。这是「护文化」与「市场法则」的取舍。，争论持续发酵，大家都在等一个能服众的收场。",
+  "scene_en": "An old pastry shop that has been in the city for decades is losing customers to chain coffee shops and trendy bakery brands, and the master baker worries the craft will die with him. Some call for the government to support longstanding local brands; others say let it survive or fail on its merits. This is the choice between protecting culture and the law of the market. The argument keeps going, and everyone is waiting for an ending that people can accept.",
+  "options": [
+   {
+    "t": "我支持政府扶持老字号，它承载城市记忆和就业，不能眼睁睁被连锁冲垮。，这最贴合我一贯的想法。",
+    "t_en": "I support aiding old brands — they carry the city's memory and jobs, not to be crushed by chains."
+   },
+   {
+    "t": "我反对扶持，市场优胜劣汰最公平，不好吃不上进的就该让位给新品牌。，我觉得这样最说得通。",
+    "t_en": "No aid. Market survival of the fittest is fair; stale brands should yield to new ones."
+   },
+   {
+    "t": "我主张帮老字号做品牌升级、触网出海，用现代手段把传统手艺卖出去。，毕竟现实里只能两害相权。",
+    "t_en": "Help old brands upgrade and go global online — sell traditional craft with modern means."
+   },
+   {
+    "t": "我认为消费者用钞票投票就行，好不好吃大家自己选，不必政府出手。，这是我更认可的出路。",
+    "t_en": "Let consumers vote with wallets; they choose what's good. No government hand needed."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 674,
+  "scene": "一家本土科技公司估值很高，外资基金想大比例收购股份。支持者欢迎资本、反对者警惕核心技术与数据外流。监管面临「开门引资」与「安全审查」的抉择。，两种诉求都有人撑腰，协调起来格外费劲。，不同居民各有各的难处，最后怎么平衡仍没有标准答案。",
+  "scene_en": "A local technology company carries a high valuation, and a foreign fund wants to buy a large stake. Supporters welcome the capital; opponents are wary of core technology and data flowing out. Regulators face the choice between opening the door to investment and security review. Each claim has its backers, which is exactly why reconciling them is so hard, and different residents each have their own difficulty, so there is still no standard answer on how to balance them.",
+  "options": [
+   {
+    "t": "我支持限制外资收购，核心科技关系国家安全，不能让命脉落到外人手里。，权衡之下也只能这么选。",
+    "t_en": "Restrict foreign buys. Core tech touches national security; the lifeline can't fall to outsiders."
+   },
+   {
+    "t": "我欢迎资本自由流动，外资进来带来钱和管理，对企业壮大是好事。，说到底还是更合我的脾气。",
+    "t_en": "Welcome free capital flow. Foreign funds bring money and management that help firms grow."
+   },
+   {
+    "t": "我主张对敏感行业做安全审查、一般领域放开，分门别类管。，照这个思路走最省心。，于情于理我都站这边。",
+    "t_en": "Run security reviews on sensitive sectors, open the rest — manage by category."
+   },
+   {
+    "t": "我倾向以市场为主、只在确涉国防民生的个案上干预，少设普遍门槛。，于情于理我都站这边。",
+    "t_en": "Mostly market-led, intervening only in clear defense or livelihood cases — few blanket barriers."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 675,
+  "scene": "本国耕地有限，主粮长期部分依赖进口。农业派主张高度自给保安全，贸易派说国际采购更便宜、把地腾给高值作物。这是「粮食自主」与「比较效益」之间的权衡。，不同居民各有各的难处，最后怎么平衡仍没有标准答案。，支持和反对的声音都不少，社区内部一时难以形成共识。",
+  "scene_en": "Arable land here is limited, and staple grain has long been partly imported. The agricultural camp argues for a high degree of self-sufficiency as a matter of security; the trade camp says buying abroad is cheaper, and that the land would be better used for higher-value crops. It is a trade-off between food autonomy and comparative advantage, and the two positions rest on different judgements about what the risk of dependence really is.",
+  "options": [
+   {
+    "t": "我支持主粮高度自给，饭碗端在自己手里才踏实，战时断供就是天大的事。，这最贴合我一贯的想法。",
+    "t_en": "Keep staple food self-sufficient. Our bowl in our own hands is safe; supply cuts in crisis are catastrophic."
+   },
+   {
+    "t": "我反对过度自给，国际买粮更便宜，腾出耕地种高价值经济作物更划算。，我觉得这样最说得通。",
+    "t_en": "Oppose over-self-sufficiency. Importing grain is cheaper; free land for high-value crops pays more."
+   },
+   {
+    "t": "我主张保战略储备、日常适度进口，平时用市场、急时靠库存，两手都有。，毕竟现实里只能两害相权。",
+    "t_en": "Keep strategic reserves, import moderately day-to-day — market normally, stockpiles in emergencies."
+   },
+   {
+    "t": "我倾向由农户合作社自己决定种什么，市场信号比计划指令更灵。，这是我更认可的出路。",
+    "t_en": "Let farmer co-ops decide what to plant; market signals beat planning orders."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 819,
+  "scene": "一家大型本土钢铁和机械制造商请求对进口商品征收紧急关税，认为外国竞争对手受益于更宽松的环境和劳工标准，使公平竞争不可能。他们警告说没有保护，数千个本地岗位将消失，工业产能将永久丧失。消费者团体反对关税，指出受保护的国内价格已经高出20-30%，保住的工作是以每个家庭的购买力为代价的。经济学家们意见分歧：一些人看到战略性工业保留，另一些人则看到对过时生产模式的昂贵怀旧。",
+  "scene_en": "A major domestic manufacturer of steel and machinery has requested emergency tariffs on imported goods, arguing that foreign competitors benefit from weaker environmental and labor standards, making fair competition impossible. Without protection, they warn, thousands of local jobs will vanish and industrial capacity will be lost permanently. Consumer groups oppose the tariffs, pointing out that protected domestic prices are already 20-30% higher and that the saved jobs come at the expense of every household's purchasing power. Economists are divided between those who see strategic industrial preservation and those who see costly nostalgia for obsolete production models.",
+  "options": [
+   {
+    "t": "我会支持关税；工业产能是国家韧性问题，与标准更弱的国家竞争不是自由贸易，而是监管套利。",
+    "t_en": "I would support the tariffs; industrial capacity is a matter of national resilience, and competing against countries with weaker standards is not free trade but regulatory arbitrage."
+   },
+   {
+    "t": "我会反对关税；消费者不应支付更高价格来支撑缺乏竞争力的产业，长期繁荣来自专业化而非保护。",
+    "t_en": "I would oppose the tariffs; consumers should not pay higher prices to prop up uncompetitive industries, and long-term prosperity comes from specialization, not protection."
+   },
+   {
+    "t": "我会支持以对等环境和劳工标准为条件的关税；只在推动贸易伙伴提高规则以匹配的同时保护国内生产者。",
+    "t_en": "I would support conditional tariffs tied to reciprocal environmental and labor standards; protect domestic producers only while pushing trading partners to raise their rules to match."
+   },
+   {
+    "t": "我会将同样的公共资金转向对受影响工人的再培训和过渡支持，帮助他们转向增长中的行业，而不是冻结工业结构。",
+    "t_en": "I would redirect the same public money into retraining and transition support for affected workers, helping them move to growing sectors rather than freezing the industrial structure in place."
+   },
+   {
+    "t": "我不够了解这个行业的具体情况，无法采取坚定立场。",
+    "t_en": "I don't know enough about this industry's specifics to take a firm position."
+   }
+  ]
+ },
+ {
+  "id": 843,
+  "scene": "某国政府正在决定是否对本土电池产业延长关税保护，该产业电芯成本比进口高出约 40%。产业协会称需要五年达到规模，并提到两个地区的就业。消费者团体则指出成本会转嫁给电动车买家，以及已经招标的电网储能项目。第三种方案是用与核定产量挂钩的补贴替代关税；第四种方案是让该产业收缩，同时出资转岗培训。最终只会选择其中一项工具。",
+  "scene_en": "A government is deciding whether to extend tariff protection to a domestic battery industry whose cells cost about 40 percent more than imports. The industry association says it needs five years to reach scale, and cites employment in two regions. A consumer group points to the cost passed on to electric vehicle buyers and to grid storage projects already tendered. A third proposal would replace tariffs with a subsidy tied to verified output; a fourth would let the industry contract while funding retraining. One instrument will be chosen.",
+  "options": [
+   {
+    "t": "我会把关税延长五年：面对这么大的价差和这么短的期限，那两个地区的工厂撑不到形成规模的那一天。",
+    "t_en": "I would extend tariffs for five years; the two regions' plants will not survive long enough to reach scale against a price gap that large and a clock that short."
+   },
+   {
+    "t": "我会让该产业收缩并出资转岗培训：40% 的价差由购车者和电网项目承担，而已经签下的标书无法重新定价。",
+    "t_en": "I would let the industry contract and fund retraining; the 40 percent gap is carried by vehicle buyers and grid projects, and tenders already signed cannot be re-priced."
+   },
+   {
+    "t": "我会用与核定产量挂钩的补贴替代关税：款项随实际产出的电芯走，而买家面对的价格仍维持在进口水平。",
+    "t_en": "I would replace tariffs with a subsidy tied to verified output; payment then follows cells actually produced, and the buyer's price stays at the import level."
+   },
+   {
+    "t": "我会保持进口自由，但只开放给符合既定劳工与环境标准的工厂：这样保护就必须在车间里被论证，而不是在边境上。",
+    "t_en": "I would keep imports free but only from plants meeting stated labour and environmental standards; protection then has to be argued for on the factory floor rather than at the border."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 899,
+  "scene": "你家乡以出口小商品为主，最近主要买家市场提高了环保和劳工标准，不少厂子因达不到面临退单。镇上讨论要不要集体升级产线。",
+  "scene_en": "Your hometown exports small goods; the main buyer market just raised environmental and labor standards, and many factories face cancelled orders. The town debates a collective production upgrade.",
+  "options": [
+   {
+    "t": "我支持镇上牵头贷款帮厂子升级设备和工时制度，单家扛不动，抱团才能留住房订单。",
+    "t_en": "I support the town leading loans to upgrade equipment and hours; no single shop can bear it, only unity keeps the orders."
+   },
+   {
+    "t": "我认为该让市场淘汰落后的，政府别兜底，逼出来的转型才有效率。",
+    "t_en": "I think the market should weed out laggards; government shouldn't backstop them — only forced transition is efficient."
+   },
+   {
+    "t": "我主张先派人和买家谈过渡期、分批达标，给厂子喘息而不是一刀切断单。",
+    "t_en": "I argue for negotiating a phased grace period with buyers, giving factories room to breathe instead of a hard cut."
+   },
+   {
+    "t": "我担心的就是贷款压垮小厂，不如帮它们转做内销，别全押在外需上。",
+    "t_en": "I fear loans crushing small shops; better help them pivot to domestic sales than bet everything on external demand."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 900,
+  "scene": "本地两家同类企业准备合并以对抗外来大平台的低价冲击，但合并后很可能裁掉一批重复岗位。",
+  "scene_en": "Two local firms plan to merge to withstand a foreign platform's low-price pressure, but the merger will likely cut overlapping roles.",
+  "options": [
+   {
+    "t": "我支持合并，活下来才保住大多数岗位，零散对抗只会被逐个吃掉。",
+    "t_en": "I support the merger; surviving protects most jobs, and scattered resistance just gets eaten one by one."
+   },
+   {
+    "t": "我反对以裁岗换生存，应该找差异化路子，别用工人的饭碗去填利润。",
+    "t_en": "I oppose trading layoffs for survival; they should find a differentiated path, not fill profits with workers' livelihoods."
+   },
+   {
+    "t": "我同意合并但要求设转岗和培训基金，被裁的人有去处，转型别丢下人。",
+    "t_en": "I accept the merger but demand a reskilling fund so the laid-off land elsewhere — transition shouldn't leave people behind."
+   },
+   {
+    "t": "我作为可能被裁的一员，先悄悄更新简历、看看外部机会，把主动权捏自己手里。",
+    "t_en": "As a possible layoff target, I would quietly update my resume and scout outside options, keeping the initiative in my own hands."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 953,
+  "scene": "你所在城市的老牌纺织厂因海外订单转移而半停产，工会、厂方和市政府开会讨论出路，员工拿到三份差别很大的方案。",
+  "scene_en": "Your city's legacy textile mill is half-shut after overseas orders moved away. The union, management, and city government meet to chart a way out, and workers hold three very different proposals.",
+  "options": [
+   {
+    "t": "我支持政府给转型补贴并强制再培训计划，把工人送进自动化产线是新订单的前提。",
+    "t_en": "I back government transition subsidies with mandatory retraining — moving workers onto automated lines is the precondition for new orders."
+   },
+   {
+    "t": "我反对拿公共财政续命夕阳产能，该关就关，遣散费谈判交给劳资双方。",
+    "t_en": "I oppose public money propping up sunset capacity — if it must close, let it; severance is between labor and management."
+   },
+   {
+    "t": "我想推动工人持股接管，把厂子改成合作社接小批量定制单，自己当家。",
+    "t_en": "I'd push a worker buyout — turn the mill into a cooperative taking small custom orders, with workers as owners."
+   },
+   {
+    "t": "我主张把厂房改造成物流仓储园区出租，租金养人，纺织这块就让它过去。",
+    "t_en": "I'd convert the plant into a leased logistics park — rent sustains the workers, and textiles can be left behind."
+   },
+   {
+    "t": "我年近退休不太在乎方案细节，谁能保证我这几年的工资和社保我就跟谁。",
+    "t_en": "Nearing retirement, I care little for the plans' details — I'll back whoever guarantees my wages and benefits for the years left."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 977,
+  "scene": "你们镇的家纺产业集群有六十多家小厂，八成订单来自同一个出口目的国。上周接到通知，对方将对该类产品加征关税，有企业估算订单会减少四成。镇政府提出两套方案：一是按企业规模发放转内销补贴，二是由协会牵头组织联合参展团去新兴市场。",
+  "scene_en": "Your town's home-textile cluster has more than sixty small factories, and eighty percent of orders come from a single export destination. Word arrives that the destination will impose tariffs on the category, and some firms estimate orders could fall forty percent. The town government floats two options: distribute subsidies for shifting to domestic sales by firm size, or have the association lead a joint trade mission to emerging markets.",
+  "options": [
+   {
+    "t": "我支持补贴转内销，先把工人的岗位稳住，市场可以慢慢开，人散了厂就没了。镇上三千多人吃这行饭，厂一停，菜市场和幼儿园都得跟着空。",
+    "t_en": "I support subsidizing the shift to domestic sales — stabilize jobs first; markets can open later, but once the workforce disperses the factory is gone. Over three thousand people in this town depend on this trade; idle factories empty the market and the kindergarten."
+   },
+   {
+    "t": "我认为该去新兴市场参展，靠补贴活着，关税一撤企业还是没竞争力，钱等于白花。参展一次的费用，摊到单件成本上其实只多了几毛钱。",
+    "t_en": "I'd go with the trade mission — a firm living on subsidy still lacks an edge once tariffs lift, and the money is wasted. Spread across unit cost, one trade mission adds only a few jiao per item."
+   },
+   {
+    "t": "我主张两套并行，但补贴按新增内销订单额发放，不按企业规模平均分，谁真卖出货谁拿钱。按规模平均分，做得差的和做得好的拿一样多，明年还是老样子。",
+    "t_en": "I'd run both, but pay subsidies against new domestic orders rather than splitting evenly by firm size — whoever actually sells gets the money. Splitting by size gives the same to strong and weak firms, and next year looks the same."
+   },
+   {
+    "t": "我想先让协会统计各家的现金流能撑几个月，先救撑不到年底的那些厂。撑不到年底的先救，能自己周转的不必占名额，钱才够用。",
+    "t_en": "I'd have the association tally how many months of cash each firm has and rescue those that can't make it to year's end. Rescue those who can't reach year-end; firms that can self-fund shouldn't take the quota."
+   },
+   {
+    "t": "我倾向对我们这边的进口商品采取对等措施，让对方也承担成本，而不是自己单方面调整。单方面调价，对方未必感觉得到，还容易被下一步加码。",
+    "t_en": "I'd favor matching measures on goods we import from them so the cost is shared rather than absorbed unilaterally. Unilateral moves may go unnoticed and invite the other side to escalate."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1002,
+  "scene": "你所在地区的一家国产太阳能板工厂雇有 1400 名员工，是一座中等城镇最大的雇主。如今品质相近的进口板便宜了三成，当地安装商反映，选进口板的客户越来越多。一个行业协会正在游说对进口板征收临时关税；主张自由贸易的人则反驳说，更便宜的板材能加速能源转型，而保护措施会抬高每一次安装的成本。议会一个专门委员会即将举行听证会，并接受公民提交意见书。",
+  "scene_en": "A domestic solar panel factory in your region employs 1,400 people and is the largest employer in a mid-sized town. Imported panels of similar quality now sell for 30% less, and local installers report that customers increasingly choose imports. An industry group is lobbying for a temporary tariff on imported panels; free-trade advocates counter that cheaper panels speed up the energy transition and that protection would raise costs for every installation. A parliamentary committee will hold hearings soon and accepts submissions from citizens.",
+  "options": [
+   {
+    "t": "我会在听证会上支持临时关税。工厂一旦关闭，小镇一夜之间失去最大雇主，而重新培训 1400 名工人要花好几年；有限期的关税能给工厂争取到追平成本差距的时间。",
+    "t_en": "I would submit in favor of the temporary tariff. If the factory closes, the town loses its main employer overnight, and retraining 1,400 workers takes years; a time-limited tariff gives the plant room to close the cost gap."
+   },
+   {
+    "t": "我会在听证会上反对征收关税。关税每多收一年，太阳能安装成本就高一分，减排也就慢一步；扶持一家工厂的代价被摊到所有能源消费者头上，工人的安置应该靠再培训预算，而不是贸易壁垒。",
+    "t_en": "I would submit against the tariff. Every year of it adds cost to solar installations and slows down emissions cuts, and propping up one plant shifts the burden onto all energy consumers; support for the workers should come from retraining budgets, not trade barriers."
+   },
+   {
+    "t": "我会反对关税，但支持设立配套基金，帮工厂转向进口产品难以替代的部件生产，同时立刻提供再培训机会。竞争应该保留，但转型成本应当由公共财政分摊，而不是全部砸在一个镇头上。",
+    "t_en": "I would oppose the tariff but back a matching fund for the factory to retool toward components imports cannot substitute, plus immediate retraining offers. Competition should stand, but the adjustment costs should be shared publicly rather than dumped on one town."
+   },
+   {
+    "t": "我会推动用强制的产地与全生命周期标签替代关税，让购买者自己权衡价格与板材的产地、生产方式。比起一刀切的进口税，我更相信知情之后的市场选择。",
+    "t_en": "I would push for mandatory origin and lifecycle labeling instead of a tariff, so buyers can weigh price against where and how panels are made. I trust an informed market more than a blanket tax on imports."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1025,
+  "scene": "你国两年前对进口太阳能面板加征关税，本土工厂保住了两千个岗位，但屋顶光伏装机量下降了三成，安装商抱怨面板价格比邻国高 40%。议会正在评估要不要延续关税。",
+  "scene_en": "Two years ago your country imposed tariffs on imported solar panels, preserving 2,000 factory jobs, but rooftop installations have fallen 30% and installers complain panels cost 40% more than across the border. Parliament is reviewing whether to renew the tariffs.",
+  "options": [
+   {
+    "t": "我会延续关税。两千个岗位背后是两千个家庭和一条还没长成的产业链，装机放缓可以等，产业垮了重建要十年。",
+    "t_en": "I would renew the tariffs. Behind those 2,000 jobs are 2,000 households and an industrial chain not yet mature; slower installations can wait, but a collapsed industry takes a decade to rebuild."
+   },
+   {
+    "t": "我会取消关税。每延缓一批屋顶装机，就多烧一年进口燃气，三成的装机损失折算成碳排放和能源账单，早超过了那两千个岗位的工资。",
+    "t_en": "I would scrap the tariffs. Every delayed rooftop means another year of imported gas; a 30% loss of installations, converted into carbon and energy bills, already outweighs those 2,000 paychecks."
+   },
+   {
+    "t": "我会以关税为筹码，要求外国厂商在境内建厂换市场准入。要让市场，就留下产能和就业；只想卖货的，就绕不开关税。",
+    "t_en": "I would use the tariffs as leverage, requiring foreign makers to build plants in-country for market access. Those who want the market leave capacity and jobs behind; those who only want to ship cannot get around the tariff."
+   },
+   {
+    "t": "我会延续关税，同时对低收入家庭的屋顶装机发放安装补贴，两头都要顾：工厂的岗位保住，装不起面板的家庭也不被价格上涨挡在门外。",
+    "t_en": "I would renew the tariffs while paying installation subsidies for low-income households’ rooftop systems. Both ends matter: the factory jobs stay, and families who could not afford panels are not priced out by the increase."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1055,
+  "scene": "你国锂矿产量占全球 19%，议会讨论出口限制：支持者引用稀土国家的前例，称原矿出口换不来议价权；矿业公司警告限制将促使买家在他国另建供应链，五年后订单不可逆。",
+  "scene_en": "Your country supplies 19% of world lithium output, and parliament is debating export restrictions: supporters cite the rare-earths precedent, saying raw-ore exports never bought bargaining power; mining firms warn buyers will build rival supply chains abroad, and orders after five years will not come back.",
+  "options": [
+   {
+    "t": "我会限制原矿出口，只许出口加工品。19% 的份额是谈判桌上唯一真筹码，稀土国家的前例证明它换得回定价权，也证明只用一次最有效。",
+    "t_en": "I would restrict raw-ore exports, permitting processed goods only. That 19% is the only real chip at the table; the rare-earths precedent shows it can buy pricing power — and that it works best spent once."
+   },
+   {
+    "t": "我会保持自由出口。供应链的忠诚以年计，不忠诚以五年计；买家另建一条链是给对手国送礼，筹码攥太紧会自己贬值。",
+    "t_en": "I would keep exports free. Supply-chain loyalty counts in years, and disloyalty in five; pushing buyers to build a rival chain is a gift to competitor states, and a chip clutched too tight devalues on its own."
+   },
+   {
+    "t": "我会设出口配额并与伙伴国签长期协议：份额换下游建厂。既不像禁运那样逼走客户，也不像现在这样把加工增值白白留在境外。",
+    "t_en": "I would set export quotas paired with long-term partner agreements: market share in exchange for downstream plants. It neither drives customers away like an embargo, nor leaves the value-added abroad as we do now."
+   },
+   {
+    "t": "我会把预算投进锂回收和替代技术，而不是管出口。五年后电池回收的锂就是一座新矿山，管住出口管不住化学。",
+    "t_en": "I would put the budget into lithium recycling and alternative chemistries instead of export controls. In five years recycled lithium is a new mine, and export rules cannot legislate chemistry."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1093,
+  "scene": "你所在地区一家雇有四千人的太阳能组件工厂，订单正流向价格低三成的进口产品，工厂宣布若情况不变将裁员。贸易部门正在权衡三种应对：对进口组件征收临时关税；用一般财政资金直接发放工资补贴以维持工厂竞争力；或者不干预——理由是更便宜的组件能加速本国的能源转型。行业协会与安装企业各执一词，都在游说。",
+  "scene_en": "A domestic solar panel factory employing 4,000 people in your region is losing orders to imports priced thirty percent lower, and the plant has announced layoffs unless conditions change. The trade ministry is weighing three responses: a temporary tariff on imported panels, direct wage subsidies paid from general revenue to keep the factory competitive, or no intervention on the grounds that cheaper panels accelerate the country's own energy transition. Industry groups and installation companies are lobbying on opposite sides.",
+  "options": [
+   {
+    "t": "我支持临时关税。四千个岗位牵着一整片社区的生计，而低价往往来自别处更宽松的用工与环保标准；给本国产业一个五年的调整窗口，比让它在补贴竞赛里慢慢失血更实在。",
+    "t_en": "I support a temporary tariff. Four thousand jobs anchor the livelihoods of a whole surrounding community, and the low prices often rest on looser labor and environmental standards elsewhere; a five-year adjustment window for domestic industry beats letting it bleed out in a subsidy race."
+   },
+   {
+    "t": "我反对加税。组件便宜三成，意味着同样预算能多装三分之一的清洁电力，受益的是全体用电者和气候目标；为保住一个厂给所有项目加价，账算不过来，被裁的工人应该由再就业培训来接住。",
+    "t_en": "I oppose the tariff. Panels thirty percent cheaper mean a third more clean electricity from the same budget, benefiting every electricity consumer and the climate targets; inflating every project to save one plant does not add up, and laid-off workers should be caught by retraining programs."
+   },
+   {
+    "t": "我更倾向工资补贴而不是关税。关税把成本直接推给下游安装商和用户，补贴则把钱定向给工人本人，企业该不该继续存在仍由市场竞争说话；同样花的钱，一条路是筑墙，一条路是扶人。",
+    "t_en": "I lean toward wage subsidies rather than tariffs. Tariffs push the cost straight onto downstream installers and users, while subsidies direct the money to the workers themselves and leave the firm's fate to market competition; for similar spending, one path builds a wall, the other props up people."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1113,
+  "scene": "议会正在讨论一组关税与生产补贴方案，用以保护本国光伏组件工厂免受低于估算成本进口产品的冲击。厂商警告说，若无保护，三家共雇佣一万二千人的工厂将在两年内关闭，且本国组件供应不应系于单一的外国产业链。进口商与安装企业则反驳，关税会抬高家庭采购组件的价格、拖慢全国安装进度，而各国之间的补贴竞赛大多在烧公共财政，产业却只是换个地方生产。你是负责给出建议的委员会成员。",
+  "scene_en": "Parliament is debating a package of tariffs and production subsidies to shield domestic solar panel factories from imports sold below estimated cost. The manufacturers warn that three plants employing 12,000 people will close within two years without protection, and that the country's panel supply should not depend on a single foreign production chain. Importers and installation companies counter that tariffs would raise panel prices for households and slow the national installation rate, and that subsidy races between governments mostly burn public money while production simply relocates. You sit on the committee that must recommend a position.",
+  "options": [
+   {
+    "t": "我会建议采用关税加补贴。国内工厂和熟练工人一旦流失，重建的代价将远超组件上的差价，而一个连能源设备都要依赖别国的国家，在未来的每一场谈判里都会处于下风。",
+    "t_en": "I will recommend the tariffs plus subsidies. Once the domestic plants and their trained workforce are gone, rebuilding them will cost far more than the price difference on panels, and a country that cannot make its own energy equipment negotiates every future contract from weakness."
+   },
+   {
+    "t": "我会建议不加关税。保护的成本终究由家庭支付——要么在货架上，要么在税单里，而且经验表明受补贴的工厂每隔几年就会游说延期。我宁愿把同样的钱直接投进安装补贴，让电费账单下降，而不在乎组件产自哪里。",
+    "t_en": "I will recommend against the tariffs. Households pay for protection either at the register or through taxes, and history suggests the subsidized plants will lobby for renewal every few years. I would rather spend the same money directly on installation incentives that cut bills regardless of where panels come from."
+   },
+   {
+    "t": "我会建议不设关税，但为国内工厂的技术改造和工人转岗培训设立限期资金支持，每两年公开评估一次——补贴要想延续，就得拿得出成效。",
+    "t_en": "I will recommend skipping tariffs but funding time-limited support for domestic factory retooling and worker retraining, reviewed publicly every two years so the subsidy must show results to continue."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1145,
+  "scene": "一项关键矿产的出口政策要定下来。本地加工了全球约三成的该类矿石，下游是电池与永磁材料。提案要求出口前必须在本国完成一定比例的深加工，未达标的企业按出口量缴附加费。支持者认为，把冶炼与材料环节留在本地，是摆脱只卖原矿的结构性位置、把就业和附加值一起留下的少数机会；且已有两家企业愿意投资建厂。反对者指出，本地电价是邻国的两倍、环保审批平均需要四十个月，强制深加工很可能只是把订单推给别处的加工厂。行业协会的内部测算显示，若附加费落地，短期出口量可能下降两成，但两年后本地加工产能或可覆盖其中一半。",
+  "scene_en": "An export policy on critical minerals must be settled. The country processes about thirty percent of global output of the ore, feeding batteries and permanent magnets. The proposal requires a set share of downstream processing domestically before export, with a surcharge on exporters that fall short. Supporters say keeping smelting and materials at home is one of the few chances to escape the structural position of selling raw ore, retaining both jobs and value added, and two firms are already willing to invest. Opponents note electricity here costs twice the neighbour's and environmental permits average forty months, so mandatory processing may simply push orders to plants elsewhere. The industry association's internal estimate: the surcharge could cut export volume by a fifth at first, while domestic processing capacity could cover half of that within two years.",
+  "options": [
+   {
+    "t": "我会推强制深加工。只卖原矿就等于把最赚钱的环节让出去，还锁死在价格波动的底端；短期掉两成订单，换两年后一半的产能落地，这笔账算得过来。",
+    "t_en": "I would mandate downstream processing. Selling raw ore hands over the most profitable stage and locks the country at the volatile bottom of the chain; losing a fifth of orders now to have half the capacity in two years is a trade worth making."
+   },
+   {
+    "t": "我会反对强制。电价是邻国两倍、审批要四十个月，这两条不改，强制只会让买家换供应商；先把成本和审批解决，产能自然会来。",
+    "t_en": "I would oppose the mandate. With power at twice the neighbour's price and forty-month permits, compulsion just makes buyers switch suppliers; fix cost and permitting and the capacity will follow on its own."
+   },
+   {
+    "t": "我会改成有条件的分阶段：附加费按年度递减、达标企业给电价与审批的快速通道，让愿意投的人先吃到好处，而不是所有人一起交罚金。",
+    "t_en": "I would make it a conditional phase-in: the surcharge steps down each year, and compliant firms get a fast track on power pricing and permits, so those willing to invest gain first instead of everyone paying a fine together."
+   },
+   {
+    "t": "我会先补基础设施再谈政策：把冶炼用电的长期合约与环评时限写进承诺，用可验证的条件换取企业建厂，而不是用出口限制去逼。",
+    "t_en": "I would build the enabling conditions first: long-term power contracts for smelting and statutory permit deadlines, trading verifiable conditions for plant construction rather than forcing it with export restrictions."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1185,
+  "scene": "本国两家钢厂因进口钢材价格低而减产，一年内减少约四千个岗位，其中一座城市的失业率升到百分之九。行业协会申请对进口钢材加征百分之二十五的关税，为期四年。下游的机械与汽车零件厂反对，说钢材成本占其总成本的三成，加税会让它们在国际报价上失去订单，而这些厂雇的人比两家钢厂多三倍。财政部需要在世贸规则允许的范围内做出决定。",
+  "scene_en": "Two domestic steel mills have cut output in the face of cheaper imports, shedding about four thousand jobs in a year and pushing one city's unemployment to nine percent. The industry association asks for a twenty-five percent tariff on imported steel for four years. Downstream machinery and auto-parts makers object: steel is thirty percent of their cost, and the duty would price them out of export contracts, and they employ three times as many people as the two mills. The treasury must decide within the rules of the trade regime.",
+  "options": [
+   {
+    "t": "我会加征关税。一座城市失去四千个岗位之后，剩下的餐馆、学校和公交线路也会跟着缩；下游厂的成本上升是可以用效率与采购来源调整的，而一座钢城停产之后很难再点起火。",
+    "t_en": "I'd impose the tariff. When a city loses four thousand jobs, the restaurants, schools and bus routes shrink with them; downstream firms can adjust costs through efficiency and sourcing, whereas a steel town that goes cold is very hard to relight."
+   },
+   {
+    "t": "我会拒绝加税，把钱投到再培训与产区转型上。四千人的调整需要的是新岗位与新技能，而百分之二十五的关税相当于让多三倍的下游工人替这四千人付账，还把成本推进每一条出口报价里。",
+    "t_en": "I'd refuse the tariff and fund retraining and regional conversion instead. Four thousand people need new jobs and new skills, while a twenty-five percent duty makes three times as many downstream workers pay for those four thousand and pushes the cost into every export quote."
+   },
+   {
+    "t": "我会设一个有期限的保障措施：关税定在百分之十二、为期两年，同时要求两家钢厂在期内完成电炉改造并把能效数据公开。保护可以有，但要绑在一个明确的交换条件上，而不是四年后自动续期。",
+    "t_en": "I'd impose a time-limited safeguard: twelve percent for two years, conditional on both mills completing electric-arc conversion and publishing efficiency data within that window. Protection can exist, but tied to a stated quid pro quo rather than renewed automatically after four years."
+   },
+   {
+    "t": "我会走另一条路：与主要出口国谈一份行业协定，设定最低价格与产能透明度，同时给下游厂退还部分原料环节的税。把价格问题放到谈判桌上，比单方面加税更不容易招来对等报复。",
+    "t_en": "I'd take another route: negotiate a sectoral agreement with major exporters setting floor prices and capacity transparency, and rebate the input-stage tax to downstream makers. Putting price on the table is less likely to invite retaliation than a unilateral duty."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1204,
+  "scene": "据贸易委员会认定，本国光伏组件制造商——雇工四万人——三年内被以低于成本价 25% 的进口品夺走三分之一市场份额，构成受补贴倾销。商务部门起草了为期四年、税率 30% 的关税。安装商与用户协会反对：仅去年装机量就因价格下降 9%，加税将把家庭端「与电网同价」的时点推迟约三年。环保组织内部意见分裂——有人主张组件越便宜装机越快，有人认为放任本土产能消亡会让能源转型依赖单一外国供应链。",
+  "scene_en": "Domestic solar-panel manufacturers, which employ 40,000 workers, have lost a third of their market share in three years to imports priced 25% below the cost of production, which a trade commission has ruled to be subsidised dumping. The commerce ministry drafts a 30% tariff for four years. Installers and the solar-users' association object: installations fell 9% last year on price alone, and a tariff pushes grid parity for households back by roughly three years. Environmental groups are split, with some wanting panels deployed as cheaply as possible and others arguing that letting domestic capacity die leaves the energy transition dependent on a single foreign supply chain.",
+  "options": [
+   {
+    "t": "我会征收关税。四年足够本土产线凭自身经营完成整合或退出；把能源转型押在单一外国供应链上，是国家层面的敞口，我不愿意背。",
+    "t_en": "I'd impose the tariff. Four years is enough time for domestic lines to consolidate or close on their merits, and an energy transition that depends on one foreign supply chain is a national exposure I'm not willing to carry."
+   },
+   {
+    "t": "我会不加税，把这笔钱改作装机直接补贴。关税抬高每一块组件的价格去保护一个行业；补贴降低每个家庭的支出，组件从最便宜的地方来就行。",
+    "t_en": "I'd skip the tariff and spend the money on direct installation subsidies instead. Tariffs raise the price of every panel to protect one industry; subsidies lower the cost for every household and let the panels come from wherever they're cheapest."
+   },
+   {
+    "t": "我会征较低的 15%，并与逐年递减的本地产出比例绑定。30% 的高墙多半被利润率吸收掉；温和的税率加一个明示的退出时间表，让安装商有日程可排，而不是挨一记急刹。",
+    "t_en": "I'd impose a lower tariff, 15%, and tie it to a domestic-content share that phases down annually. A 30% wall mostly gets absorbed into margins; a moderate duty with a visible phase-out clock gives installers a schedule to plan around instead of a shock."
+   },
+   {
+    "t": "我会放行进口，把调整资金投向那四万名工人：再培训、搬迁补助、提前退休过渡。保护工厂，保护的是一个产业的地理分布；保护工人，保护的是产业里的人。",
+    "t_en": "I'd let imports run and put adjustment money into the 40,000 workers: retraining, relocation support, early-retirement bridging. Protecting plants protects the geography of an industry; protecting workers protects the people in it."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it came to it, I'd handle it another way."
+   }
+  ]
+ },
+ {
+  "id": 1234,
+  "scene": "对进口钢材征收 22% 的保障性关税，保住了三家本国钢厂。采购钢材的家电与机械企业表示，其投入成本已比国外同行高出 18%，并因此丢掉了两份出口合同。三家钢厂直接雇用九千人，带动周边城镇三万个岗位；下游企业雇用六万人，且集中在两个已经关掉一家汽车厂的地区。",
+  "scene_en": "A safeguard tariff of 22% on imported steel has kept three domestic mills open. Appliance and machinery makers that buy the steel say their input costs are now 18% above their competitors' abroad and that they have lost two export contracts. The mills employ 9,000 directly and 30,000 in the towns around them; the downstream users employ 60,000 and are concentrated in two regions that already lost a car plant.",
+  "options": [
+   {
+    "t": "我会维持关税。钢厂一旦关停，就算价格回升也不会再开；九千个岗位连同周边城镇，最终会以学校撤并、诊所失去医生的形式出现在预算表上。",
+    "t_en": "I'd keep the tariff. A steel mill that closes does not reopen when the price turns, and 9,000 jobs plus the towns around them is a loss that shows up in a budget as schools closing and clinics losing their doctor."
+   },
+   {
+    "t": "我会取消关税，让下游企业按国际价格采购。把钢材当投入品的六万个岗位，多于生产钢材的九千个；保护较小那一群人的代价，是给较大那一群加上 18% 的成本劣势。",
+    "t_en": "I'd remove it and let downstream firms buy at world prices. Sixty thousand jobs that use steel as an input outnumber nine thousand that make it, and protecting the smaller group has been paid for by an 18% cost handicap on the larger one."
+   },
+   {
+    "t": "我会每年下调五个百分点的关税，同时给钢厂一笔转向低碳钢的改造补贴，条件是不减员。只有当没有人去让钢厂在国际价格上站得住时，钢厂与家电厂才构成一个二选一。",
+    "t_en": "I'd cut the tariff by five points a year and pay the mills a conversion subsidy for lower-carbon steel, tied to retaining headcount. The choice between the mill and the appliance plant is only a choice if nothing is done to make the mill competitive at world prices."
+   },
+   {
+    "t": "我会用一笔为期八年的调整性转移支付替代关税，直接给钢厂所在的城镇：为失业工人提供工资保险，并设立由地方自己支配的重建基金。关税更像一项永久补贴，作用是让一个阶段性的就业问题不那么显眼。",
+    "t_en": "I'd replace the tariff with a temporary adjustment payment to the mill towns, funded for eight years: wage insurance for laid-off workers and a redevelopment fund the towns control. A tariff is a permanent subsidy to keep a temporary employment problem from being visible."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1269,
+  "scene": "有人提议对进口钢材征收百分之二十五的关税，以保住一万二千个钢厂岗位。下游加工企业共雇用六万人，称原料成本将上升百分之九，已有两家在把订单报给境外工厂。贸易部指出，现存四家钢厂中有三家公布的脱碳计划，依赖的正是当前的现金流。",
+  "scene_en": "A 25% tariff on imported steel is proposed to protect 12,000 mill jobs. Downstream fabricators employ 60,000 and say input costs would rise 9%; two firms are already quoting work to plants abroad. The trade ministry notes that three of the four remaining mills have announced decarbonisation plans that depend on current cash flow.",
+  "options": [
+   {
+    "t": "我会征 25% 关税，为期五年，并公布复核日期。一座关掉的钢厂，在供应线路被切断时是重开不了的；五年够把炉子改造完，也短到在到期之前还能被拿出来争论。",
+    "t_en": "I'd impose the 25% tariff for five years with a published review date. A mill that closes cannot be reopened when a supply route is cut off, and five years is long enough to convert the furnaces and short enough to be argued about before it ends."
+   },
+   {
+    "t": "我会否掉关税，把同样的钱投进再培训基金，绑定在暴露程度最高的那两家工厂上。保一座钢厂的一万二千个岗位，代价是全国每户人家为一切含钢的东西付更高的价，其中也包括下游那六万个岗位。",
+    "t_en": "I'd refuse the tariff and put the same money into a retraining fund tied to the two plants most exposed. Twelve thousand jobs at a protected mill cost every household in the country a higher price for anything made of steel, including the 60,000 jobs downstream."
+   },
+   {
+    "t": "我会征税，但对出口商实行退税，让加工企业把在出口货物上缴的这部分税退回去。这样，参与海外竞争的那部分产业原料成本不变，保护的成本由国内市场承担。",
+    "t_en": "I'd impose the tariff with a duty drawback for exporters, so fabricators get the levy back on goods they ship out. That keeps the input cost neutral for the part of the industry that competes abroad while the domestic market carries the protection."
+   },
+   {
+    "t": "我会把关税与投资挂钩：只在钢厂建设电弧炉产能期间征收，里程碑没达到就自动失效。带期限的保护买到的是改造；不带期限的保护买到的是一份股价。",
+    "t_en": "I'd make the tariff conditional on investment: the levy applies only while a mill is building electric arc capacity, and it lapses if the milestone is missed. Protection with a deadline attached buys conversion; protection without one buys a share price."
+   },
+   {
+    "t": "这题我反复摇摆，每个方向都觉得差点意思。",
+    "t_en": "I keep going back and forth on this; every direction feels a bit off to me."
+   }
+  ]
+ },
+ {
+  "id": 1270,
+  "scene": "一项法律草案要求：为本国客户提供服务的云服务商，须把数据主副本存放在境内，且相关设施须有百分之四十的本地持股。已有两个部委的系统跑在境外托管的平台上。服务商估算合规需要十八个月、三亿元。而去年签署的一份贸易协定中，含有跨境数据流动条款。",
+  "scene_en": "A draft law would require cloud providers serving domestic customers to keep primary copies of data in country, with a 40% local-ownership requirement for the facilities. Two ministries already run systems on foreign-hosted platforms. Providers estimate 18 months and 300 million to comply. A trade agreement signed last year contains a clause on cross-border data flows.",
+  "options": [
+   {
+    "t": "我会照草案通过。一个在外交争端期间拿不到自己档案的部委，等于已经把否决权交给了另一个政府；而 40% 本地持股这一条，是为了防止设施在这套安排之下被转手卖掉。",
+    "t_en": "I'd pass it as drafted. A ministry that cannot get its own records during a diplomatic dispute has already handed a veto to another government, and 40% local ownership is the part that keeps the facility from being sold out from under the arrangement."
+   },
+   {
+    "t": "我会放弃这项法律，改用「充分性认定」加审计权。数据不因边界而停下；真正要紧的副本分散在三个司法辖区，而「只准存本地」的规则会让从区域性故障中恢复变得更难，不是更容易。",
+    "t_en": "I'd drop it and rely on adequacy findings with audit rights instead. Data does not stop at a border; the copies that matter are the ones in three jurisdictions, and a local-only rule makes recovery from a regional outage harder, not easier."
+   },
+   {
+    "t": "我会把要求限定在政府数据，商业数据不管。这里说的风险是「一个国家拿不到自己的档案」；一家零售商的库存日志不带这个风险，而把它搬回境内，只会让零售商白花钱。",
+    "t_en": "I'd limit the requirement to government data and leave commercial data alone. The risk being described is a state losing access to its own records; a retailer's inventory logs do not carry that risk, and moving them costs the retailer for nothing."
+   },
+   {
+    "t": "我会要求密钥由境内保管、并保留审计权，而不强制本地存储。真正保护一份记录的是「谁能解密」和「谁能被追责」，这两件事都不必把副本塞进首都的某栋楼里才能实现。",
+    "t_en": "I'd require domestic key custody and audit rights instead of local storage. What protects a record is who can decrypt it and who can be made to answer for it, and both of those travel without forcing a copy into a building in the capital."
+   },
+   {
+    "t": "这要看情景没交代的细节，我无法选定某一项。",
+    "t_en": "It depends on details the scenario doesn't give; I can't commit to any option."
+   }
+  ]
+ },
+ {
+  "id": 1329,
+  "scene": "某地区有200家零部件企业，其中三成产品外销。产业政策拟在公共采购中设50%本地含量门槛，按采购批次而非年度核算，由第三方机构核查、企业可申诉一次，未达标者不得参与后续招标，预计新增5000个岗位但采购成本上升8%；另一选项是签署自由贸易协定取消关税，设五年过渡期并提供限用于本地职业院校的转岗培训券，消费者价格可降约5%，本地产出预计缩窄6%。该选哪条路？",
+  "scene_en": "A region has 200 parts suppliers, 30% of which sell outside the area. The industrial policy would set a 50% local-content threshold in public procurement, calculated per procurement batch rather than annually, checked by a third party with one appeal allowed; firms failing the check cannot join later tenders. It is expected to add 5,000 jobs but raise procurement costs by 8%. The alternative is a free-trade agreement removing tariffs, with a five-year transition and retraining vouchers usable only at local vocational colleges; consumer prices could fall about 5% while local output shrinks about 6%. Which path should be taken?",
+  "options": [
+   {
+    "t": "我会支持本地含量门槛，因为5000个岗位能留住200家企业里的技术工人，8%的采购成本可由长期配套消化，产业链完整值得这点代价。",
+    "t_en": "I would support the local-content threshold, because 5,000 jobs keep skilled workers in the 200 suppliers, the 8% procurement cost can be absorbed by long-term complementary industries, and a complete supply chain is worth that price."
+   },
+   {
+    "t": "我会支持取消关税，因为5%的价格下降能让100万消费者直接受益，200家企业里效率低的部分退出，资源会转到更有优势的环节。",
+    "t_en": "I would support removing tariffs, because a 5% price drop directly benefits 1 million consumers and the less efficient part of the 200 suppliers would exit, moving resources to stronger segments."
+   },
+   {
+    "t": "我会把50%门槛分三年降到30%，同时设转型基金，因为5000个岗位和8%成本都需缓冲，一步到位可能让企业来不及调整。",
+    "t_en": "I would phase the 50% threshold down to 30% over three years alongside a transition fund, because 5,000 jobs and 8% costs need a buffer and a single step could leave firms no time to adjust."
+   },
+   {
+    "t": "我会优先降低价格，反对用采购阈值补贴生产者，因为8%的成本最终会转嫁给纳税人，个人更该自己选买便宜进口货还是贵一点的本国货。",
+    "t_en": "I would prioritize lower prices and oppose using procurement thresholds to subsidize producers, because the 8% cost eventually falls on taxpayers and individuals should choose for themselves between cheaper imports and slightly costlier domestic goods."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1359,
+  "scene": "某国考虑把一类机电产品的进口关税从百分之十降到零，估计每个家庭每年能省下约五百元，但本地同类工厂可能减少两万个岗位。政府同时提议，占采购额三成的公共项目必须买本地产组件，作为让步。企业界说本地含量要求会招来贸易报复，消费者组织则说五百元对低收入家庭更重要。该品类去年进口额约九十亿元，本地工厂出货量占国内市场的四成。你会支持哪项组合？",
+  "scene_en": "A country is considering cutting import tariffs on a category of machinery from ten percent to zero, which could save each household about 500 a year but may cost 20,000 local factory jobs. As a concession, the government proposes requiring locally made components in public projects, which make up thirty percent of procurement. Industry warns the local-content rule invites retaliation, while consumer groups say 500 matters more to low-income households. Imports in that category were about nine billion last year, and local plants supplied forty percent of the domestic market. Which package do you support?",
+  "options": [
+   {
+    "t": "我会支持降税到底、不要本地含量要求，因为五百元对普通家庭是实打实的，报复风险可以谈掉。",
+    "t_en": "I would cut the tariff all the way with no local-content rule, because 500 is real money for ordinary families and retaliation can be negotiated away."
+   },
+   {
+    "t": "我会支持保留关税和本地采购要求，因为两万个岗位背后是整条产业链，工资和税收都留在本地。",
+    "t_en": "I would keep the tariff and the local-purchase rule, because 20,000 jobs support a whole supply chain and wages and tax revenue stay at home."
+   },
+   {
+    "t": "我会支持降税但保留本地含量要求，因为消费者拿到便宜，工厂也有过渡期，两头都留一点。",
+    "t_en": "I would cut the tariff but keep the local-content rule, so consumers get lower prices and factories get a transition period, with something for both sides."
+   },
+   {
+    "t": "我会反对关税也反对本地要求，改给受影响工人培训补贴，因为扭曲价格不如直接帮人转岗。",
+    "t_en": "I would oppose both the tariff and the local rule, and instead fund retraining for affected workers, because helping people move is better than distorting prices."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ }
+]
