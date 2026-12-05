@@ -1224,5 +1224,32 @@
     "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
    }
   ]
+ },
+ {
+  "id": 1402,
+  "scene": "一家中型企业正在考虑实行每周四天工作制，同时不削减总薪酬，靠缩短会议和将例行报表自动化来腾出时间。试运行期间，多数员工反映休息更充分、产出基本持平，但客户支持团队发现跨时区来电更难排班，也有员工说压缩后的工作日节奏更紧。公司须决定是全公司推行、改为自愿选择，还是恢复五天工作制。",
+  "scene_en": "A mid-sized firm is considering a four-day workweek with no cut in total pay, funded by shortening meetings and automating routine reporting. In a trial, most staff reported better rest and similar output, but the client-support team found it harder to cover calls across time zones and some employees said the compressed days felt more intense. The firm must decide whether to adopt the schedule company-wide, keep it optional, or return to five days.",
+  "options": [
+   {
+    "t": "我会在全公司推行，因为试运行显示产出基本持平，而员工多了一整天的休息，薪酬又不变，这对留人和日常状态都有帮助，值得推广。",
+    "t_en": "I would adopt it company-wide, because the trial showed output held up while staff got a full extra rest day, and the pay is unchanged, which helps retention."
+   },
+   {
+    "t": "我会改为自愿选择，因为支持团队的跨时区覆盖是实际存在的约束，一套作息不可能适合所有岗位，让各团队按自己的情况决定更稳妥。",
+    "t_en": "I would keep it optional, because the support teams cross-time-zone coverage is a real constraint and a single schedule cannot fit every role."
+   },
+   {
+    "t": "我会恢复五天工作制，因为压缩后的工作日节奏更紧，而客户支持团队在关键时段缺人，服务的连续性已经受到了影响，不能只看总产出。",
+    "t_en": "I would return to five days, because the compressed schedule made the working days more intense and left the client-support team short-staffed during key hours."
+   },
+   {
+    "t": "我会推行但为来电增设轮值班次，因为多出的休息日值得保留，而时区问题可以通过排班解决，不必因为一处衔接不顺就否定整个尝试。",
+    "t_en": "I would adopt it but add a rotating cover shift for client calls, because the extra rest day is worth keeping and the time-zone problem can be solved with rostering."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I do not feel strongly involved in this; I could accept either outcome."
+   }
+  ]
  }
 ]

@@ -1200,5 +1200,32 @@
     "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
    }
   ]
+ },
+ {
+  "id": 1404,
+  "scene": "一座城市有一笔一次性预算结余，正在决定如何返还。一项提议是向每位登记居民发放等额现金，另一项是把同样的总额定向拨给收入低于某条线的家庭。等额发放的支持者说它简单、不贴标签，还能覆盖福利系统遗漏的人；定向发放的支持者说，同样的钱花在最需要的人身上效用更高。市议会必须二选一。",
+  "scene_en": "A city has a one-time budget surplus and is choosing how to return it. One proposal sends an equal cash payment to every registered resident; another directs the same total to households below an income threshold. Supporters of the flat payment say it is simple, stigma-free, and reaches people the welfare system misses. Supporters of targeting say the same money does more good when it goes to those with the greatest need. The council must choose one.",
+  "options": [
+   {
+    "t": "我会向所有人发放等额款项，因为普惠转账能覆盖福利系统漏掉的人，也不需要资格审查，领取者不会因此被贴上标签，行政成本也更低。",
+    "t_en": "I would send an equal payment to everyone, because a universal transfer reaches people the welfare system misses and carries no stigma or means-test paperwork."
+   },
+   {
+    "t": "我会把款项定向拨给低收入家庭，因为同样的预算总额花在收入最低的人身上，能缓解更实际的困难，对改善生活的作用也更明显。",
+    "t_en": "I would target the payment to lower-income households, because the same total budget relieves greater hardship when it goes to those with the least income."
+   },
+   {
+    "t": "我会把结余拆开，先给每人发一笔小额，再把余下的拨给低收入家庭，因为两种做法各自回应的是不同的缺口，兼顾覆盖面和力度比只选一头更稳妥。",
+    "t_en": "I would split the surplus, giving a smaller equal amount to everyone and the rest to lower-income households, because each approach addresses a different kind of gap."
+   },
+   {
+    "t": "我会用降低地方税的方式返还结余，而不是直接发钱，因为让居民留下更多自己的收入，就不需要由谁来判断谁能领、谁不能领，也少了资格划分的争论。",
+    "t_en": "I would return the surplus through lower local taxes rather than direct payments, because letting residents keep more of their own income avoids choosing who qualifies for a handout."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "I think this is a false choice; if it came to it I would handle it another way."
+   }
+  ]
  }
 ]

@@ -1228,5 +1228,32 @@
     "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
    }
   ]
+ },
+ {
+  "id": 1403,
+  "scene": "一家公共图书馆的社区董事会正在决定是否举办一场作者讲座，这位作者早年的著作中有不少读者认为冒犯性的观点。支持者认为，图书馆本应是包容各类观点的论坛，拒绝这场活动会为今后的排斥开先例；反对者说，主办就等于机构背书，会让部分读者觉得不受欢迎。董事会须在开放获取与图书馆作为共享公共空间的角色之间权衡。",
+  "scene_en": "A public librarys community board is deciding whether to host an evening talk by an author whose earlier books contain claims that many readers regard as offensive. Supporters argue that a library should be a forum for a broad range of views and that refusing the event sets a precedent for future exclusions. Opponents say hosting it lends the institutions endorsement and can make some patrons feel unwelcome. The board must weigh open access against the librarys role as a shared civic space.",
+  "options": [
+   {
+    "t": "我会举办这场讲座，因为图书馆应当让各种观点都有机会被听到，今天拒绝一位作者，明天就会有人要求排斥另一位，这个口子一开就难收住。",
+    "t_en": "I would host the talk, because a library should allow a wide range of views to be heard and refusing one author invites requests to exclude others."
+   },
+   {
+    "t": "我会拒绝这场活动，因为图书馆一旦主办某位讲者，外界很容易看成机构在为他的观点背书，而部分读者会因此不再把这里当作可以安心来的共享空间。",
+    "t_en": "I would decline the event, because a library that hosts a speaker appears to endorse that speaker and some patrons would no longer feel welcome in a shared civic space."
+   },
+   {
+    "t": "我会举办，但安排一场有不同立场者共同参与的讨论，因为这样既保留了开放，也避免让机构看起来只在替某一方背书，读者可以自己判断。",
+    "t_en": "I would host it but open the floor to a panel with opposing views, because the event can stay open while the institution avoids looking like it endorses one side."
+   },
+   {
+    "t": "我会把选择留给图书馆的工作人员和常客，因为由上级统一规定哪些讲者可以到场，会在不了解本地情况的前提下，替这一次和以后每一次活动作决定。",
+    "t_en": "I would leave the choice to the librarys own staff and regular users, because a national rule on which speakers are acceptable would decide this and every future case without local knowledge."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I cannot take a side here; I know too little to judge."
+   }
+  ]
  }
 ]

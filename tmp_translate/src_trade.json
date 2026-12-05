@@ -1212,5 +1212,32 @@
     "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
    }
   ]
+ },
+ {
+  "id": 1405,
+  "scene": "一国正在考虑补贴本土半导体工厂，以减少对进口芯片的依赖。支持者强调危机中的供应安全，以及工厂能带来的技术岗位；反对者说补贴扭曲贸易，还会抬高下游厂商的采购成本。一份独立研究指出，这座工厂只有在支持持续至少十年的前提下才可维持。政府必须决定支持力度和期限。",
+  "scene_en": "A country is weighing subsidies for a domestic semiconductor plant intended to reduce dependence on imported chips. Supporters point to supply security in a crisis and to skilled jobs the plant would create; opponents say the subsidies distort trade and raise costs for downstream manufacturers that buy the chips. An independent study found the plant viable only if the support lasted at least a decade. The government must decide on the size and length of the commitment.",
+  "options": [
+   {
+    "t": "我会批准补贴，因为关键产品依赖进口芯片，会让国家在贸易通道受扰时处于被动，本土产能至少提供了一条可以自己掌控的供应渠道。",
+    "t_en": "I would grant the subsidy, because relying on imported chips for essential goods leaves the country exposed when trade routes are disrupted."
+   },
+   {
+    "t": "我会拒绝补贴，因为它扭曲贸易，还会推高真正购买芯片的下游企业成本，这些企业竞争力下降带来的损失，未必比进口依赖更小。",
+    "t_en": "I would reject the subsidy, because it distorts trade and raises costs for the downstream firms that actually buy the chips."
+   },
+   {
+    "t": "我会把补贴设为有期限、并以工厂具备竞争力为条件，因为无限期支持会在供应问题缓解之后继续抬高成本，让当初的理由失去意义。",
+    "t_en": "I would make the subsidy temporary and conditional on the plant becoming competitive, because indefinite support would keep costs high long after the supply problem eases."
+   },
+   {
+    "t": "我会通过持有股权的公共投资基金来出资，因为这样纳税人可以分享未来的收益，而不只是承担补贴的风险，收益与风险也更对称。",
+    "t_en": "I would fund the plant through a public investment fund that holds an equity stake, because taxpayers would share in any upside instead of only carrying the risk of a subsidy."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It depends on details the scenario does not give; I cannot settle on any option."
+   }
+  ]
  }
 ]

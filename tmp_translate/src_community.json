@@ -606,7 +606,7 @@
  },
  {
   "id": 652,
-  "scene": "楼上住户总把湿拖把晾在阳台栏杆外，水珠日夜滴到楼下窗台和晾衣杆上，楼下多次上门沟通对方都笑笑说下次注意却照旧。物业说没有明文禁止，双方陷入「我的晾晒自由」与「你的不受打扰」的拉锯，邻里关系越来越僵。，支持和反对的声音都不少，社区内部一时难以形成共识。",
+  "scene": "楼上住户总把湿拖把晾在阳台栏杆外，水珠日夜滴到楼下窗台和晾衣杆上，楼下多次上门沟通对方都笑笑说下次注意却照旧。物业说没有明文禁止，双方陷入「我的晾晒自由」与「你的不受打扰」的拉锯，邻里关系越来越僵。支持和反对的声音都不少，社区内部一时难以形成共识。",
   "scene_en": "The upstairs neighbor always hangs wet mops outside the balcony railing, and water drips day and night onto the windowsill and drying rack below. The downstairs household has gone up to talk several times; the neighbor smiles and says he will be careful next time, then does exactly the same thing. The property manager says there is no explicit rule against it. The two sides are stuck in a tug of war between my freedom to dry things and your right not to be disturbed, and relations between the neighbors are getting worse and worse. There are plenty of voices on both sides, and the community cannot form a consensus for now.",
   "options": [
    {
@@ -1230,6 +1230,33 @@
    {
     "t": "我确实无所谓，这事对生活影响不大。",
     "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1401,
+  "scene": "在接连发生包裹失窃后，一个共用院落的居民委员会正在考虑是否安装带值守门岗的门禁。支持者说，受控出入能挡住外来人员，也能给街区减压；另一些人指出，这个院落也是两条街之间最短的通道，快递员和年长的邻居都依赖这条近路。试点一周关闭大门后，失窃并未消失，而是转移到了相邻的街区。委员会必须决定这道门是否长期保留。",
+  "scene_en": "After a run of parcel thefts, the residents association of a shared courtyard is weighing whether to install a locked gate with a staffed entrance booth. Supporters say controlled access would stop outsiders walking in and take pressure off the neighbourhood; others point out that the courtyard is also the shortest route between two streets and that delivery drivers and elderly neighbours depend on that shortcut. A trial week with the gate closed shifted the thefts to a neighbouring block rather than ending them. The association must decide whether to make the gate permanent.",
+  "options": [
+   {
+    "t": "我会保留大门并安排值守，因为失窃就发生在居民身上，受控入口是阻止外来人员进入的最直接办法，院落本来就是住户共用的空间。",
+    "t_en": "I would keep the gate and staff the booth, because the thefts are happening to residents and a controlled entrance is the most direct way to stop outsiders coming in."
+   },
+   {
+    "t": "我会让院落保持敞开，因为它是大家共用的近路，关门只是把失窃推到别处，并没有为整个街区解决问题，反而给快递员和老人添了麻烦。",
+    "t_en": "I would keep the courtyard open, because it is a public shortcut and closing it shifts the thefts elsewhere rather than solving the problem for the neighbourhood as a whole."
+   },
+   {
+    "t": "我会保留大门但白天不上锁，因为这样既为邻居保留了近路，又能在夜间对顺手牵羊起到抑制作用，把安全和通行都照顾到。",
+    "t_en": "I would keep the gate but leave it unlocked during the day, because that preserves the shortcut for neighbours while still deterring casual theft at night."
+   },
+   {
+    "t": "我会把决定留给院落周边的住户，并改用增加照明的办法，因为一道只是把失窃赶到隔壁的门，不值得为值守门岗付出长期成本。",
+    "t_en": "I would leave the decision to the residents around the courtyard and pay for better lighting instead, since a gate that merely moves theft next door does not justify the cost of a staffed booth."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "None of these really speak for me; I would rather skip this one."
    }
   ]
  }

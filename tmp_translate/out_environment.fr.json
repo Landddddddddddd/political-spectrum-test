@@ -1,0 +1,512 @@
+[
+ {
+  "id": 51,
+  "scene": "La municipalité prévoit de construire une usine de traitement des déchets à côté de votre quartier, en affirmant que la technique est aux normes et sans danger pour les habitants ; les résidents s'inquiètent pourtant des odeurs, du prix de l'immobilier et de leur santé : « pas dans mon jardin ». C'est le dilemme Nimby typique.",
+  "opts": [
+   "Je m'oppose à une construction à côté de chez moi : même si les normes sont respectées, je ne veux pas sentir les odeurs et vivre dans l'inquiétude chaque jour.",
+   "Ce type d'installation est effectivement nécessaire et doit être construit, mais les riverains doivent recevoir une compensation raisonnable et une protection adéquate.",
+   "Je soutiens le projet et j'accepte qu'il soit proche : tant que les normes sont réellement respectées, il n'y a rien à redire au fait que je partage la charge des équipements municipaux nécessaires.",
+   "Je suis moi-même opposé à une construction à côté de chez moi, mais je soutiens qu'elle soit édifiée ailleurs : quelqu'un doit bien en assumer la charge.",
+   "Sur cette question, je balance sans cesse ; aucune des deux directions ne me semble vraiment satisfaisante."
+  ]
+ },
+ {
+  "id": 52,
+  "scene": "Au sujet de la limitation du plastique, la politique oscille entre l'interdiction, la facturation et la liberté totale. Les écologistes réclament l'interdiction, tandis que les commerçants et les consommateurs jugent la facturation ou la liberté plus réalistes. C'est le bras de fer entre contrainte environnementale et confort de la vie quotidienne.",
+  "opts": [
+   "Il faut interdire directement le plastique et supprimer à la source les sacs plastiques jetables : c'est la seule façon de traiter le fond du problème environnemental.",
+   "La facturation suffit : utiliser un levier économique pour que chacun prenne moins de sacs est plus souple et plus applicable qu'une interdiction pure et simple.",
+   "Laisser le libre usage : les adultes décident eux-mêmes s'ils veulent un sac, et ce n'est pas aux règlements de décider à leur place.",
+   "Cela dépend de détails que le scénario ne précise pas ; je ne peux me prononcer pour aucune de ces options."
+  ]
+ },
+ {
+  "id": 53,
+  "scene": "Un groupe d'animaux sauvages descend de la montagne et s'installe dans les champs pour dévorer les récoltes ; l'espoir d'une année entière des paysans est sur le point d'être ruiné, alors que la station de protection rappelle qu'il s'agit d'une espèce rare qu'il ne faut pas blesser. Protéger la récolte ou les animaux : les paysans sont dans l'impasse. Il s'agit du conflit direct entre l'homme et la nature.",
+  "opts": [
+   "Les chasser sans leur faire de mal et les ramener en montagne suffit : chacun fait un pas vers l'autre.",
+   "En cas de nécessité, on peut les abattre : les récoltes sont la ressource vitale des paysans, et les sauver passe avant la protection de ces animaux.",
+   "Cela ne me concerne pas vraiment ; autant laisser les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 54,
+  "scene": "Pour désengorger le trafic, les services urbains veulent tracer une nouvelle route dont le tracé passerait par un arbre ancien et majestueux ; les amoureux de l'arbre et ceux qui attendent la route se disputent. Il s'agit de l'arbitrage entre le verdissement et la commodité des déplacements.",
+  "opts": [
+   "Protéger l'arbre : la route peut être déviée pour le contourner ; un vieil arbre met des années à pousser et il est plus précieux qu'un raccourci.",
+   "Le développement prime : quand il faut couper, on coupe ; une route ouverte fait gagner du temps de trajet à tout le monde, et le bénéfice global est plus grand.",
+   "Transplanter l'arbre si possible : le déplacer ailleurs pour qu'il survive permet à la fois de le sauver et de ne pas retarder la construction de la route.",
+   "Faire d'abord une évaluation écologique avant de décider : cet arbre est-il rare, quelle serait l'ampleur de l'impact de son abattage ? Ne décidons pas à la légère.",
+   "Organiser une audition publique, pour que les résidents concernés et les experts en discutent ensemble : ce qui reste ou disparaît, que tous le décident.",
+   "Si l'abstention est possible, je m'abstiens : la formulation de la question force un peu à prendre position."
+  ]
+ },
+ {
+  "id": 55,
+  "scene": "Une usine est interceptée en train de rejeter illicitement des eaux usées ; la qualité de l'eau des villages en aval se détériore et les villageois sont très mécontents ; la sévérité de la sanction devient le point central. Comment punir, indemniser ou non, fermer ou non : chacun a son avis. C'est la question de l'échelle de la responsabilisation en matière d'infraction environnementale.",
+  "opts": [
+   "Sanctionner lourdement et imposer une mise en conformité dans un délai fixé : polluer doit coûter suffisamment cher, sinon cela se reproduira.",
+   "Une simple amende suffit, pourvu que la procédure soit suivie ; inutile de condamner l'entreprise à une ruine totale.",
+   "Indemniser les villageois touchés au prix du marché : les pertes causées par la pollution doivent être compensées en argent réel.",
+   "Fermer directement l'usine : celle qui récidive ou cause de grands dommages doit cesser son activité.",
+   "Je n'ai pas de position fixe sur cette question ; un autre jour, ma réponse pourrait être différente."
+  ]
+ },
+ {
+  "id": 56,
+  "scene": "La question climatique fait débat : quelle part de responsabilité les gens ordinaires doivent-ils assumer dans la réduction du carbone ? Commencer par soi-même, ou compter surtout sur les politiques et les entreprises ? Il s'agit de l'action individuelle face à la responsabilité systémique.",
+  "opts": [
+   "Je commence par moi-même : conduire moins, économiser l'électricité ; l'accumulation des habitudes individuelles est aussi une force.",
+   "La réduction des émissions dépend surtout des politiques et des entreprises ; les émissions d'un individu sont une goutte d'eau dans la mer, et l'essentiel de la charge doit leur incomber.",
+   "Que chacun fasse ce qu'il veut : la réduction du carbone est une affaire de système, inutile de reporter toute la responsabilité sur la vie quotidienne des gens ordinaires.",
+   "Honnêtement, aucun de ces arguments ne me représente ; je préférerais sauter cette question."
+  ]
+ },
+ {
+  "id": 57,
+  "scene": "Une réserve écologique souhaite développer le tourisme pour générer des revenus ; certains soutiennent une ouverture modérée, d'autres s'opposent à une fermeture totale, et d'autres encore veulent un développement commercial massif ou un partage des bénéfices avec les communautés. Comment doser entre protection et profit fait l'objet de débats sans fin. Il s'agit de l'écologie face aux moyens de subsistance.",
+  "opts": [
+   "Une ouverture modérée, dont les recettes des billets alimentent la protection : générer des revenus sans nuire à l'écologie, c'est le meilleur équilibre.",
+   "Fermer totalement la zone centrale, interdite à tous : la protection d'abord, le développement se discutera ensuite.",
+   "Associer les communautés voisines au partage des bénéfices : lorsque les retombées de la protection reviennent aux habitants d'origine, ils acceptent de la défendre.",
+   "Un grand développement commercial : hôtels et loisirs, transformer entièrement les ressources écologiques en valeur économique.",
+   "Limiter le flux par réservation pour contrôler le nombre de visiteurs dans la zone centrale : laisser voir sans écraser l'environnement.",
+   "Ne rien développer et laisser les lieux dans leur état, les rendre à la nature elle-même.",
+   "Je ne me sens pas concerné par cette question ; je peux accepter n'importe lequel de ces résultats."
+  ]
+ },
+ {
+  "id": 58,
+  "scene": "Une espèce exotique prolifère dans les eaux locales et étouffe l'espace vital des espèces indigènes ; faut-il tout mettre en œuvre pour l'éliminer ? Certains veulent l'éradiquer jusqu'à la racine, d'autres préfèrent laisser faire la nature. C'est la question du degré d'intervention écologique.",
+  "opts": [
+   "Tout mettre en œuvre pour l'éliminer : une espèce exotique hors de contrôle détruirait l'écologie locale, et il vaut mieux agir tôt.",
+   "Laisser faire la nature : l'écosystème retrouvera lui-même son équilibre, et une élimination humaine pourrait aussi provoquer d'autres désordres.",
+   "Je ne peux pas prendre position ici : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 59,
+  "scene": "Lors de la fixation des normes d'émission environnementales, les entreprises se plaignent quand elles sont trop élevées et les organisations écologistes quand elles sont trop basses ; les parties se livrent une lutte d'influence. C'est l'arbitrage entre forcer la transition et tenir compte de la capacité d'absorption.",
+  "opts": [
+   "Des normes strictes : des contraintes dures pour forcer les entreprises à se transformer et à adopter des technologies propres.",
+   "Il faut tenir compte de la capacité des entreprises : des normes trop élevées entraîneraient la faillite de tout un groupe d'usines, et l'emploi avec.",
+   "Relever les normes par étapes en accordant aux entreprises un délai d'adaptation : à la fois exigeant, sans écraser d'un coup.",
+   "S'aligner sur les normes internationales plutôt que d'en fixer une version basse : une référence mondiale commune est seule défendable.",
+   "Je pense que c'est un faux choix ; si j'y étais réellement confronté, je traiterais cela autrement."
+  ]
+ },
+ {
+  "id": 60,
+  "scene": "À propos d'un terrain vague de la résidence, le gestionnaire propose soit d'en faire un jardin vert, soit d'y aménager des places de parking pour soulager la pénurie ; les habitants sont divisés. C'est l'arbitrage entre l'esthétique de l'environnement et la commodité quotidienne.",
+  "opts": [
+   "Garder l'espace vert : un peu plus de verdure dans la résidence et un endroit où les enfants peuvent courir valent mieux que quelques places de parking.",
+   "Des places de parking seraient plus utiles au quotidien : rentrer tard et tourner longtemps sans trouver de place est un problème plus concret.",
+   "Un parking en sous-sol et un espace vert en surface : prendre les deux, en empruntant l'espace vers le bas.",
+   "Cela m'indiffère sincèrement : cette question a peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 320,
+  "scene": "La communauté commence à appliquer le tri des déchets de manière obligatoire, avec une amende pour qui ne trie pas et des contrôleurs postés régulièrement à côté des bacs. Certains trouvent cela contraignant, d'autres constatent que l'environnement s'est réellement amélioré.",
+  "opts": [
+   "Je soutiens l'amende : sans contrainte, personne ne triera sérieusement.",
+   "Je m'oppose à l'amende : il faut plutôt s'appuyer sur la sensibilisation et des équipements pratiques pour guider.",
+   "Je trie volontairement et j'aide mes voisins à trier, pour ménager les contrôleurs.",
+   "J'installe chez moi un appareil de traitement pour recycler moi-même mes déchets de cuisine.",
+   "J'accepte les contrôles, mais je demande la transparence sur l'usage des amendes.",
+   "Je trouve que le tri n'est qu'un spectacle ; je jette comme d'habitude, c'est plus simple.",
+   "Je ne me sens pas concerné par cette question ; je peux accepter n'importe lequel de ces résultats."
+  ]
+ },
+ {
+  "id": 321,
+  "scene": "Une communauté veut aménager un parc près d'un petit cours d'eau en périphérie de la ville ; les concepteurs proposent soit de bétonner l'espace en promenade et place, soit de préserver les herbes sauvages et les hauts-fonds en zone humide. Les habitants des deux camps ont chacun leurs partisans.",
+  "opts": [
+   "Je soutiens la conservation de la zone humide : la faune sauvage a aussi besoin d'un foyer.",
+   "Je soutiens l'aménagement bétonné : l'espace d'activité des habitants est plus important.",
+   "Je propose de bétonner une moitié et de laisser l'autre à l'état sauvage : une solution de compromis.",
+   "Je ne peux pas prendre position ici : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 322,
+  "scene": "Des amis lancent un défi bas carbone, prônant moins de plats à emporter et moins d'avion. Vous trouvez l'idée bonne, mais vous avez aussi le sentiment que le changement de vos petites habitudes est insignifiant.",
+  "opts": [
+   "Je réduis de moi-même : même si l'effet est limité, c'est une attitude.",
+   "Je considère que c'est une liberté individuelle ; que les autres s'en occupent le moins possible.",
+   "Je soutiens des incitations par des points carbone plutôt qu'un chantage moral.",
+   "Je pense que la responsabilité incombe aux grandes entreprises et aux institutions, pas seulement aux individus.",
+   "Je pense que c'est un faux choix ; si j'y étais réellement confronté, je traiterais cela autrement."
+  ]
+ },
+ {
+  "id": 323,
+  "scene": "Le supermarché va facturer les sacs plastiques jetables puis les interdire progressivement ; vous trouvez parfois pénible d'avoir oublié votre sac en tissu, tout en admettant que la pollution plastique est réellement grave.",
+  "opts": [
+   "Je soutiens l'interdiction : il suffira de prendre l'habitude d'apporter son propre sac.",
+   "Je m'y oppose : les consommateurs devraient pouvoir choisir eux-mêmes.",
+   "Cela m'indiffère sincèrement : cette question a peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 420,
+  "scene": "Le plan d'urbanisme trace une voie rapide de banlieue à travers un bois d'arbres centenaires. Les navetteurs calculent que cette route leur ferait gagner quarante minutes par jour ; les groupes écologistes soulignent que ce bois ne pourra pas être reconstitué.",
+  "opts": [
+   "Je m'oppose à la route : une forêt qui a mis des décennies à pousser disparaîtrait à jamais ; le temps peut être gagné autrement.",
+   "Je soutiens la route : les quarante minutes passées chaque jour dans les embouteillages sont aussi un coût réel dans la vie des gens ordinaires.",
+   "Je soutiens le tracé de contournement accompagné d'une ligne ferroviaire construite en parallèle : cela coûte plus cher, mais les deux sont préservés.",
+   "Je pense que ce devrait être les habitants du tracé qui en décident par référendum : seuls ceux qui subiront les conséquences ont qualité pour trancher.",
+   "Je ne me sens pas concerné par cette question ; je peux accepter n'importe lequel de ces résultats."
+  ]
+ },
+ {
+  "id": 421,
+  "scene": "Le quartier s'apprête à instaurer un tri obligatoire des déchets, facturé selon le nombre de sacs officiels utilisés : plus on jette, plus on paie. Certains habitants s'inquiètent que cela soit injuste pour les familles nombreuses et à faibles revenus.",
+  "opts": [
+   "Je soutiens le tri obligatoire avec facturation au volume : celui qui produit plus de déchets paie plus, c'est cela, la responsabilité proportionnée.",
+   "Je soutiens une démarche fondée sur l'information et l'incitation : les amendes et la facturation frapperont d'abord les familles les moins capables de les absorber.",
+   "Je pense que la direction devrait d'abord construire les points de collecte et la chaîne de traitement, avant de parler de sanctions contre les habitants.",
+   "Je ne peux pas prendre position ici : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 422,
+  "scene": "En périphérie se trouve une zone humide qui pourrait être développée en parc industriel, apportant des recettes fiscales et des emplois durables, ou être intégralement classée en réserve naturelle. Elle sert aussi de zone tampon de stockage et de filtration d'eau pour trois villes en aval.",
+  "opts": [
+   "Je soutiens la conservation intégrale en réserve naturelle : sa valeur ne devrait de toute façon pas se mesurer en recettes fiscales.",
+   "Je soutiens le développement du parc : l'emploi et les impôts peuvent réellement améliorer le niveau de vie des habitants.",
+   "Je soutiens de n'aménager qu'une petite frange en bordure, avec un fonds de compensation écologique prélevé de façon fixe sur les bénéfices.",
+   "Je soutiens de confier l'évaluation à un comité écologique interrégional : l'eau de la zone humide n'appartient pas à une seule ville.",
+   "Je soutiens de placer la zone humide sous la gestion durable d'une fondation civique, pour éviter que les plans ne changent à chaque changement d'administration.",
+   "Je pense que c'est un faux choix ; si j'y étais réellement confronté, je traiterais cela autrement."
+  ]
+ },
+ {
+  "id": 423,
+  "scene": "Un habitant de l'immeuble cultive de façon dense des plantes fleuries sur son balcon, ce qui attire abeilles et petits insectes ; les deux appartements voisins se plaignent de ne plus oser ouvrir leurs fenêtres. Le jardinier dit mener une petite expérience d'écologie urbaine.",
+  "opts": [
+   "Je trouve que le balcon est un espace privé et que son usage relève de sa liberté ; ceux que cela gêne peuvent installer des moustiquaires.",
+   "Je pousserais tout l'immeuble à définir ensemble une charte du verdissement : des espaces aussi contigus exigent un minimum de consensus.",
+   "Cela m'indiffère sincèrement : cette question a peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 546,
+  "scene": "Un habitat de reproduction d'une espèce d'oiseau en danger a été découvert dans la zone périurbaine où vous vivez ; des organisations écologistes demandent au gouvernement de la classer réserve naturelle et d'y interdire tout développement. Mais un grand centre logistique y a déjà été planifié, censé créer plus de deux mille emplois, et beaucoup de riverains comptent sur ce projet pour améliorer leur vie. Le gouvernement organise une audition : vous êtes un simple employé de bureau qui habite à proximité et se promène le week-end dans cette zone humide.",
+  "opts": [
+   "Je soutiens le classement en réserve : la biodiversité n'est pas renouvelable, une fois détruite aucune somme ne la rachète ; la question de l'emploi peut être résolue par des industries vertes comme l'écotourisme.",
+   "Je m'oppose à l'interdiction de développer : les habitants locaux doivent manger et leurs enfants aller à l'école ; on ne peut priver deux mille personnes d'un emploi pour quelques oiseaux, et les besoins de développement humain devraient primer.",
+   "Je propose un compromis en réduisant la superficie de la réserve : autoriser le centre logistique en bordure sous réserve d'une étude d'impact environnemental stricte, et exiger que l'entreprise finance une compensation et une restauration écologiques.",
+   "Je pense qu'il faudrait laisser la communauté locale voter : cette terre touche aux moyens de subsistance de tous ; les écologistes peuvent faire du lobbying, mais pas décider à la place des habitants.",
+   "Je suggère que l'État achète le terrain pour en faire une réserve, tout en offrant au promoteur un échange de terrain ailleurs et des avantages fiscaux : équilibrer protection et développement par des moyens de marché.",
+   "Je ne peux pas prendre position ici : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 581,
+  "scene": "La zone humide de Lingang est l'un des trois seuls sites d'escale restants sur une route migratoire d'oiseaux, et aussi la dernière parcelle d'un seul tenant encore disponible dans le plan de logements sociaux de la ville. Le service d'urbanisme propose de remblayer la moitié ouest pour y construire huit mille logements sociaux et les écoles associées ; la société d'ornithologie et l'institut des zones humides présentent des données montrant que la moitié ouest est précisément le refuge des oiseaux d'eau à marée haute, et que son remblaiement dégraderait de plus de moitié la fonction écologique de l'ensemble. À l'audition, d'un côté la liste d'attente des logements qui court jusqu'à la fin de l'année prochaine ; de l'autre, des avocets qui cherchent leur nourriture sur les vasières.",
+  "opts": [
+   "Je soutiendrais le projet de remblaiement : les oiseaux migrateurs n'ont pas d'enregistrement de résidence, les familles de la liste d'attente, si. Quand l'intégrité écologique entre en conflit avec la dignité du logement de milliers de familles, l'humain doit primer. Des zones humides compensatoires et des vasières artificielles peuvent être créées, mais huit mille logements ne doivent pas céder devant des jumelles d'ornithologue.",
+   "J'exigerais que les logements soient implantés ailleurs et que la zone humide soit conservée en entier : une fois perdue, elle ne reviendra jamais, tandis qu'on peut bâtir des logements sur n'importe quel terrain. La véritable opposition n'est pas « l'homme contre l'oiseau », mais « le compte foncier à court terme contre le compte écologique irréversible » : l'urbanisation ne devrait pas inclure le fait de brûler la dernière page.",
+   "Je pousserais un compromis ne remblayant qu'un quart : conserver le cœur du refuge de marée haute, construire sur les marges à faible fonction, et inscrire dans la loi une frontière de protection permanente pour le reste. Le plan parfait n'existe pas, mais la moitié des logements plus un squelette écologique intact valent mieux que tout ou rien.",
+   "Je proposerais une solution de marché : créer un fonds fiduciaire de conservation des zones humides, faire acheter par les promoteurs des « servitudes écologiques » pour compenser l'intensité du développement sur d'autres parcelles, puis utiliser ces fonds pour acquérir et restaurer à plus grande échelle des zones humides dégradées — que protéger les zones humides rapporte, au lieu de coûter seulement.",
+   "Cela ne me concerne pas vraiment ; autant laisser les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 582,
+  "scene": "Le service des forêts prévoit de réintroduire le loup gris dans une réserve protégée des montagnes du sud-ouest : les loups y avaient disparu il y a quarante ans et, privés de prédateur, les cerfs ont rasé la végétation des pentes, si bien que le renouvellement de la forêt est presque à l'arrêt. Dès la publication du projet, les éleveurs des trois communes en bordure de la réserve ont signé une pétition pendant la nuit : l'an dernier, des animaux en forme de loup ont déjà coûté des dizaines de têtes de bovins et d'ovins ; les écologistes ont signé une contre-pétition, estimant que le retour d'un superprédateur est le seul moyen de refermer l'écosystème. À la réunion de concertation, un représentant des éleveurs claque sur la table des photos d'un agneau massacré.",
+  "opts": [
+   "Je soutiendrais la réintroduction, entièrement prise en charge par les finances publiques : indemnisation directe des pertes dues aux loups à une fois et demie le prix du marché, diffusion de projecteurs anti-loups et de programmes de chiens de berger, création de tournées de vétérinaires et d'assurance pour les communes touchées. La restauration écologique est un bien public : les éleveurs les plus reculés ne devraient pas en porter seuls le coût.",
+   "Je préconiserais de reporter l'introduction et de régler d'abord le problème humain : la subsistance des éleveurs et leur peur ne sont pas une « mentalité arriérée », c'est la réalité à laquelle ils font face chaque nuit. Imposer des loups avant d'avoir établi la confiance et un mécanisme d'indemnisation, et le résultat le plus probable sera des appâts empoisonnés et du braconnage — un succès sur le papier, un échec dans la montagne.",
+   "Je soutiendrais l'introduction, sans exception : la dérive des cerfs est en train de détruire les sols, l'eau et la forêt de tout le massif, une catastrophe publique bien plus grande. L'élevage peut se reconvertir en gestion écologique et en guidage de découverte de la nature, et les visiteurs attirés par les loups pourraient devenir une nouvelle subsistance. La réserve appartient à la réserve et ne doit pas être prise en otage par les intérêts pastoraux.",
+   "Je proposerais d'abord une population d'essai de cinq ans en enclos fermé, avec colliers satellites et suivi en temps réel, les données publiées en continu aux éleveurs et au public : jusqu'où les loups vont, ce qu'ils prennent, s'ils peuvent cohabiter avec les hommes — que la décision de la phase suivante repose sur des preuves, plutôt que sur la conviction des écologistes ou les cauchemars des éleveurs.",
+   "Si l'abstention est possible, je m'abstiens : la formulation de la question force un peu à prendre position."
+  ]
+ },
+ {
+  "id": 636,
+  "scene": "Votre organisme des eaux veut mener un projet pilote sur un cours d'eau intérieur à sec depuis vingt-trois ans : chaque année d'avril à juin, déverser depuis le réservoir amont un débit écologique pour que le vieux lit de la rivière voie à nouveau l'eau. La nouvelle s'étant répandue, les quatre villages riverains se sont aussitôt inquiétés : depuis longtemps ils ont aplani le lit asséché en champs de maïs et ont l'habitude de cultiver du tournesol sur les grèves ; une famille y a même bâti une cabane de surveillance et un poulailler. Les hydrologues disent que trois saisons de crue détruiraient tout cela. La réunion de concertation a lieu la semaine prochaine, et vous êtes le coordinateur qui y est envoyé.",
+  "opts": [
+   "Je placerais la restauration en premier, en y ajoutant des échanges payés en argent réel : attribuer en bordure de rivière des terres irriguées d'une surface équivalente, indemniser les jeunes cultures et la reconstruction selon les dépenses réelles. Une rivière morte coûte aux deux cent mille habitants de l'aval la recharge de leur eau souterraine et le peu de fraîcheur de l'été — ce n'est pas de la nostalgie, ce sont des actifs.",
+   "Je préconiserais d'étaler le calendrier sur cinq ans, en augmentant les déversements année après année, pour laisser aux agriculteurs le temps de passer à des cultures résistant à la sécheresse ou d'arrêter les cultures. Je ne veux pas baisser l'objectif écologique, mais une exécution qui rase en une nuit des champs légalement cultivés depuis vingt ans ferait de la protection de l'environnement l'ennemie aux yeux des riverains.",
+   "Je m'opposerais d'abord à ce projet pilote. J'ai le détail du compte de subsistance des quatre villages, et une phrase sur l'intérêt public ne l'efface pas. Si cela doit vraiment se faire : d'abord creuser les puits, réparer les canaux, mettre en place les moyens de subsistance de remplacement — l'ordre inversé, même un objectif juste devient faire payer d'autres à notre place.",
+   "Je préconiserais d'abord de chiffrer les bénéfices en argent : recharge des eaux souterraines, rafraîchissement des berges, habitat des oiseaux, convertis et placés dans le même rapport que le maïs et le tournesol. Que les gens se disputent sur un même livre de comptes, plutôt que chacun à crier combien il a sacrifié.",
+   "Je ne peux pas prendre position ici : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 676,
+  "scene": "Une mine de métal se trouve en bordure d'une réserve naturelle ; l'entreprise a obtenu l'approbation de l'étude d'impact et se prépare à exploiter, promettant de financer des routes et de créer des emplois dans les environs. Les organisations écologistes s'y opposent fermement, disant que cela polluerait le réseau hydrographique et dérangerait la faune sauvage. C'est le conflit entre « développement des ressources » et « conservation écologique » ; les voix pour et contre sont nombreuses et la communauté peine à former un consensus.",
+  "opts": [
+   "Je soutiens l'exploitation : l'emploi local et les impôts sont concrets, les ressources doivent servir aux hommes, et l'étude d'impact a déjà été approuvée. En pesant le pour et le contre, c'est le seul choix possible.",
+   "Je m'y oppose fermement : même la bordure est fragile, et une fois endommagés, les eaux et les espèces ne se rétablissent pas — l'argent ne peut pas les racheter. Au fond, c'est l'option qui convient le mieux à mon tempérament.",
+   "Je préconise de limiter strictement l'ampleur de l'extraction et d'imposer la constitution d'un fonds de restauration : extraire tout en réparant, en réservant d'avance le coût. Suivre cette voie est la plus tranquille.",
+   "Je préfère que les villageois concernés négocient collectivement un plan d'indemnisation : que les parties prenantes en discutent elles-mêmes est plus acceptable qu'une décision d'en haut. En équité comme en raison, je suis de ce côté.",
+   "Sur cette question, je balance sans cesse ; aucune des deux directions ne me semble vraiment satisfaisante."
+  ]
+ },
+ {
+  "id": 677,
+  "scene": "L'interdiction municipale des plastiques ne visait que les sacs ; le service environnemental veut maintenant étendre la limitation aux couverts jetables, aux pailles et aux emballages ; les commerçants calculent leurs coûts et les habitants trouvent cela pénible. C'est le bras de fer entre « réduction du plastique à la source » et « commodité de la vie » ; chacun a ses arguments, mais personne ne parvient à convaincre les autres, et avec les avantages et les inconvénients étalés, l'arbitrage devient un problème pratique incontournable.",
+  "opts": [
+   "Je soutiens une limitation globale du plastique : la pollution blanche est édifiante, et une légère gêne vaut un environnement propre.",
+   "Je m'oppose à la mesure uniforme : bien trier et recycler suffit ; une interdiction globale augmenterait le coût de la vie et frapperait le plus durement les petits commerçants. Je trouve cela le plus raisonnable.",
+   "Je préconise une progression par étapes : d'abord les plastiques les plus difficiles à dégrader, ensuite les plus facilement substituables, en accordant aux commerçants et aux habitants un délai d'adaptation. Après tout, dans la réalité il ne reste qu'à choisir le moindre mal.",
+   "Je préfère encourager les entreprises à développer des matériaux biodégradables de substitution : résoudre le problème par l'innovation plutôt que par l'interdiction. C'est la sortie que je juge préférable.",
+   "Cela dépend de détails que le scénario ne précise pas ; je ne peux me prononcer pour aucune de ces options."
+  ]
+ },
+ {
+  "id": 678,
+  "scene": "On envisage de construire un grand barrage hydroélectrique dans un canyon pittoresque ; les partisans parlent d'électricité propre et de régulation des crues, les opposants disent que cela noierait une vallée fluviale vierge et couperait la migration des poissons. Les villages riverains attendent des indemnités très différentes pour les terres submergées. C'est l'arbitrage entre « énergie propre » et « écologie vierge » ; les avantages et les inconvénients étant étalés, comment trancher devient un problème pratique incontournable.",
+  "opts": [
+   "Je soutiens le barrage : l'électricité propre et la régulation des crues sont des besoins réels, et sacrifier une vallée pour éclairer des milliers de foyers en vaut la peine. En pesant le pour et le contre, c'est le seul choix possible.",
+   "Je m'y oppose : un canyon vierge et des corridors de migration, une fois détruits, ne reviennent jamais — cette dette écologique est impayable. Au fond, c'est l'option qui convient le mieux à mon tempérament.",
+   "Je préconise de le remplacer par des petites installations éoliennes et solaires décentralisées : fournir de l'énergie sans inonder les terres et éviter les destructions du barrage. Suivre cette voie est la plus tranquille.",
+   "Je préfère laisser les villages submergés en décider par référendum : que les personnes directement concernées votent elles-mêmes est plus équitable. En équité comme en raison, je suis de ce côté.",
+   "Cela ne me concerne pas vraiment ; autant laisser les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 679,
+  "scene": "Pour faire face au changement climatique, les chercheurs proposent une taxe carbone sur les industries énergivores comme l'acier et le ciment. L'industrie répond qu'elle affaiblirait la compétitivité à l'export et pousserait les usines à l'étranger ; les écologistes disent qu'il faut cette pression pour forcer la transition. C'est la tension entre « tarification du carbone » et « compétitivité industrielle » ; le débat s'envenime et chacun attend une conclusion capable de convaincre.",
+  "opts": [
+   "Je soutiens la taxe carbone : faire payer les émetteurs et pousser les entreprises à moderniser leurs procédés ; retarder la transition coûterait bien plus. C'est ce qui correspond le mieux à ma pensée habituelle.",
+   "Je m'y oppose : les industries énergivores sont un pilier des exportations ; la taxe ne ferait que déporter usines et emplois à l'étranger. Je trouve cela le plus raisonnable.",
+   "Je préconise un remboursement de la taxe carbone sur les produits exportés ou un ajustement aux frontières : contrôler les émissions intérieures sans sacrifier la compétitivité. Après tout, dans la réalité il ne reste qu'à choisir le moindre mal.",
+   "Je préfère une autorégulation des fédérations professionnelles qui fixent des références de réduction, en évitant le levier dur de l'impôt. C'est la sortie que je juge préférable ; en pesant le pour et le contre, c'est le seul choix possible.",
+   "Si l'abstention est possible, je m'abstiens : la formulation de la question force un peu à prendre position."
+  ]
+ },
+ {
+  "id": 680,
+  "scene": "Les étangs piscicoles du sud sont depuis quelques années envahis à répétition par des espèces exotiques, qui dévorent les alevins indigènes et dégradent la qualité de l'eau. Les pisciculteurs veulent une éradication totale pour sauver la récolte ; les écologistes craignent que les produits chimiques ne nuisent aux organismes indigènes alentour. C'est l'arbitrage entre « sauvetage du secteur » et « intervention écologique » ; chaque revendication a ses soutiens, la coordination est particulièrement difficile, et chaque habitant a ses propres difficultés : comment équilibrer reste sans réponse standard.",
+  "opts": [
+   "Je soutiens l'éradication totale : la subsistance des pisciculteurs est primordiale ; sans éliminer l'espèce invasive, les étangs seront perdus. En pesant le pour et le contre, c'est le seul choix possible.",
+   "Je m'oppose à un usage chimique à grande échelle : l'écologie doit s'autoréguler par ses prédateurs, avec le moins d'intervention possible ; les produits chimiques toucheraient aussi la vie indigène. Au fond, c'est l'option qui convient le mieux à mon tempérament.",
+   "Je préconise d'abord une évaluation scientifique et un traitement ciblé par zones : produits chimiques dans les étangs prioritaires, lutte physique ailleurs. Suivre cette voie est la plus tranquille.",
+   "Je préfère une gestion autonome par les coopératives de pêcheurs : le savoir-faire est chez les gens, et une action unifiée est plus souple que les ordres d'en haut. En équité comme en raison, je suis de ce côté.",
+   "Je n'ai pas de position fixe sur cette question ; un autre jour, ma réponse pourrait être différente."
+  ]
+ },
+ {
+  "id": 820,
+  "scene": "Une ville en forte croissance épuise le foncier constructible dans ses limites actuelles. La voie d'expansion la plus évidente consisterait à combler une zone humide côtière, qui sert de pépinière à des espèces de poissons d'importance commerciale et d'escale aux oiseaux migrateurs. Les promoteurs estiment que la zone humide est marginale et que la pénurie de logements rend la ville inabordable pour les jeunes familles et les travailleurs essentiels. Les écologistes rétorquent qu'une fois recouverte de béton, l'écologie de la zone humide ne peut être restaurée, et que la valeur de l'économie halieutique régionale soutenue par cette pépinière dépasse celle du développement. Le conseil municipal doit choisir entre délivrer les permis de remblaiement, classer la zone humide protégée, ou chercher un compromis.",
+  "opts": [
+   "Je m'opposerais aux permis de remblaiement : les zones humides sont une infrastructure écologique irréversible, dont la perte se propage en cascade à travers les chaînes alimentaires et les pêcheries, ce qu'aucun revenu du développement ne peut réparer.",
+   "Je soutiendrais un développement contrôlé avec banque de compensation obligatoire : permettre un remblaiement partiel mais exiger des promoteurs qu'ils restaurent une zone humide équivalente ailleurs, en équilibrant croissance et comptabilité écologique.",
+   "Je soutiendrais le développement : l'accessibilité du logement est un besoin humain pressant, et retarder la construction signifie plus de familles reléguées vers de longues navettes et un étalement qui consomme encore plus de terres.",
+   "Je pousserais la densité verticale plutôt que l'expansion horizontale : construire plus haut dans les limites existantes et investir dans les transports, préserver la zone humide tout en augmentant le parc de logements.",
+   "Je ne me sens pas assez informé sur l'écologie des zones humides pour me prononcer sur cet arbitrage."
+  ]
+ },
+ {
+  "id": 844,
+  "scene": "Une rivière qui fournit l'eau potable à un million deux cent mille personnes voit sa charge en sédiments tripler après des coupes en amont. Quatre propositions devant l'autorité de bassin : racheter et éteindre les concessions d'exploitation ; imposer un plafond contraignant de sédiments avec surveillance continue de la turbidité ; payer les propriétaires par hectare pour des bandes tampons riveraines ; ou délivrer des permis de coupe en exigeant le démontage des pistes et la replantation après chaque récolte. Les entreprises du bois alertent sur les pertes d'emplois, et la régie municipale des eaux indique que ses coûts de filtration ont déjà doublé.",
+  "opts": [
+   "Je rachèterais et éteindrais les concessions : les coûts de filtration déjà doublés sont payés par chaque abonné, tandis que les sédiments proviennent d'une poignée de parcelles privées.",
+   "J'imposerais un plafond contraignant de sédiments avec surveillance continue : le chiffre mesuré dans l'eau est celui sur lequel la régie peut réellement planifier une usine.",
+   "Je paierais les propriétaires par hectare pour des bandes tampons : les bandes restent en propriété privée, et le paiement va là où se trouve réellement la berge, et non au moins-disant.",
+   "Je maintiendrais les permis en imposant le démontage des pistes et la replantation : les scieries de la ville continuent de tourner, et la réduction des sédiments vient de la manière dont la coupe est pratiquée.",
+   "Je pense que c'est un faux choix ; si j'y étais réellement confronté, je traiterais cela autrement."
+  ]
+ },
+ {
+  "id": 901,
+  "scene": "Une rivière en périphérie de la ville s'est dégradée ces dernières années ; les riverains signalent des usines qui rejettent illicitement la nuit. Le service environnemental manque de personnel et ne peut patrouiller partout.",
+  "opts": [
+   "Je soutiens la mise en place d'une surveillance de la qualité de l'eau en temps réel et de caméras de détection des rejets illicites, en compensant le manque de personnel par la technologie et en punissant lourdement les infractions.",
+   "Je fais plutôt confiance à la mobilisation des riverains comme volontaires patrouilleurs qui photographient et signalent, en surveillant les sources de pollution à mille yeux.",
+   "Je pense qu'il faut d'abord identifier les usines en cause avant de parler d'amendes : ne pas punir tout le secteur d'un coup et mettre en péril le pain de tous.",
+   "J'ai installé chez moi un purificateur d'eau et je vais moins au bord de la rivière : la pollution, laissez le service la traiter avec le temps ; chacun protège d'abord sa santé.",
+   "Honnêtement, aucun de ces arguments ne me représente ; je préférerais sauter cette question."
+  ]
+ },
+ {
+  "id": 902,
+  "scene": "Votre district veut accueillir un grand projet chimique créateur d'emplois, mais le site retenu est proche d'une source d'eau potable. Les partisans mettent en avant l'emploi, les opposants craignent pour l'eau.",
+  "opts": [
+   "Je soutiens le lancement du projet : l'emploi et les impôts sont concrets, et la protection de la source peut être garantie par des normes de canalisations plus strictes et des bassins d'urgence.",
+   "Je m'y oppose : une fois la source endommagée, rien n'est réparable ; le pain compte, mais sans eau propre rien n'a de sens.",
+   "Je propose de déplacer le projet en aval, hors de la zone de captage, avec en complément une formation professionnelle pour les habitants : le mieux des deux mondes.",
+   "J'exige d'abord une étude d'impact indépendante par un tiers et une audition retransmise en direct : que le public décide par vote une fois tout compris.",
+   "Honnêtement, aucun de ces arguments ne me représente ; je préférerais sauter cette question."
+  ]
+ },
+ {
+  "id": 954,
+  "scene": "Votre district natal envisage un projet de raffinage de terres rares, qui apporterait des recettes fiscales et deux mille emplois, mais l'étude d'impact situe le bassin de résidus à seulement huit kilomètres d'une zone de protection des eaux ; une audition publique est en cours.",
+  "opts": [
+   "Je soutiens la réalisation du projet : l'occasion de sortir de la pauvreté ne peut pas attendre ; inscrivons les mesures environnementales dans le contrat et veillons à leur application.",
+   "Je m'oppose au site choisi : une fois l'eau contaminée, il n'y a pas de retour en arrière ; quel que soit le calcul, ce marché ne vaut pas le coup.",
+   "Je propose d'abord de refaire un modèle de risque du bassin versant et un suivi par un tiers : voter une fois les données réunies.",
+   "Je préconise de poursuivre le projet en relevant la taxe environnementale et la part du dépôt de garantie : verrouiller d'avance, avec l'argent, les coûts potentiels de dépollution.",
+   "Je n'habite plus le district : ni l'emploi ni l'eau ne me concernent directement, et je n'irai pas à l'audition.",
+   "Je pense que c'est un faux choix ; si j'y étais réellement confronté, je traiterais cela autrement."
+  ]
+ },
+ {
+  "id": 978,
+  "scene": "La rivière de votre village, après un dragage l'an dernier, est passée de la pire classe de qualité de l'eau à l'avant-dernière, et cet été des gens y lavaient à nouveau leurs légumes au bord. Cette année, une ferme d'élevage nouvellement construite en amont a commencé à rejeter de l'eau ; la lentille d'eau est réapparue à la surface, et deux lots d'alevins sont déjà morts dans les étangs en aval. La ferme est un projet d'investissement attiré par le bourg, qui fournit quarante emplois dont une dizaine occupés par des villageois.",
+  "opts": [
+   "Je propose de prélever immédiatement des échantillons pour analyse et de signaler au service environnemental : un rapport de laboratoire vaut mieux que toute promesse verbale, et la dénonciation peut être anonyme. J'enregistrerai l'heure, le lieu et les photos du prélèvement ; une fois le rapport déposé, personne ne pourra le nier.",
+   "Je préférerais négocier d'abord : demander à la ferme de construire sa propre station de traitement des eaux usées et de couvrir les pertes d'alevins, et signaler seulement si la négociation échoue. Le patron de la ferme est sorti de ce village ; parler d'abord laisse une marge, alors qu'un signalement immédiat empoisonnerait toutes les rencontres futures.",
+   "Je crains que le signalement ne fasse fuir le projet et avec lui les quarante emplois, obligeant de nouveau les jeunes du village à partir travailler ailleurs. Mon étang est plus en aval ; la moitié des deux mille alevins de carpe herbivore investis l'an dernier sont déjà morts.",
+   "Je voudrais attendre la fin de la saison des pluies : en période de hautes eaux la dilution est manifeste, et un échantillon prélevé maintenant pourrait ne pas refléter la concentration réelle des rejets. La saison des pluies dure encore un mois, mais les poissons attendus dans les étangs ne peuvent pas attendre un seul jour de plus.",
+   "Cela ne me concerne pas vraiment ; autant laisser les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 1003,
+  "scene": "Une zone humide de soixante hectares à la périphérie de votre ville abrite des oiseaux migrateurs et absorbe les crues de la rivière. Le service du logement municipal propose d'y construire trois mille logements sur la moitié du terrain, invoquant vingt mille foyers en attente ; les écologistes préviennent que la moitié restante ne pourrait ni nourrir les populations d'oiseaux actuelles ni faire face seule aux pics de crue. Deux variantes sont sur la table : une version réduite de mille deux cents logements sur le tiers le moins sensible ; ou un rejet total qui repousserait la construction vers une plaine d'inondation plus lointaine. Le conseil vote le mois prochain.",
+  "opts": [
+   "Je voterais pour rejeter tout le projet. Une fois la zone humide bétonnée, le risque d'inondation se déplace vers les quartiers riverains et les oiseaux ne reviendront pas ; on peut construire des logements ailleurs, mais cet habitat, une fois détruit, ne se reconstruit pas.",
+   "Je voterais pour les trois mille logements complets. Vingt mille foyers attendent toujours, et repousser le développement vers une plaine d'inondation lointaine ne fait que bétonner l'environnement de quelqu'un d'autre ; un projet compact sur un terrain public proche des transports existants sert mieux à la fois la demande de logements et une ville dense.",
+   "Je soutiendrais la version réduite de mille deux cents logements sur le tiers le moins sensible. Elle livre du logement réel sans toucher l'habitat central ; j'exigerais une évaluation écologique indépendante avant les travaux et je réserverais une part des recettes à la restauration de la zone humide.",
+   "Je soutiendrais le projet complet à condition que le promoteur finance en amont une zone humide artificielle de taille équivalente et qu'il verse une caution correspondante. Si la compensation fonctionne réellement, la ville obtient les deux ; sinon, la caution paiera la restauration.",
+   "Je ne peux pas prendre position ici : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 1026,
+  "scene": "On envisage un parc logistique à côté d'une zone humide côtière de trois kilomètres carrés, promettant trois mille emplois et quatre cents millions de recettes fiscales par an ; cette même zone humide est une escale de migration pour trois cent mille oiseaux, et les archives du service environnemental montrent que le développement alentour l'a déjà réduite de moitié en dix ans.",
+  "opts": [
+   "J'approuverais le parc. Trois mille emplois stables sont un calcul concret pour une région au chômage élevé ; la zone humide peut conserver une zone centrale dans le plan, et se développer ne signifie pas la raser.",
+   "Je rejetterais le projet. Il n'a fallu que dix ans pour la réduire de moitié ; une coupe de plus briserait le corridor de trois cent mille oiseaux, et si des emplois peuvent être créés partout, une escale disparue est disparue pour de bon.",
+   "J'approuverais une version réduite : un parc diminué de moitié et un promoteur finançant la restauration d'une autre zone humide dégradée, pour une perte nette de superficie nulle. On garde l'emploi, et le livre de comptes comporte aussi une colonne écologique.",
+   "Je ferais d'abord réaliser une étude de base écologique de trois ans, avec gel de l'autorisation jusqu'à ce que les données soient réunies. Échanger trois années d'emplois contre le fait de savoir réellement combien de pression cette zone humide peut encore supporter, le calcul est bon.",
+   "Sur cette question, je balance sans cesse ; aucune des deux directions ne me semble vraiment satisfaisante."
+  ]
+ },
+ {
+  "id": 1056,
+  "scene": "Votre bassin versant compte six papeteries, et la coopérative de pêche en aval a enregistré une baisse de captures de quarante pour cent en dix ans. Le bureau de l'environnement propose trois scénarios : un plafonnement des rejets avec échange de permis, la fermeture directe des deux plus gros pollueurs, ou une redevance à la tonne alimentant un fonds d'indemnisation.",
+  "opts": [
+   "Je créerais un marché de droits de rejet. Une fois le plafond verrouillé, les usines capables de réduire au moindre coût réduisent d'abord ; le marché rembourse les quarante pour cent de pertes de captures au coût minimal, et le régulateur ne surveille qu'une seule ligne : le total.",
+   "Je fermerais les deux plus gros émetteurs. Dix ans de baisse de quarante pour cent prouvent que la négociation a échoué ; la réticence d'une usine ne doit pas être payée par toute une subsistance en aval.",
+   "J'instaurerais une redevance à la tonne, dont les recettes iraient directement aux pêcheurs par un fonds d'indemnisation. Donner un prix à chaque tonne d'effluent et transformer les dégâts écologiques en facture mensuelle à laquelle les usines doivent faire face.",
+   "Je favoriserais des négociations directes entre les pêcheurs et les papeteries sur un accord d'indemnisation, l'État se bornant à authentifier. Combien de pollution une pêcherie peut-elle supporter, et à quel prix : la table de négociation répondra plus finement que toute formule.",
+   "Sur cette question, je balance sans cesse ; aucune des deux directions ne me semble vraiment satisfaisante."
+  ]
+ },
+ {
+  "id": 1094,
+  "scene": "La dernière zone humide non aménagée en périphérie de la ville abrite une population d'oiseaux migrateurs dont les effectifs ont diminué de moitié en vingt ans. Un promoteur y propose un parc logistique qui créerait trois mille emplois dans un district au chômage des jeunes élevé, en promettant de financer à vingt kilomètres une zone humide artificielle de surface équivalente en compensation. Le propre rapport du conseil écologique admet que cette substitution artificielle n'a jamais été démontrée capable d'accueillir les mêmes espèces.",
+  "opts": [
+   "Je rejetterais le projet. La zone humide artificielle n'a jamais été démontrée capable de nourrir les mêmes oiseaux migrateurs : surface égale ne vaut pas valeur égale ; considérer un habitat utilisé depuis des décennies comme un actif reconstruisible ailleurs est une prémisse intenable, et l'emploi devrait trouver un autre terrain.",
+   "J'approuverais le projet. Trois mille emplois stables sont trop importants pour ce district ; la population d'oiseaux a déjà diminué de moitié en vingt ans sous des pressions multiples, et perdre ce site ne serait peut-être pas le coup fatal ; exiger que la zone humide compensatoire soit achevée et validée avant le début des travaux limiterait le risque.",
+   "Je ne voterais pas avec un tel déficit de preuves ; j'engagerais d'abord une procédure conjointe d'évaluation indépendante et d'auditions des habitants : de combien les oiseaux dépendent encore de ce site, quelle est la faisabilité réelle de la zone humide de remplacement — que les données et les exposés techniques passent d'abord, avant toute discussion d'approbation.",
+   "Je pense que c'est un faux choix ; si j'y étais réellement confronté, je traiterais cela autrement."
+  ]
+ },
+ {
+  "id": 1114,
+  "scene": "L'autorité portuaire propose une extension en eau profonde sur une zone humide côtière qui accueille chaque année des centaines de milliers d'oiseaux migrateurs et figure dans une convention internationale de conservation. L'extension créerait directement trois mille emplois dans une région où le chômage des jeunes est élevé, et l'autorité promet de financer une zone humide artificielle dans un estuaire voisin en compensation. Les ornithologues répondent qu'aucun site artificiel n'a encore été démontré capable de remplacer la fonction de cette zone humide pour les populations d'oiseaux qui en dépendent. Le gouvernement provincial doit approuver ou rejeter le projet ce trimestre.",
+  "opts": [
+   "J'approuverais l'extension sous conditions strictes : des travaux décalés hors de la saison migratoire, une zone humide compensatoire construite et suivie avant le premier dragage, et un audit écologique indépendant habilité à arrêter les travaux. La question de l'emploi dans cette région n'attendra pas une réponse parfaite.",
+   "Je rejetterais le projet. Tant qu'une population d'oiseaux n'utilise pas réellement le nouveau site, la compensation n'est qu'une promesse sur le papier, et les espèces qui font escale ici n'ont pas de second itinéraire une fois les vasières disparues. La capacité portuaire peut s'étendre ailleurs ; une escale utilisée depuis des millénaires ne se reconstruit pas.",
+   "Je soutiendrais une version plus restreinte à un seul poste, n'empiétant que sur les parties déjà dégradées du site, avec protection légale permanente de la zone humide centrale intacte, et une révision honnête des prévisions d'emploi à l'échelle réduite.",
+   "Cela m'indiffère sincèrement : cette question a peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 1146,
+  "scene": "Une rivière qui traverse la ville et les terres agricoles dépasse la limite d'azote total depuis cinq années consécutives. Deux voies de traitement : construire en amont une usine de traitement avancé, coûteuse en investissement et gourmande en électricité, qui éliminerait soixante-dix pour cent de l'azote entrant dans la rivière, l'étude de faisabilité montrant que le coût se répercuterait sur la facture d'eau, environ onze de plus par foyer et par mois ; ou promouvoir des bandes tampons agricoles et une fertilisation de précision dans le bassin, bien moins coûteuses à l'unité mais exigeant la participation volontaire de plus de quatre cents exploitations riveraines, les calculs montrant qu'il faudrait quatre-vingts pour cent de participation pour la même réduction, contre quarante pour cent réels les trois premières années. Le service agricole préfère la seconde, qui améliore aussi les sols ; la régie des eaux fait valoir qu'une fois l'usine construite aux nouvelles normes le coût est fixé, tandis que les mesures agricoles peuvent régresser dès que les subventions cessent.",
+  "opts": [
+   "Je construirais l'usine. Les ouvrages techniques, une fois bâtis, fonctionnent là où ils sont, tandis que la participation volontaire plafonne à quarante pour cent et régresse dès que les subventions cessent ; onze par mois pour une rivière durablement conforme coûtent moins cher que de renégocier des subventions chaque année.",
+   "Je choisirais la voie agricole. Son coût unitaire est bien moindre et elle améliore aussi les sols et l'usage des engrais ; les onze de l'usine sont une facture permanente, et une structure de contrats pluriannuels réglerait le problème de régression des mesures agricoles.",
+   "Je combinerais : financer d'abord les mesures agricoles pendant trois ans sous contrats jusqu'à quatre-vingts pour cent de participation, et laisser l'usine couvrir seulement le déficit résiduel, en dimensionnant les ouvrages sur l'écart réel plutôt que de construire d'emblée pour le pire cas.",
+   "Je commencerais par réformer la mesure et la transparence : publier chaque semaine les données d'azote aux prises d'eau et aux rejets, jusqu'au niveau des quartiers, pour que les habitants en aval comme les exploitations voient qui rejette quoi, avant de décider où mettre l'argent.",
+   "Sur cette question, je balance sans cesse ; aucune des deux directions ne me semble vraiment satisfaisante."
+  ]
+ },
+ {
+  "id": 1186,
+  "scene": "Une rivière qui traverse trois chefs-lieux de district connaît des fleurs d'eau depuis trois étés consécutifs ; la régie des eaux a dû ajouter un traitement au charbon actif et le coût par tonne a augmenté de quarante pour cent. Les analyses attribuent l'essentiel du phosphore aux pertes d'engrais et aux effluents d'élevage d'environ deux cents fermes en amont. Le district propose trois directions : une redevance de bassin sur l'usage des engrais, dont les recettes seraient affectées à la restauration du cours d'eau ; des subventions contre la mise en jachère d'une bande tampon de trente mètres le long des berges ; ou la modernisation d'abord du traitement avancé de la régie des eaux, en repoussant le traitement des pollutions agricoles diffuses au prochain cycle de planification.",
+  "opts": [
+   "J'instaurerais la redevance de bassin sur les volumes d'engrais, avec des recettes affectées. Les coûts de traitement sont aujourd'hui partagés par les abonnés des trois villes en aval, tandis que le phosphore s'écoule des champs en amont ; ramener le coût là où il naît donne aux fermes une raison de calculer combien épandre à chaque saison.",
+   "Je paierais des bandes tampons en jachère plutôt que d'imposer un impôt. Les trente mètres les plus proches de la berge sont la bande la moins productive d'une exploitation, et avec une compensation au bon niveau, beaucoup accepteraient de la céder ; faire d'abord signer volontairement les deux cents fermes, puis discuter de celles qui restent dehors.",
+   "Je moderniserais d'abord la régie et repousserais le volet agricole. Les habitants des trois villes sentent aujourd'hui l'odeur en ouvrant le robinet, et cela ne peut pas attendre le résultat d'une négociation de bassin ; rendre l'eau potable d'abord, et utiliser trois ans pour installer des stations de surveillance à l'embouchure de chaque affluent.",
+   "J'achèterais les terres les plus proches du chenal pour les transformer en zone humide, sans avoir à négocier chaque année une compensation. Une bande tampon tenue par des paiements annuels est la première chose coupée quand les budgets se resserrent ; une terre achetée et transformée en marais retient le phosphore et stocke aussi les crues.",
+   "Cela dépend de détails que le scénario ne précise pas ; je ne peux me prononcer pour aucune de ces options."
+  ]
+ },
+ {
+  "id": 1205,
+  "scene": "Une zone humide d'estuaire de deux mille quatre cents hectares abrite onze espèces d'oiseaux migrateurs dont les populations régionales ont diminué de trente pour cent en quinze ans. L'autorité portuaire propose de polderiser six cents hectares pour un terminal à conteneurs, prévu pour traiter deux millions de conteneurs de plus par an et employer cinq mille personnes dans une région à fort exode des jeunes. Une étude d'ingénierie montre que la zone à polderiser est la zone d'alimentation sur hauts-fonds de quatre des onze espèces ; les antécédents des zones humides compensatoires créées ailleurs sont mitigés, deux projets comparables sur cinq ayant échoué en dix ans.",
+  "opts": [
+   "J'approuverais le polderisage avec une contrainte dure : la zone humide compensatoire doit d'abord fonctionner — vérifiée par dénombrements d'alimentation — avant que le premier poste n'ouvre, et l'autorité portuaire verserait une caution couvrant son échec. Un développement qui paie ses coûts écologiques d'avance n'est pas un développement qui se contente de les promettre.",
+   "Je rejetterais le polderisage sur ce site. Deux projets compensatoires comparables sur cinq ont échoué, et on ne peut pas fabriquer des terrains d'alimentation que les oiseaux accepteraient comme substituts ; cinq mille emplois, c'est beaucoup, mais une zone humide ne se reconstruit sur le calendrier de personne.",
+   "J'approuverais une première phase plus restreinte — deux cent cinquante hectares en bordure externe, hors de la bande de hauts-fonds — la décision sur les trois cent cinquante hectares restants étant réservée jusqu'aux données de suivi de la première phase. Découper la perte en étapes laisse les chiffres, et non les prévisions, porter le débat ultérieur.",
+   "Je rejetterais le polderisage et financerais plutôt la modernisation d'un port de tête de ligne à l'estuaire voisin, dont le chenal de toute façon doit être dragué. La capacité terminale peut venir de là sans toucher cette zone humide ; l'emploi de la logistique portuaire croît avec le trafic, pas seulement avec les terres nouvellement gagnées.",
+   "Cela m'indiffère sincèrement : cette question a peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 1235,
+  "scene": "Un lac qui fournit l'eau potable à trois cent mille personnes connaît des fleurs d'eau depuis quatre étés consécutifs. Les analyses attribuent soixante pour cent de l'azote à cent quarante grandes fermes en amont. Le service de l'environnement propose un plafond contraignant d'azote par hectare, avec amendes au-delà ; la fédération agricole propose des plans de gestion des nutriments volontaires et un mécanisme d'échange — les fermes qui réduisent le plus peuvent vendre leurs crédits à celles qui réduisent moins. Les deux plus grandes fermes ont déjà installé à leurs frais des installations de traitement des eaux de drainage.",
+  "opts": [
+   "Je fixerais le plafond contraignant avec amendes, en permettant aux fermes d'échanger à l'intérieur du plafond. Le même bassin a déjà essayé deux fois un régime où la participation était volontaire ; le lac est l'indicateur de l'efficacité, et le lac ne s'améliore pas.",
+   "Je ferais fonctionner le mécanisme d'échange pendant cinq ans, avec publication des données de rejet de chaque ferme. Un plafond fixé au bureau ignore quelle parcelle se draine par un tuyau enterré qui rejoint le ruisseau ; les fermes qui ont installé le traitement à leurs propres frais ont déjà montré qu'elles réagissent plus vite à un prix qu'à une contravention.",
+   "Je fixerais à la fois un plafond et un financement : la même limite contraignante, avec l'État prenant en charge soixante-dix pour cent du traitement des eaux de drainage et des bandes tampons en zone humide, le coût étant recouvré par une petite taxe sur les engrais. Les amendes encaissent de l'argent après que l'eau est souillée ; l'investissement initial est ce qui empêche l'azote d'entrer dans le lac dès le départ.",
+   "J'achèterais directement les terres le long des rivières affluentes pour les retirer de la production. Dix mètres de bande tampon sur les deux rives des trois cours d'eau d'alimentation, c'est une terre fixe, un prix fixe et un résultat permanent ; alors qu'un plafond sur cent quarante fermes, ce sont cent quarante dossiers de contrôle.",
+   "Sur cette question, je balance sans cesse ; aucune des deux directions ne me semble vraiment satisfaisante."
+  ]
+ },
+ {
+  "id": 1271,
+  "scene": "Une centrale hydroélectrique de quarante ans fournit trois pour cent de l'électricité régionale tout en coupant une rivière où les effectifs de saumons ont diminué de quatre-vingts pour cent depuis 1995. La démolition coûterait trente millions, et selon la licence valable jusqu'en 2031, l'exploitant aurait droit à une indemnisation. Une échelle à poissons coûterait huit millions et réduirait la production de quinze pour cent ; les biologistes estiment à quarante pour cent sa probabilité de restaurer la migration.",
+  "opts": [
+   "Je démolirais maintenant et restaurerais le chenal. Trois pour cent d'un réseau peuvent être remplacés en quelques années ; mais une population qui a mis des décennies à mesurer une chute de quatre-vingts pour cent ne peut pas être remise par une génération ultérieure selon le même calendrier.",
+   "Je la maintiendrais jusqu'en 2031 en installant une échelle à poissons. Huit millions et une baisse de quinze pour cent de la production, c'est un prix réel pour une probabilité de quarante pour cent ; l'autre voie serait de payer trente millions plus une indemnisation pour démonter des groupes encore productifs avant même l'expiration de la licence.",
+   "Je démolirais, et couvrirais la production par du photovoltaïque sur les terres du réservoir vidé, l'exploitant d'origine menant le projet de remplacement. La terre, le raccordement et l'historique des permis sont déjà là ; il ne manque qu'un contrat permettant à la même société de gagner de l'argent avec le projet de remplacement.",
+   "Je conserverais la centrale et financerais plutôt une pisciculture, avec publication annuelle des comptages de poissons. La pisciculture garde les poissons dans le réseau hydrographique et la capacité pilotable sur le réseau ; et le comptage annuel nous dira dans dix ans si cela a fonctionné.",
+   "Cela ne me concerne pas vraiment ; autant laisser les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 1272,
+  "scene": "On propose une consigne de vingt-cinq centimes par contenant de boisson, avec un objectif de collecte de quatre-vingt-dix pour cent d'ici 2029. Les machines de retour inversé coûtent dix-huit mille pièces chacune et le régime serait géré par l'industrie des boissons. Les petits détaillants disent que les deux centimes de frais de manutention par contenant ne couvrent pas le temps du personnel ; l'agence de l'environnement situe le taux de collecte actuel de ces contenants à quarante et un pour cent.",
+  "opts": [
+   "Je la ferais adopter à l'échelle nationale, avec l'objectif de quatre-vingt-dix pour cent inscrit dans la loi. Passer de quarante et un à quatre-vingt-dix pour cent n'est pas une simple poussée, c'est changer de système de collecte ; et un objectif vivant dans un communiqué ministériel sera discrètement révisé dès la première année de manquement.",
+   "Je laisserais l'industrie gérer une collecte volontaire sans consigne. La consigne est une taxe prélevée à la caisse sur « ceux qui ont une mauvaise mémoire » ; la même somme investie dans des installations de tri toucherait les contenants jetés dans les poubelles des parcs et non rapportés au magasin.",
+   "Je la ferais adopter en exemptant les magasins de moins de deux cents mètres carrés et en finançant les machines sur fonds publics. Une boutique de village avec un seul employé ne peut pas recevoir les bouteilles pendant la file du déjeuner ; et le contenant est tout de même collecté si la machine se trouve sur le parking.",
+   "Je la ferais adopter en consacrant les consignes non réclamées à des points de recharge d'eau plutôt qu'au recyclage. Environ un dixième de l'argent des consignes n'est jamais réclamé ; l'utiliser pour installer un point d'eau dans chaque école, c'est la version qui réduit les contenants au lieu de seulement les traiter.",
+   "Si l'abstention est possible, je m'abstiens : cette formulation pousse à déclarer une position."
+  ]
+ },
+ {
+  "id": 1330,
+  "scene": "Un bassin versant dispose actuellement d'un quota annuel de rejets d'un million de tonnes. Le nouveau projet le resserrerait à huit cent mille tonnes en trois ans et mettrait les droits de rejet aux enchères publiques, chaque trimestre, les quotas invendus expirant automatiquement, avec un plafond d'achat par entreprise pour éviter la thésaurisation ; les quinze cents millions attendus de l'enchère seraient répartis selon la superficie des zones humides pour la restauration, prioritairement vers l'aval, l'efficacité étant évaluée chaque année par un tiers ; la hausse des coûts des entreprises pourrait porter les prix des produits concernés d'environ quatre pour cent. La solution alternative maintiendrait le plafond d'un million de tonnes et utiliserait cinq cents millions de subventions pour des installations d'épuration volontaires avec publication des réductions, ramenant le total seulement à neuf cent mille tonnes. Laquelle faut-il adopter ?",
+  "opts": [
+   "Je soutiendrais le resserrement à huit cent mille tonnes avec enchères, car quinze cents millions de fonds de restauration permettraient de restaurer les zones humides, et une hausse des prix de quatre pour cent partagée par tous les consommateurs est plus équitable que de laisser le coût aux riverains en aval.",
+   "Je maintiendrais le plafond d'un million de tonnes avec subventions aux équipements volontaires, car neuf cent mille tonnes valent déjà mieux qu'aujourd'hui, les cinq cents millions de subventions pèsent moins sur les entreprises qu'une enchère, et une hausse de prix de quatre pour cent toucherait le budget des familles à faibles revenus.",
+   "J'organiserais l'enchère mais rendrais la moitié des quinze cents millions aux habitants sous forme de déduction sur leurs factures d'eau et d'électricité, le reste allant à la restauration des zones humides, car l'objectif de huit cent mille tonnes doit rester ferme, mais une hausse de quatre pour cent ne doit pas peser seulement sur les consommateurs d'énergie.",
+   "Je laisserais les communautés du bassin voter sur l'usage des recettes de l'enchère, sans exiger qu'elles soient toutes consacrées aux zones humides, car l'écart de neuf cent mille à huit cent mille tonnes exige la pesée concrète des riverains, et une tarification d'en haut peut négliger les petits villages.",
+   "Je n'ai pas de position fixe sur cette question ; un autre jour, ma réponse pourrait être différente."
+  ]
+ },
+ {
+  "id": 1360,
+  "scene": "Une ville envisage d'ajouter à l'électricité domestique une surtaxe carbone de cinq centimes par kilowattheure, l'intégralité des recettes étant reversée par tête. Pour trois cents kilowattheures par mois, un foyer paie quinze de plus, tandis qu'une famille de trois personnes récupère trente ; les foyers à faible consommation y gagnent net. Le service environnemental estime que la consommation d'électricité baisserait d'environ six pour cent ; la régie s'inquiète que les personnes âgées à faibles revenus paient d'avance en hiver et soient remboursées plus tard. Le reversement est crédité sur la facture suivante par habitant enregistré ; la taxe rapporterait un milliard huit cents millions par an, entièrement reversés. Choisir entre taxer avec reversement et ne pas taxer, en subventionnant plutôt des appareils électroménagers sobres.",
+  "opts": [
+   "Je soutiendrais la taxe avec reversement, car les gros consommateurs paient plus, une famille de trois personnes récupère nettement quinze, et les émissions baissent en prime.",
+   "Je soutiendrais plutôt la subvention aux appareils, car les personnes âgées paient d'abord et attendent le reversement, ce qui est le plus dur en hiver, et une machine plus sobre aide directement.",
+   "Je soutiendrais la taxe mais en intégrant le reversement directement dans la facture, pour conserver le signal de prix sans que les foyers à faibles revenus avancent l'argent.",
+   "Je m'opposerais à toute surtaxe, car une baisse de six pour cent de la consommation ne vaut pas une charge mensuelle supplémentaire pour chaque foyer, et le marché remplacera les équipements de lui-même.",
+   "Je n'ai pas de position fixe sur cette question ; un autre jour, ma réponse pourrait être différente."
+  ]
+ },
+ {
+  "id": 1406,
+  "scene": "Une municipalité décide d'approuver ou non la construction d'un entrepôt en bordure d'une zone humide. Le projet apporterait plusieurs centaines d'emplois et des recettes fiscales, mais il comblerait une partie d'un marais peu profond qui filtre le ruissellement avant qu'il n'atteigne la rivière locale. Les groupes écologistes proposent une empreinte réduite qui conserverait le marais intact ; le promoteur répond qu'une telle révision rendrait le projet non rentable. La commission de planification doit choisir entre les emplois et la fonction filtrante de la zone humide.",
+  "opts": [
+   "J'approuverais l'entrepôt, car pour une petite ville qui a perdu son employeur principal, plusieurs centaines d'emplois et des recettes fiscales nouvelles sont bien concrets, et ce marais peu profond n'est qu'une partie d'une zone humide plus vaste, peut-être pas irremplaçable.",
+   "Je rejetterais le projet, car une fois comblé le marais qui filtre le ruissellement, le dommage causé à la qualité de l'eau de la rivière est difficilement réparable après coup ; quelques centaines d'emplois ne valent pas l'échange contre une rivière qui aurait perdu sa capacité d'épuration.",
+   "Je soutiendrais la version à empreinte réduite, car conserver le marais intact préserve la fonction filtrante tout en permettant de créer une partie des emplois, sans imposer un choix exclusif entre l'emploi et la rivière.",
+   "Je laisserais la ville entière trancher par référendum après que le promoteur aurait publié le coût complet de la version réduite, car cet arbitrage relève de l'échelon local ; présenter les coûts des deux côtés et laisser juger ceux qui sont directement concernés est plus approprié.",
+   "Sur cette question, je balance sans cesse ; aucune des deux directions ne me semble vraiment satisfaisante."
+  ]
+ }
+]
