@@ -1,0 +1,505 @@
+[
+ {
+  "id": 21,
+  "scene": "Ein Freund hat in einer Chatgruppe einen sehr unangenehmen Witz gepostet, mit leicht beleidigendem Unterton; manche in der Gruppe stimmen zu, andere sind verlegen. Du bist dir nicht sicher, ob du in dieser kleinen privaten Gruppe so genau nehmen solltest. Es geht um die Grenzen der Meinungsfreiheit und um das Gesicht der Freunde.",
+  "opts": [
+   "Ich sage direkt in der Gruppe, dass das nicht lustig ist, und erkläre klar, warum es sich unangenehm anfühlt; beleidigende Worte sollten nicht mit einem Lachen übergangen werden.",
+   "Ich blockiere ihn still und lese seine Nachrichten nicht mehr; ich will wegen so einer Sache nicht das Gesicht verlieren und die Atmosphäre in der Gruppe zerstören.",
+   "Ich melde es direkt dem Gruppenadministrator und verlange, dass die Person, die so etwas gepostet hat, ausgeschlossen wird; die Grenze in der Gruppe muss jemand verteidigen.",
+   "Das geht mich eigentlich nichts an; ich würde die Beteiligten das selbst klären lassen."
+  ]
+ },
+ {
+  "id": 22,
+  "scene": "Du hast im Intranet der Firma einen Beitrag veröffentlicht, der das mittlere Management kritisiert; innerhalb eines halben Tages wurde er vom Administrator mit der Begründung gelöscht, er „entspreche nicht den Community-Richtlinien“. Du fühlst dich zum Schweigen gebracht und bist dir nicht sicher, ob die interne Plattform überhaupt Raum für Meinungsäußerungen bietet. Es besteht eine Spannung zwischen unternehmerischer Deutungshoheit und Transparenz der Regeln.",
+  "opts": [
+   "Ich weiche auf einen anonymen Kanal aus, etwa ein Zweitkonto oder ein externes Berufsforum, und bringe die Punkte, die ich ansprechen will, trotzdem zur Sprache.",
+   "Ich akzeptiere es; das Intranet ist nun einmal ihr Revier, und die Firma hat das Recht, interne Äußerungen zu regeln – es lohnt sich nicht, wegen eines gelöschten Beitrags zu streiten.",
+   "Ich verlange, dass die Firma die Kriterien für Löschungen klar aufschreibt und die Regeln offenlegt: Was darf man posten, was nicht – dafür muss es eine klare Aussage geben.",
+   "Ich würde einfach kündigen und dann auf einer externen öffentlichen Plattform über die Managementprobleme dieser Firma schimpfen – mit den Füßen abstimmen.",
+   "Ich würde mich enthalten, wenn es möglich wäre; die Art, wie diese Frage gestellt ist, drängt mir eine Haltung auf, die ich eigentlich nicht vertrete."
+  ]
+ },
+ {
+  "id": 23,
+  "scene": "Du gehst auf der Straße, jemand drückt dir einen Flyer in die Hand mit einer Ansicht, die du völlig ablehnst. Die Person ist sehr freundlich, und du weißt weder ein noch aus. Es geht darum, ob man innehalten und anderen Stimmen zuhören sollte.",
+  "opts": [
+   "Ich nehme ihn an, blättere darin und höre mir an, was sie eigentlich sagen; es schadet nicht, sich über andere Standpunkte mehr zu informieren.",
+   "Ich gehe einfach weiter, winke ab und nehme ihn nicht; ich will meinen Weg nicht unterbrechen und mich nicht in ein Gespräch verwickeln lassen.",
+   "Ich habe zu dieser Sache keine feste Haltung; meine Antwort würde wahrscheinlich von einem Tag auf den anderen variieren."
+  ]
+ },
+ {
+  "id": 24,
+  "scene": "Eine Schule plant, eine Person mit sehr umstrittenen Ansichten zu einer öffentlichen Rede einzuladen; innerhalb der Schulleitung gibt es Meinungsverschiedenheiten – manche befürchten eine Erschütterung der Werte der Schüler, andere bestehen darauf, dass man mehrere Seiten hören sollte. Ob man einlädt und wie, wird zum Streitpunkt. Es besteht eine Spannung zwischen akademischer Offenheit und dem Schutz des Schulgeländes.",
+  "opts": [
+   "Man sollte sie einladen; eine Hochschule sollte alle Seiten hören, damit die Schüler unterschiedlichen und sogar scharfen Standpunkten ausgesetzt sind und kritisches Denken lernen.",
+   "Man sollte sie nicht einladen; manche ihrer Äußerungen könnten die Schüler erschüttern oder in die Irre führen, und die schulische Umgebung muss sorgfältig geprüft werden.",
+   "Die Schüler sollten selbst darüber abstimmen, ob eingeladen wird oder nicht; das Publikum hat am meisten zu sagen, und nicht ein paar Leute in der Schulleitung sollten für alle entscheiden.",
+   "Statt einer einseitigen Rede wäre es besser, ein Debattenformat daraus zu machen und auch die Gegenseite auf die Bühne zu lassen; der Zusammenprall der Standpunkte ist wertvoller als Belehrung.",
+   "Die Schulleitung sollte die Rede vorab prüfen und einer Konformitätsprüfung unterziehen; was nicht passt, wird nicht genehmigt.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 25,
+  "scene": "Im Internet startet eine Gruppe ein „Doxxing“ gegen eine Person, die du verabscheust, und legt ihre Adresse, Telefonnummer und den Arbeitgeber offen – mit der Begründung, sie habe etwas Böses getan und verdiene es. Du siehst die fließenden Privatdaten und bist hin- und hergerissen. Es geht darum, ob man Gewalt mit Gewalt vergilt, und um die Grenze des Datenschutzes.",
+  "opts": [
+   "Ich verurteile dieses Doxxing öffentlich; ganz gleich, was die andere Person getan hat, die Privatsphäre darf nicht auf diese Weise beliebig preisgegeben und verletzt werden.",
+   "Ich verstehe das Vorgehen der anderen einigermaßen; wenn jemand zuerst etwas Schwerwiegendes getan hat, ist es selbst verschuldet, wenn er nun bloßgestellt wird.",
+   "Ich melde den Doxxing-Beitrag und die beteiligten Konten direkt; die Bloßstellung privater Daten sollte von der Plattform sanktioniert werden.",
+   "Ich schaue still zu, ohne zu sprechen oder etwas weiterzuleiten; ich sehe mir das an, mische mich aber nicht in dieses schmutzige Wasser ein.",
+   "Ich kann mich davon nicht persönlich betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 26,
+  "scene": "Ein zeitgenössisches Kunstwerk sorgt auf einer Ausstellung für Kontroversen: Eine Gruppe sieht ihre Identität und ihren Glauben verletzt und fordert die Entfernung; die Künstler und ein Teil des Publikums bestehen auf der Freiheit des künstlerischen Ausdrucks. Der Veranstalter steht vor einem Dilemma. Es findet ein Ringen zwischen Schöpfungsfreiheit und dem Empfinden von Gruppen statt.",
+  "opts": [
+   "Die Kunstfreiheit hat Vorrang; man sollte die Ausstellung nicht wegen einiger Unbehaglichkeit zurückziehen, denn Vielfalt des Ausdrucks ist gerade die Vitalität der Kultur.",
+   "Es sollte entfernt werden, um anhaltende Schäden für eine bestimmte Gruppe zu vermeiden; öffentliche Ausstellungen müssen die Gefühle der Betrachter berücksichtigen.",
+   "Besser wäre ein Hinweisschild mit Inhaltsangabe, das den Entstehungshintergrund erklärt und den Besuchern selbst überlässt, ob sie ansehen möchten – weder löschen noch aufzwingen.",
+   "Ich kann hier wirklich keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 27,
+  "scene": "An einem Community-Anschlagbrett wurden aggressive, gegen bestimmte Arten von Bewohnern gerichtete Parolen aufgehängt. Passanten diskutieren lebhaft; manche finden, sie sollten entfernt werden, andere sehen darin Meinungsäußerung. Die Hausverwaltung hat noch nicht Stellung bezogen. Es geht um die Grenzen des Ausdrucks im öffentlichen Raum.",
+  "opts": [
+   "Die Hausverwaltung sollte die aggressiven Parolen unverzüglich entfernen; öffentliche Bereiche sollten kein Ort sein, an dem bestimmte Gruppen angegriffen werden.",
+   "Sie sollten bleiben; Parolen sind ebenfalls Ausdruck, und das Anschlagbrett der Gemeinschaft steht grundsätzlich allen Bewohnern offen.",
+   "Es sollte nicht der Hausverwaltung allein überlassen werden; die Angelegenheit sollte von Bewohnervertretern beraten werden, damit die Gemeinschaft ihre eigenen Grenzen bestimmt.",
+   "Ich würde daneben eine eigene Gegenparole anbringen, um das Gleichgewicht zu halten – mit mehr Ausdruck diese eine Stimme auszugleichen.",
+   "Ich verlange, dass beide Seiten ihre Parolen entfernen; nur wenn das Brett neutral bleibt und keine Seite bevorzugt, ist es ein öffentlicher Raum.",
+   "Ich kann mich nicht dafür interessieren; wenn ich es sehe, gehe ich einfach weiter – darum kümmere ich mich nicht, ich lasse es laufen.",
+   "Für mich ist das eine Scheinwahl; wenn es wirklich soweit wäre, würde ich ganz anders damit umgehen."
+  ]
+ },
+ {
+  "id": 28,
+  "scene": "Dein Kind fragt ganz plötzlich nach einem Thema, das du für dieses Alter noch für ungeeignet hältst und das möglicherweise heikel ist; du weißt nicht, ob du ehrlich antworten oder das Thema zunächst umschiffen solltest. Wie du reagierst, betrifft das Maß zwischen offener Erziehung und dem Schutz der kindlichen Unschuld.",
+  "opts": [
+   "Ich antworte ehrlich und in einer Sprache, die das Kind versteht, und weiche nicht aus; ich finde, es sollte möglichst früh ein richtiges Verständnis entwickeln.",
+   "Ich lenke das Gespräch zunächst ab und spreche später, wenn es älter und reifer ist, darüber; jetzt ist es zu früh.",
+   "Ich bin tatsächlich gleichgültig; es wirkt sich kaum auf mein Leben aus, wie auch immer."
+  ]
+ },
+ {
+  "id": 29,
+  "scene": "In einer Abteilungssitzung äußert ein Kollege öffentlich eine Ansicht, der du völlig widersprichst, und zwar mit ziemlich bestimmtem Ton; die Atmosphäre ist etwas angespannt. Du überlegst, ob du direkt darauf reagieren sollst. Es geht um Ausdruck am Arbeitsplatz und um zwischenmenschliche Beziehungen.",
+  "opts": [
+   "Ich widerspreche sofort und diskutiere die Sache mit ihm klärungshalber; bei Standpunkten sollte man alles offen auf den Tisch legen.",
+   "Ich widerspreche ihm nicht öffentlich, sondern spreche nach der Sitzung unter vier Augen mit ihm über meine abweichende Meinung, damit beide Seiten ihr Gesicht wahren.",
+   "Ich mische mich nicht in seinen Ausdruck ein; er hat das Recht zu sprechen, und ich muss anderen nicht den Mund verbieten, auch wenn ich nicht zustimme.",
+   "Ich melde es der Personalabteilung und sage, dass solche Äußerungen mir die Arbeitsatmosphäre unangenehm machen, und hoffe, dass die Firma einschreitet und Orientierung gibt.",
+   "Ich schwankie ständig; keine Richtung fühlt sich für mich richtig an."
+  ]
+ },
+ {
+  "id": 30,
+  "scene": "Hassrede im Netz nimmt zu; manche schlagen vor, sie gesetzlich zu beschränken, andere befürchten, dass ein vager Begriff von „Hass“ genutzt werden könnte, um abweichende Meinungen zu unterdrücken. Ob und wie weit man gesetzlich reguliert, wird gesellschaftlich heiß diskutiert. Es besteht eine Spannung zwischen der Eindämmung von Schaden und der Sicherung des Ausdrucks.",
+  "opts": [
+   "Es muss gesetzlich geregelt werden: Hassrede gegen Ethnien und Identitäten ausdrücklich zu verbieten; die Würde benachteiligter Gruppen muss gesetzlich geschützt sein.",
+   "Man sollte keine Gesetze erlassen; die Grenze des Hasses ist zu verschwommen, und sobald sie im Gesetz steht, kann die Macht sie leicht zur willkürlichen Unterdrückung von Dissens missbrauchen.",
+   "Man sollte es der Selbstregulierung der Plattformen überlassen und mit Community-Regeln arbeiten; eine staatliche Gesetzgebung ist nicht nötig.",
+   "Ich unterstütze nur Beschränkungen bei eindeutigen persönlichen Drohungen; alles andere sollte frei bleiben, pauschale Verbote lehne ich ab.",
+   "Es ist mir egal, ob ein Gesetz kommt oder nicht; das liegt zu weit von meinem Alltag entfernt.",
+   "Für mich ist das eine Scheinwahl; wenn es wirklich soweit wäre, würde ich ganz anders damit umgehen."
+  ]
+ },
+ {
+  "id": 309,
+  "scene": "Du hast in deinem Freundeskreis einen umstrittenen Lebensstandpunkt weitergeteilt; mehrere Verwandte und Freunde haben heftig widersprochen, andere haben ein „Gefällt mir“ gedrückt. Du bist dir nicht sicher, ob du den Beitrag behalten solltest.",
+  "opts": [
+   "Ich behalte ihn und ergänze meine Begründungen; Standpunkte sollte man offen diskutieren.",
+   "Ich lösche ihn; ich will nicht, dass die Beziehungen unangenehm werden.",
+   "Ich stelle ihn auf „nur für mich sichtbar“; so bleibt er erhalten, ohne andere zu beeinflussen.",
+   "Ich kann mich davon nicht betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 310,
+  "scene": "In einer Abteilungssitzung stimmen die meisten dem Vorschlag zu, doch du entdeckst einen offensichtlichen Fehler. Der Vorgesetzte scheint eine schnelle Zustimmung zu wollen, die Atmosphäre neigt zur Einhelligkeit.",
+  "opts": [
+   "Ich melde mich sofort zu Wort, auch wenn es wie Widerspruch wirkt.",
+   "Ich erkläre es dem Vorgesetzten nach der Sitzung unter vier Augen und trübe die Stimmung in der Sitzung nicht.",
+   "Ich kann hier wirklich keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 311,
+  "scene": "Ein lokales Forum plant, das Posten mit dem richtigen Namen einzuführen, um böswillige Angriffe zu reduzieren. Du nimmst oft anonym an Diskussionen teil und hast auch die Aggressivität gesehen, die Anonymität mit sich bringt.",
+  "opts": [
+   "Ich befürworte den richtigen Namen; wer spricht, sollte auch geradestehen – das ist zivilisierter.",
+   "Ich bin gegen den richtigen Namen; nur Anonymität erlaubt es Menschen, die Wahrheit zu sagen.",
+   "Ich befürworte eine Abstufung: anonym für normale Diskussionen, richtiger Name für wichtige Themen.",
+   "Ich finde, die Plattform sollte Inhalte regulieren, nicht Identitäten.",
+   "Für mich ist das eine Scheinwahl; wenn es wirklich soweit wäre, würde ich ganz anders damit umgehen."
+  ]
+ },
+ {
+  "id": 312,
+  "scene": "An einem Community-Anschlagbrett hat jemand einen Zettel mit Beschwerden über eine bestimmte Bewohnergruppe angebracht, scharf formuliert, aber ohne Namen zu nennen. Die Hausverwaltung fragt die Bewohner, ob diese freie Anschlagfläche erhalten bleiben soll.",
+  "opts": [
+   "Ich bin für völlige Offenheit; freie Meinungsäußerung schließt auch schrille Töne ein.",
+   "Ich verlange eine Vorabprüfung durch die Hausverwaltung und ein Verbot beleidigender Inhalte.",
+   "Ich schlage vor, stattdessen ein anonymes Online-Brett einzurichten, um direkte Konfrontationen zu reduzieren.",
+   "Ich finde, solche Beschwerden sollten privat geklärt werden, statt öffentlich angeschlagen zu werden.",
+   "Ich schlage vor, einen Gegenbrief anzubringen, damit unterschiedliche Stimmen sichtbar werden.",
+   "Ich schlage vor, das Brett ganz zu entfernen, um Ärger zu vermeiden.",
+   "Ich bin tatsächlich gleichgültig; es wirkt sich kaum auf mein Leben aus, wie auch immer."
+  ]
+ },
+ {
+  "id": 409,
+  "scene": "In einem Interessenforum äußert ein langjähriger Nutzer seit langer Zeit Ansichten, die manche Mitglieder als beleidigend empfinden; die Inhalte sind weder illegal noch drohend. Manche fordern den Administrator auf, das Konto zu sperren, andere finden, eine Sperrung würde erst beweisen, dass man ihm argumentativ nicht gewachsen ist.",
+  "opts": [
+   "Ich würde unter dem Beitrag Punkt für Punkt öffentlich widersprechen; Schweigen würde als Zustimmung ausgelegt.",
+   "Ich würde es melden und die Plattform bitten, den Beitrag zu löschen und das Konto zu sperren; die Plattform ist verpflichtet, das Community-Klima zu wahren.",
+   "Ich würde ihn einfach blockieren und nicht mehr lesen; was andere sagen, ist ihre Sache – ich bin nicht verpflichtet, mich belästigen zu lassen, habe aber auch kein Recht, ihn zum Schweigen zu bringen.",
+   "Ich würde darauf hinwirken, dass die Forenmitglieder selbst eine Redeordnung entwerfen, die nach einer Abstimmung durch die Nutzer in Kraft tritt.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 410,
+  "scene": "Ein Verein an einer Hochschule hat einen Forscher mit sehr umstrittenen Ansichten zu einem Vortrag eingeladen. Ein Teil der Studierenden hat eine Petition zur Absage unterzeichnet, ein anderer Teil findet, eine Absage würde bedeuten, für alle zu entscheiden.",
+  "opts": [
+   "Ich finde, er sollte wie geplant stattfinden; unterschiedliche Meinungen zu hören und sie zu zerlegen, ist Teil der Bildung.",
+   "Ich finde, er sollte abgesagt werden; das Podium ist eine knappe Ressource und sollte nicht für spaltende Standpunkte reserviert werden.",
+   "Ich würde versuchen, im selben Rahmen einen Gesprächspartner gegensätzlicher Position und offene Fragen zu organisieren, damit der Streit vor Ort geprüft wird.",
+   "Ich kann mich davon nicht betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 411,
+  "scene": "Ein Kollege hat in einem Arbeitschat mit Dutzenden Mitgliedern ein ungeprüftes Branchengerücht weitergeleitet, und einige haben es bereits weitergeschickt. Du weißt zufällig, dass die ursprüngliche Quelle unzuverlässig ist.",
+  "opts": [
+   "Ich würde im Chat direkt auf das Problem hinweisen und eine Methode zur Überprüfung beifügen; falsche Informationen weiterzutragen kostet mehr.",
+   "Ich würde ihn privat bitten, den Beitrag selbst zurückzuziehen; eine öffentliche Korrektur würde ihn bloßstellen.",
+   "Ich kann hier wirklich keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 412,
+  "scene": "Rund um den zentralen Platz einer Stadt gibt es sowohl Geschäfte als auch Wohnungen. Die Verwaltung diskutiert: Sollte jedermann ohne Anmeldung öffentliche Reden auf dem Platz halten dürfen, und dürfen dazu Verstärker eingesetzt werden?",
+  "opts": [
+   "Ich befürworte völlige Offenheit; ein öffentlicher Platz ist von Natur aus ein Ort, an dem jeder aufstehen und sprechen kann.",
+   "Ich befürworte ein Anmeldesystem: Im Voraus ein Zeitfenster reservieren erleichtert die Aufrechterhaltung der Ordnung und hilft, im Notfall die richtigen Leute zu finden.",
+   "Ich befürworte die Festlegung eines festen Redebereichs und fester Zeiten; die übrigen Bereiche bleiben ruhig.",
+   "Ich finde, die Anwohner und Geschäftsleute sollten gemeinsam darüber abstimmen, ob es überhaupt einen Redebereich geben soll.",
+   "Ich befürworte ein grundsätzliches Verbot von Verstärkern; die Freiheit zu sprechen sollte nicht die Freiheit anderer, in Ruhe zu leben, überwiegen.",
+   "Für mich ist das eine Scheinwahl; wenn es wirklich soweit wäre, würde ich ganz anders damit umgehen."
+  ]
+ },
+ {
+  "id": 543,
+  "scene": "Du bist Professor an einer Universität. Die Hochschule diskutiert, ob sie einen bekannten Gelehrten, der auf Social Media häufig umstrittene politische Ansichten veröffentlicht, zu einem öffentlichen Vortrag einladen soll. Die wissenschaftlichen Leistungen des Gelehrten sind beachtlich, aber einige Studentengruppen finden, bestimmte seiner Äußerungen beleidigten benachteiligte Gruppen; sie haben eine gemeinsame Petition eingereicht und fordern die Rücknahme der Einladung, und drohen damit, Proteste zu organisieren und den Vortrag womöglich zu unterbrechen, falls die Hochschule nicht nachgibt. Der Präsident bittet dich um deine Meinung.",
+  "opts": [
+   "Ich würde entschieden gegen die Absage der Einladung eintreten. Eine Universität existiert für den Zusammenprall der Ideen. Selbst Standpunkte, die Unbehagen auslösen, sollten in der Debatte widerlegt werden, nicht durch Protest zum Schweigen gebracht.",
+   "Ich würde eine sorgfältige Prüfung durch die Hochschule befürworten. Wenn die Äußerungen des Gelehrten vor Ort Auseinandersetzungen oder gar ein Sicherheitsrisiko auslösen könnten, hat die Hochschule die Pflicht, die Ordnung auf dem Campus zu schützen, und könnte auf ein kleines Seminar hinter verschlossenen Türen ausweichen.",
+   "Ich finde, Lehrende und Studierende sollten darüber abstimmen; wenn die Mehrheit dagegen ist, wird nicht eingeladen. Schließlich gibt ein öffentlicher Vortrag Geld der Hochschule aus und beansprucht öffentliche Ressourcen, daher sollte er dem mehrheitlichen Wunsch der Gemeinschaft entsprechen.",
+   "Ich würde vorschlagen, die Einladung wie geplant aufrechtzuerhalten, aber gleichzeitig ein Gespräch oder eine Debatte zu organisieren, damit unterschiedliche Standpunkte auf derselben Bühne aufeinandertreffen. Auf umstrittene Rede mit mehr Rede antworten, nicht mit Schweigen.",
+   "Ich neige zur Absage. Ein Campus sollte ein Ort sein, an dem sich Menschen sicher fühlen; wenn bestimmte Äußerungen einer konkreten Gruppe ernsthaften Schaden zufügen, sollte die akademische Freiheit nicht Vorrang vor dem Wohlergehen der Studierenden haben.",
+   "Ich habe zu dieser Sache keine feste Haltung; meine Antwort würde wahrscheinlich von einem Tag auf den anderen variieren."
+  ]
+ },
+ {
+  "id": 575,
+  "scene": "Die sozialwissenschaftliche Fakultät einer Universität hat einen Gelehrten eingeladen, der für die Befürwortung einer „leistungsbasierten Gruppenbildung“ im Unterricht bekannt ist; Kritiker werfen seiner Forschung vor, Klassendiskriminierung eine wissenschaftliche Verpackung zu geben. Der Studierendenverband hat unter der Ankündigung eine Petition gestartet und fordert die Rücknahme der Einladung; die Unterzeichner finden, der Campus sollte für schädliche Standpunkte kein Podium bieten; eine andere Gruppe von Studierenden und die meisten Lehrenden haben eine Gegenpetition unterzeichnet und bezeichnen es als eine Frage der akademischen Freiheit. Bis zum Vortrag sind es noch zehn Tage, und das Büro des Rektors hat die Mitglieder deines Gremiums gebeten, schriftliche Stellungnahmen einzureichen.",
+  "opts": [
+   "Ich würde schreiben: Der Vortrag muss wie geplant stattfinden. Der Sinn einer Universität liegt darin, selbst die unangenehmsten Standpunkte im Licht der Öffentlichkeit prüfen zu lassen; eine Absage würde sie nur in eine Echokammer treiben, in der sie gären. Gleichzeitig würde ich den Antrag des Studierendenverbands auf ein Gesprächsformat und ausreichend Fragenzeit unterstützen und ihm mit schärferer Debatte antworten.",
+   "Ich würde schreiben: Die Hochschule sollte diesen Vortrag absagen. Akademische Freiheit bedeutet nicht, dass jeder Standpunkt das jährliche Podium der Universität beanspruchen darf; die Einladung selbst ist eine Art Legitimation. Lehrende und Studierende, die sich für seine Forschung interessieren, können die Aufsätze lesen und interne Seminare veranstalten; ein öffentlicher Vortrag richtet sich an die ganze Hochschule, und die Wahl des Podiums sollte mit Sorgfalt getroffen werden.",
+   "Ich würde schreiben: Der Vortrag findet statt, aber in Form eines anmeldepflichtigen akademischen Seminars, beschränkt auf die einschlägigen Fachbereiche und vollständig dokumentiert. Man gibt weder dem Druck „muss abgesagt werden“ nach, noch trägt man die kontroversesten Standpunkte direkt in die breite Öffentlichkeit – zwischen akademischer Diskussion und öffentlichem Podium zu unterscheiden, ist das rechte Maß einer reifen Institution.",
+   "Ich würde schreiben: Ich bin gegen die Einladung, aber noch mehr gegen die Absage. Verfahrensgerechtigkeit bedeutet: Wurde die Einladung vom akademischen Ausschuss nach festgelegten Kriterien beschlossen, sollte derselbe Verfahrensweg über einen Widerruf entscheiden; das Gremium sollte die Regeln nicht je nach Zahl der Petitionsunterschriften umschreiben. Dass wir uns diesmal enthalten, eine Ausnahme zu machen, schützt erst später die unbeliebten Minderheiten.",
+   "Ich kann mich davon nicht betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 576,
+  "scene": "Eine Schriftstellerin hat sieben Jahre an einem Roman gearbeitet, der in einer unruhigen Epoche spielt und eine kleine Stadt durch drei Jahre von Kampagnen, Hungersnot und „Säuberung“ erfindet. Die Endredaktion des Verlags kommt mit Forderungen zurück: Die Passagen, in denen es um Geschichte geht, müssen vollständig gestrichen oder als „Naturkatastrophe“ umgeschrieben werden, und die Schicksale der beiden Hauptfiguren müssen geändert werden, sonst kann das Buch das Anmeldeverfahren für wichtige Titel nicht durchlaufen. Die Redakteurin äußert privat ihr Bedauern und sagt, zwischen der Version, die gedruckt werden kann, und der Version, die sie schreiben wollte, liege ein ganzes Verfahren. Spät abends postet sie einen einzigen Satz: „Streichen oder nicht?“ Du liest ihn.",
+  "opts": [
+   "Ich würde ihr abraten, etwas zu streichen oder umzuschreiben: Die Literatur bewahrt die Erinnerung derer, die keinen Namen haben, und genau jetzt braucht die Geschichtsschreibung den Blick des Einzelnen. Lieber vorerst nicht veröffentlichen, das vollständige Manuskript archivieren, eine Übersetzung im Ausland suchen oder auf eine Gelegenheit warten. Ein Schriftsteller hat einmal im Leben die Gelegenheit, so etwas zu schreiben – sie sollte es nicht mit eigenen Händen zerlegen.",
+   "Ich würde ihr zu den Änderungen und zur Veröffentlichung raten: Ein Roman, der nach der Bearbeitung noch Kraft hat, ist besser als ein vollständiges Manuskript, das niemand lesen kann. Wenn das Buch in welcher Form auch immer zu den Lesern gelangt, reißt der Faden der Erinnerung nicht ab; vollständige Ehrlichkeit kann in Tagebüchern und Archiven auf spätere Generationen warten, die sie zusammenfügen.",
+   "Ich würde einen dritten Weg vorschlagen: Ist dieser Verlag die einzige Option? Unabhängige Verlage, E-Books, Hörbücher, Fortsetzungsromane – die Formen der Verbreitung sind längst vielfältig. Statt sich im Anmeldeverfahren immer wieder selbst zu zensieren, sollte sie den Weg zur Veröffentlichung neu bewerten und „streichen oder nicht“ durch „wo treffe ich meine Leser“ ersetzen.",
+   "Ich würde sie an die realistischere Seite erinnern: Die Autorin muss leben, die Redakteurin trägt die Verantwortung, und der Lebensunterhalt von Dutzenden Menschen im Verlag hängt davon ab, welche Titel genehmigt werden. Sie kann für die vollständige Fassung einen anderen Weg suchen, aber sie muss Kolleginnen und Kollegen, die den Änderungen zustimmen, nicht an den Pranger stellen – die Kosten der Meinungsfreiheit sollten nicht allein auf dem schwächsten Glied lasten.",
+   "Ich kann hier wirklich keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 633,
+  "scene": "Du bist Direktor einer Stadtbibliothek. Der Sommer-Lesekreis für Jugendliche hatte eine lokale Bilderbuchautorin eingeladen, um den Kindern zu zeigen, wie man Bilderbücher zeichnet. Eine Woche nach dem Aushang erreicht das Bibliotheksbüro ein Brief mit über zweihundert Unterschriften: Die Autorin hat in den letzten Jahren öffentlich eine Familienform befürwortet, die von den meisten Familien nicht anerkannt wird, und die Eltern befürchten, dass sie ihre Haltung an die Kinder weitergibt. Unmittelbar danach geht eine Gegenpetition ein, die die Rücknahme der Einladung als Zensur bezeichnet. Die Veranstaltung ist in zehn Tagen, der Raum ist gebucht, und die Kinder haben ihr Buch bereits gelesen.",
+  "opts": [
+   "Ich würde die Veranstaltung wie geplant durchführen und das Thema genau eingrenzen: Hier geht es nur um Storyboard, Farben und darum, wie aus einer verworfenen Skizze ein Umschlag wird – nicht um persönliche Überzeugungen; gleichzeitig würde ich eine der unterzeichnenden Eltern zum Zuhören einladen. Die Aufgabe einer öffentlichen Bibliothek ist es, Kinder mit einer Welt bekannt zu machen, über die bereits gestritten wird, nicht sie vorab für alle Eltern zu filtern.",
+   "Ich würde die Veranstaltung in einen geschlossenen Austausch für Eltern und Pädagogen umwandeln und den Kindertermin absagen. Hinter zweihundert Unterschriften stehen echte Sorgen von Familien, und die Bibliothek hat kein Recht, Kinder ohne ihre Eltern mit etwas in Kontakt zu bringen, das außerhalb ihrer Werte liegt. Das ist keine Zensur; es ist eine Grenze zwischen Ort und Publikum.",
+   "Ich würde wie geplant verfahren und eine Begleitveranstaltung hinzufügen: Zwei Redner mit gegensätzlichen Positionen auf derselben Bühne, zum Thema, wie Erwachsene angemessen über Meinungsverschiedenheiten sprechen. Echte Kontrolle bedeutet nicht, Menschen draußen zu halten, sondern Kindern zu zeigen, dass man anderer Ansicht sein kann, ohne sich zu verfeinden.",
+   "Ich würde zunächst die Grundlage, das Verfahren und die Zuständigkeiten der Aufsichtsbehörde melden und offenlegen, damit die Entscheidung an einer klaren Verantwortungskette hängt. Die Direktorin sollte nicht aus persönlicher Vorliebe unter dem Druck einer Petition wählen; eine öffentliche Einrichtung muss gegenüber allen erklären können, warum sie sich so entschieden hat.",
+   "Ich habe zu dieser Sache keine feste Haltung; meine Antwort würde wahrscheinlich von einem Tag auf den anderen variieren."
+  ]
+ },
+ {
+  "id": 661,
+  "scene": "Ein unbestätigter Beitrag mit einer namentlichen Anschuldigung ist auf einer Social-Media-Plattform zum Trendthema geworden, zehntausendfach geteilt, die Kommentarspalte gespalten. Die Plattform ist hin- und hergerissen, ob sie die Reichweite drosseln soll; Befürworter sagen, das verhindere Gerüchte, Gegner sagen, es vertusche alles. Es ist ein Tauziehen zwischen „Informationsordnung“ und „Freiheit der Zirkulation“. Die Debatte hält an, alle warten auf ein Ende, das alle akzeptieren können.",
+  "opts": [
+   "Ich befürworte, die Reichweite zunächst zu drosseln; ungeprüfte Enthüllungen verbreiten sich schnell und schädigen die Betroffenen – man kann die Freigabe nach der Klärung immer noch nachholen. Das entspricht meiner bisherigen Haltung am meisten.",
+   "Ich bin gegen die Drosselung; Gerüchte sollten sich im offenen Raum selbst korrigieren, und wenn die Plattform die Reichweite begrenzt, wirkt es eher wie ein Vertuschen und schürt den Verdacht. Das ist für mich am plausibelsten.",
+   "Ich wäre dafür, unabhängige Faktenchecker den Vermerk „ungeprüft“ anbringen zu lassen – weder löschen noch ungeprüft stehen lassen, damit die Nutzer selbst urteilen. In der Realität muss man schließlich das kleinere Übel wählen.",
+   "Ich würde auf Meldungen durch Nutzer plus algorithmische Herabstufung setzen – Selbstverwaltung durch die Community, nicht die Plattform als Schiedsrichterin. Das ist der Ausweg, den ich eher befürworte.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 662,
+  "scene": "An einer Universität pflegen Lehrende in ihren Fachveranstaltungen immer wieder kontroverse gesellschaftliche und politische Standpunkte einzubringen; manche Studierenden stimmen zu, andere fühlen sich unwohl, und jemand hat heimlich ein Video aufgenommen, es auf ein externes Konto gestellt und die Lehreinrichtung gemeldet. Die Hochschule steckt in der Zwickmühle zwischen „akademischer Freiheit“ und „Grenzen des Unterrichts“; für beide Anliegen gibt es Fürsprecher, was die Einigung besonders mühsam macht.",
+  "opts": [
+   "Ich unterstütze die Meldung; der Hörsaal ist ein öffentlicher Lehrraum, in dem einseitige Standpunkte nichts zu suchen haben, und auch Lehrende müssen berufliche Zurückhaltung wahren. Nach Abwägen bleibt nur diese Wahl.",
+   "Ich bin gegen die Meldung; Universitäten sollten abweichende Meinungen zulassen und kritisches Denken anregen, und Lehrende an den Pranger zu stellen dämpft die akademische Freiheit. Letztlich liegt mir das mehr.",
+   "Ich wäre dafür, dass die Hochschule einen förmlichen Beschwerdeweg einrichtet und ein Fakultätsgremium prüft, ob eine Grenze überschritten wurde – statt dass Studierende Videos nach außen schmuggeln. Diesem Gedanken zu folgen ist am einfachsten.",
+   "Meiner Ansicht nach können Studierende die Veranstaltung auch abwählen oder den Kurs wechseln – mit den Füßen abzustimmen ist würdevoller als eine Meldung und bewahrt die eigene Ruhe. Sowohl emotional als auch rational stehe ich auf dieser Seite.",
+   "Ich kann mich davon nicht betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 663,
+  "scene": "Anonymes Posten im Netz fördert häufig Mobbing und Gerüchte; die Aufsichtsbehörde erwägt, von den Plattformen zu verlangen, dass in wichtigen Bereichen mit dem richtigen Namen gepostet wird. Die Nutzer haben sich in zwei Lager gespalten: Die einen wollen einen sauberen Raum, die anderen befürchten, dass Benachteiligte nach der Klarnamenpflicht ganz verstummen. Es ist eine Abwägung zwischen „Rechenschaftspflicht“ und „Schutz durch Anonymität“; die Beteiligten haben jeweils ihre eigenen Schwierigkeiten, und wie man am Ende ausgleicht, bleibt ohne Standardantwort.",
+  "opts": [
+   "Ich befürworte den richtigen Namen in wichtigen Bereichen; Anonymität erleichtert zu sehr das Erfinden von Gerüchten und Mobbing, der richtige Name macht die Menschen verantwortlich für ihre Worte. Das entspricht meiner bisherigen Haltung am meisten.",
+   "Ich bin gegen die Pflicht zum richtigen Namen; gerade Anonymität ist der Schutz, der Benachteiligten und Hinweisgebern das Sprechen erlaubt – man darf deshalb nicht das Kind mit dem Bade ausschütten. Das ist für mich am plausibelsten.",
+   "Ich befürworte eine gestaffelte Regelung: Normales Geplauder bleibt anonym, nur Bereiche für öffentliche Beschwerden und Meldungen erfordern den richtigen Namen. In der Realität muss man schließlich das kleinere Übel wählen.",
+   "Meiner Ansicht nach sollte die Entscheidung über den richtigen Namen bei den Nutzern selbst liegen; die Plattform bietet einen Schalter, und jeder trägt die Verantwortung für seine Wahl. Das ist der Ausweg, den ich eher befürworte.",
+   "Ich kann hier wirklich keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 664,
+  "scene": "Die Darstellung eines Ereignisses der neueren Geschichte in einem Geschichtslehrbuch hat unter Eltern eine Debatte ausgelöst; manche finden sie nicht vollständig genug, und eine zivilgesellschaftliche Organisation möchte ergänzende Lesetexte für Schüler veröffentlichen. Die Bildungsbehörde befürchtet uneinheitliche Darstellungen, zivilgesellschaftliche Stimmen betonen dagegen die Vielfalt der Perspektiven. Es ist ein Aufeinandertreffen von „einheitlicher Erzählung“ und „pluraler Interpretation“; es gibt zahlreiche Befürworter und Gegner, und die Gemeinschaft kann vorerst keinen Konsens finden.",
+  "opts": [
+   "Ich unterstütze ergänzende Lesetexte durch zivilgesellschaftliche Gruppen; Geschichte sollte von Natur aus mehrere Blickwinkel haben, und Schüler brauchen unterschiedliche Darstellungen, um selbstständig zu urteilen. Nach Abwägen bleibt nur diese Wahl.",
+   "Ich bin gegen private Geschichtsschreibung; Lehrbücher brauchen eine verbindliche Stimme, und zerfallende Darstellungen würden Kinder in die Irre führen und Verwirrung stiften. Letztlich liegt mir das mehr.",
+   "Ich schlage vor, dass Schulen eine Buchliste mit mehreren Perspektiven erstellen und im Unterricht Vergleiche anleiten, wobei die Lehrkräfte kuratieren statt zu verbieten. Diesem Gedanken zu folgen ist am einfachsten.",
+   "Meiner Ansicht nach können Eltern zu Hause ergänzend erklären; öffentlich vertriebene Lesetexte sind nicht nötig, und die Familie füllt die Lücke am natürlichsten. Sowohl emotional als auch rational stehe ich auf dieser Seite.",
+   "Für mich ist das eine Scheinwahl; wenn es wirklich soweit wäre, würde ich ganz anders damit umgehen."
+  ]
+ },
+ {
+  "id": 665,
+  "scene": "Der zentrale Platz einer Stadt ist der übliche Ort für Bürgerversammlungen; die geltende Regel verlangt, dass jede Versammlung drei Tage vorher bei der Polizei angemeldet wird. Interessengruppen möchten die Regel lockern, damit man sich spontan versammeln kann; die Polizei befürchtet, dass Menschenmengen außer Kontrolle geraten und der Verkehr beeinträchtigt wird. Es ist die Spannung zwischen „Versammlungsfreiheit“ und „öffentlicher Ordnung“; jede Seite kann Argumente vorbringen, aber wenn es zur Entscheidung kommt, überzeugt keiner den anderen.",
+  "opts": [
+   "Ich befürworte eine Lockerung der Genehmigung; friedliche Versammlung ist ein Grundrecht, und eine Anmeldepflicht drei Tage im Voraus ist eine zu hohe Hürde, die das Recht verdeckt einschränkt. Das entspricht meiner bisherigen Haltung am meisten.",
+   "Ich befürworte die Beibehaltung der Genehmigung; der Platz liegt im Zentrum, ohne Anmeldung werden Menschenmengen schnell unübersichtlich, und die Polizei braucht eine Grundlage, um Sicherheit zu gewährleisten. Das ist für mich am plausibelsten.",
+   "Ich neige zu einem Kompromiss: Kleine spontane Versammlungen sind genehmigungsfrei, nur größere oder den Verkehr blockierende Veranstaltungen müssen angemeldet werden – eine gestaffelte Verwaltung. In der Realität muss man schließlich das kleinere Übel wählen.",
+   "Ich schlage vor, dass Gemeinde und Polizei einen Terminplan gemeinsam abstimmen; lokale Absprachen sind sanfter als ein pauschales Verbot. Das ist der Ausweg, den ich eher befürworte.",
+   "Ich bin tatsächlich gleichgültig; es wirkt sich kaum auf mein Leben aus, wie auch immer."
+  ]
+ },
+ {
+  "id": 817,
+  "scene": "Ein Gastlehrer einer Universität war eingeladen, über Wirtschaftspolitik zu sprechen, nutzte das Podium jedoch, um die Hochschulleitung zu kritisieren und Studenten zum Boykott bestimmter Kurse aufzurufen. Die Universität sagte die restlichen Termine der Vortragsreihe ab mit der Begründung, das vereinbarte Thema nicht eingehalten zu haben. Studierende Gruppen für Redefreiheit protestieren gegen die Absage als Zensur; die Leitung vertritt die Ansicht, dass eingeladene Redner sich an ihre Zusage halten müssen und dass die Nutzung universitärer Ressourcen zur Organisation von Boykotts den Lehrbetrieb untergräbt. Die Studierendenzeitung führt eine Umfrage darüber durch, ob die Universität überreagiert hat oder im Rahmen ihrer Rechte gehandelt hat.",
+  "opts": [
+   "Ich würde die Entscheidung der Hochschule unterstützen; eingeladene Redner agieren im Rahmen eines stillschweigenden Vertrags über Thema und Ton, und das Podium zu nutzen, um Boykotts zu organisieren, geht über den Rahmen eines eingeladenen Vortrags hinaus.",
+   "Ich würde gegen die Absage eintreten; eine Universität sollte ein Ort sein, an dem Widerspruch zu Autoritäten erwartet wird, und einen Redner wegen Kritik an der Leitung zum Schweigen zu bringen dämpft die offene Forschung.",
+   "Ich würde den Vortrag fortsetzen lassen, aber für Vertreter der Leitung ein Gegensprechsegment verlangen, damit beide Seiten ihre Argumente vorbringen können, statt die eine oder andere zum Schweigen zu bringen.",
+   "Ich würde über Ticketverkäufe und Beteiligung der Studierenden entscheiden lassen; wenn genügend Studierende kritische Stimmen hören wollen, werden sie eigenständige Veranstaltungen ohne universitäre Förderung finanzieren und organisieren.",
+   "Ohne zu wissen, was genau gesagt wurde und wie die ursprüngliche Vereinbarung aussah, fällt mir die Beurteilung schwer."
+  ]
+ },
+ {
+  "id": 842,
+  "scene": "Einer Universität wurde gebeten, eine Vortragsreihe abzusagen, nachdem frühere Schriften dreier eingeladener Redner im Netz kursiert hatten. Der Studierendenverband will die Einladungen zurückgezogen sehen; der Fachbereich argumentiert, jede Veranstaltung sei ein Seminar, in dem der Redner zunächst von zwei benannten Opponenten und dann vom Publikum befragt wird. Die eigenen Regeln der Hochschule erlauben eine Absage nur bei einer glaubhaften Störungsgefahr, die der Sicherheitsdienst nicht festgestellt hat. Nun muss ein Ausschuss einen klar formulierten Grundsatz anwenden.",
+  "opts": [
+   "Ich würde die Einladungen zurückziehen; das Seminarformat des Fachbereichs ändert nichts an der Tatsache, dass die Hochschule selbst es ist, die diese Redner vor ein Publikum bringt.",
+   "Ich würde wie geplant durchführen und die Aufzeichnungen veröffentlichen; eine Absageregel, die ohne Sicherheitsbefund auslöst, gibt dem lautesten Vorwurf ein Vetorecht gegen den Stundenplan.",
+   "Ich würde wie geplant durchführen, aber zwei Opponenten benennen und zu jedem Vortrag eine schriftliche Erwiderung veröffentlichen; so erreicht die Kritik dasselbe Publikum wie der Vortrag, statt in einem anderen Raum zu landen.",
+   "Ich würde den Studierendenverband und den Fachbereich gemeinsam in das Prüfungsgremium setzen, ohne Vetorecht für eine Seite; wer allein entscheidet, wird bei der nächsten Wahl ohnehin ersetzt.",
+   "Ich kann mich davon nicht betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 895,
+  "scene": "In einem lokalen Interessenforum hat jemand einen scharfen Schimpfbeitrag gegen eine kleine Fangemeinde gepostet, dem viele zustimmen. Du gehörst selbst zu diesem Kreis und fühlst dich beim Lesen unwohl.",
+  "opts": [
+   "Ich würde sachlich unter dem Beitrag widersprechen und mit Fakten zeigen, dass die Gruppe nicht so ist wie beschrieben – bei der Sache bleiben und nicht in eine Beschimpfung abrutschen.",
+   "Ich würde den Beitrag an die Moderation melden, weil er gegen die zivile Umgangsregel der Community verstößt, und die Plattform bitten, persönliche Angriffe nach den Regeln zu bearbeiten.",
+   "Ich würde das Konto einfach stummschalten und eine freundlichere Untergruppe gründen, statt Energie in eine Auseinandersetzung zu stecken.",
+   "Ich würde einen angepinnten Beitrag mit einer „Charta der sachlichen Diskussion“ initiieren und alle aufrufen, bei der Sache zu bleiben und keine Etiketten zu kleben – die Atmosphäre durch einen Gemeinschaftskonsens verbessern.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 896,
+  "scene": "Im Intranet der Firma hat jemand anonym einen namentlichen Vorwurf gepostet, ein mittlerer Manager habe geringe Firmengelder veruntreut; es gibt keine handfesten Beweise, nur „gehört“. Die Personalabteilung diskutiert, ob der Beitrag gelöscht werden soll.",
+  "opts": [
+   "Ich finde, eine unbelegte namentliche Anschuldigung zerstört den guten Ruf; ich befürworte, den Beitrag zunächst auszublenden und eine interne Untersuchung einzuleiten, damit nicht das Gerücht das Urteil fällt.",
+   "Ich befürworte, den Beitrag zu behalten und den Fortschritt der Untersuchung öffentlich zu machen; die Beschäftigten brauchen einen Kanal für ihre Bedenken, und Transparenz stoppt Spekulationen besser als ein Vertuschen.",
+   "Ich würde die Hinweise privat zusammenstellen und direkt der Revision übergeben, mich aus der öffentlichen Debatte heraushalten und den Fachbereich nach Vorschrift prüfen lassen.",
+   "Es ist mir egal, ob gelöscht wird oder nicht; es geht mich nichts an, ich arbeite ganz normal weiter und mische mich nicht in die Streitigkeiten anderer ein.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 952,
+  "scene": "In einem Buchclub, dem du angehörst, teilt ein Mitglied immer wieder Verschwörungsliteratur und veranstaltet Treffen dazu; andere Mitglieder fordern seinen Ausschluss, und der Vorsitzende überlässt die Entscheidung einer Abstimmung aller Mitglieder.",
+  "opts": [
+   "Ich würde für den Verbleib stimmen – solange er nicht zu Gewalt gegen bestimmte Personen aufruft, hat ein Buchclub kein Recht, über Leselisten zu entscheiden, was richtig oder falsch ist.",
+   "Ich würde für den Ausschluss stimmen – ein Club ist eine kleine Gemeinschaft, und eine gemeinsame Grenze zu wahren ist wichtiger, als jede Ansicht unterzubringen.",
+   "Ich würde eine Debatte vorschlagen, bei der er und seine Kritiker auf derselben Bühne stehen – interessanter als eine Abstimmung über den Ausschluss.",
+   "Ich würde vorschlagen, Inhaltskennzeichnungen einzuführen: Er macht seine Veranstaltungen weiter, und uninteressierte Mitglieder können die Mitteilungen einfach ausblenden.",
+   "Dieses Gezerre zehrt zu sehr an mir; ich würde lieber austreten – Bücher kann man überall lesen.",
+   "Ich kann mich davon nicht betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 975,
+  "scene": "Auf einem lokalen Forum, das du häufig besuchst, hat ein Nutzer sieben Beiträge gepostet, in denen er behauptet, an Fertigwaren einer Supermarktkette erkrankt zu sein; er hat einige verschwommene Verpackungsfotos beigelegt und eine bestimmte Filiale namentlich genannt. Die Kette hat ein Anwaltsschreiben geschickt und verlangt Löschung und eine öffentliche Entschuldigung, andernfalls werde sie klagen. Das Forum hat nur drei Moderatoren; die anderen beiden sind unterschiedlicher Ansicht, und deine Stimme entscheidet.",
+  "opts": [
+   "Ich würde dafür stimmen, die Beiträge mit einem Vermerk „ungeprüft“ zu behalten, damit die Leser selbst beurteilen, ob die Fotos als Beweis taugen. Mit dem Vermerk bleiben die Beiträge online, und falls jemand später tatsächlich erkrankt, reißt diese Spur nicht ab.",
+   "Ich würde die Löschung befürworten – verschwommene Fotos, die eine bestimmte Filiale nennen, haben den Ruf bereits geschädigt; entfernen und dann den ordentlichen Weg einschlagen. Letzten Monat wurde eine andere Filiale so zu Unrecht beschuldigt; die Beiträge gingen auf das Konto eines Mitbewerbers zurück.",
+   "Ich würde verlangen, dass der Verfasser innerhalb von drei Tagen überprüfbare Belege nachreicht, sonst wird der Strang in den Archivbereich abgesenkt, aber aufbewahrt. Drei Tage sind nicht viel; wer wirklich ein Problem hat, hat meist einen Kassenbon oder einen Arztbericht.",
+   "Ich würde die Sache an die Rechtsabteilung der Plattform und das Community-Regelwerk übergeben; Moderatoren sollten nicht an Stelle eines Gerichts entscheiden, wer gewinnt. Das Anwaltsschreiben fordert Löschung und Entschuldigung; die Risikobewertung gehört zur Rechtsabteilung, nicht zu den Moderatoren.",
+   "Ich bin tatsächlich gleichgültig; es wirkt sich kaum auf mein Leben aus, wie auch immer."
+  ]
+ },
+ {
+  "id": 996,
+  "scene": "Die Bibliothek deiner Universität erhält eine Beschwerde, ein wissenschaftliches Buch über ein umstrittenes historisches Ereignis mache einige Erstsemester unwohl, insbesondere die darin abgedruckten Selbstzeugnisse der Beteiligten. Der Studierendenverband reicht eine Petition mit dreihundert Unterschriften ein und fordert, das Buch aus dem Freihandbereich zu entfernen und nur noch auf Anfrage auszugeben. Mehrere Geschichtsprofessoren unterzeichnen einen Brief dagegen und sagen, das schaffe einen schlechten Präzedenzfall.",
+  "opts": [
+   "Ich befürworte die Umstellung auf Ausgabe auf Anfrage; ein Buch, das im Freihandbereich auf Augenhöhe liegt, kommt einer Empfehlung durch die Bibliothek gleich. Die Erstsemester sind gerade erst von zu Hause weg; dass sie mit diesen Selbstzeugnissen schwer zurechtkommen, ist verständlich.",
+   "Ich bin gegen die Umstellung; ob man ein Buch ausleiht und liest, entscheidet jeder Student selbst, und die bloße Anwesenheit eines Buches ist kein Zwang. In Geschichtskursen müssen ohnehin unbequeme Quellen gelesen werden; entfernt man ein Buch, folgt das nächste.",
+   "Ich schlage vor, das Buch im Freihandbereich zu behalten, aber eine wissenschaftliche Einführung beizulegen, die klar aufzeigt, worin der Streit besteht und wie die einzelnen Seiten argumentieren. Eine vierseitige Einführung, die aufzeigt, wo die Quellen widersprüchlich sind, ist nützlicher als das Buch zu verstecken.",
+   "Ich möchte, dass die Bibliothek nach ihrem festgelegten Bestandsprüfungsverfahren verfährt und nicht nach der Zahl der Unterschriften über den Standort entscheidet. Dreihundert Unterschriften ließen sich in drei Tagen durch dreihundert Gegner ergänzen; das ist kein Maßstab.",
+   "Ich schwankie ständig; keine Richtung fühlt sich für mich richtig an."
+  ]
+ },
+ {
+  "id": 1023,
+  "scene": "Die Stadtbibliothek hat über zwanzig Elternbeschwerden erhalten und soll eine Reihe von Erinnerungsbüchern über Kriegstraumata aus der Jugendabteilung in die Erwachsenenabteilung verschieben und die Umschläge mit einer Banderole versehen, damit die Titel verborgen sind. Gleichzeitig schreibt eine Lehrerin, genau eines dieser Bücher habe einen stillen Schüler in ihrer Klasse erstmals dazu gebracht, über seine Familie zu sprechen.",
+  "opts": [
+   "Ich würde sie in die Erwachsenenabteilung verschieben. Die altersgestaffelte Aufstellung ist seit Jahrzehnten Bibliothekspraxis, und Eltern von Zwölfjährigen haben ein Wort mitzureden, was ihre Kinder lesen – das bedeutet nicht, dass die Bücher ein Problem sind.",
+   "Ich würde sie am Ort belassen und nur ein Leseheft mit einer Inhaltsangabe hinzufügen. Die Auswahl und das Urteil gehen damit an die Leser und Eltern zurück; die Aufgabe der Bibliothek ist es, die Regale gut zu füllen, nicht, für Familien zu filtern.",
+   "Ich würde die Bücher aus dem Bestand entfernen. Über zwanzig Beschwerden spiegeln echte Gefühle in der Gemeinschaft wider, und eine öffentliche Einrichtung muss kein Steuergeld dafür ausgeben, Dinge weiter auszustellen, die die meisten Eltern ihren Kindern nicht zeigen möchten.",
+   "Ich würde den Bestand behalten und ein Gespräch mit der Autorin sowie einen gemeinsamen Lesekreis von Lehrenden und Schülern veranstalten, um den Streit zu einer öffentlichen Diskussion zu machen. Was sich am Regal nicht klären lässt, lässt sich oft in einem gemeinsamen Raum klären.",
+   "Ich kann hier wirklich keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 1053,
+  "scene": "Deine Universität erlebte im letzten Semester bei zwei Gastvorträgen jeweils eine Protestaktion – einer musste ins Netz verlegt werden, der andere wurde kurzfristig abgesagt. Der Universitätsrat diskutiert über eine Vorabprüfung: Externe Redner müssten ihren Entwurf vorab einreichen, damit ihn ein übergreifendes Gremium bewertet.",
+  "opts": [
+   "Ich würde gegen die Vorabprüfung eintreten. Der Grund, warum es eine Universität gibt, ist, dass noch nie gehörte Argumente eine Chance gehört zu werden; wenn man den Entwurf zuerst einem Ausschuss vorlegt, prüft man die Universität selbst.",
+   "Ich würde eine vorgeschaltete Sicherheitsprüfung befürworten. Die beiden entgleisten Veranstaltungen haben bewiesen, dass freie Diskussion einen noch offenen Veranstaltungsort voraussetzt; die Prüfung richtet sich gegen Risiken für die Ordnung, nicht gegen Standpunkte.",
+   "Ich würde die Entscheidung einem Studierendenrat übertragen: Jeder externe Redner müsste von einer Abordnung von Studierenden per Abstimmung bestätigt werden. Die Zuhörer sind die Studierenden, und nicht die Sicherheitsabteilung sollte für sie sprechen.",
+   "Ich würde nach Veranstaltungsort unterscheiden: Öffentliche Großveranstaltungen bleiben offen, geschlossene Seminarräume können umstrittene Redner aufnehmen. Die Freiheit zu protestieren und die Freiheit zuzuhören bekommen je einen Raum, ohne dass eine Seite alles gewinnen muss.",
+   "Ich kann hier wirklich keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 1082,
+  "scene": "Eine öffentliche Bibliothek entdeckt, dass ein lokaler Influencer in ihren Lesesälen konfrontative Straßeninterview-Videos dreht und Passanten ohne deren Zustimmung vor die Kamera nimmt; Ausschnitte verschreckter Studierender haben Millionen Aufrufe erhalten. Der Vorstand muss die erste Drehrichtlinie entwerfen. Ein Vorschlag verbietet jegliches kommerzielle Filmen im Haus; ein zweiter verlangt die Zustimmung vor der Kamera von jeder identifizierbaren Person; ein dritter erlaubt das Filmen überall im Gebäude, solange der Betrieb nicht behindert wird – mit der Begründung, öffentliche Einrichtungen sollten sich dem Blick der Öffentlichkeit gelassen stellen.",
+  "opts": [
+   "Ich würde für alle identifizierbaren Personen eine Einwilligung verlangen und das restliche Filmen wie bisher erlauben. Der Schaden in diesen Clips liegt nicht in der Kamera, sondern im Überfall; eine fünfsekündige Zustimmung schützt die Nutzer und erlaubt Dokumentarfilmern, Journalisten und einfach Neugierigen weiterhin zu drehen.",
+   "Ich würde kommerzielles Filmen direkt verbieten. Lesesäle existieren für Menschen, die zum Nachdenken kommen, nicht dazu, Material für andere zu werden; eine Einwilligung, die unter laufender Kamera unterschrieben wird, ist keine, die man locker verweigern kann. Das Verbot ist einfacher durchzusetzen und leichter verständlich.",
+   "Ich würde das Haus weiterhin für Drehs offen halten und stattdessen deutliche Hinweisschilder anbringen. Öffentliche Einrichtungen werden von der Öffentlichkeit bezahlt, und ist der Druck, gesehen zu werden, unangenehm, so hält er solche Orte auch ehrlich; für eine Bibliothek passt eine Politik des Lichts statt der Türen besser.",
+   "Ich würde das Filmen auf einen ausgewiesenen Bereich am Eingang beschränken. Die Leser behalten ihre ruhigen Ecken, die Kreativen einen nutzbaren Ort, und die Regel zieht eine klare Linie, die ein Wachmann tatsächlich durchhalten kann, statt dass jede Bibliothekarin ungern eine Entscheidung treffen muss.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 1122,
+  "scene": "Nach drei Wochenenden mit Auseinandersetzungen vor dem regionalen Gesundheitsamt schlägt die Stadt eine Verordnung vor: Jede Versammlung von mehr als fünfzig Personen auf öffentlichen Straßen muss sieben Tage vorher angemeldet werden, darf nur auf einer von vier ausgewiesenen Flächen stattfinden, und wer sich nicht anmeldet, kann mit einer Geldstrafe belegt werden. Die Polizei sagt, die vier Flächen hätten Wasser, Sanitäter und getrennte Zugänge, und die Menschenmenge im letzten Monat habe fast ihr ganzes Budget für Krisenmanagement aufgezehrt. Die Organisatoren einer kleinen Gruppe, die gegen Kürzungen der Mittel für eine ländliche Klinik protestiert, meinen, sieben Tage reichten aus, damit die Gegenseite eine Gegenaktion organisiere und das Thema aus den Nachrichten verschwinde; und wer in ein Gitter drei Blocks vom Gebäude entfernt gestellt werde, dessen Protest existiere für die Adressaten praktisch nicht.",
+  "opts": [
+   "Ich würde die Verordnung unterstützen. Für eine Stadt, die einen Monat lang die Kosten unkontrollierter Menschenmengen getragen hat, sind vier Flächen mit Wasser, Sanitätern und getrennten Zugängen eine machbare Regelung; die Frist von sieben Tagen ist auch kurz genug, als dass eine Aktion deshalb unterginge.",
+   "Ich würde dagegen stimmen. Die Wirkung eines Protests kommt daher, dass er dort stattfindet, wo entschieden wird; ihn drei Blöcke weit zu verlegen und eine Woche Vorankündigung zu verlangen verwandelt ein Recht in einen Terminantrag, und die Geldstrafe macht die nicht angemeldete Versammlung zu einer Einnahmequelle.",
+   "Ich würde die siebentägige Anmeldung behalten, aber die Pflicht zur ausgewiesenen Fläche streichen: Die Stadt kann trotzdem Sanitäter und Absperrungen planen, und die Versammlung bleibt im Sichtfeld des Gebäudes, an das sie sich wendet.",
+   "Ich würde die Schwelle nach Risiko statt nach Kopfzahl setzen: Eine Anmeldepflicht nur dort, wo eine Route den Verkehr blockiert oder wo gegnerische Gruppen früher aufeinandergetroffen sind; sechzig Menschen, die ruhig auf einem breiten Bürgersteig stehen, lässt man in Ruhe.",
+   "Ich bin tatsächlich gleichgültig; es wirkt sich kaum auf mein Leben aus, wie auch immer."
+  ]
+ },
+ {
+  "id": 1143,
+  "scene": "Die Kommentarspalte einer lokalen Nachrichtenseite soll neu geregelt werden. Derzeit sind anonyme Beiträge erlaubt, monatlich rund vierzigtausend Kommentare, von denen drei Prozent durch menschliche und maschinelle Prüfung gelöscht werden – wegen persönlicher Angriffe, Preisgabe von Privatdaten und kommerzieller Spam-Bewertungen. Die Redaktion schlägt eine Klarnamenpflicht vor (Ausweis im Backend, Nickname im Frontend). Nach zwei Wochen Testbetrieb sanken die Kommentare um sechzig Prozent, die Löschquote auf ein Prozent, aber es trat ein anderes Phänomen auf: Diskussionen über einen lokalen Grundstücksstreit und eine Mieterrechtsfrage des Wohnblocks verschwanden fast völlig – und das waren zuvor die lebhaftesten Themen. Redakteure berichten, dass mehrere entscheidende Hinweise ursprünglich aus anonymen Kommentaren kamen. Die Befürworter der Klarnamenpflicht betonen, sie mache die Diskussion wieder öffentlich und rechenschaftspflichtig; die Gegner weisen darauf hin, dass in einer kleinen Stadt der Nickname kein Schutz ist und wer gemeldet wurde, am nächsten Tag im Büro erkannt werden kann.",
+  "opts": [
+   "Ich würde die Klarnamenpflicht einführen. Ohne eine greifbare Identität degeneriert die öffentliche Diskussion zu Beschimpfung und Enthüllung; sechzig Prozent weniger Kommentare sind kein Verlust, und die gesunkene Löschquote auf ein Prozent zeigt, dass sich die Qualität wirklich verändert hat.",
+   "Ich würde die Anonymität behalten. Bei Themen wie Grundstück und Mieterrecht sind die Mutigen zugleich die, die vergeltet werden können; ihre Stimmen mit abzuschalten bedeutet, Ordnung gegen Stille zu tauschen – und die Hinweise gehen verloren.",
+   "Ich würde staffeln: Anonymität für gewöhnliche Themen, Klarnamenpflicht bei konkreten Vorwürfen gegen Personen und bei kommerziellen Inhalten; zusätzlich einen Redaktionskanal für sensible Hinweise, die von einem Reporter geprüft und als Bericht veröffentlicht werden.",
+   "Ich würde die Regeln von den Lesern selbst festlegen lassen: Ein zufällig ausgewähltes Lesergremium prüft Löschkriterien und Beschwerdefälle und veröffentlicht seine Begründung jedes Quartal; die Redaktion führt aus, statt Gesetze zu machen.",
+   "Ich kann hier wirklich keine Seite einnehmen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 1183,
+  "scene": "Der Studierendenverband einer Universität hat einen Gelehrten eingeladen, der für die Befürwortung eines „kulturellen Zugangstests“ bekannt ist, um über Migration und Staatsbürgerschaft zu sprechen. Nach der Bekanntgabe haben drei Studierendengruppen eine Petition zur Absage unterzeichnet mit der Begründung, die Positionen des Gelehrten würden manche Kommilitonen im Alltag zu Außenseitern machen; vierhundert Studierende und Lehrende haben eine Gegenpetition für die Durchführung unterzeichnet, weil eine Absage bedeute, gewisse Argumente dürften nicht gehört werden. Die Hochschule befürchtet Auseinandersetzungen am Abend, und der Sicherheitsdienst hat dreimal so viel wie ursprünglich budgetiert veranschlagt.",
+  "opts": [
+   "Ich würde den Vortrag wie geplant durchführen und den Protest ebenfalls zulassen. Wenn eine Universität nur für angenehme Argumente einen Raum hergibt, hört sie auf, eine Universität zu sein; was eine Position tatsächlich entkräftet, ist dass sie öffentlich Punkt für Punkt befragt wird, nicht dass sie vor der Tür bleibt.",
+   "Ich würde absagen und dem Veranstalter die Gründe erläutern. Saal, Sicherheit und die Fürsprache der Hochschule sind zugewiesene Ressourcen; sie jemandem zu geben, der argumentiert, bestimmte Kommilitonen müssten einen Test bestehen, um als Mitglieder zu gelten, heißt, genau diese Leute selbst für eine Debatte zu bezahlen, ob sie dazugehören.",
+   "Ich würde es als Debatte durchführen: Zwei Gelehrte mit gegensätzlichen Positionen, je zwanzig Minuten, danach eine Stunde Fragen durch Studierende, aufgezeichnet und veröffentlicht. Eine zweite Stimme auf der Bühne verändert das Urteil des Publikums verlässlicher als eine leere Bühne.",
+   "Ich würde die Entscheidung einer Abstimmung unter den Studierenden überlassen, wobei die Hochschule die Sicherheitskosten trägt und die Konten offenlegt. Der Kern des Streits ist, wer bestimmt, was auf dem Campus gehört werden darf; wenn die Betroffenen das nach einem Verfahren entscheiden, steht das besser da als eine einseitige Verwaltungsentscheidung.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 1202,
+  "scene": "Eine öffentliche Universität hat einen Bevölkerungswissenschaftler zu einem Vortrag über langfristigen Bevölkerungsrückgang eingeladen. Studierende Gruppen fordern die Absage und verweisen auf Blogbeiträge des Redners vor zehn Jahren, in denen er gegen öffentliche Kinderbetreuungszuschüsse argumentierte; sie lesen darin Feindseligkeit gegenüber Familien, die auf Betreuung angewiesen sind. Der Fachbereich weist darauf hin, dass der Vortrag selbst versicherungsmathematische Tabellen und regionale Entvölkerung behandelt, nicht Sozialpolitik. Eine Absage müsste sich auf die Klausel stützen, dass eine Veranstaltung zurückgezogen werden kann, wenn sie „ein wesentliches Risiko für die Ordnung auf dem Campus darstellt“; bisher wurde nie eine Veranstaltung danach zurückgezogen. Die Reise des Redners ist gebucht, der Saal mit dreihundert Plätzen ist vollständig belegt, und sowohl Befürworter als auch Kritiker haben sich angemeldet.",
+  "opts": [
+   "Ich würde den Vortrag wie geplant durchführen und eine moderierte Fragerunde hinzufügen, die alten Blogbeiträge des Redners auf der Veranstaltungsseite mit veröffentlichen. Wenn eine Universität wegen einer Petition absagt, lehrt sie die Studierenden, dass Petitionen über Rede bestimmen; besser ist es, dreihundert Menschen die Argumente selbst anzuhören und zu hinterfragen.",
+   "Ich würde die Einladung nach der Klausel zurückziehen. Zehntausend Studierende teilen diesen Campus, und ein Redner, dessen öffentliche Bilanz die Ablehnung von Programmen umfasst, von denen viele leben, hat die Atmosphäre schon verändert, bevor er ein Wort sagt; ein wesentliches Risiko bemisst sich nicht nur an zerbrochenen Fenstern.",
+   "Ich würde den Vortrag auf einen freiwilligen Abendtermin verlegen und im Nachbarraum gleichzeitig einen Gegenvortrag veranstalten, damit Studierende an keinem, an einem oder an beiden teilnehmen können. Ich möchte nicht, dass die Hochschule in die Position kommt, eine der beiden Reden zu befürworten oder zum Schweigen zu bringen.",
+   "Ich würde diese Veranstaltung absagen und dann das Einladungsverfahren reformieren: Künftig unterliegen Redner zu jedem umstrittenen Thema einer veröffentlichten Prüfung mit festem Maßstab, der auf Ansichten, die ich selbst missbillige, genauso angewendet wird. Ad-hoc-Absagen lassen vermuten, dass die Regel sich nach dem Lautesten biegt.",
+   "Ich kann mich davon nicht betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1232,
+  "scene": "Eine Stadt schreibt vor, dass Werbemittel, die innerhalb von sechzig Tagen vor einer Wahl mehr als 200 Yuan kosten und den Namen einer Kandidatin oder eines Kandidaten nennen, registriert, mit den Spendern offengelegt und mit einem Impressum versehen werden müssen. Ein Mieterverband hat 5.000 Flugblätter gedruckt, die die Wohnungspolitik eines Stadtrats kritisieren, und wurde darüber informiert, dass die Regel gilt; die Gesamtausgaben beliefen sich auf 640 Yuan, zusammengetragen von Mitgliedern. Der Stadtrat erklärt, die Schwelle sei bewusst niedrig angesetzt, denn in früheren Wahlen seien gerade kleine Auflagen der Kanal für nicht deklariertes Geld gewesen.",
+  "opts": [
+   "Ich würde Organisationen, deren Mitgliederbeiträge unter 5.000 Yuan bleiben, ausnehmen; es genügt eine unterzeichnete Erklärung. Eine Mietergruppe, die 640 Yuan von ihren eigenen Mitgliedern zusammenbringt, ist genau die Art von Äußerung, die die Regel schützen sollte; und der Registrierungsaufwand, den sie jetzt betreiben muss, kostet mehr als die Flugblätter selbst.",
+   "Ich würde die Schwelle beibehalten und strikt durchsetzen. Nicht deklariertes Geld kommt bei einer Kommunalwahl nicht in einem großen Scheck, sondern in vierzig kleinen Auflagen; jedes Ausnahmefenster, das man einer aufrichtigen Gruppe öffnet, wird zur Form, die die nächste nutzt.",
+   "Ich würde die Offenlegung behalten, aber die Registrierung abschaffen: ein Impressum auf dem Flugblatt selbst mit dem Namen der Gruppe und ihren drei größten Spendern, ohne separate Meldung. Die Leser sehen die Quelle in dem Moment, in dem sie die Behauptung lesen – das ist für den Drucker günstiger und schwerer zu übersehen als ein Eintrag in einer Datenbank.",
+   "Ich würde die Schwelle auf 2.000 Yuan anheben und eine Schnellregistrierung innerhalb von 48 Stunden mit einem einseitigen Formular einrichten. Regeln, deren Befolgung billig ist, werden befolgt; eine Regel, die einen Freiwilligen zwei Abende kostet, wird umgangen, und eine umgangene Regel lässt glauben, auch die übrigen seien umgehbar.",
+   "Ich würde mich enthalten, wenn es möglich wäre; die Art, wie diese Frage gestellt ist, drängt mir eine Haltung auf, die ich eigentlich nicht vertrete."
+  ]
+ },
+ {
+  "id": 1265,
+  "scene": "Ein Studierendenverein hat einen Forscher eingeladen, der die These vertritt, manche Sozialprogramme schadeten gerade jenen, denen sie helfen sollten. Das Veranstaltungsbüro hat einerseits 1.400 Unterschriften gegen die Einladung erhalten und andererseits eine Kostenschätzung von 30.000 Yuan für Sicherheit, begründet mit einer ähnlichen Veranstaltung anderswo, die durch ein Sit-in unterbrochen wurde. Der Verein bietet an, die Hälfte aus eigenen Mitteln zu zahlen.",
+  "opts": [
+   "Ich würde die Veranstaltung stattfinden lassen und selbst die Erwiderung organisieren: eine veröffentlichte Antwort, einen Diskussionsabend in derselben Woche und eine Aufzeichnung der Fragerunde. Eine Behauptung, die in der Öffentlichkeit das Argument verliert, ist weniger wert als eine, die entfernt wird und dann als Kränkung weiter kursiert.",
+   "Ich würde die Reservierung nicht annehmen. 30.000 Yuan Sicherheit für einen Vortrag kommen aus demselben Budget, das auch Barrierefreiheit und den Nachtbus bezahlt; und die Zielgruppe dieser These kann sie gedruckt in einem Buch erreichen, ohne dass die Hochschule dafür zahlt.",
+   "Ich würde die Veranstaltung erlauben, aber mit einem Moderator für die Fragerunde, mit schriftlichen Stellungnahmen zweier Kritiker im Programm und mit einem Wortprotokoll, das innerhalb einer Woche veröffentlicht wird. Der Preis des Tickets ist, dass die These sich vor Menschen verteidigen muss, die nicht gekommen sind, um ihr zuzustimmen.",
+   "Ich würde es in eine Debatte umbauen, mit einem benannten Gegner und gleicher Redezeit. Ein Vortrag lädt das Publikum ein, eine Position aufzunehmen; eine Debatte zwingt beide Redner, für die Zahlen gerade zu stehen, die sie anführen – genau das, was auf dem Plakat fehlte.",
+   "Ich fühle mich davon nicht persönlich betroffen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1266,
+  "scene": "Ein anonymes Konto mit 210.000 Followern hat drei Monate lang Behauptungen über die Immobilienvermögen eines Kommunalbeamten veröffentlicht. Zwei der Behauptungen erwiesen sich als unzutreffend und wurden nie korrigiert; vier andere wurden durch Grundbuchunterlagen bestätigt. Die Anwälte des Beamten haben die Plattform gebeten, das Konto zu löschen. Die Plattformrichtlinie verlangt für eine Löschung einen Gerichtsbeschluss, erlaubt aber in der Zwischenzeit Hinweisvermerke.",
+  "opts": [
+   "Ich würde das Konto bestehen lassen, bis ein Gerichtsbeschluss vorliegt, und es zugleich bitten, die beiden falschen Behauptungen zu berichtigen. Die vier bestätigten Erkenntnisse stammen von einem Konto, das unter einer Klarnamenregel gar nicht existierte; das Mittel gegen zwei Fehler ist die Berichtigung, nicht die Löschung.",
+   "Ich würde für Konten mit mehr als 50.000 Followern eine Klarnamenregistrierung verlangen – im Backend geprüft, im Frontend nicht angezeigt. Reichweite in dieser Größenordnung ist eine Form von Macht; und eine Regel, die nur den Kritisierten identifizierbar macht, ist keine Regel, die für beide Seiten gilt.",
+   "Ich würde jeder ungeprüften Behauptung einen Vermerk hinzufügen, das Konto behalten und die Pflicht zur Berichtigung innerhalb einer Frist zur Bedingung für seinen Fortbestand machen. So können die Leser eine bestätigte Grundbucheintragung gegen eine ungeprüfte Behauptung abwägen – genau das können sie derzeit nicht.",
+   "Ich würde das Konto während der Prüfung zunächst sperren. Die Adresse und das Vermögen eines Menschen drei Monate lang kursieren zu lassen richtet Schaden an, den eine spätere Berichtigung nicht zurücknimmt; nach Abschluss der Prüfung kann das Konto mit den vier bestätigten Beiträgen unverändert wiederhergestellt werden.",
+   "Ich kann hier nicht Partei ergreifen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 1327,
+  "scene": "Eine öffentliche Diskussionsplattform hat 5 Millionen registrierte Nutzer und täglich rund 200.000 neue Kommentare. Der Betreiber plant eine Vorabfilterung nach Stichwörtern: Das System blockiert zuerst verdächtige Inhalte, danach werden 2 Prozent stichprobenartig von Menschen überprüft; die erwartete Falschlöschquote liegt bei 3 Prozent, die Liste der Filterwörter wird vorerst nicht veröffentlicht; Beschwerden erfordern einen Ausweis, dauern durchschnittlich 7 Tage, während deren die Funktionen eingeschränkt sind, und nach der Wiederherstellung werden frühere „Gefällt mir“ und Weiterleitungen nicht nachgetragen; die Plattform bietet außerdem einen wöchentlichen Beschwerdetag an. Der alternative Vorschlag verzichtet auf die Vorabprüfung und setzt allein auf Nutzerbeschwerden mit einer Erstentscheidung innerhalb von 24 Stunden und einer Endentscheidung innerhalb von 72 Stunden. Wie sollte die Balance zwischen Effizienz und Raum für Meinungsäußerung aussehen?",
+  "opts": [
+   "Ich würde die Vorabfilterung befürworten, denn bei 200.000 Kommentaren täglich bedeutet ein reines Beschwerdeverfahren eine Wartezeit von 24 Stunden, die 3 Prozent Falschlöschungen lassen sich über Beschwerden zurückholen, und das vorherige Blockieren offensichtlich schädlicher Inhalte schützt die Diskussionsumgebung der meisten Nutzer.",
+   "Ich würde die Vorabfilterung ablehnen und nur die Entfernung nach Beschwerde beibehalten, denn eine Falschlöschquote von 3 Prozent bedeutet, dass täglich rund 6.000 normale Beiträge verschwinden, und die 7-tägige Beschwerdefrist reicht aus, damit eine Diskussion ihren Moment verpasst.",
+   "Ich würde fordern, die Filterwortliste und die Daten zu Falschlöschungen zu veröffentlichen, ohne den Algorithmus abzuschaffen, denn wenn die Nutzer die Regeln vorab kennen, können sie sich selbst vor unbeabsichtigten Treffern schützen, und die 2 Prozent menschliche Stichprobe könnten Beschwerden vorrangig prüfen.",
+   "Ich würde die menschliche Überprüfung von 2 auf 10 Prozent erhöhen und eine schnelle Beschwerde innerhalb von 24 Stunden einrichten, denn die 3 Prozent Falschlöschungen kommen vor allem aus zu wenigen Stichproben, und mehr Prüfpersonal ist verlässlicher, als alles im Voraus zu blockieren.",
+   "Das hängt von Details ab, die das Szenario nicht nennt; ich kann mich für keine dieser Optionen festlegen."
+  ]
+ },
+ {
+  "id": 1357,
+  "scene": "Eine Social-Media-Plattform testet eine neue Regel: Wird ein Beitrag vom System als möglicherweise unzutreffend eingestuft, erhält er automatisch einen Hinweisvermerk und nur noch die Hälfte der üblichen Reichweite; die Entscheidung trifft ein internes Team, und Beschwerden erfordern einen Nachweis innerhalb von 48 Stunden. Die Plattform sagt, in drei Monaten Pilotbetrieb seien 3 Prozent der Beschwerden gegen Fehleinstufungen eingegangen; Kritiker befürchten, die Plattform sei zugleich Richterin und Betroffene. Die Aufsicht erwägt, die Entscheidungen einem unabhängigen Gremium zu übertragen, was die Bearbeitungszeit von zwei Stunden auf zwei Tage verlängern würde; während des Pilotbetriebs wurde bei rund 1,5 Prozent aller Beiträge die Reichweite reduziert. Welche Regelung würdest du wählen?",
+  "opts": [
+   "Ich würde die Plattform selbst entscheiden und die Reichweite begrenzen lassen, denn zwei Stunden reichen, um die Verbreitung zu stoppen, während zwei Tage über ein Gremium viel zu spät wären.",
+   "Ich würde die Entscheidungen einem unabhängigen Gremium übertragen, denn die Plattform ist zugleich Richterin und Betroffene, und erst eine neutrale Instanz überzeugt.",
+   "Ich würde nur den Hinweisvermerk erlauben, aber die Reichweite nicht reduzieren, denn den Lesern die Belege selbst zeigen zu lassen ist sicherer, als ihre Sichtbarkeit stillschweigend zu verringern.",
+   "Ich würde gegen jeden Vermerk eintreten und die Beiträge unverändert zeigen, denn eine Fehlerrate von 3 Prozent bedeutet, dass das System noch nicht reif ist, für andere zu urteilen.",
+   "Das hängt von Details ab, die das Szenario nicht nennt; ich kann mich für keine dieser Optionen festlegen."
+  ]
+ }
+]

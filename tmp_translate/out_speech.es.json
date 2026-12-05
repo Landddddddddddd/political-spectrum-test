@@ -1,0 +1,505 @@
+[
+ {
+  "id": 21,
+  "scene": "Un amigo envió a un grupo de chat un chiste que te resulta muy desagradable, con cierto tono ofensivo; algunos en el grupo le siguen la corriente y otros se sienten incómodos. No sabes si vale la pena tomarse el asunto en serio en un grupo privado tan pequeño. Aquí están en juego los límites de la expresión y el respeto entre amigos.",
+  "opts": [
+   "Deciré directamente en el grupo que el chiste no tiene gracia y explicaré con claridad por qué incomoda: lo ofensivo no debería pasarse por alto entre risas.",
+   "Me limitaré a silenciarlo y dejaré de leer sus mensajes; no quiero romper la relación ni arruinar el ambiente del grupo por algo así.",
+   "Lo denunciaré directamente ante el administrador del grupo y pediré que expulse a quien envía este tipo de contenido: alguien tiene que defender los límites del grupo.",
+   "No es asunto mío; dejaré que las partes implicadas lo resuelvan por sí solas."
+  ]
+ },
+ {
+  "id": 22,
+  "scene": "Publicaste en el foro interno de tu empresa un mensaje crítico contra la gestión intermedia y en menos de medio día el administrador lo eliminó, alegando que «no cumplía las normas de la comunidad». Sientes que te han tapado la boca y no sabes si en una plataforma interna hay realmente espacio para expresarse. Aquí hay una tensión entre la voz dentro de la empresa y la transparencia de las reglas.",
+  "opts": [
+   "Cambiaré a un canal anónimo para seguir hablando, como una cuenta secundaria o una comunidad profesional externa, y sacaré a la luz los problemas que quiero denunciar.",
+   "Aceptarlo: la intranet de la empresa es su territorio y tiene derecho a regular lo que se dice dentro; no merece la pena pelear por un mensaje borrado.",
+   "Pediré a la empresa que escriba con claridad y haga públicos los criterios de eliminación de mensajes: debe haber una explicación de qué se puede publicar y qué no.",
+   "Sencillamente renunciaré y luego hablaré abiertamente en una plataforma externa de los problemas de gestión de esta empresa: votaré con los pies.",
+   "Si puedo, me abstendré: la forma de plantear la pregunta me obliga casi a tomar una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 23,
+  "scene": "Vas por la calle y alguien te mete en la mano un folleto con ideas con las que no estás nada de acuerdo. La persona es muy entusiasta y no sabes si tomarlo o no. Aquí está la cuestión de si vale la pena detenerse a escuchar voces distintas.",
+  "opts": [
+   "Lo tomaré y lo hojearé para escuchar qué dicen en realidad: no hace daño conocer mejor otras perspectivas.",
+   "Esquivaré a la persona y agitaré la mano para rechazarlo; no quiero que interrumpan mi camino ni que me importunen.",
+   "No tengo una posición fija sobre esto; otro día mi respuesta podría ser distinta."
+  ]
+ },
+ {
+  "id": 24,
+  "scene": "La escuela piensa invitar a una persona de opiniones bastante controvertidas a dar una conferencia pública en el campus; dentro de la institución hay desacuerdos: algunos temen que afecte los valores de los estudiantes y otros insisten en que hay que escuchar todas las voces. Si invitarla y cómo hacerlo se ha convertido en el centro del debate. Aquí hay una tensión entre la apertura académica y la protección del entorno escolar.",
+  "opts": [
+   "Hay que invitarla: la universidad debe escuchar todas las voces; solo exponiéndose a puntos de vista diferentes e incluso desagradables aprenden los estudiantes a pensar críticamente.",
+   "No hay que invitarla: algunas de sus declaraciones pueden influir o confundir a los estudiantes, y el ambiente del campus exige un filtro prudente.",
+   "Que decidan los propios estudiantes por votación: quienes escuchan son quienes más tienen que decir, y no corresponde a unos pocos de la institución decidir por todos.",
+   "Más que una conferencia unilateral, mejor convertirla en un debate y que también suba al escenario la parte contraria: el choque de ideas vale más que la exposición de una sola voz.",
+   "Que la institución revise y filtre directamente: un control de conformidad del contenido de la conferencia, y lo inadecuado no se aprueba.",
+   "Sinceramente, ninguna de estas opciones me representa; preferiría saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 25,
+  "scene": "En internet, un grupo de personas está lanzando una «caza de brujas» digital contra alguien que tú detestas: han revelado su dirección, su teléfono y su lugar de trabajo, con el argumento de que «hizo cosas malas y se lo merece». Miras la cascada de datos personales y tienes sentimientos encontrados. Aquí están en juego la venganza por mano propia y el límite de la privacidad.",
+  "opts": [
+   "Condenaré públicamente esta práctica de exposición: sea lo que sea que haya hecho la persona, la privacidad no puede invadirse así, a la ligera.",
+   "Entiendo en parte lo que hace la gente: si hizo algo tan grave, que lo expongan también es lo que se busca.",
+   "Denunciaré directamente esa publicación y las cuentas relacionadas: exponer datos privados es algo que la plataforma debe tratar de por sí.",
+   "Observaré en silencio, sin comentar ni compartir: mirar está bien, pero no me meteré en ese lodazal.",
+   "No me siento implicado en este asunto; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 26,
+  "scene": "Una obra de arte contemporáneo ha generado controversia en una exposición: un grupo considera que ofende su identidad y sus creencias y exige retirarla; el creador y parte del público sostienen que es libertad de expresión artística. La sala se encuentra entre dos fuegos. Aquí hay un tira y afloja entre la libertad creativa y los sentimientos de un grupo.",
+  "opts": [
+   "La libertad artística es lo primero: no hay que retirar la exposición solo porque alguien se sienta incómodo; la expresión plural es, precisamente, la vitalidad de la cultura.",
+   "Hay que retirarla para evitar un daño continuado a un grupo concreto: una exposición pública debe tener en cuenta los sentimientos de quienes la ven.",
+   "Mejor añadir una etiqueta explicativa que aclare el contexto de la obra y dejar que cada espectador decida si la ve: ni borrarla ni imponerla.",
+   "En esta pregunta no puedo tomar partido: no sé lo suficiente como para juzgar."
+  ]
+ },
+ {
+  "id": 27,
+  "scene": "Alguien ha pegado en el tablón de anuncios de la comunidad letreros ofensivos dirigidos a cierto tipo de residentes; quienes pasan comentan: unos creen que hay que quitarlos y otros que es expresión de una opinión. La administración del edificio aún no se ha pronunciado. Aquí está el límite de la expresión en espacios públicos.",
+  "opts": [
+   "La administración debería retirar de inmediato los letreros ofensivos: las zonas comunes no pueden convertirse en un lugar para atacar a grupos concretos.",
+   "Hay que conservarlos: pegar letreros también es expresión, y el tablón de la comunidad está abierto a todos los residentes.",
+   "No debe decidirlo unilateralmente la administración: que lo deliberen primero los representantes de los residentes y luego se decida si se quedan o no, para que la comunidad trace sus propios límites.",
+   "Pegaré yo mismo al lado un letrero de réplica para contrarrestarlo: usar más expresión para equilibrar esa voz.",
+   "Pediré que se retiren los letreros de ambas partes y que el tablón se mantenga neutral, sin tomar partido: así es un espacio público.",
+   "No tengo ganas de ocuparme de esto: cuando lo vea, lo esquivaré; no vale la pena preocuparse, que cada cual haga lo que quiera.",
+   "Me parece que esta pregunta es una falsa disyuntiva; si llegara el caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 28,
+  "scene": "Tu hijo, de pronto, te pregunta por un tema que crees inapropiado para su edad y que puede tocar cuestiones delicadas; por un momento no sabes si responderle con franqueza o esquivar el asunto por ahora. Cómo responderlo tiene que ver con el justo equilibrio entre la educación en la honestidad y la protección de la inocencia infantil.",
+  "opts": [
+   "Le responderé con la verdad, de un modo que el niño pueda entender, sin esquivarlo: creo que conviene que construya cuanto antes una idea correcta.",
+   "Cambiare primero de tema y hablaremos de esto cuando sea mayor y tenga más madurez; ahora es demasiado pronto.",
+   "Sinceramente, me da igual: esto apenas afecta mi vida de una u otra manera."
+  ]
+ },
+ {
+  "id": 29,
+  "scene": "En una reunión de departamento, un compañero expresa en público una opinión con la que no estás en absoluto de acuerdo, y con un tono bastante seguro; el ambiente se vuelve un poco tenso. Dubitas sobre si responder en el momento. Aquí están en juego la expresión en el trabajo y las relaciones personales.",
+  "opts": [
+   "Presentaré mi desacuerdo en el acto y debatiré con claridad con él: los puntos de vista deben exponerse abiertamente.",
+   "No lo refutaré delante de todos; después de la reunión le comentaré en privado mis opiniones distintas, dejándonos a ambos la cara a salvo.",
+   "No interferiré en su expresión: tiene libertad de opinar; no estoy de acuerdo, pero no hace falta tapar la boca a nadie.",
+   "Lo comunicaré a Recursos Humanos: este tipo de declaraciones me hacen sentir incómodo en el ambiente de la oficina y espero que la empresa intervenga y oriente.",
+   "En esta pregunta oscilo una y otra vez: ninguna dirección me parece del todo correcta."
+  ]
+ },
+ {
+  "id": 30,
+  "scene": "El discurso de odio en internet se agrava cada vez más: unos proponen legislar para limitarlo y otros temen que una definición vaga de «odio» se use para reprimir la disidencia. Si legislar, y hasta qué punto, es un debate social constante. Aquí hay una tensión entre frenar el daño y garantizar la expresión.",
+  "opts": [
+   "Hay que legislar: prohibir expresamente el discurso de odio dirigido a grupos étnicos o identidades; la dignidad de los colectivos vulnerables debe estar protegida por la ley.",
+   "No hay que legislar: la frontera del odio es demasiado difusa y, una vez en la ley, es fácil que el poder la use para silenciar a la disidencia.",
+   "Basta con dejarlo en manos de la autorregulación de las plataformas, gobernado por normas de comunidad; no hace falta subir al nivel de la legislación nacional.",
+   "Solo apoyo limitar los discursos con amenazas personales explícitas; lo demás, abierto, sin generalizar a cuchilladas.",
+   "Me da igual: legislar o no, el asunto queda muy lejos de mi vida cotidiana.",
+   "Me parece que esta pregunta es una falsa disyuntiva; si llegara el caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 309,
+  "scene": "Compartiste en tu muro una opinión de vida controvertida: varios familiares y amigos dejaron comentarios de rechazo enérgico, y otros le dieron «me gusta». No sabes si conservar esa publicación.",
+  "opts": [
+   "La conservaré y añadiré mis razones: las opiniones deben exponerse al debate.",
+   "La borraré: no quiero que las relaciones se vuelvan incómodas.",
+   "La pondré visible solo para mí: la conservo sin afectar a nadie.",
+   "No me siento implicado en este asunto; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 310,
+  "scene": "En la reunión de departamento, la mayoría aprueba el plan, pero tú has detectado una laguna evidente. El responsable parece querer que se apruebe cuanto antes y el ambiente tiende a la unanimidad.",
+  "opts": [
+   "Plantearé mi duda en el acto, aunque parezca que voy contra corriente.",
+   "Tras la reunión se lo explicaré aparte al responsable; no quiero amargar la reunión.",
+   "En esta pregunta no puedo tomar partido: no sé lo suficiente como para juzgar."
+  ]
+ },
+ {
+  "id": 311,
+  "scene": "El foro local planea implantar la publicación con nombre propio, alegando que reducirá los ataques maliciosos. Tú participas a menudo en los debates de forma anónima, pero también has visto la virulencia que trae el anonimato.",
+  "opts": [
+   "Apoyo la identificación real: quien habla, responde; así se es más civilizado.",
+   "Me opongo a la identificación real: solo el anonimato permite decir la verdad.",
+   "Apoyo un sistema por niveles: debates ordinarios anónimos, temas importantes con nombre propio.",
+   "Creo que la plataforma debería regular los contenidos, no las identidades.",
+   "Me parece que esta pregunta es una falsa disyuntiva; si llegara el caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 312,
+  "scene": "Alguien ha pegado en el tablón comunitario una nota de quejas dirigida a cierto tipo de residentes: el tono es afilado, pero sin nombrar a nadie. La administración del edificio consulta a los residentes si se mantiene esa zona de libre publicación.",
+  "opts": [
+   "Defiendo la apertura total: la libre expresión incluye las voces desagradables.",
+   "Pediré que la administración revise los contenidos de antemano y prohíba los insultos.",
+   "Propondré sustituirlo por un tablón anónimo en línea, para reducir los enfrentamientos cara a cara.",
+   "Creo que este tipo de quejas debería comunicarse en privado y no exponerse en un lugar público.",
+   "Propondré pegar una nota de réplica, para que se presenten las distintas voces.",
+   "Sugeriré retirar directamente el tablón de anuncios, para ahorrarnos problemas.",
+   "Sinceramente, me da igual: esto apenas afecta mi vida de una u otra manera."
+  ]
+ },
+ {
+  "id": 409,
+  "scene": "En un foro de aficionados, un usuario veterano lleva tiempo publicando opiniones que hacen que parte de los miembros se sientan ofendidos; los contenidos no son ilegales ni contienen amenazas. Hay quien pide a la administración que lo suspenda, y hay quien opina que suspenderlo solo demostraría que no se le puede ganar en la discusión.",
+  "opts": [
+   "Refutaré sus mensajes uno a uno y en público: el silencio se interpreta como consentimiento.",
+   "Denunciaré sus mensajes y pediré a la plataforma que los borre y suspenda su cuenta: la plataforma tiene el deber de mantener el clima de la comunidad.",
+   "Simplemente lo bloquearé y dejaré de leerlo: lo que digan los demás es asunto suyo; no estoy obligado a aguantar molestias, pero tampoco tengo derecho a callar su boca.",
+   "Impulsaré que los miembros del foro redacten ellos mismos un código de participación y lo voten los usuarios antes de aplicarlo.",
+   "Sinceramente, ninguna de estas opciones me representa; preferiría saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 410,
+  "scene": "Una asociación estudiantil de una facultad ha invitado a dar una conferencia a un investigador de opiniones muy controvertidas. Un grupo de estudiantes firma una petición para cancelarla; otro grupo opina que cancelarla es decidir en nombre de todos.",
+  "opts": [
+   "Creo que debe celebrarse como está previsto: escuchar opiniones distintas y aprender a desmontarlas forma parte, precisamente, de la educación.",
+   "Creo que debe cancelarse: el atrio es un recurso escaso y no debería asignarse a puntos de vista que socavan la convivencia.",
+   "Intentaré que en la misma sesión haya una persona interlocutora de postura contraria y preguntas abiertas, para que la controversia quede examinada allí mismo.",
+   "No me siento implicado en este asunto; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 411,
+  "scene": "Un compañero reenvió en un grupo de trabajo de varias decenas de personas un rumor del sector sin verificar, y ya hay quien lo sigue difundiendo. Tú, precisamente, sabes que su fuente original no es fiable.",
+  "opts": [
+   "Señalaré el problema directamente en el grupo, adjuntando cómo verificarlo: el coste de dejar que la desinformación se propague es mayor.",
+   "Le escribiré por privado para sugerirle que lo retire: corregirlo en público lo dejaría en ridículo.",
+   "En esta pregunta no puedo tomar partido: no sé lo suficiente como para juzgar."
+  ]
+ },
+ {
+  "id": 412,
+  "scene": "Alrededor de la plaza central de la ciudad hay tanto comercios como viviendas. La administración del espacio debate dos preguntas vinculadas: si se debe permitir a cualquiera dar un discurso público en la plaza sin registro previo, y si en ella pueden usarse equipos de amplificación de sonido.",
+  "opts": [
+   "Apoyo mantenerla totalmente abierta: una plaza pública es, por naturaleza, un lugar donde cualquiera puede levantarse y hablar.",
+   "Apoyo un sistema de registro previo: reservar una franja horaria por adelantado facilita mantener el orden y también localizar a la persona responsable si algo sale mal.",
+   "Apoyo delimitar una zona fija de discursos y unas horas fijas, y mantener el resto de la plaza en silencio.",
+   "Creo que residentes y comerciantes de los alrededores deberían votar juntos si se instaura una zona de discursos.",
+   "Apoyo prohibir sin excepción los equipos de amplificación: la libertad de hablar no debe imponerse a la libertad de los demás de vivir en calma.",
+   "Me parece que esta pregunta es una falsa disyuntiva; si llegara el caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 543,
+  "scene": "Eres profesor de una universidad. Últimamente la institución debate si invitar a un académico conocido que publica con frecuencia opiniones políticas controvertidas en redes sociales a dar una conferencia pública en el campus. Sus logros académicos son notables, pero varios colectivos estudiantiles consideran que algunas de sus declaraciones ofenden a colectivos vulnerables y han firmado conjuntamente pidiendo que se retire la invitación, amenazando con organizar protestas, e incluso interrumpir la conferencia, si la universidad no accede. El rector te pide tu opinión.",
+  "opts": [
+   "Me opondré rotundamente a cancelar la invitación: la misión de la universidad es el choque de ideas; incluso las opiniones incómodas deben refutarse en el debate, no taparse la boca con protestas.",
+   "Apoyaré que la universidad lo valore con prudencia: si las declaraciones de este académico pueden provocar enfrentamientos presenciales o incluso riesgos de seguridad, la institución tiene el deber de proteger el orden del campus, y puede sustituirse por un seminario pequeño a puerta cerrada.",
+   "Creo que deben votarlo profesores y estudiantes: si la mayoría se opone, que no venga. Una conferencia pública gasta el dinero de la universidad y ocupa recursos públicos; debería reflejar la voluntad mayoritaria de la comunidad.",
+   "Sugeriré invitarlo con normalidad y, a la vez, organizar un diálogo o un debate, para que quienes piensan distinto se enfrenten en la misma plataforma: contestar al discurso controvertido con más discurso, no prohibiéndolo.",
+   "Me inclino por cancelar: el campus debe ser un espacio donde la gente se sienta segura; si ciertas declaraciones causan un daño real a un grupo concreto, la libertad académica no debería prevalecer sobre el bienestar de los estudiantes.",
+   "No tengo una posición fija sobre esto; otro día mi respuesta podría ser distinta."
+  ]
+ },
+ {
+  "id": 575,
+  "scene": "La facultad de ciencias sociales de la universidad ha invitado a dar su conferencia anual a un académico famoso por defender la «educación por grupos de capacidad», cuya investigación, según sus críticos, ofrece un envoltorio académico a la discriminación de clase. El sindicato de estudiantes ha lanzado una petición bajo el anuncio pidiendo que se retire la invitación; los firmantes sostienen que el campus no debería ofrecer un atrio a opiniones dañinas. Otro grupo de estudiantes y la mayoría del profesorado han firmado una petición contraria, alegando que es una cuestión de principio de libertad académica. Faltan diez días para la conferencia, y el despacho del rector ha pedido a los miembros de tu consejo que presenten por escrito sus opiniones.",
+  "opts": [
+   "Escribiré: la conferencia debe celebrarse tal como está prevista. El sentido de una universidad es que hasta las opiniones más objecionables puedan ponerse a prueba a la luz del día; cancelarla solo las empuja a fermentar dentro de una cámara de eco. Al mismo tiempo, apoyaré la petición del sindicato estudiantil de una sesión de diálogo y tiempo amplio de preguntas, respondiéndole con un debate más exigente.",
+   "Escribiré: la universidad debería cancelar la conferencia. La libertad académica no significa que cualquier opinión tenga derecho a ocupar el atrio anual de la institución; la invitación es en sí misma un respaldo. Quienes se interesan por su investigación pueden leer sus artículos o organizar seminarios internos; una conferencia pública está abierta a toda la universidad, y la elección de la plataforma debe hacerse con cuidado.",
+   "Escribiré: la conferencia se celebra, pero convertida en un seminario académico con inscripción previa, limitado a las facultades pertinentes y grabado en su totalidad. Así no se cede a la presión de «hay que cancelarla», ni se lanza la opinión más controvertida directamente al espacio de la comunicación de masas: distinguir la discusión académica del atrio público es el tacto que una institución madura debería tener.",
+   "Escribiré: me opongo a la invitación, pero me opongo aún más a la cancelación. La justicia procesal consiste en que, si la invitación la hizo el comité académico según criterios establecidos, el mismo procedimiento decida si se retira; el consejo no debe reescribir las reglas según la cantidad de firmas que reúna una petición. Contenernos ahora de abrir una excepción es lo que mañana protege a las minorías impopulares.",
+   "No me siento implicado en este asunto; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 576,
+  "scene": "La novelista Cheng Wu tardó siete años en terminar una novela larga ambientada en una época turbulenta: una ciudad pequeña ficticia atravesando tres años de campañas políticas, hambre y purgas. La revisión final de la editorial plantea exigencias: los pasajes que tratan la historia deben suprimirse por completo o reescribirse como «desastres naturales», y el destino de los dos personajes principales debe cambiarse; de lo contrario, el libro no podrá pasar el trámite de registro de temas delicados. La editora le dice en privado que lo siente: entre «la versión que puede publicarse» y «la versión que querías escribir» media todo un procedimiento. Cheng Wu publica de madrugada en su cuenta una sola frase: «¿borrar o no borrar?». Tú la ves.",
+  "opts": [
+   "Le aconsejaré que se niegue a las supresiones: la literatura guarda la memoria de quienes no tuvieron nombre, y este es justo el momento en que el relato histórico más necesita una mirada individual. Mejor no publicar por ahora: archivar el manuscrito completo, buscar traducirlo al extranjero o esperar el momento. A un escritor le llega una sola vez en la vida la oportunidad de escribir algo así; no debería desmontarlo con sus propias manos.",
+   "Le aconsejaré que acepte las modificaciones y publique: una novela que conserva su fuerza tras la edición es mejor que un manuscrito completo que nadie puede leer. Que el libro llegue a los lectores en cualquier forma y el hilo de la memoria no se corta; la honestidad completa puede esperar en diarios y archivos a que las generaciones futuras la reconstituyan.",
+   "Sugeriré una tercera vía: ¿es esta editorial la única opción? Editoriales independientes, libros electrónicos, audiolibros, publicación por entregas: las formas de difusión se han diversificado desde hace tiempo. En vez de dar vueltas a la autocensura dentro de un trámite de registro, mejor revaluar la vía de publicación del libro y cambiar «¿borrar o no borrar?» por «¿dónde me encuentro con mis lectores?».",
+   "Le recordaré que considere el lado más práctico: la autora tiene que vivir, la editora carga con la responsabilidad, y el sustento de decenas de personas de la editorial pende de qué títulos se aprueban. Puede insistir en otra vía para la versión completa, pero no tiene por qué clavar en la picota a colegas que aceptan modificar: el coste de la libre expresión no debería recaer solo en el eslabón más débil.",
+   "En esta pregunta no puedo tomar partido: no sé lo suficiente como para juzgar."
+  ]
+ },
+ {
+  "id": 633,
+  "scene": "Eres director o directora de una biblioteca municipal. El club de lectura de verano para jóvenes había invitado a un autor local de libros infantiles a explicar a los niños cómo se dibuja un álbum ilustrado. Una semana después de que se colocaran los carteles, una carta con más de doscientas firmas llega a la oficina de la biblioteca: en los últimos años el autor ha defendido públicamente un modelo de familia que la mayoría de las familias no comparte, y los padres temen que transmita su postura a los niños. Enseguida llega otra firma colectiva que califica cualquier retirada de la invitación de censura. La actividad es en diez días, la sala está reservada y los niños ya han leído su libro.",
+  "opts": [
+   "Celebraré el acto como estaba previsto y fijaré el tema con precisión: esta sesión tratará solo del guion gráfico, el color y cómo un borrador descartado se convierte en portada, sin entrar en convicciones personales; además invitaré a uno de los padres firmantes a presenciarla. El deber de una biblioteca pública es que los niños se encuentren con un mundo que ya ha sido discutido, no prefiltrarlo en nombre de cada familia.",
+   "Convertiré la sesión en un encuentro a puerta cerrada para padres y educadores y cancelaré la sesión infantil. Detrás de las doscientas firmas hay una preocupación familiar real, y la biblioteca no tiene autoridad para poner a los niños en contacto con algo al margen de los valores de sus padres. Esto no es censura; es una frontera entre el lugar y el público.",
+   "Lo haré tal como está y añadiré una actividad complementaria: dos ponentes de posturas opuestas en el mismo escenario, sobre cómo los adultos pueden discrepar con decencia. La verdadera vigilancia no consiste en dejar a la gente fuera de la puerta, sino en que los niños vean que discrepar no tiene por qué acabar en ruptura.",
+   "Primero informaré al departamento supervisor de los fundamentos, el procedimiento y la repartición de responsabilidades, y lo haré público, de modo que la decisión quede colgada de una cadena de rendición de cuentas clara. La dirección no debería decidir según preferencias personales bajo la presión de las firmas; una institución pública debe poder explicar a cualquiera por qué eligió así.",
+   "No tengo una posición fija sobre esto; otro día mi respuesta podría ser distinta."
+  ]
+ },
+ {
+  "id": 661,
+  "scene": "Una publicación no verificada que denuncia con nombre propio a una persona se ha disparado a lo más alto de las tendencias en una plataforma social, con decenas de miles de compartidos, y los comentarios están divididos en dos bloques. La plataforma duda si limitar su difusión: quienes lo apoyan dicen que frena los rumores; quienes se oponen, que tapa el sol con la mano. Aquí hay un tira y afloja entre el «orden informativo» y la «libertad de circulación»; el debate sigue creciendo, y todos esperan un cierre que convince.",
+  "opts": [
+   "Apoyo limitar primero la difusión: una denuncia sin verificar que se difunde como pólvora puede perjudicar a la persona señalada; volver a liberarla cuando se aclare no llega tarde. Es lo que mejor encaja con mi forma de pensar.",
+   "Me opongo a limitar la difusión: los rumores deberían depurarse solos en el espacio público; que la plataforma la limite parece más un encubrimiento y aviva la sospecha. Me parece lo más razonable.",
+   "Defiendo encargar el etiquetado de «pendiente de verificar» a verificadoras independientes: ni borrar ni dejar correr, que los usuarios juzguen por sí mismos. Al fin y al cabo, en la realidad solo cabe elegir el mal menor.",
+   "Me inclino por denuncias de los usuarios más un descenso algorítmico de prioridad y autogobierno de la comunidad: que la plataforma no haga de juez y que la fuerza de todos contenga a los comentaristas a sueldo. Esa es la salida que más me convence.",
+   "Sinceramente, ninguna de estas opciones me representa; preferiría saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 662,
+  "scene": "En clases universitarias, un docente suele extender el contenido de la asignatura hacia opiniones sociales y políticas controvertidas: parte de los estudiantes está de acuerdo y parte se siente incómoda; alguien grabó a escondidas un vídeo, lo publicó en una cuenta externa y lo denunció. La universidad está atrapada entre la «libertad académica» y los «límites del aula»: ambas reivindicaciones tienen quien las respalde, y conciliarlas resulta especialmente difícil.",
+  "opts": [
+   "Apoyo la denuncia: el aula es un espacio público de enseñanza y no debería arrastrar posturas sesgadas; el docente también debe guardar el decoro profesional. Sopesándolo, no hay otra opción.",
+   "Me opongo a la denuncia: la universidad debería acoger la disidencia y estimular el pensamiento crítico; poner a un docente en el ojo del huracán solo enfría la libertad académica. A fin de cuentas, es lo que más encaja con mi carácter.",
+   "Defiendo que la universidad cree un canal oficial de reclamación, con un comité académico que evalúe si hay extralimitación, y no que los estudiantes difundan vídeos por su cuenta. Siguiendo este camino, todo resulta más sencillo.",
+   "Creo que los estudiantes tienen derecho a no matricular esa asignatura o a cambiar de grupo: votar con los pies es más digno que denunciar y les conserva su propio ritmo. Por justicia y por razón, estoy de este lado.",
+   "No me siento implicado en este asunto; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 663,
+  "scene": "La publicación anónima en internet suele alimentar el acoso y los rumores, y el regulador estudia exigir a las plataformas publicación con nombre propio en sus secciones principales. Los usuarios se han dividido en dos: unos quieren un espacio limpio; otros temen que, con el nombre a la vista, los colectivos vulnerables se atrevan a hablar. Es un balance entre la «rendición de cuentas» y la «protección del anonimato»; cada quien tiene sus propias dificultades y al final sigue sin haber una respuesta única para el equilibrio.",
+  "opts": [
+   "Apoyo el nombre propio en las secciones principales: el anonimato facilita demasiado la difamación y el acoso; con el nombre a la vista, la gente responde por sus palabras. Es lo que mejor encaja con mi forma de pensar.",
+   "Me opongo al nombre propio obligatorio: el anonimato es justamente el escudo que permite hablar a los vulnerables y a quienes denuncian; no hay que tirar la piedra y esconder la mano. Me parece lo más razonable.",
+   "Defiendo una gestión por niveles: charlas ordinarias pueden ser anónimas; solo las secciones de quejas y denuncias de interés público exigen el nombre propio. Al fin y al cabo, en la realidad solo cabe elegir el mal menor.",
+   "Creo que usar el nombre propio o no debería decidlo cada usuario: la plataforma ofrece un interruptor y cada quien responde por su elección. Esa es la salida que más me convence.",
+   "En esta pregunta no puedo tomar partido: no sé lo suficiente como para juzgar."
+  ]
+ },
+ {
+  "id": 664,
+  "scene": "La forma en que un manual de historia describe un episodio de la época moderna ha encendido el debate entre los padres: unos la consideran insuficientemente completa, y una organización cívica quiere publicar lecturas complementarias como referencia para los estudiantes. El departamento de educación teme que las versiones diverjan, mientras el lado cívico subraya la pluralidad de perspectivas. Aquí chocan la «narrativa unificada» y la «lectura plural»: las voces a favor y en contra no faltan, y por ahora la comunidad no logra formar consenso.",
+  "opts": [
+   "Apoyo que la organización cívica publique lecturas complementarias: la historia, precisamente, merece múltiples ángulos; solo al entrar en contacto con relatos distintos aprenden los estudiantes a juzgar por sí mismos. Sopesándolo, no hay otra opción.",
+   "Me opongo a que particulares escriban historia por su cuenta: los manuales deben tener una única voz autorizada; si las versiones se dispersan, se confunde a los niños y se crea caos. A fin de cuentas, es lo que más encaja con mi carácter.",
+   "Sugiero que la escuela ofrezca una lista de lectura de múltiples perspectivas y guíe la comparación en clase, con el profesorado como filtro, en lugar de prohibir directamente. Siguiendo este camino, todo resulta más sencillo.",
+   "Creo que basta con que los padres complementen y expliquen en casa, sin necesidad de lecturas externas: la educación familiar que llena el vacío es lo más natural. Por justicia y por razón, estoy de este lado.",
+   "Me parece que esta pregunta es una falsa disyuntiva; si llegara el caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 665,
+  "scene": "La plaza central de la ciudad es el lugar habitual de reunión de los ciudadanos, y la normativa vigente exige que toda concentración se solicite a la policía con tres días de antelación. Las asociaciones quieren que se relaje la norma, para que la gente se reúna y se marche con libertad; la policía teme que las multitudes se descontrolen y afecten al tráfico. Aquí está la tensión entre la «libertad de reunión» y el «orden público»: todos tienen sus razones, pero a la hora de decidir, nadie convence a nadie.",
+  "opts": [
+   "Defiendo relajar la autorización: la libertad de reunión pacífica es un derecho fundamental; pedir permiso con tres días de antelación es una barrera demasiado alta, una restricción encubierta. Es lo que mejor encaja con mi forma de pensar.",
+   "Apoyo mantener la autorización: la plaza está en pleno centro; sin permiso, en cuanto crece la multitud, todo se descontrola, y la policía necesita conocer la situación de antemano para garantizar la seguridad. Me parece lo más razonable.",
+   "Me inclino por un punto intermedio: las reuniones pequeñas quedan exentas de autorización, y solo las que superan cierto número de personas u ocupan la calzada deben notificarse; gestión por tramos. Al fin y al cabo, en la realidad solo cabe elegir el mal menor.",
+   "Sugiero que el lugar y el calendario de las concentraciones se acuerden entre la comunidad y la policía: la coordinación entre vecinos es más flexible que una prohibición aplicada por igual a todos. Esa es la salida que más me convence.",
+   "Sinceramente, me da igual: esto apenas afecta mi vida de una u otra manera."
+  ]
+ },
+ {
+  "id": 817,
+  "scene": "A un profesor invitado de una universidad se le pidió que impartiera política económica, pero aprovechó el atrio para criticar a la administración de la institución y pedir a los estudiantes que boicotearan ciertas asignaturas. La universidad canceló las sesiones restantes del ciclo de conferencias, alegando incumplimiento del tema acordado. Los grupos estudiantiles de libertad de expresión protestan porque la cancelación es censura; la administración sostiene que los ponentes invitados deben atenerse a lo acordado y que usar los recursos de la universidad para organizar boicots socava el funcionamiento educativo. El periódico estudiantil está haciendo una encuesta sobre si la universidad reaccionó en exceso o actuó dentro de sus atribuciones.",
+  "opts": [
+   "Apoyaré la decisión de la universidad: los ponentes invitados operan bajo un contrato implícito sobre el tema y el tono, y usar el atrio para organizar boicots excede el ámbito razonable de una conferencia por invitación.",
+   "Me opondré a la cancelación: la universidad debería ser un lugar donde se espera que se desafíe a la autoridad, y cerrar la boca a un ponente por criticar a la administración enfría la investigación abierta.",
+   "Permitiré que la conferencia continúe, exigiendo un turno de réplica para los representantes de la administración, de modo que ambas partes puedan exponer sus argumentos, en vez de silenciar a cualquiera de ellas.",
+   "Dejaré que lo decidan la venta de entradas y la asistencia estudiantil: si suficientes estudiantes quieren oír voces críticas, financiarán y organizarán eventos independientes sin el patrocinio de la universidad.",
+   "Sin saber exactamente qué se dijo ni cómo era el acuerdo original, me resulta difícil juzgar."
+  ]
+ },
+ {
+  "id": 842,
+  "scene": "Se ha pedido a una universidad que cancele un ciclo de conferencias tras difundirse en internet escritos anteriores de tres de los ponentes invitados. El sindicato de estudiantes exige retirar las invitaciones; la facultad organizadora señala que cada sesión es un seminario en el que el ponente recibe primero preguntas de dos réplica designados y después del público. Las propias normas de la universidad solo permiten cancelar cuando existe una amenaza creíble de altercado, y seguridad no ha identificado ninguna. Ahora un comité debe aplicar un principio formulado con claridad.",
+  "opts": [
+   "Retiraré las invitaciones: el formato de seminario de la facultad no cambia el hecho de que es la propia universidad la que pone a estos ponentes ante un público.",
+   "Celebraré las sesiones según lo previsto y publicaré las grabaciones: una norma de cancelación que se activa sin conclusión de seguridad da a la queja más ruidosa un poder de veto sobre el calendario.",
+   "Celebraré las sesiones como estaban, pero designaré dos réplica y publicaré una refutación escrita junto a cada conferencia: así la crítica llega al mismo público que la conferencia, y no a otra sala.",
+   "Haré que el sindicato de estudiantes y la facultad compartan el comité de evaluación, sin veto de ninguna de las partes por sí sola: la parte que decida sola será sustituida en las próximas elecciones.",
+   "No me siento implicado en este asunto; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 895,
+  "scene": "En un foro local de aficionados, alguien publicó un mensaje que insulta con palabras muy duras a un pequeño colectivo de aficionados, y el mensaje cosechó bastantes adhesiones. Tú formas parte de ese círculo y te sientes incómodo.",
+  "opts": [
+   "Refutaré con calma bajo el mensaje, exponiendo hechos que muestran que el colectivo no es como lo describe, ateniéndome al asunto sin escalar a insultos.",
+   "Denunciaré el mensaje a los moderadores por vulnerar el código de convivencia de la comunidad, pidiendo que traten los ataques personales según las reglas y dejando el filtro en manos de la plataforma.",
+   "Simplemente dejaré de seguir esa cuenta y crearé un grupo más amable para nosotros mismos; no quiero gastar energías en discutir.",
+   "Lanzaré un mensaje fijado con un «código de debate razonado», invitando a todos a atenerse al asunto y no etiquetar, y a mejorar el clima mediante el consenso de la comunidad.",
+   "Sinceramente, ninguna de estas opciones me representa; preferiría saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 896,
+  "scene": "En el foro interno de la empresa, alguien publicó de forma anónima una acusación con nombre propio: que un mando intermedio se habría apropiado de pequeñas sumas de fondos públicos; sin pruebas concluyentes, solo «lo que se oye decir». Recursos Humanos debate si borrar el mensaje.",
+  "opts": [
+   "Creo que una acusación con nombre y sin pruebas arruina la reputación de alguien; apoyo ocultar primero el mensaje y abrir una investigación interna, sin dejar que el rumor haga de sentencia.",
+   "Defiendo conservar el mensaje y publicar los avances de la investigación: el personal necesita un canal para expresar dudas, y la transparencia frena mejor la sospecha que el encubrimiento.",
+   "Reuniré las pistas en privado y las entregaré directamente a auditoría, sin meterme en la discusión pública, dejando que el departamento especializado siga el procedimiento.",
+   "Me da igual que lo borren o no: no es asunto mío; sigo trabajando con normalidad y no me meto en los pleitos ajenos.",
+   "Sinceramente, ninguna de estas opciones me representa; preferiría saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 952,
+  "scene": "En tu club de lectura, un miembro comparte sin cesar listas de libros de teorías conspirativas y organiza encuentros presenciales; otros miembros exigen expulsarlo, y el presidente somete la decisión a votación de todos los socios.",
+  "opts": [
+   "Votaré por que se quede: salvo que incite a dañar a personas concretas, un club de lectura no tiene por qué dictaminar qué listas de libros son correctas o erróneas.",
+   "Votaré por expulsarlo: un club es una pequeña comunidad, y sostener los límites comunes importa más que alojar cualquier opinión.",
+   "Propondré organizar en paralelo una noche de debate, con él y sus críticos en el mismo escenario: más interesante que votar su expulsión.",
+   "Sugeriré que el club fije etiquetas de clasificación de contenidos: él sigue con su propio ciclo, y los socios desinteresados pueden simplemente filtrarlo.",
+   "Este tira y afloja me agota; mejor renuncio al club para ahorrarme disgustos: libros se pueden leer en cualquier sitio.",
+   "No me siento implicado en este asunto; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 975,
+  "scene": "En el foro local que frecuentas, un usuario ha publicado siete mensajes seguidos diciendo que enfermó al comer productos elaborados comprados en una cadena de supermercados, con varias fotos borrosas del envase y señalando un establecimiento concreto. Los abogados del supermercado han enviado un requerimiento exigiendo borrar los mensajes y una disculpa pública, so pena de demanda. El foro tiene solo tres moderadores; los otros dos no se ponen de acuerdo, y tu voto decide cómo se resuelve.",
+  "opts": [
+   "Votaré por conservar los mensajes, añadiendo la etiqueta de «sin verificar», para que los lectores juzguen por sí mismos si esas fotos constituyen prueba. Con la etiqueta, los mensajes siguen ahí; si alguien enferma de verdad más adelante, ese hilo no se corta.",
+   "Apoyaré borrarlos: fotos borrosas señalando un establecimiento concreto ya han dañado la reputación; se borra y se continúa por los canales regulares. El mes pasado a otra tienda la difamaron así, y al final resultó que publicaba una cuenta de la competencia.",
+   "Propondré exigir al autor que en tres días aporte pruebas verificables; de lo contrario, el hilo se hundirá, pero se conservará en el archivo. Tres días no es mucho: quien tiene un problema real suele tener el ticket o el informe médico.",
+   "Prefiero entregar el asunto al departamento jurídico de la plataforma y al procedimiento de normas de comunidad: los moderadores no deben hacer de tribunal. El requerimiento pide borrado y disculpa; valorar ese riesgo corresponde al jurídico, no a los moderadores.",
+   "Sinceramente, me da igual: esto apenas afecta mi vida de una u otra manera."
+  ]
+ },
+ {
+  "id": 996,
+  "scene": "La biblioteca de tu universidad recibe una queja: un libro académico sobre una controversia histórica incomoda a parte de los estudiantes de primer curso, en particular los testimonios en primera persona que recoge. El sindicato de estudiantes presenta una petición con trescientas firmas pidiendo que el libro salga de la estantería de libre acceso y pase a préstamo bajo petición. Varios profesores de historia firman una carta oponiéndose, porque abriría un mal precedente.",
+  "opts": [
+   "Apoyo trasladarlo a préstamo bajo petición: un libro colocado en el punto más visible de la estantería abierta equivale, en sí mismo, a que la biblioteca lo recomiende. Los de primer curso acaban de dejar casa; que les cueste digerir esos testimonios también es de esperar.",
+   "Me opongo a moverlo: prestarlo o leerlo es decisión de cada estudiante; que el libro esté ahí no obliga a nadie a leerlo. Las asignaturas de historia ya exigen leer materiales incómodos; si se quita uno, vendrá el siguiente.",
+   "Propondré conservarlo en la estantería abierta pero añadir una guía de contexto académico, que explique con claridad dónde está la controversia y qué sostiene cada parte. Una guía de cuatro páginas que muestre dónde no cuadran las fuentes es más útil que esconder el libro.",
+   "Prefiero que la biblioteca lo trate según su procedimiento establecido de revisión de fondos, y no que la cantidad de firmas decida dónde va un libro. Trescientas firmas se empatan en tres días con otras trescientas en contra; eso no es un criterio.",
+   "En esta pregunta oscilo una y otra vez: ninguna dirección me parece del todo correcta."
+  ]
+ },
+ {
+  "id": 1023,
+  "scene": "La biblioteca municipal ha recibido más de veinte quejas de padres pidiendo que un conjunto de memorias sobre el trauma de la guerra se traslade de la zona juvenil a la de adultos y que las cubiertas se envuelvan para ocultar los títulos. Mientras tanto, una profesora de secundaria escribe que precisamente uno de esos libros fue lo que hizo que un alumno callado hablara por primera vez de lo que ocurría en su casa.",
+  "opts": [
+   "Los trasladaré a la zona de adultos. Ordenar las estanterías por edades es una práctica de la biblioteca desde hace decenios, y los padres de un niño de doce años tienen algo que decir sobre lo que lee; eso no equivale a decir que los libros tengan algo malo.",
+   "Los mantendré en su sitio y añadiré una nota de lectura de una página que describa los contenidos que tratan. La elección, junto con el criterio, vuelve a manos de lectores y padres; el papel de la biblioteca es tener las estanterías bien surtidas, no filtrar por las familias.",
+   "Retiraré ese conjunto de libros del fondo. Más de veinte quejas reflejan un sentimiento real de la comunidad, y una institución pública no necesita gastar el dinero de los contribuyentes insistiendo en exhibir lo que la mayoría no quiere que sus hijos vean.",
+   "Conservaré el fondo y organizaré un encuentro con los autores y un círculo de lectura entre profesorado y estudiantes, convirtiendo la disputa en una conversación pública. Lo que no se aclara frente a la estantería, a menudo sí se aclara en una sala compartida.",
+   "En esta pregunta no puedo tomar partido: no sé lo suficiente como para juzgar."
+  ]
+ },
+ {
+  "id": 1053,
+  "scene": "El pasado semestre, tu universidad sufrió una protesta en cada una de dos conferencias de visitantes: una se vio forzada a pasar a internet y otra se canceló a última hora. El consejo universitario debate si instaurar una revisión previa: los ponentes externos deberían presentar sus esquemas con antelación para que un grupo interdepartamental los evalúe.",
+  "opts": [
+   "Me opondré a la revisión previa. La razón de ser de una universidad es que los argumentos que nadie ha escuchado tengan ocasión de serlo; entregar el esquema antes a un comité para que lo revise es, en realidad, revisar a la propia universidad.",
+   "Apoyaré adelantar la evaluación de seguridad. Dos escenarios descontrolados ya han demostrado que la discusión libre presupone que el recinto siga abierto; la evaluación apunta a riesgos de orden, no a opiniones.",
+   "Dejaré la decisión en manos de un comité estudiantil: cada ponente externo se aprobará por votación de los representantes estudiantiles. Los que van a escuchar son los estudiantes; quienes hablen en su nombre no deberían ser los servicios de seguridad.",
+   "Gestionaré por recintos: las conferencias abiertas siguen abiertas, y las salas de seminario cerradas acogen a los ponentes controvertidos. La libertad de protestar y la libertad de escuchar tienen cada una su sitio, y no hace falta que una parte se lo lleve todo.",
+   "En esta pregunta no puedo tomar partido: no sé lo suficiente como para juzgar."
+  ]
+ },
+ {
+  "id": 1082,
+  "scene": "Una biblioteca pública descubre que un influencer local ha estado grabando en sus salas de lectura vídeos de entrevistas callejeras de estilo confrontativo, enfocando a los lectores sin consentimiento; los clips de estudiantes sobresaltados acumulan millones de reproducciones. El patronato de la biblioteca debe redactar su primera política de grabaciones. Una propuesta prohíbe toda grabación comercial en el interior; otra exige el consentimiento de toda persona identificable; una tercera permite grabar en cualquier punto del edificio mientras no se obstaculice el funcionamiento del espacio, argumentando que las instituciones públicas deben afrontar con naturalidad la mirada del público.",
+  "opts": [
+   "Exigiré el consentimiento de toda persona identificable y dejaré que el resto de las grabaciones siga con normalidad. El daño de estos clips no está en la cámara, sino en la emboscada; un acuerdo de cinco segundos protege a los lectores y permite seguir grabando a los documentalistas, a los periodistas y a los simplemente curiosos.",
+   "Prohibiré directamente la grabación comercial. Las salas de lectura existen para quienes vienen a pensar, no para convertirse en material de otro; un consentimiento firmado con la cámara acercándose no es un consentimiento que cualquiera pueda rechazar con dignidad. La prohibición es más sencilla de aplicar y más fácil de entender.",
+   "Mantendré el edificio abierto a las grabaciones y, en cambio, colocaré carteles bien visibles. Las instituciones públicas las paga el público, y aunque la presión de ser mirada incomode, esa presión también obliga a estos lugares a mantenerse honestos; para una biblioteca, responder con luz y no con puertas de acceso es lo más apropiado.",
+   "Limitaré las grabaciones a una zona señalada junto a la entrada. Los lectores conservan sus rincones tranquilos y los creadores, un recinto utilizable; esta norma traza una línea clara que un guardia de verdad puede sostener, en lugar de obligar a cada bibliotecario a un juicio improvisado que resentiría.",
+   "Sinceramente, ninguna de estas opciones me representa; preferiría saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 1122,
+  "scene": "Tras tres fines de semana de enfrentamientos frente a la oficina regional de salud, la ciudad propone una ordenanza: toda concentración de más de cincuenta personas en la vía pública debe registrarse siete días antes, debe celebrarse en uno de cuatro sitios designados, y la falta de registro puede conllevar multa. La policía explica que esos cuatro sitios cuentan con agua, personal sanitario y entradas separadas, y que el control de multitudes del último mes consumió casi todo su presupuesto al respecto. Por su parte, los organizadores de un pequeño grupo que protesta por los recortes en una clínica rural consideran que siete días bastan para que la parte contraria organice una actividad de respuesta y para que su tema se desvanezca de las noticias; y que, confinados en un recinto a tres manzanas del edificio, la protesta resulta, para quienes va dirigida, como si no existiera.",
+  "opts": [
+   "Apoyaré la ordenanza. Para una ciudad que ha llevado un mes absorbiendo el coste de multitudes descontroladas, cuatro sitios con agua, personal sanitario y entradas separadas son un arreglo operativo; y un plazo de aviso de siete días es lo bastante corto como para que ninguna acción desaparezca por esperar esa semana.",
+   "Votaré en contra. El efecto de una protesta viene de que ocurre donde se decide; trasladarla a tres manzanas y exigir una semana de aviso convierte un derecho en una solicitud de agenda, y la multa convierte una concentración sin registrar en una partida de ingresos.",
+   "Conservaré el registro de siete días y suprimiré la regla de los sitios designados: la ciudad igualmente puede organizar de antemano sanitarios y vallas, mientras la concentración sigue a la vista del edificio al que se dirige.",
+   "Fijaré el umbral por riesgo y no por número de personas: solo exigiré aviso cuando la ruta corte el tráfico o cuando grupos enfrentados hayan chocado antes; a sesenta personas plantadas en silencio en una acera ancha, no hace falta molestarlas.",
+   "No me siento implicado en este asunto; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 1143,
+  "scene": "La sección de comentarios de un sitio de noticias local va a cambiar sus reglas. Ahora se permite la publicación anónima, con una media de cuarenta mil comentarios al mes, de los cuales el sistema revisor humano y automático elimina el tres por ciento, por ataques personales, filtración de privacidad y comentarios comerciales fraudulentos. La redacción propone pasar a la identificación real (el documento se guarda en el sistema interno y en la parte pública se muestra un apodo); tras una prueba de dos semanas, el volumen de comentarios cayó un sesenta por ciento y la proporción de eliminados bajó al uno por ciento, pero apareció otro fenómeno: la discusión sobre un conflicto local de expropiación de tierras y una queja vecinal sobre la propiedad casi desapareció, y esos eran precisamente los temas más activos. Los periodistas informan de que varias pistas clave venían originalmente de comentarios anónimos. Los partidarios del nombre real subrayan que hace que la discusión vuelva a la argumentación pública rendible; los opositores señalan que, en una ciudad pequeña, el apodo no disfraza a nadie, y el denunciado puede ser reconocido al día siguiente en su trabajo.",
+  "opts": [
+   "Impulsaré el nombre real. Sin una identidad rendible a cuentas, la discusión pública degrada a insultos y filtraciones; perder el sesenta por ciento del volumen no es una pérdida, y la caída al uno por ciento de eliminados demuestra que la calidad de la discusión cambió de verdad.",
+   "Conservaré el anonimato. En temas como la expropiación o la propiedad, quienes se atreven a hablar son justamente quienes pueden sufrir represalias; cerrar también sus voces equivale a trocar orden por silencio, y las pistas se pierden con ellos.",
+   "Haré niveles: temas generales anónimos, y nombre real obligatorio cuando se acusa a una persona concreta o hay contenido comercial; a la vez, ofreceré para los temas sensibles un canal de publicación gestionado por la redacción, que tras verificar los publica en forma de reportaje.",
+   "Dejaré que las reglas las fijen los propios lectores: un comité de lectores elegido al azar deliberará los criterios de borrado y los casos de apelación, publicando cada trimestre sus razonamientos; la redacción solo ejecuta y no legisla.",
+   "En esta pregunta no puedo tomar partido: no sé lo suficiente como para juzgar."
+  ]
+ },
+ {
+  "id": 1183,
+  "scene": "El sindicato de estudiantes de una universidad ha invitado a dar una conferencia a un académico conocido por defender las «pruebas de acceso cultural»; el tema es migración y ciudadanía. Tras hacerse público, tres grupos estudiantiles firman conjuntamente pidiendo la cancelación, con el argumento de que las posturas de este académico harían que algunos compañeros fueran tratados como extraños en el día a día; por otra parte, cuatrocientos estudiantes y docentes firman pidiendo que se celebre como está previsto, sosteniendo que cancelar equivale a admitir que algunos argumentos no pueden ser escuchados. La universidad teme enfrentamientos presenciales, y el presupuesto de seguridad triplica el presupuesto original.",
+  "opts": [
+   "Dejaré que la conferencia se celebre como está previsto y que la protesta también se permita. Una universidad que solo ofrece sala a los argumentos que resultan cómodos deja de ser universidad; lo que de verdad resta fuerza a una postura es que se la cuestione punto por punto en público, no que se la deje fuera de la puerta.",
+   "Cancelaré y explicaré las razones a los organizadores. La sala, la seguridad y el respaldo institucional de una conferencia son, en sí mismos, una asignación de recursos; darlos a alguien que sostiene que algunos compañeros deben superar una prueba para contar como miembros equivale a pedir a los señalados que paguen por escuchar un argumento sobre si pertenecen a este lugar.",
+   "La celebraré como está previsto, pero convertida en diálogo: invitaré a dos académicos de posturas opuestas al mismo escenario, veinte minutos cada uno y una hora de preguntas estudiantiles, todo grabado y publicado. Que haya una segunda voz en el escenario cambia más el juicio del público que un escenario vacío.",
+   "Someteré la decisión a votación estudiantil, y la universidad asumirá los gastos de seguridad con cuentas públicas. El núcleo de esta disputa es quién tiene derecho a decidir qué puede escucharse en el campus; resolverlo por votación procesal entre los afectados resiste mejor que un fallo unilateral de la administración.",
+   "Sinceramente, ninguna de estas opciones me representa; preferiría saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 1202,
+  "scene": "Una universidad pública ha invitado a un demógrafo a dar una conferencia sobre el descenso poblacional a largo plazo. Grupos estudiantiles exigen la cancelación, citando entradas de blog de hace diez años en las que el ponente se opuso a los subsidios públicos de cuidado infantil, lo que ellos leen como hostilidad hacia las familias que dependen de ellos. El departamento aclara que la conferencia trata sobre tablas actuariales y despoblación regional, no sobre política de bienestar. Cancelar exigiría invocar una cláusula que permite retirar un acto cuando «plantee un riesgo material para el orden del campus», y ningún acto ha sido retirado nunca en aplicación de ella. El viaje del ponente ya está reservado y el auditorio de trescientas plazas está completo, con partidarios y críticos inscritos.",
+  "opts": [
+   "Dejaré que la conferencia se celebre como está previsto, añadiendo un turno de preguntas moderado y publicando en la página del acto los enlaces a los textos antiguos del ponente. Una universidad que cancela a partir de una petición enseña a los estudiantes que «las peticiones gobiernan la palabra»; dejar que trescientas personas escuchen y pregunten de frente es un mejor tratamiento.",
+   "Invocaré la cláusula y retiraré la invitación. Diez mil estudiantes comparten este campus, y un ponente cuyo historial público incluye la oposición a programas de los que viven muchos de ellos ya ha cambiado el ambiente antes de abrir la boca; el riesgo material no se mide solo en cristales rotos.",
+   "Moveré el acto a una franja nocturna opcional y, en el aula de al lado, se celebrará al mismo tiempo una conferencia de refutación, de modo que los estudiantes puedan no ir a ninguna, ir a una o ir a las dos. No quiero que la universidad se ponga en la posición de respaldar o silenciar una de las dos partes.",
+   "Cancelaré esta y luego reformaré el proceso de invitación: en adelante, todo ponente sobre un tema controvertido pasará por una revisión pública con criterios fijos, aplicada igual a las opiniones que me desagraden. Cancelar sobre la marcha solo siembra la sospecha de que la norma se inclina hacia quien grita más fuerte.",
+   "No me siento implicado en este asunto; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 1232,
+  "scene": "Una ciudad establece que, dentro de los sesenta días previos a unas elecciones, todo material propagandístico que cueste más de doscientos yuanes y mencione a un candidato debe registrarse, revelar a sus donantes e incluir la firma impresa de su autor. Una asociación de inquilinos imprimió cinco mil folletos criticando el historial de un concejal en materia de vivienda, y se le notificó que le aplica la norma; el gasto total fue de seiscientos cuarenta yuanes, reunidos entre los socios. El ayuntamiento explica que el umbral se fijó deliberadamente bajo, porque en pasadas elecciones fueron precisamente los impresos de pequeño tiraje el canal del dinero no declarado.",
+  "opts": [
+   "Exentaré a las organizaciones cuyo total de cuotas de socios sea inferior a cinco mil yuanes, con solo firmar una declaración. Un grupo de inquilinos que reúne seiscientos cuarenta yuanes entre sus socios es justamente el tipo de voz que esta norma pretendía proteger; y el trámite de registro que ahora debe seguir cuesta más que los propios folletos.",
+   "Mantendré el umbral y lo aplicaré con rigor. El dinero no declarado en unas elecciones locales no llega en forma de un gran cheque, sino como cuarenta pequeños tirajes; cada exención escrita para un grupo sincero es un molde que el siguiente puede copiar.",
+   "Conservaré la revelación y suprimiré el registro: basta con imprimir en el propio folleto el nombre del grupo y sus tres mayores donantes, sin presentar declaración aparte. El lector ve la fuente en el mismo instante en que lee la afirmación; es más barato para quien imprime y más difícil de ignorar que una entrada en una base de datos.",
+   "Subiré el umbral a dos mil yuanes y crearé un canal de registro exprés de cuarenta y ocho horas, con el formulario reducido a una página. Las reglas baratas de cumplir se cumplen; una regla que cuesta dos noches a un voluntario se esquiva, y una regla esquiva enseña que las demás también pueden esquivalarse.",
+   "Si puedo, me abstendré: la forma de plantear la pregunta me obliga casi a tomar una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 1265,
+  "scene": "Una asociación estudiantil ha invitado a dar una conferencia a un investigador cuyo argumento es que algunos programas de bienestar dañan justamente a las personas que pretendían ayudar. La oficina de actos de la institución ha recibido, por un lado, mil cuatrocientas firmas en contra de la invitación y, por otro, una estimación de treinta mil yuanes en costes de seguridad, basada en que en otro lugar un acto similar fue interrumpido por una sentada. La asociación ofrece pagar la mitad con fondos propios.",
+  "opts": [
+   "Dejaré que la conferencia se celebre y organizaré yo mismo la refutación: una respuesta publicada, una sesión de discusión esa misma semana y la grabación del turno de preguntas. Un argumento que pierde el debate en público vale menos que uno que se cancela y luego circula convertido en agravio.",
+   "No aceptaré la reserva. Treinta mil yuanes de seguridad para una conferencia salen del mismo presupuesto que mantiene el servicio de accesibilidad y el autobús nocturno; y el público de ese argumento puede conseguirse comprando un libro, sin coste para nadie ni para la institución.",
+   "Permitiré que se celebre, con un turno de preguntas dirigido por un moderador, las declaraciones escritas de dos críticos incluidas en el programa y la transcripción publicada en una semana. El precio de la entrada es que el argumento debe defenderse ante gente que no vino a estar de acuerdo.",
+   "Lo convertiré en un debate, con un oponente de nombre propio y tiempo igual para ambos. Una conferencia invita al público a recibir una postura; un debate obliga a los dos ponentes a responder por los números que citan, que es justamente la parte que el cartel omitió.",
+   "En este asunto no tengo un compromiso personal; cualquiera de estos desenlaces me parece aceptable."
+  ]
+ },
+ {
+  "id": 1266,
+  "scene": "Una cuenta anónima con doscientos diez mil seguidores lleva tres meses publicando informaciones sobre los bienes inmuebles de un funcionario municipal. Dos de sus afirmaciones se demostraron inexactas y nunca fueron corregidas; otras cuatro fueron confirmadas por los registros catastrales. Los abogados del funcionario han pedido a la plataforma que elimine la cuenta. La política de la plataforma exige una orden judicial para eliminar, pero permite añadir etiquetas mientras se espera.",
+  "opts": [
+   "Mantendré la cuenta hasta que llegue una orden judicial y pediré que publique una corrección sobre las dos afirmaciones erróneas. Cuatro hallazgos confirmados vinieron de una cuenta que, bajo una regla de nombre real, ni siquiera existiría; el remedio para dos errores es la corrección, no el borrado.",
+   "Exigiré que las cuentas con más de cincuenta mil seguidores se registren con nombre real, verificado en el sistema interno y no mostrado en público. Una capacidad de difusión de esa escala es, en sí misma, una forma de poder; y una regla en la que solo la persona criticada puede ser identificada no es una regla que se aplique a ambas partes.",
+   "Añadiré una etiqueta a cada afirmación sin verificar, mantendré la cuenta y haré de la «corrección en plazo» una condición para seguir existiendo. Así el lector puede sopesar juntos un registro catastral verificado y una afirmación sin contrastar, que es justo lo que ahora no puede hacer.",
+   "Retiraré la cuenta mientras corre la revisión. Que la dirección y los bienes de una persona circulen tres meses causa un daño que una corrección posterior no deshace; acabada la revisión, la cuenta puede restaurarse con las cuatro publicaciones confirmadas tal cual.",
+   "No puedo tomar partido aquí: no sé lo suficiente como para juzgar."
+  ]
+ },
+ {
+  "id": 1327,
+  "scene": "Una plataforma pública de discusión tiene cinco millones de usuarios registrados y añade unos doscientos mil comentarios al día. La operación planea implantar un filtrado previo por palabras clave: el sistema intercepta primero los contenidos sospechosos y después el dos por ciento se revisa por muestreo humano; la tasa prevista de borrados por error es del tres por ciento, y la lista de palabras de filtro, por ahora, no se hace pública. Las apelaciones exigen presentar un documento de identidad, tardan de media siete días, y durante ese tiempo las funciones de la cuenta quedan limitadas; los comentarios restaurados no recuperan sus «me gusta» ni sus compartidos, y la plataforma añade además un día abierto semanal de apelaciones. La alternativa es no prefiltrar y confiar solo en las denuncias de los usuarios, con una primera decisión en veinticuatro horas y una decisión final en setenta y dos. ¿Cómo elegir entre la eficiencia y el espacio de expresión?",
+  "opts": [
+   "Apoyaré el filtrado previo, porque doscientos mil comentarios al día esperarían veinticuatro horas bajo un sistema de solo denuncias; un tres por ciento de borrados por error se puede recuperar por apelación, y frenar primero los contenidos claramente dañinos protege el entorno de discusión de la mayoría.",
+   "Me opondré al filtrado previo y mantendré solo la retirada tras denuncia, porque un tres por ciento de borrados por error significa que unos seis mil comentarios normales desaparecen cada día, y un plazo de apelación de siete días basta para que una discusión pierda su momento.",
+   "Exigiré publicar la lista de palabras de filtro y los datos de borrados por error, sin eliminar el algoritmo, porque si los usuarios conocen de antemano las reglas pueden evitar por sí mismos el daño colateral, y el dos por ciento de muestreo humano puede atender primero las apelaciones.",
+   "Subiré la revisión humana del dos al diez por ciento y añadiré una apelación exprés de veinticuatro horas, porque el tres por ciento de borrados por error proviene sobre todo de un muestreo demasiado escaso, y gastar más en revisores es más estable que bloquearlo todo de antemano.",
+   "Dependería de detalles que este escenario no ofrece, así que no puedo comprometerme con ninguna de estas opciones."
+  ]
+ },
+ {
+  "id": 1357,
+  "scene": "Una plataforma social prueba una norma nueva: los mensajes que el sistema considera posiblemente inexactos reciben automáticamente una etiqueta de aviso y ven reducida a la mitad su difusión recomendada; el juicio lo hace un equipo interno de la plataforma, y los usuarios pueden apelar, pero deben aportar pruebas dentro de las cuarenta y ocho horas. La plataforma afirma que, durante los tres meses de prueba, las apelaciones por juicio erróneo representaron el tres por ciento; los críticos temen que la plataforma haga de juez y de parte a la vez. El regulador estudia exigir que las decisiones las tome un comité independiente, lo que alargaría el plazo de dos horas a dos días; durante la prueba, los mensajes con difusión limitada supusieron en torno al uno coma cinco por ciento del total. ¿Qué arreglo eliges?",
+  "opts": [
+   "Apoyaré que la plataforma decida y limite la difusión, porque en dos horas se frena la propagación, mientras que dos días a través de un comité llegan demasiado tarde.",
+   "Apoyaré entregar las decisiones a un comité independiente, porque la plataforma hace de juez y de parte a la vez, y un órgano neutral resulta más convincente.",
+   "Apoyaré poner solo la etiqueta de aviso, sin limitar la difusión, porque dejar que los lectores vean las pruebas por sí mismos es mucho más seguro que reducirles en silencio lo que se les muestra.",
+   "Me opondré a cualquier etiqueta y dejaré los mensajes tal cual, porque un tres por ciento de error demuestra que el sistema todavía no está preparado para juzgar en nombre de las personas.",
+   "Dependería de detalles que este escenario no ofrece, así que no puedo comprometerme con ninguna de estas opciones."
+  ]
+ }
+]
