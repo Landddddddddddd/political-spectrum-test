@@ -1,0 +1,501 @@
+[
+ {
+  "id": 41,
+  "scene": "Una fábrica consolidada de tu localidad está al borde del cierre: la llegada de mercancías importadas a bajo precio la ha desplazado, sus pedidos han caído drásticamente y miles de trabajadores podrían perder su empleo. Hay quien defiende protegerla y quien defiende dejarla desaparecer. El dilema enfrenta la protección industrial con la selección de las empresas más eficientes.",
+  "opts": [
+   "Yo creo que el gobierno debería establecer aranceles que frenen esas importaciones y den espacio a la industria local; no podemos quedarnos de brazos cruzados ante el desempleo.",
+   "Yo abogo por mantener abierta la competencia y obligar a la fábrica a modernizarse; la protección solo incentiva la ineficiencia, y las pérdidas muestran que el producto necesita cambios.",
+   "Yo apoyo conceder subsidios para facilitar la reconversión en lugar de proteger el atraso: acompañar a la empresa en el cambio y dejar que refuerce su competitividad.",
+   "Yo aceptaría el cierre y la reorganización de los recursos: la competencia elimina la capacidad productiva ineficiente, y un problema breve suele ser preferible a uno prolongado.",
+   "Yo dudo constantemente en esta cuestión; ninguna de las dos orientaciones me termina de convencer."
+  ]
+ },
+ {
+  "id": 42,
+  "scene": "A la hora de comprar y de atraer inversiones, ¿conviene dar trato preferente a las pequeñas marcas locales? Sus defensores sostienen que hay que apoyar la producción local; sus detractores, que debe primar la calidad sin importar el origen. El tema enfrenta la preferencia local con la competencia abierta.",
+  "opts": [
+   "Yo priorizaría la compra de marcas locales: conviene sostener primero la industria y el empleo de la propia comunidad.",
+   "Yo daría prioridad a la calidad, sin considerar el origen: se trata de elegir el mejor producto, y el proteccionismo local solo acaba perjudicando a las empresas.",
+   "Yo concedería ventajas fiscales a las pequeñas marcas locales para reducir su barrera de entrada, sin imponer compras obligatorias.",
+   "Yo no puedo pronunciarme: la respuesta dependería de detalles que este escenario no ofrece."
+  ]
+ },
+ {
+  "id": 43,
+  "scene": "Tu empresa plantea trasladar su fábrica a una región con costes más bajos; los empleados locales se enfrentan al desempleo y la hacienda local perdería ingresos. La empresa habla de optimizar su distribución, mientras empleados y autoridades locales se oponen a la marcha. El conflicto enfrenta la libertad de decisión del capital con la responsabilidad local.",
+  "opts": [
+   "Yo defendería que la empresa permanezca en la localidad para conservar los puestos de trabajo; no debería abandonar a unos empleados que llevan años arraigados aquí solo para ahorrar costes.",
+   "Yo reconozco a la empresa el derecho a elegir la ubicación más conveniente: es una decisión empresarial normal y oponerse a ella sería injustificado.",
+   "Yo no me considero afectado: dejaría que las partes implicadas resolvieran el asunto por su cuenta."
+  ]
+ },
+ {
+  "id": 44,
+  "scene": "En un sector ha aparecido una empresa dominante con una cuota de mercado superior al 70 %. Las pequeñas compañías apenas pueden sobrevivir, y consumidores y reguladores empiezan a temer un abuso de esa posición. Hay distintas formas de abordar el poder de esa empresa gigante. El debate enfrenta monopolio y competencia.",
+  "opts": [
+   "Yo pediría al gobierno que intervenga y aplique la legislación antimonopolio: una posición dominante acabará abusando de su poder de mercado y conviene actuar cuanto antes.",
+   "Yo dejaría que el mercado compita por sí solo: si la gigante ofrece un mal servicio y precios altos, los consumidores acabarán eligiendo otras opciones.",
+   "Yo no abogaría por una disolución forzosa, sino por reforzar la supervisión para impedir abusos de posición dominante y prácticas excluyentes.",
+   "Yo respondería con la elección de los consumidores: si el servicio no convence, dejaría de usar sus productos; el mercado ya impone límites.",
+   "Yo apostaría por la nacionalización: los sectores clave no deberían quedar en manos de grandes empresas privadas.",
+   "Yo me abstendría si fuera posible; la formulación de la pregunta parece empujarme a adoptar una postura que no sostengo."
+  ]
+ },
+ {
+  "id": 45,
+  "scene": "Una fábrica ha incorporado una línea de robots que duplica su eficiencia, pero una parte de los trabajadores ha sido sustituida y se enfrenta al despido. En la sociedad se debate si conviene gravar las máquinas para financiar ayudas a las personas o si debe capacitarse a los trabajadores para adaptarse. El tema enfrenta el progreso tecnológico con la seguridad del empleo.",
+  "opts": [
+   "Yo aplicaría un «impuesto a los robots» a las empresas que despliegan estas máquinas y destinaría lo recaudado a subsidiar a los trabajadores sustituidos.",
+   "Yo considero que el progreso tecnológico es inevitable y no se puede detener; lo importante es recolocar y capacitar a los trabajadores despedidos, no frenar la tecnología.",
+   "Yo limitaría el ritmo de automatización para conservar puestos de trabajo; no debería permitirse que la búsqueda de eficiencia deje a personas corrientes sin medios de vida.",
+   "Yo acepto la automatización, pero abogo por reducir al mismo tiempo la jornada laboral, de modo que el beneficio tecnológico se traduzca en menos trabajo y más descanso para todos.",
+   "Yo no mantengo una postura fija sobre este asunto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 46,
+  "scene": "Los productos agrícolas importados son un 30 % más baratos que los locales; en los supermercados, los consumidores eligen cada vez más las opciones extranjeras, mientras los agricultores locales protestan y piden limitar las importaciones. El conflicto enfrenta el ahorro de los consumidores con los medios de vida de los agricultores.",
+  "opts": [
+   "Yo protegería a los agricultores y limitaría las importaciones; si la agricultura local se hunde, el abastecimiento queda en manos ajenas.",
+   "Yo apoyaría la apertura porque los consumidores obtienen precios más bajos: se compra donde sale más barato, y la libertad de comercio es la opción más ventajosa para la gente corriente.",
+   "Yo mantendría la autosuficiencia básica de carácter estratégico y liberalizaría el resto de las importaciones, atendiendo a la vez a la seguridad y al ahorro.",
+   "Yo prefiero omitir esta pregunta: sinceramente, ninguna de estas opciones me representa."
+  ]
+ },
+ {
+  "id": 47,
+  "scene": "En los sectores estratégicos y en los ámbitos esenciales para la población, el debate sobre si debe predominar la propiedad estatal o la privada es antiguo. Unos defienden el control estatal, otros la privatización general y otros una fórmula mixta. Es una discrepancia fundamental sobre el régimen de propiedad.",
+  "opts": [
+   "Yo sostengo que los ámbitos clave deben ser de propiedad estatal: lo que afecta a sectores vitales y al interés público debe quedar bajo control del Estado para mayor estabilidad.",
+   "Yo creo que la gestión privada general es la más eficiente: la competencia genera dinamismo, y lo que puede hacer una empresa pública también lo puede hacer una privada, con mayor flexibilidad.",
+   "Yo considero que la propiedad mixta es la mejor fórmula: el capital público y el privado aportan cada uno sus puntos fuertes, sin necesidad de elegir entre uno u otro.",
+   "Yo defiendo la neutralidad competitiva: tanto las empresas públicas como las privadas deben regirse por las mismas normas y prevalecer la más eficaz.",
+   "Yo optaría por la propiedad estatal en los sectores estratégicos y por la privada en los servicios cotidianos, separando ambos ámbitos.",
+   "Yo me guiaría por la eficiencia: elegiría la fórmula que funcione mejor, sin adoptar una postura previa.",
+   "Yo no me siento personalmente implicado en este asunto; cualquier resultado me resultaría aceptable."
+  ]
+ },
+ {
+  "id": 48,
+  "scene": "Una plataforma de reparto o de transporte con conductor ha elevado su comisión hasta cerca del 30 %. Conductores y comerciantes se quejan de que ganan menos de lo que se lleva la plataforma y piden que se regule. Se debate entre fijar un límite legal o dejar la cuestión al mercado.",
+  "opts": [
+   "Yo respaldo una ley que limite la comisión de las plataformas: no debería permitirse que exploten su posición dominante para fijar condiciones arbitrarias.",
+   "Yo considero que se trata de una negociación entre la plataforma y el mercado: las dos partes deberían dialogar y resolverlo entre ellas, sin intervención del gobierno.",
+   "Yo no puedo tomar partido: no dispongo de información suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 49,
+  "scene": "Un grupo de consumidores ha comprado productos defectuosos de una misma marca y el grupo de reclamación reúne a cientos de personas. Unos quieren una demanda colectiva, otros esperar a la actuación del regulador y otros aceptar la pérdida. Cada persona plantea una vía distinta para defender sus derechos. El tema enfrenta la reclamación individual con la acción colectiva.",
+  "opts": [
+   "Yo asumiría la coordinación de una demanda colectiva: unidos podemos defender nuestros derechos, mientras que un consumidor individual difícilmente puede competir con una gran empresa.",
+   "Yo pediría que el regulador imponga sanciones severas y que las autoridades de control actúen contra prácticas que perjudican a los consumidores.",
+   "Yo aceptaría la pérdida y simplemente dejaría de comprar esa marca; no merece la pena dedicar tiempo y esfuerzo a reclamar.",
+   "Yo elaboraría una lista de establecimientos problemáticos y la haría pública para advertir a otros consumidores; eso también es una forma de defender los derechos.",
+   "Yo creo que esta pregunta plantea una disyuntiva artificial; si llegara el caso, lo gestionaría de otra manera."
+  ]
+ },
+ {
+  "id": 50,
+  "scene": "Muchas empresas manufactureras están trasladando sus líneas de producción a regiones con costes más bajos en el extranjero, y surge el temor a un vaciamiento de las cadenas industriales nacionales. Unos defienden mantener la autonomía productiva; otros, integrarse en la economía global. El dilema sopesa la seguridad industrial y la eficiencia en un contexto global.",
+  "opts": [
+   "Yo preservaría la autonomía y el control de la cadena industrial: los eslabones críticos no deberían salir todos al exterior, para no quedar dependiente de otros.",
+   "Yo defendería la integración en la división internacional del trabajo: conviene producir donde los costes sean menores, y la maximización de la eficiencia beneficia a todas las partes.",
+   "Yo mantendría bajo control nacional los eslabones clave y externalizaría los demás, repartiendo por igual seguridad y eficiencia.",
+   "Yo me muestro indiferente: el asunto apenas influye en mi vida cotidiana."
+  ]
+ },
+ {
+  "id": 317,
+  "scene": "En el edificio donde vives ha abierto una segunda tienda de una cadena nacional de conveniencia, que desplaza a la pequeña tienda de ultramarinos del barrio, abierta desde hace años. Para ti, comprar cada día es más cómodo, pero también te duele la situación del antiguo tendero.",
+  "opts": [
+   "Yo intento comprar en la tienda pequeña del barrio para sostener el comercio de los vecinos.",
+   "Yo compro donde sale más barato; los consumidores no tienen por qué preocuparse por los comercios.",
+   "Yo sugiero que el barrio reduzca o condone el alquiler de la tienda antigua para ayudarla.",
+   "Yo no mantengo una postura fija sobre este asunto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 318,
+  "scene": "Una artesanía tradicional local sufre la competencia de productos mecánicos de bajo precio, y se ha propuesto que el gobierno conceda subsidios y encargos a los artesanos.",
+  "opts": [
+   "Yo apoyo los subsidios: las técnicas tradicionales merecen ser protegidas.",
+   "Yo me opongo a los subsidios: dejar que el mercado seleccione de forma natural es más eficiente.",
+   "Yo propongo financiar solo la capacitación para la reconversión, sin mantener capacidades productivas obsoletas.",
+   "Yo abogo por ayudar a los artesanos a acceder a encargos de alta gama y personalizados para abrir salidas comerciales.",
+   "Yo prefiero omitir esta pregunta: sinceramente, ninguna de estas opciones me representa."
+  ]
+ },
+ {
+  "id": 319,
+  "scene": "En el supermercado hay dos versiones del mismo producto, una producida en la localidad y otra procedente de otra región, a precios parecidos. Tú observas que el envase indica el origen y un amigo te dice que conviene apoyar primero a los productores locales.",
+  "opts": [
+   "Yo compro primero el producto local; el dinero se queda en la propia tierra y eso transmite tranquilidad.",
+   "Yo me da igual el origen: compro el que funciona mejor.",
+   "Yo no me considero afectado: dejaría que las partes implicadas resolvieran el asunto por su cuenta."
+  ]
+ },
+ {
+  "id": 417,
+  "scene": "Varios talleres artesanales locales de madera sufren la competencia de bienes mecanizados procedentes de otras regiones, con precios casi la mitad. En tu barrio se debate si conviene promover una iniciativa de compra preferente de productos locales.",
+  "opts": [
+   "Yo compraría primero a los talleres locales: así se conservan la artesanía del barrio y los medios de vida de los vecinos.",
+   "Yo compraría la opción más barata: el dinero que ahorra una familia corriente también tiene valor real.",
+   "Yo apoyaría destinar fondos públicos a ayudar a los talleres con el diseño y la reconversión, en lugar de impedir la entrada de productos de otras regiones.",
+   "Yo me abstendría si fuera posible; la formulación de la pregunta parece empujarme a adoptar una postura que no sostengo."
+  ]
+ },
+ {
+  "id": 418,
+  "scene": "En una comunidad insular ficticia, cerca del 80 % de los alimentos proviene del exterior. El consejo de la isla debate si aplicar un arancel a los alimentos importados y destinar lo recaudado a apoyar a las granjas locales, sabiendo que el coste se traducirá, a corto plazo, en precios más altos.",
+  "opts": [
+   "Yo apoyo el arancel: poder cultivar nuestros propios alimentos es una línea de seguridad básica y no podemos depositarlo todo en el exterior.",
+   "Yo me opongo al aumento de impuestos: la subida de precios recaerá en los hogares de menores ingresos, y el reparto del coste sería muy injusto.",
+   "Yo apoyo la eliminación de aranceles y la firma de acuerdos de abastecimiento mutuo a largo plazo con islas vecinas, para distribuir el riesgo.",
+   "Yo apoyo un arancel variable según la estación: proteger a las granjas durante la cosecha local y abrir por completo el mercado en temporada baja.",
+   "Yo no mantengo una postura fija sobre este asunto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 419,
+  "scene": "Una fábrica antigua cumple todas las normas de emisiones, pero su consumo de energía por unidad producida es mucho mayor que el de sus competidoras. Cerrarla liberaría cuotas para nuevas industrias, pero dejaría sin empleo a varios cientos de trabajadores de edad avanzada.",
+  "opts": [
+   "Yo apoyo el cierre con un plazo determinado: el coste de ese alto consumo energético lo han estado asumiendo todos los demás.",
+   "Yo apoyo mantener la fábrica en funcionamiento: primero conviene proteger los ingresos de esos cientos de familias, y la transición puede hacerse poco a poco.",
+   "Yo apoyo crear un fondo de transición: reducir la producción de forma gradual y capacitar gratuitamente a los trabajadores para otros puestos.",
+   "Yo prefiero omitir esta pregunta: sinceramente, ninguna de estas opciones me representa."
+  ]
+ },
+ {
+  "id": 501,
+  "scene": "En tu ciudad hay una fábrica textil tradicional centenaria que da empleo a unos 2.000 trabajadores locales y que, en los últimos años, está al borde del cierre porque no puede competir con importaciones de bajo coste. El gobierno municipal debate si aplicar aranceles elevados a los textiles importados para proteger a la industria local, mientras los economistas advierten de que los precios al consumidor subirían y podría haber represalias comerciales. Tú participas como representante ciudadano en una audiencia pública.",
+  "opts": [
+   "Yo apoyaría los aranceles y antepondría el empleo de los trabajadores locales y los medios de vida de sus familias: la seguridad industrial importa más que las oscilaciones de precios a corto plazo.",
+   "Yo me opondría a las barreras arancelarias y defendería la competencia abierta: los consumidores se beneficiarían de precios más bajos, y confío en que el mercado oriente a los trabajadores hacia sectores más competitivos.",
+   "Yo propondría subsidios financiados con impuestos para ayudar a la empresa a modernizar su tecnología, en lugar de restringir el comercio de forma directa: así se protege la industria sin desencadenar una guerra comercial.",
+   "Yo defendería no hacer nada y dejar que la competencia elimine de forma natural a las empresas ineficientes; es un proceso inevitable de evolución económica.",
+   "Yo propondría negociar con los socios comerciales un acuerdo de comercio justo que exija elevar las normas laborales, en lugar de imponer aranceles de manera unilateral.",
+   "Yo me abstendría si fuera posible; la formulación de la pregunta parece empujarme a adoptar una postura que no sostengo."
+  ]
+ },
+ {
+  "id": 521,
+  "scene": "Tú diriges una pequeña fábrica de componentes electrónicos que produce principalmente conectores de precisión. Has recibido un pedido de un gran fabricante por encargo de un país en desarrollo: quiere comprar a largo plazo a un precio un 30 % inferior al de mercado y promete duplicar el volumen cada año. Aceptar significa contratar trabajadores temporales y trabajar horas extra, con un margen de beneficio reducido al mínimo; rechazarlo significa dejar ociosa el 40 % de la capacidad productiva y arriesgarse a recortes de salario o despidos entre los empleados antiguos. Además, has oído que un competidor del sector ya ha aceptado un pedido similar a bajo precio y sobrevive gracias al volumen.",
+  "opts": [
+   "Yo aceptaría el pedido: el volumen permite cubrir costes y conservar los puestos existentes, y en una economía de mercado el flujo de caja importa más que el margen; primero hay que sobrevivir y después hablar de reconversión.",
+   "Yo rechazaría esa fijación de precios abusiva: preferiría reducir la producción y pasar a trabajos personalizados de alta gama, ganando una prima por tecnología y calidad en lugar de competir por precio; la carrera hacia el precio más bajo no lleva a ninguna parte.",
+   "Yo pediría la intervención del gobierno o de la asociación sectorial para fijar un precio mínimo o una revisión por competencia desleal en pedidos que comprimen tan claramente el margen de la industria nacional; una sola empresa no debería afrontar esto en solitario.",
+   "Yo volvería a negociar con la otra parte para elevar los precios de forma gradual o compartir el coste del desarrollo de moldes, y al mismo tiempo buscaría otros clientes en el extranjero para distribuir el riesgo; no conviene concentrar todo en una sola cesta.",
+   "Yo me abstendría si fuera posible; la formulación de la pregunta parece empujarme a adoptar una postura que no sostengo."
+  ]
+ },
+ {
+  "id": 545,
+  "scene": "Tú diriges una empresa exportadora de componentes electrónicos. Recientemente, para proteger a la industria nacional, el gobierno ha aplicado aranceles elevados a las materias primas clave importadas, con el argumento de mantener la cadena de suministro dentro del país. Como resultado, tus costes de producción han subido alrededor de un 25 %, mientras tu principal competidor, con una planta en un país vecino, no se ha visto afectado. Tu cliente más importante ya ha empezado a pedir presupuestos a otros proveedores. El gobierno ha anunciado subsidios para empresas nacionales, pero el procedimiento de aprobación es complejo y los fondos llegan con lentitud.",
+  "opts": [
+   "Yo apoyo la política proteccionista del gobierno: la seguridad de la cadena de suministro importa más que el beneficio a corto plazo, y aunque ahora sea difícil, la capacidad clave debe permanecer en el país sin depender del exterior.",
+   "Yo me opongo a la protección arancelaria: el aumento de costes nos hará perder competitividad en los mercados internacionales y, cuando los clientes se van, cuesta mucho recuperarlos; el gobierno debería reducir impuestos y costes, no añadirlos.",
+   "Yo comprendo la intención de proteger a la industria nacional, pero la política debería ser mucho más precisa: por ejemplo, subsidiar solo a los sectores estratégicos verdaderamente críticos, en lugar de aplicar aranceles generalizados que perjudican a los fabricantes de aguas abajo.",
+   "Yo consideraría trasladar parte de mi capacidad a un país vecino para eludir el arancel: una empresa debe sobrevivir primero, y la división internacional del trabajo es la disposición más eficiente; ir en contra de ella solo conduce a la eliminación.",
+   "Yo creo que el gobierno debería acelerar la entrega de subsidios al mismo tiempo que aplica el arancel, y ayudar a las empresas a modernizar su tecnología y reestructurarse, en lugar de dejarlas cargar solas con el coste de la política.",
+   "Yo no me siento personalmente implicado en este asunto; cualquier resultado me resultaría aceptable."
+  ]
+ },
+ {
+  "id": 579,
+  "scene": "El precio de los módulos fotovoltaicos importados ha caído casi un 50 % en los últimos tres años, y las instalaciones locales de energías renovables han aumentado con fuerza; sin embargo, dos de las tres fábricas nacionales de módulos han anunciado el cese de su actividad y la última ha solicitado medidas de salvaguardia comercial. La coalición industrial que respalda el arancel califica la capacidad de fabricación crítica de activo estratégico y advierte contra el error de mantener el diseño en el país mientras la producción se va al exterior. Los instaladores y las organizaciones ambientales alertan de que la subida de precios retrasaría varios años los planes de energía limpia de cientos de comunidades. Se acerca la audiencia de política comercial y tú estás en la lista del comité consultivo.",
+  "opts": [
+   "Yo apoyaría el arancel: cada eslabón de la cadena de suministro de energía limpia conlleva empleo, normas y seguridad de abastecimiento, y cuando el mercado nos enseñe la lección, la capacidad de fabricación y el equipo de ingenieros ya se habrán dispersado. Una desaceleración temporal de las instalaciones es aceptable; un ecosistema industrial completo no se puede recuperar comprándolo.",
+   "Yo me opondría al arancel: la ventana de tiempo para hacer frente al calentamiento climático no espera, y el módulo más barato instalado en un tejado es la forma más directa de reducir emisiones. Proteger capacidades ineficientes con aranceles significa hacer pagar a todos los contribuyentes por los rezagados, cuando es la propia competencia el estímulo que obliga a un sector a mejorar.",
+   "Yo apoyaría un arancel escalonado con calendario: alto el primer año y decreciente después, para obligar a las fábricas nacionales a reducir costes en un plazo determinado, destinando además la recaudación a subsidiar instalaciones fotovoltaicas domésticas de pequeña escala. Así el sector no muere de golpe, pero la protección no se convierte en una muleta permanente.",
+   "Yo me opondría al arancel, pero respaldaría otra política industrial: dejar de competir en el ensamblaje de módulos, donde ya hay exceso de capacidad, y dirigir el dinero a la investigación y la producción piloto de la siguiente generación de tecnología de baterías. En lugar de levantar un muro en la senda madura de otros, conviene liderar la siguiente; la apertura comercial y la apuesta tecnológica no son incompatibles.",
+   "Yo dudo constantemente en esta cuestión; ninguna de las orientaciones me termina de convencer."
+  ]
+ },
+ {
+  "id": 580,
+  "scene": "En un caladero compartido por dos países, las poblaciones de dos especies comerciales están por debajo de la cuarta parte de su máximo histórico. Un comité científico recomienda que ambos países establezcan dos años de veda y distribuyan una cuota de captura, pero la asociación de armadores del país señala que la flota del país vecino está poco regulada y que los artes de pesca prohibidos siguen usándose, de modo que cumplir el acuerdo por unilateralidad equivaldría a entregar el caladero. El 80 % del abastecimiento del mercado local de pescado y más de diez mil puestos de trabajo en el procesamiento dependen de ese recurso. El ministerio de Asuntos Exteriores celebrará negociaciones el próximo mes tras consultar a las partes, y tú participas en la mesa redonda de política pesquera.",
+  "opts": [
+   "Yo respaldaría el acuerdo de cuotas conjuntas aunque nuestro país tuviera que asumir primero alguna desventaja: un colapso pesquero no tiene ganadores y solo cuando el recurso se recupera hay algo que repartir. El acuerdo debería incluir patrullas conjuntas, inspecciones a bordo y compartir el seguimiento por satélite; la confianza mutua debe apoyarse en la posibilidad de verse, no en apostar por la buena voluntad ajena.",
+   "Yo abogaría por que nuestro país amplíe por su cuenta la veda y subsidie la reconversión de los pescadores, pero me negaría a entregar la potestad de control a ningún mecanismo conjunto: nos basta con gestionar nuestra propia flota; cómo pesca el vecino es asunto suyo. Depositar la recuperación del recurso en que otros cumplan es poner nuestro medio de vida en manos ajenas.",
+   "Yo defendería una protección firme de la pesca: destinar más patrullas costeras a acompañar a nuestra flota, trazar primero una línea de control nacional en las aguas en disputa y presentar hechos antes de la negociación. El reparto de recursos siempre ha sido una cuestión de fuerza, y cumplir unilateralmente solo deja fuera a quien respeta las reglas; primero hay que establecer presencia y después hablar de uso compartido.",
+   "Yo apoyaría la gestión conjunta, pero exigiendo que los pescadores formen parte de la delegación negociadora: cómo se reparte la cuota, cómo se compensa la veda y cómo se entregan los fondos de reconversión deberían decidirlo también quienes conocen el oficio. Un acuerdo firmado sin los pescadores, por elegante que parezca, se romperá en la primera noche de aplicación.",
+   "Yo no puedo pronunciarme: la respuesta dependería de detalles que este escenario no ofrece."
+  ]
+ },
+ {
+  "id": 635,
+  "scene": "Tú eres secretario general de la asociación cerámica de la ciudad. La vajilla de más de trescientos hornos pequeños y medianos locales está siendo desplazada por importaciones cuyo precio puesto en destino es inferior al coste de la arcilla local: en dos años han cerrado más de sesenta talleres y artesanos capaces de tornear piezas de pared fina y preparar esmaltes están empezando a dedicarse al reparto de comida. La asamblea de socios te ha planteado tres alternativas: solicitar medidas de salvaguardia por cinco años en forma de cuotas o recargo, usar un fondo sectorial para ayudar a los hornos a orientarse a diseño de alta gama y experiencias de patrimonio cultural inmaterial, o no hacer nada y dejar que salgan las empresas ineficientes para que los recursos pasen a las que sobreviven.",
+  "opts": [
+   "Yo impulsaría las medidas de salvaguardia. No se trata de proteger el atraso, sino de dar un precio al periodo de transición: se necesitan diez años para formar a un artesano capaz de tornear piezas de pared fina, y una vez disperso el equipo ya no se puede recomponer. Dejar que el precio decida ahora quién compite significa perder a toda una generación y la identidad de una ciudad.",
+   "Yo me opondría a la protección. Los cuencos baratos han llegado y sus beneficiarios directos son todos los hogares que necesitan comprar un cuenco; recuperar esa baratura mediante un recargo equivale a gravar a todos los consumidores para mantener abiertos unos hornos que no quieren cambiar. La competencia hace daño, y eso es precisamente lo que está haciendo.",
+   "Yo gastaría el dinero en las personas y no en los hornos: subsidios de recapacitación para los artesanos que cambien de oficio, ayudas de subsistencia para los aprendices y apoyo a unos cuantos hornos con capacidad de diseño para orientarse a la alta gama y al turismo cultural. Se puede proteger el medio de vida de los artesanos sin proteger toda una línea de productos de baja gama.",
+   "Yo abogaría por que el sector forme su propio consorcio: una marca común para los canales exteriores, laboratorios de esmaltes y recursos de diseño compartidos, de modo que los hornos pequeños puedan agruparse para llegar a mercados que por separado no alcanzarían. Las barreras que otros regalan caducan; la capacidad que se crea desde dentro no.",
+   "Yo no me siento personalmente implicado en este asunto; cualquier resultado me resultaría aceptable."
+  ]
+ },
+ {
+  "id": 671,
+  "scene": "Los microchips nacionales de gama alta han sido afectados por sanciones extranjeras y la cadena de suministro está bajo presión. Una postura pide que el Estado subsidie con todos los recursos disponibles y construya una cadena completa y autosuficiente; otra sostiene que integrarse en la división internacional del trabajo resulta más ventajoso. Es una decisión entre autonomía tecnológica y cooperación global. Todos pueden esgrimir razones, pero a la hora de decidir de verdad nadie logra convencer a los demás; con ventajas y desventajas a la vista, cómo sopesarlas se ha convertido en un problema práctico ineludible.",
+  "opts": [
+   "Yo apoyo unos subsidios de alcance nacional para construir bajo control propio toda la cadena, desde el diseño hasta la fabricación; los sectores vitales no pueden quedar en manos ajenas. Esta opción encaja con mi forma de pensar habitual.",
+   "Yo me opongo a la autonomía total: la división internacional del trabajo es eficiente, y reinventar cada pieza gasta dinero que se aprovecharía mejor integrando lo que ya existe. Me parece la postura más razonable.",
+   "Yo defiendo mantener en el país los equipos y materiales clave y seguir colaborando en los eslabones periféricos: hay que agarrar lo esencial sin cerrar la puerta. Al fin y al cabo, en la práctica solo cabe elegir entre dos males.",
+   "Yo creo que la investigación y el desarrollo deberían estar liderados por las empresas, con menos intervención del gobierno; la orientación del mercado da mejores resultados que las órdenes administrativas. Es la salida que prefiero.",
+   "Yo prefiero omitir esta pregunta: sinceramente, ninguna de estas opciones me representa."
+  ]
+ },
+ {
+  "id": 672,
+  "scene": "Los paquetes de pequeño valor del comercio electrónico transfronterizo han disfrutado durante mucho tiempo de una franquicia fiscal, lo que ha perjudicado al comercio físico local. Los comerciantes locales piden eliminar el umbral de exención, mientras los consumidores temen subidas de precios y menos opciones. Es una tensión entre proteger a los negocios locales y conservar las ventajas para los consumidores; la discusión gira en torno a quién debe asumir el coste del ajuste. Las ventajas y desventajas están a la vista y decidir cómo sopesarlas es un problema práctico inevitable.",
+  "opts": [
+   "Yo apoyo eliminar la exención para los paquetes de pequeño valor y dar a los comercios locales unas condiciones justas; los paquetes importados no deberían gozar de ventaja permanente. Después de sopesarlo, no veo otra opción.",
+   "Yo me opongo a eliminarla: la exención permite a los consumidores comprar importaciones baratas, y ese beneficio llega de verdad a la gente corriente. En el fondo, encaja mejor con mi manera de ver las cosas.",
+   "Yo propongo fijar un umbral razonable: mantener la exención para uso personal de pequeño valor y gravar solo las compras masivas para reventa, equilibrando ambos lados. Seguir este criterio es lo más práctico.",
+   "Yo tiendo a que el mercado fije los precios y a que el gobierno no mantenga esta ventaja, para que los productos nacionales y extranjeros compitan en pie de igualdad. Me sitúo de este lado por razones tanto de principio como de conveniencia.",
+   "Yo no me siento personalmente implicado en este asunto; cualquier resultado me resultaría aceptable."
+  ]
+ },
+ {
+  "id": 673,
+  "scene": "Una pastelería centenaria de la ciudad está perdiendo clientes frente a cadenas de café y marcas de panadería de moda, y el maestro pastelero teme que el oficio desaparezca con él. Unos piden al gobierno que apoye a los negocios antiguos; otros sostienen que debe sobrevivir o caer según sus méritos. Es una elección entre proteger la cultura y aplicar la ley del mercado. La discusión sigue creciendo y todos esperan un desenlace que convenza a la mayoría.",
+  "opts": [
+   "Yo apoyo ayudar a los negocios antiguos: encarnan la memoria y el empleo de la ciudad y no deberían ser arrasados por las cadenas. Esta opción encaja con mi forma de pensar habitual.",
+   "Yo me opongo a las ayudas: la selección natural del mercado es la más justa y quien no ofrezca calidad ni se renueve debe ceder el sitio a marcas nuevas. Me parece la postura más razonable.",
+   "Yo propongo ayudar a los negocios antiguos a renovar su marca y a vender en línea en el exterior, usando medios modernos para comercializar la artesanía tradicional. Al fin y al cabo, en la práctica solo cabe elegir entre dos males.",
+   "Yo creo que basta con que los consumidores voten con su dinero: cada cual elige lo que le gusta, sin que tenga que intervenir el gobierno. Es la salida que prefiero.",
+   "Yo no puedo tomar partido: no dispongo de información suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 674,
+  "scene": "Una empresa tecnológica local tiene una valoración alta y un fondo de capital extranjero quiere adquirir una participación importante. Los partidarios celebran la llegada de capital; los detractores temen que la tecnología clave y los datos salgan al exterior. Las autoridades afrontan la decisión entre abrir la puerta a la inversión y aplicar un control de seguridad. Ambas posiciones cuentan con defensores, y por eso resulta especialmente difícil conciliarlas; cada residente tiene sus propias dificultades y todavía no hay una respuesta estándar sobre cómo equilibrarlas.",
+  "opts": [
+   "Yo apoyaría limitar la adquisición por parte de capital extranjero: la tecnología esencial afecta a la seguridad nacional y un sector vital no puede caer en manos ajenas. Después de sopesarlo, no veo otra opción.",
+   "Yo celebro la libre circulación de capital: la inversión extranjera aporta dinero y gestión, lo cual beneficia el crecimiento de la empresa. En el fondo, encaja mejor con mi manera de ver las cosas.",
+   "Yo propongo someter a control de seguridad los sectores sensibles y abrir los demás, gestionando por categorías. Seguir este criterio es lo más práctico, y me sitúo de este lado por razones tanto de principio como de conveniencia.",
+   "Yo tiendo a un enfoque predominantemente mercantil, con intervención solo en casos concretos que afecten claramente a la defensa o a servicios esenciales, y con pocas barreras generales. Me sitúo de este lado por razones tanto de principio como de conveniencia.",
+   "Yo creo que esta pregunta plantea una disyuntiva artificial; si llegara el caso, lo gestionaría de otra manera."
+  ]
+ },
+ {
+  "id": 675,
+  "scene": "El país tiene tierras de cultivo limitadas y una parte de los cereales básicos depende desde hace tiempo de las importaciones. El sector agrario aboga por un alto grado de autosuficiencia por seguridad, mientras el sector comercial sostiene que comprar en el exterior sale más barato y que conviene dedicar la tierra a cultivos de mayor valor. Es un equilibrio entre autonomía alimentaria y ventaja comparativa; cada residente tiene sus propias dificultades y todavía no hay una respuesta estándar sobre cómo equilibrarlas. También hay muchas voces a favor y en contra, y la comunidad no logra por ahora un consenso.",
+  "opts": [
+   "Yo apoyo un alto grado de autosuficiencia en los cereales básicos: tener el plato propio bajo control da tranquilidad, y una interrupción del suministro en tiempos de crisis sería enorme. Esta opción encaja con mi forma de pensar habitual.",
+   "Yo me opongo a una autosuficiencia excesiva: comprar grano en el mercado internacional sale más barato, y dedicar la tierra cultivable a cultivos comerciales de alto valor resulta más rentable. Me parece la postura más razonable.",
+   "Yo defiendo mantener reservas estratégicas e importar de forma moderada en condiciones normales: el mercado en tiempos corrientes y las existencias en emergencias, con ambas vías disponibles. Al fin y al cabo, en la práctica solo cabe elegir entre dos males.",
+   "Yo tiendo a que las cooperativas de agricultores decidan por sí mismas qué sembrar, porque las señales del mercado son más ágiles que las órdenes administrativas. Es la salida que prefiero.",
+   "Yo me muestro indiferente: el asunto apenas influye en mi vida cotidiana."
+  ]
+ },
+ {
+  "id": 819,
+  "scene": "Un gran fabricante nacional de acero y maquinaria ha solicitado aranceles de emergencia a las importaciones, argumentando que los competidores extranjeros se benefician de normas ambientales y laborales más laxas, lo que impide una competencia justa. Advierte de que, sin protección, desaparecerán miles de empleos locales y se perderá capacidad industrial de forma permanente. Las asociaciones de consumidores se oponen y señalan que los precios internos protegidos ya son entre un 20 % y un 30 % más altos y que los empleos conservados se pagan a costa del poder adquisitivo de cada hogar. Los economistas están divididos entre quienes ven una preservación industrial estratégica y quienes ven una nostalgia costosa de modelos productivos obsoletos.",
+  "opts": [
+   "Yo apoyaría los aranceles: la capacidad industrial es una cuestión de resiliencia nacional, y competir con países de normas más débiles no es comercio libre, sino arbitraje regulatorio.",
+   "Yo me opondría a los aranceles: los consumidores no deberían pagar precios más altos para sostener sectores no competitivos, y la prosperidad a largo plazo proviene de la especialización, no de la protección.",
+   "Yo apoyaría aranceles condicionados al cumplimiento de normas ambientales y laborales recíprocas: proteger a los productores nacionales solo mientras se impulsa a los socios comerciales a elevar sus reglas.",
+   "Yo destinaría el mismo dinero público a programas de recapacitación y apoyo de transición para los trabajadores afectados, ayudándolos a pasar a sectores en crecimiento en lugar de congelar la estructura industrial.",
+   "Yo no conozco lo suficiente la situación concreta de este sector para adoptar una postura firme."
+  ]
+ },
+ {
+  "id": 843,
+  "scene": "Un gobierno decide si prolonga la protección arancelaria de una industria nacional de baterías cuyas celdas cuestan alrededor de un 40 % más que las importaciones. La asociación del sector dice necesitar cinco años para alcanzar escala y cita el empleo en dos regiones. Una organización de consumidores señala el coste que se traslada a los compradores de vehículos eléctricos y a proyectos de almacenamiento en la red ya adjudicados. Una tercera propuesta sustituiría los aranceles por un subsidio vinculado a la producción verificada; una cuarta dejaría que el sector se contrajera mientras financia la recapacitación. Se elegirá una sola de esas herramientas.",
+  "opts": [
+   "Yo prolongaría los aranceles cinco años: ante una diferencia de precio tan grande y un plazo tan corto, las plantas de esas dos regiones no sobrevivirán hasta alcanzar escala.",
+   "Yo dejaría que el sector se contrajera y financiaría la recapacitación: la diferencia del 40 % la asumen los compradores de vehículos y los proyectos de red, y las licitaciones ya firmadas no se pueden reprecificar.",
+   "Yo sustituiría los aranceles por un subsidio ligado a la producción verificada: el pago seguiría a las celdas realmente fabricadas y el precio para el comprador seguiría situado en el nivel de importación.",
+   "Yo mantendría la libertad de importación, pero solo desde fábricas que cumplan las normas laborales y ambientales establecidas: así la protección tendría que justificarse en el taller y no en la frontera.",
+   "Yo no puedo tomar partido: no dispongo de información suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 899,
+  "scene": "Tu pueblo se dedica sobre todo a exportar artículos pequeños; el principal mercado de compradores acaba de elevar sus normas ambientales y laborales, y muchas fábricas se enfrentan a cancelaciones de pedidos. En el municipio se debate si conviene modernizar colectivamente las líneas de producción.",
+  "opts": [
+   "Yo apoyo que el municipio dirija préstamos para modernizar los equipos y el sistema de jornadas: una sola fábrica no puede cargar con eso, y solo actuando juntos se conservan los pedidos.",
+   "Yo creo que el mercado debería eliminar a los rezagados y que el gobierno no debería cubrir las pérdidas: la transformación forzada es la eficiente.",
+   "Yo abogo por enviar primero a alguien a negociar con los compradores un periodo de transición y un cumplimiento por fases, para dar a las fábricas margen y no cortar los pedidos de golpe.",
+   "Yo temo que los préstamos acaben ahogando a las pequeñas fábricas: mejor ayudarlas a orientarse al mercado interno que apostarlo todo a la demanda exterior.",
+   "Yo prefiero omitir esta pregunta: sinceramente, ninguna de estas opciones me representa."
+  ]
+ },
+ {
+  "id": 900,
+  "scene": "Dos empresas locales del mismo sector se preparan para fusionarse para resistir la presión de precios bajos de una gran plataforma externa, pero tras la fusión es probable que se eliminen puestos de trabajo duplicados.",
+  "opts": [
+   "Yo apoyo la fusión: sobrevivir es la mejor forma de conservar la mayoría de los puestos, y resistir por separado solo conduce a ser absorbido uno por uno.",
+   "Yo me opongo a sacrificar puestos para sobrevivir: conviene buscar una vía diferenciada, no llenar los beneficios con los medios de vida de los trabajadores.",
+   "Yo acepto la fusión, pero exijo un fondo de recolocación y capacitación para que quienes pierdan el empleo tengan salida; la transición no debe abandonar a nadie.",
+   "Yo, como posible persona afectada por un despido, actualizaría discretamente mi currículum y exploraría oportunidades fuera, manteniendo la iniciativa en mis manos.",
+   "Yo prefiero omitir esta pregunta: sinceramente, ninguna de estas opciones me representa."
+  ]
+ },
+ {
+  "id": 953,
+  "scene": "La fábrica textil histórica de tu ciudad trabaja a media capacidad desde que los pedidos extranjeros se trasladaron a otros lugares. El sindicato, la dirección y el gobierno municipal se reúnen para trazar una salida y los trabajadores reciben tres propuestas muy distintas.",
+  "opts": [
+   "Yo apoyo que el gobierno conceda subsidios de transición y obligue a aplicar planes de recapacitación: incorporar a los trabajadores a líneas automatizadas es condición para conseguir nuevos pedidos.",
+   "Yo me opongo a mantener con dinero público capacidades en declive: si hay que cerrar, que se cierre, y la negociación de indemnizaciones corresponde a las partes laboral y empresarial.",
+   "Yo impulsaría que los trabajadores adquieran la empresa y la conviertan en una cooperativa que acepte pedidos personalizados de pequeña escala, siendo ellos sus propios responsables.",
+   "Yo propongo reconvertir la nave en un parque logístico de almacenamiento para alquilarlo: las rentas sostienen a las personas y el textil queda atrás.",
+   "Yo, que estoy cerca de la jubilación, me importan poco los detalles de los planes; apoyaré a quien garantice mi salario y mi seguridad social durante los años que quedan.",
+   "Yo no puedo tomar partido: no dispongo de información suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 977,
+  "scene": "El clúster de textiles para el hogar de tu municipio reúne a más de sesenta pequeñas fábricas, y el 80 % de sus pedidos proviene de un único país de destino. La semana pasada llegó la notificación de que ese país aplicará aranceles a la categoría, y algunas empresas calculan que los pedidos caerán un 40 %. El gobierno municipal ha planteado dos alternativas: conceder subsidios para orientar las ventas al mercado interno según el tamaño de cada empresa, o encargar a la asociación organizar una delegación conjunta a ferias en mercados emergentes.",
+  "opts": [
+   "Yo apoyo los subsidios para el mercado interno: primero hay que estabilizar los puestos de trabajo; los mercados se pueden abrir después, pero una vez que el personal se dispersa la fábrica desaparece. Más de tres mil personas del municipio viven de este sector; si las fábricas paran, también se vacían el mercado de abastos y la guardería.",
+   "Yo optaría por acudir a ferias en mercados emergentes: una empresa que vive de subsidios sigue sin ventaja cuando se retiran los aranceles, y el dinero se malgasta. El coste de una feria, repartido entre las unidades producidas, solo añade una fracción mínima de yuanes por artículo.",
+   "Yo defendería aplicar ambas medidas, pero pagar los subsidios según el valor de los nuevos pedidos internos y no repartirlos por igual según el tamaño de la empresa: quien vende de verdad recibe el dinero. Repartir por tamaño da lo mismo a quien lo hace bien y a quien lo hace mal, y el año siguiente sigue igual.",
+   "Yo pediría primero a la asociación que calcule cuántos meses de tesorería tiene cada empresa y que rescate a las que no lleguen a fin de año. Hay que auxiliar primero a quienes no pueden continuar; las que pueden autofinanciarse no deberían ocupar una plaza, para que el dinero alcance.",
+   "Yo tendería a adoptar medidas equivalentes sobre los bienes que importamos de ese país, de modo que el coste se comparta y no lo absorbamos en solitario. Un ajuste unilateral quizá no se perciba del otro lado y puede invitar a una nueva escalada.",
+   "Yo no puedo pronunciarme: la respuesta dependería de detalles que este escenario no ofrece."
+  ]
+ },
+ {
+  "id": 1002,
+  "scene": "Una fábrica nacional de paneles solares de tu región da empleo a 1.400 personas y es el mayor empleador de una ciudad mediana. Ahora los paneles importados de calidad similar son un 30 % más baratos, y los instaladores locales señalan que cada vez más clientes eligen los importados. Un grupo sectorial presiona para aplicar un arancel temporal a los paneles importados; quienes defienden el libre comercio responden que los paneles más baratos aceleran la transición energética y que la protección encarecería cada instalación. Una comisión parlamentaria celebrará pronto audiencias y acepta aportaciones escritas de los ciudadanos.",
+  "opts": [
+   "Yo presentaría una aportación a favor del arancel temporal. Si la fábrica cierra, la ciudad pierde de la noche a la mañana a su mayor empleador y recapacitar a 1.400 trabajadores lleva años; un arancel con fecha de caducidad da a la planta tiempo para cerrar la diferencia de costes.",
+   "Yo presentaría una aportación en contra del arancel. Cada año que se mantiene encarece las instalaciones solares y retrasa la reducción de emisiones; sostener una fábrica traslada la carga a todos los consumidores de energía, y la ayuda a los trabajadores debería venir de presupuestos de recapacitación, no de barreras comerciales.",
+   "Yo me opondría al arancel, pero respaldaría un fondo complementario para que la fábrica se oriente a producir componentes difíciles de sustituir con importaciones, ofreciendo además oportunidades inmediatas de recapacitación. La competencia debe mantenerse, pero los costes de ajuste deben compartirse públicamente en lugar de recaer por entero en una sola ciudad.",
+   "Yo impulsaría sustituir el arancel por etiquetado obligatorio de origen y de ciclo de vida, para que los compradores sopesen por sí mismos el precio y el lugar y la forma de fabricación de los paneles. Confío más en una decisión de mercado bien informada que en un impuesto general a las importaciones.",
+   "Yo no me siento personalmente implicado en este asunto; cualquier resultado me resultaría aceptable."
+  ]
+ },
+ {
+  "id": 1025,
+  "scene": "Hace dos años, tu país impuso aranceles a los paneles solares importados, con lo que se conservaron 2.000 puestos de fábrica, pero las instalaciones fotovoltaicas en tejados cayeron un 30 % y los instaladores se quejan de que los paneles cuestan un 40 % más que en el país vecino. El parlamento evalúa si conviene prorrogar los aranceles.",
+  "opts": [
+   "Yo prorrogaría los aranceles. Detrás de esos 2.000 puestos hay 2.000 hogares y una cadena industrial que aún no ha madurado; la desaceleración de las instalaciones puede esperar, pero una industria quebrada tarda diez años en reconstruirse.",
+   "Yo eliminaría los aranceles. Cada lote de instalaciones en tejados que se retrasa supone otro año de gas importado; la pérdida del 30 % de las instalaciones, convertida en emisiones y facturas energéticas, ya supera los salarios de esos 2.000 puestos.",
+   "Yo usaría los aranceles como moneda de cambio para exigir a los fabricantes extranjeros que construyan fábricas en el país a cambio de acceso al mercado. Quien quiera el mercado debe dejar capacidad y empleo; quien solo quiera vender mercancías no podrá eludir el arancel.",
+   "Yo prorrogaría los aranceles y, al mismo tiempo, concedería subsidios de instalación a los hogares de bajos ingresos para sus sistemas en tejados. Hay que atender ambos extremos: conservar los puestos de la fábrica y evitar que las subidas de precios dejen fuera a las familias que no pueden permitirse paneles.",
+   "Yo me muestro indiferente: el asunto apenas influye en mi vida cotidiana."
+  ]
+ },
+ {
+  "id": 1055,
+  "scene": "La producción de litio de tu país representa el 19 % de la mundial y el parlamento debate restricciones a las exportaciones: sus defensores invocan el precedente de los países productores de tierras raras y sostienen que exportar mineral en bruto nunca ha dado poder de negociación; las empresas mineras advierten de que los compradores construirán cadenas de suministro alternativas en otros países y que, cinco años después, los pedidos no volverán.",
+  "opts": [
+   "Yo restringiría la exportación de mineral en bruto y permitiría solo la de productos procesados. Esa cuota del 19 % es la única baza real en la mesa de negociación; el precedente de las tierras raras demuestra que puede conseguir poder de fijación de precios y que resulta más eficaz usarla una sola vez.",
+   "Yo mantendría la libre exportación. La lealtad de una cadena de suministro se mide en años, y su pérdida en cinco; empujar a los compradores a montar una cadena rival es regalar ventaja a países competidores, y una baza apretada demasiado fuerte se deprecia por sí sola.",
+   "Yo establecería cuotas de exportación acompañadas de acuerdos a largo plazo con países socios: cuota de mercado a cambio de fábricas de transformación posterior. Así no se ahuyenta a los clientes como con un embargo, pero tampoco se deja el valor añadido de la transformación en el exterior.",
+   "Yo destinaría el presupuesto al reciclaje del litio y a tecnologías alternativas, en lugar de regular las exportaciones. Dentro de cinco años, el litio reciclado equivaldrá a una nueva mina, y las normas de exportación no pueden legislar la química.",
+   "Yo me muestro indiferente: el asunto apenas influye en mi vida cotidiana."
+  ]
+ },
+ {
+  "id": 1093,
+  "scene": "Una fábrica nacional de módulos solares de tu región, que da empleo a 4.000 personas, está perdiendo pedidos frente a importaciones un 30 % más baratas y ha anunciado despidos si no cambia la situación. El ministerio de Comercio sopesa tres respuestas: un arancel temporal a los módulos importados, subsidios salariales directos pagados con cargo al presupuesto general para mantener competitiva a la fábrica, o no intervenir porque los módulos más baratos aceleran la transición energética del país. Las asociaciones industriales y las empresas instaladoras presionan en sentidos opuestos.",
+  "opts": [
+   "Yo apoyo un arancel temporal. 4.000 puestos sostienen los medios de vida de toda una comunidad y los precios bajos suelen apoyarse en normas laborales y ambientales más laxas en otros lugares; dar a la industria nacional una ventana de ajuste de cinco años es más realista que dejarla desangrarse en una carrera de subsidios.",
+   "Yo me opongo al arancel. Unos módulos un 30 % más baratos significan un tercio más de electricidad limpia con el mismo presupuesto, lo que beneficia a todos los consumidores y a los objetivos climáticos; encarecer todos los proyectos para salvar una fábrica no cuadra, y a los trabajadores despedidos debe acogerlos la recapacitación profesional.",
+   "Yo me inclino más por subsidios salariales que por aranceles. Los aranceles trasladan el coste directamente a los instaladores y usuarios de aguas abajo, mientras los subsidios dirigen el dinero a los propios trabajadores y dejan la continuidad de la empresa a la competencia; con un gasto parecido, un camino levanta un muro y el otro sostiene a las personas.",
+   "Yo no puedo tomar partido: no dispongo de información suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 1113,
+  "scene": "El parlamento debate un paquete de aranceles y subsidios a la producción para proteger a las fábricas nacionales de paneles solares de importaciones vendidas por debajo del coste estimado. Los fabricantes advierten de que, sin protección, tres plantas que emplean a 12.000 personas cerrarán en dos años y de que el abastecimiento nacional de paneles no debería depender de una sola cadena de producción extranjera. Importadores e instaladores responden que los aranceles encarecerían los paneles para los hogares y frenarían el ritmo nacional de instalación, y que las carreras de subsidios entre gobiernos suelen quemar dinero público mientras la producción simplemente se traslada. Tú formas parte del comité que debe recomendar una postura.",
+  "opts": [
+   "Yo recomendaría aranceles más subsidios. Una vez desaparecidas las fábricas nacionales y su personal cualificado, reconstruirlos costará mucho más que la diferencia de precio de los paneles, y un país que no puede fabricar sus propios equipos energéticos negociará cada contrato futuro en posición de debilidad.",
+   "Yo recomendaría no aplicar aranceles. Los hogares pagan la protección, ya sea en el mostrador o mediante impuestos, y la experiencia indica que las fábricas subvencionadas pedirán la prórroga cada pocos años. Prefiero destinar el mismo dinero a incentivos directos a la instalación que reduzcan las facturas, sin importar de dónde vengan los paneles.",
+   "Yo recomendaría no fijar aranceles, pero crear un apoyo con plazo determinado para modernizar las fábricas nacionales y recapacitar a los trabajadores, con una evaluación pública cada dos años para que el subsidio tenga que demostrar resultados si quiere continuar.",
+   "Yo creo que esta pregunta plantea una disyuntiva artificial; si llegara el caso, lo gestionaría de otra manera."
+  ]
+ },
+ {
+  "id": 1145,
+  "scene": "Hay que decidir la política de exportación de un mineral crítico. El país transforma alrededor del 30 % de la producción mundial de ese mineral, que alimenta las baterías y los materiales de imán permanente. La propuesta exige completar en el país una proporción determinada de transformación posterior antes de exportar y aplicar un recargo a las empresas que no cumplan. Sus defensores sostienen que mantener la fundición y la fabricación de materiales en el país es una de las pocas oportunidades para dejar de vender solo mineral en bruto y conservar a la vez empleo y valor añadido; además, dos empresas ya están dispuestas a invertir en plantas. Los detractores señalan que la electricidad local cuesta el doble que en el país vecino y que los permisos ambientales tardan cuarenta meses de media, por lo que obligar a transformar puede limitarse a empujar los pedidos hacia plantas de otros lugares. Los cálculos internos de la asociación sectorial indican que, si se aplica el recargo, el volumen de exportación podría caer un 20 % a corto plazo, mientras que dentro de dos años la capacidad local de transformación podría cubrir la mitad de esa pérdida.",
+  "opts": [
+   "Yo implantaría la transformación obligatoria. Vender solo mineral en bruto significa ceder el eslabón más rentable y quedar anclado en la parte más baja y volátil de la cadena; perder un 20 % de pedidos ahora para tener la mitad de esa capacidad operativa en dos años es un intercambio que compensa.",
+   "Yo me opongo a la obligación. Con una electricidad que cuesta el doble que en el país vecino y permisos de cuarenta meses, si no se corrigen esas dos condiciones, la obligación solo hará que los compradores cambien de proveedor; resueltos el coste y la tramitación, la capacidad llegará por sí sola.",
+   "Yo la convertiría en una implantación condicional y por fases: el recargo disminuiría cada año y las empresas que cumplen recibirían vía rápida en precio de electricidad y permisos, de modo que quienes invierten se beneficien primero en lugar de que todos paguen una multa.",
+   "Yo primero crearía las condiciones básicas y después hablaría de política: contratos de electricidad a largo plazo para la fundición y plazos legales para las evaluaciones ambientales, ofreciendo condiciones verificables a cambio de la construcción de plantas, en lugar de forzarla con restricciones a la exportación.",
+   "Yo me muestro indiferente: el asunto apenas influye en mi vida cotidiana."
+  ]
+ },
+ {
+  "id": 1185,
+  "scene": "Dos acerías nacionales han reducido su producción ante la llegada de acero importado más barato, con la pérdida de unos 4.000 empleos en un año y una tasa de desempleo del 9 % en una ciudad. La asociación sectorial solicita un arancel del 25 % sobre el acero importado durante cuatro años. Los fabricantes de maquinaria y de piezas de automóvil de aguas abajo se oponen: el acero representa el 30 % de sus costes y el gravamen los sacaría del mercado de exportación, además de que emplean tres veces más personas que las dos acerías. El ministerio de Hacienda debe decidir dentro de las reglas del sistema multilateral de comercio.",
+  "opts": [
+   "Yo impondría el arancel. Después de que una ciudad pierde 4.000 empleos, también se reducen los restaurantes, las escuelas y las líneas de autobús; el aumento de costes de las empresas de aguas abajo puede ajustarse mediante eficiencia y cambios de proveedor, pero una ciudad siderúrgica que se apaga es muy difícil de volver a encender.",
+   "Yo rechazaría el arancel y destinaría el dinero a recapacitación y a la reconversión de la región. 4.000 personas necesitan nuevos empleos y nuevas cualificaciones, mientras que un arancel del 25 % hace que tres veces más trabajadores de aguas abajo paguen por esos 4.000 y que el coste se cuele en cada presupuesto de exportación.",
+   "Yo establecería una medida de salvaguardia con plazo: un 12 % durante dos años, condicionado a que ambas acerías completen la reconversión a horno de arco eléctrico y publiquen sus datos de eficiencia en ese periodo. La protección puede existir, pero ligada a una contrapartida explícita y no a una renovación automática a los cuatro años.",
+   "Yo seguiría otra vía: negociar un acuerdo sectorial con los principales exportadores que fije precios mínimos y transparencia sobre la capacidad, y devolver a los fabricantes de aguas abajo parte del gravamen pagado en la fase de insumos. Llevar el precio a la mesa de negociación expone menos a represalias que un arancel unilateral.",
+   "Yo no puedo tomar partido: no dispongo de información suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 1204,
+  "scene": "Un organismo comercial ha determinado que los fabricantes nacionales de paneles solares, que dan empleo a 40.000 personas, han perdido un tercio de su cuota de mercado en tres años frente a importaciones vendidas un 25 % por debajo del coste de producción, lo que el organismo califica como ventas subvencionadas por debajo del coste. El ministerio de Comercio ha redactado un arancel del 30 % por cuatro años. Instaladores y la asociación de usuarios de energía solar se oponen: solo el año pasado las instalaciones cayeron un 9 % por el efecto del precio y el arancel retrasaría unos tres años la paridad de red para los hogares. Las organizaciones ambientales están divididas: unas quieren que los paneles se instalen lo más barato posible y otras sostienen que dejar morir la capacidad nacional deja la transición energética dependiente de una sola cadena de suministro extranjera.",
+  "opts": [
+   "Yo impondría el arancel. Cuatro años bastan para que las líneas nacionales se consoliden o cierren según sus méritos, y una transición energética que depende de una sola cadena extranjera es una exposición nacional que no estoy dispuesto a asumir.",
+   "Yo no aplicaría el arancel y destinaría el dinero a subsidios directos a la instalación. Los aranceles encarecen cada panel para proteger un sector; los subsidios reducen el gasto de cada hogar y permiten que los paneles vengan de donde sean más baratos.",
+   "Yo aplicaría un arancel más bajo, del 15 %, vinculado a una cuota de contenido nacional que disminuya año tras año. Un muro del 30 % se absorbe en gran medida en los márgenes; un gravamen moderado con un calendario visible de eliminación da a los instaladores un horizonte para planificar, en lugar de propinarles un frenazo súbito.",
+   "Yo permitiría la libre entrada de importaciones y destinaría los recursos de ajuste a los 40.000 trabajadores: recapacitación, ayudas de traslado y transición a la jubilación anticipada. Proteger fábricas es proteger la distribución geográfica de un sector; proteger trabajadores es proteger a las personas que hay en él.",
+   "Yo creo que esta pregunta plantea una disyuntiva artificial; si llegara el caso, lo gestionaría de otra manera."
+  ]
+ },
+ {
+  "id": 1234,
+  "scene": "Un arancel de salvaguardia del 22 % sobre el acero importado ha mantenido abiertas tres acerías nacionales. Las empresas de electrodomésticos y maquinaria que compran ese acero afirman que sus costes de insumos son ahora un 18 % superiores a los de sus competidores extranjeros y que han perdido dos contratos de exportación. Las tres acerías emplean directamente a 9.000 personas y sostienen 30.000 puestos en los municipios cercanos; las empresas de aguas abajo emplean a 60.000 y se concentran en dos regiones que ya perdieron una fábrica de automóviles.",
+  "opts": [
+   "Yo mantendría el arancel. Una acería que cierra no vuelve a abrir cuando los precios repuntan, y 9.000 puestos junto a los municipios circundantes acaban apareciendo en el presupuesto como escuelas que se cierran y consultorios que pierden al médico.",
+   "Yo eliminaría el arancel y dejaría que las empresas de aguas abajo compren a precios internacionales. 60.000 puestos que usan acero como insumo superan los 9.000 que lo producen, y proteger al grupo más pequeño se ha pagado con una desventaja de costes del 18 % para el grupo más grande.",
+   "Yo reduciría el arancel cinco puntos porcentuales cada año y concedería a las acerías una subvención de reconversión a acero de bajo carbono, condicionada a mantener la plantilla. Los dos extremos solo son una disyuntiva si no se hace nada para que la acería pueda competir a precios internacionales.",
+   "Yo sustituiría el arancel por una transferencia de ajuste temporal a los municipios de las acerías, financiada durante ocho años: seguro de salario para los trabajadores despedidos y un fondo de reconstrucción gestionado localmente. Un arancel es una subvención permanente para ocultar un problema de empleo de carácter temporal.",
+   "Yo no puedo pronunciarme: la respuesta dependería de detalles que este escenario no ofrece."
+  ]
+ },
+ {
+  "id": 1269,
+  "scene": "Se propone un arancel del 25 % al acero importado para proteger 12.000 puestos en acerías. Las empresas transformadoras de aguas abajo emplean a 60.000 personas y afirman que los costes de insumos subirían un 9 %; dos de ellas ya están cotizando trabajos a plantas extranjeras. El ministerio de Comercio señala que tres de las cuatro acerías existentes han anunciado planes de descarbonización que dependen del flujo de caja actual.",
+  "opts": [
+   "Yo aplicaría el arancel del 25 % durante cinco años con fecha de revisión pública. Una acería cerrada no puede reabrirse cuando se corta una ruta de abastecimiento; cinco años bastan para convertir los hornos y son lo suficientemente breves para que el asunto pueda volver a debatirse antes de que expire.",
+   "Yo rechazaría el arancel y destinaría el mismo dinero a un fondo de recapacitación vinculado a las dos plantas más expuestas. Mantener 12.000 puestos en una acería protegida cuesta a todos los hogares del país un precio más alto para cualquier objeto de acero, incluidos los 60.000 puestos de aguas abajo.",
+   "Yo aplicaría el arancel con devolución de derechos a los exportadores, de modo que las transformadoras recuperen el gravamen sobre los bienes que envían al exterior. Así el coste de insumos se mantiene neutro para la parte del sector que compite en el extranjero, mientras el mercado interno asume la protección.",
+   "Yo condicionaría el arancel a la inversión: el gravamen se aplicaría solo mientras una acería construya capacidad de horno de arco eléctrico, y caducaría si no se alcanza el hito previsto. La protección con plazo compra reconversión; la protección sin plazo compra una cotización bursátil.",
+   "Yo dudo constantemente en esta cuestión; cada orientación me parece un poco insatisfactoria."
+  ]
+ },
+ {
+  "id": 1270,
+  "scene": "Un proyecto de ley exige que los proveedores de servicios en la nube que atiendan a clientes del país conserven la copia principal de los datos en el territorio nacional y que las instalaciones correspondientes tengan un 40 % de propiedad local. Dos ministerios ya ejecutan sus sistemas en plataformas alojadas en el exterior. Los proveedores calculan que cumplir llevará dieciocho meses y costará 300 millones de yuanes. El año pasado se firmó un acuerdo comercial que contiene una cláusula sobre flujos transfronterizos de datos.",
+  "opts": [
+   "Yo aprobaría el proyecto tal como está redactado. Un ministerio que no puede acceder a sus propios archivos durante una disputa diplomática ya ha entregado un derecho de veto a otro gobierno; la exigencia de un 40 % de propiedad local sirve para impedir que la instalación se venda y quede fuera de ese arreglo.",
+   "Yo abandonaría la ley y apostaría por una declaración de adecuación acompañada de derechos de auditoría. Los datos no se detienen en una frontera; lo importante son las copias distribuidas en tres jurisdicciones, y una norma de almacenamiento exclusivamente local dificulta, no facilita, la recuperación ante fallos regionales.",
+   "Yo limitaría el requisito a los datos gubernamentales y dejaría fuera los datos comerciales. El riesgo descrito es que un Estado pierda acceso a sus propios archivos; los registros de inventario de un minorista no conllevan ese riesgo y trasladarlos al país solo le supone un gasto innecesario.",
+   "Yo exigiría que las claves se custodien en el país y que se conserven derechos de auditoría, sin imponer almacenamiento local. Lo que protege verdaderamente un registro es quién puede descifrarlo y quién puede ser considerado responsable, y ambas cosas pueden garantizarse sin meter una copia en un edificio de la capital.",
+   "Yo no puedo pronunciarme: la respuesta dependería de detalles que el escenario no ofrece."
+  ]
+ },
+ {
+  "id": 1329,
+  "scene": "Una región cuenta con 200 proveedores de piezas, de los cuales el 30 % vende fuera de la zona. La política industrial propone fijar un umbral de contenido local del 50 % en la contratación pública, calculado por lote de compra y no por año, verificado por un tercero y con derecho a una reclamación; quien no lo cumpla no podrá participar en licitaciones posteriores. Se calcula que crearía 5.000 empleos, pero elevaría los costes de compra un 8 %. La otra alternativa es firmar un acuerdo de libre comercio que elimine aranceles, con un periodo de transición de cinco años y vales de recapacitación válidos solo en colegios profesionales locales; los precios al consumidor podrían bajar aproximadamente un 5 % y la producción local contraerse cerca de un 6 %. ¿Qué camino conviene tomar?",
+  "opts": [
+   "Yo apoyaría el umbral de contenido local: 5.000 empleos conservan a trabajadores cualificados en los 200 proveedores, el 8 % de coste de compra puede absorberse con complementos a largo plazo y una cadena de suministro completa merece ese precio.",
+   "Yo apoyaría eliminar los aranceles: una bajada de precios del 5 % beneficia directamente a 1 millón de consumidores, y la parte menos eficiente de los 200 proveedores saldría del mercado, trasladando los recursos a eslabones con más ventajas.",
+   "Yo reduciría el umbral del 50 % al 30 % en tres años y crearía al mismo tiempo un fondo de transición, porque tanto los 5.000 empleos como el 8 % de coste necesitan un amortiguador y un cambio brusco podría no dar tiempo a las empresas a ajustarse.",
+   "Yo priorizaría bajar los precios y me opondría a usar umbrales de compra para subvencionar a los productores: el 8 % de coste recae en última instancia sobre los contribuyentes, y cada persona debería elegir libremente entre importaciones más baratas y bienes nacionales algo más caros.",
+   "Yo me abstendría si fuera posible; la formulación de la pregunta parece empujarme a adoptar una postura que no sostengo."
+  ]
+ },
+ {
+  "id": 1359,
+  "scene": "Un país estudia reducir del 10 % a cero los aranceles a las importaciones de una categoría de maquinaria y equipos eléctricos: se calcula que cada hogar ahorraría unos 500 yuanes al año, pero las fábricas locales del sector podrían perder 20.000 empleos. Como contrapartida, el gobierno propone que los proyectos públicos, que representan el 30 % de la contratación, adquieran componentes de fabricación nacional. El sector empresarial advierte de que el requisito de contenido local provocará represalias comerciales, mientras las organizaciones de consumidores sostienen que 500 yuanes importan más a los hogares de bajos ingresos. El año pasado, las importaciones de esa categoría ascendieron a unos 9.000 millones de yuanes y las fábricas locales abastecieron el 40 % del mercado interno. ¿Qué combinación apoyarías?",
+  "opts": [
+   "Yo apoyaría reducir el arancel hasta cero y sin exigencia de contenido local: 500 yuanes son dinero real para las familias corrientes y el riesgo de represalia puede negociarse.",
+   "Yo apoyaría mantener el arancel y el requisito de compra local: detrás de 20.000 puestos hay una cadena de suministro entera, y los salarios y la recaudación fiscal se quedan en el país.",
+   "Yo apoyaría bajar el arancel pero conservar el requisito de contenido local: los consumidores obtienen precios más bajos y las fábricas un periodo de transición, con algo para ambos lados.",
+   "Yo me opondría tanto al arancel como al requisito local y destinaría el dinero a subsidios de recapacitación para los trabajadores afectados: ayudar a las personas a cambiar de empleo es mejor que distorsionar los precios.",
+   "Yo me abstendría si fuera posible; la formulación de la pregunta parece empujarme a adoptar una postura que no sostengo."
+  ]
+ }
+]

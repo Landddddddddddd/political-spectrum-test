@@ -1,0 +1,501 @@
+[
+ {
+  "id": 41,
+  "scene": "In deiner Region steht eine alteingesessene Fabrik unter dem Druck billiger Importe: Die Aufträge gehen stark zurück und das Werk steht vor der Schließung, wodurch Tausende Beschäftigte arbeitslos werden könnten. Es gibt Befürworter des Protektionismus und solche, die den Markt entscheiden lassen wollen. Du stehst vor dem Konflikt zwischen Industrieschutz und Marktauslese.",
+  "opts": [
+   "Ich würde dafür eintreten, dass die Regierung Zölle erhebt, um der heimischen Industrie eine Atempause zu verschaffen; ich kann nicht tatenlos zusehen, wie Beschäftigte arbeitslos werden.",
+   "Ich würde den Wettbewerb entfesseln und das Werk zur Modernisierung zwingen; Protektionismus fördert nur die Trägheit, und der Druck zeigt, dass das Produkt überarbeitet werden muss.",
+   "Ich würde Subventionen für die Umstellung gewähren statt rückwärtsgewandter Strukturen erhalten: eine Anschubhilfe, danach muss das Unternehmen aus eigener Kraft bestehen.",
+   "Ich würde die Schließung zulassen und eine Umverteilung der Ressourcen befürworten; der Markt scheidet ineffiziente Kapazitäten aus – ein kurzer, scharfer Einschnitt ist besser als ein langer, schleichender.",
+   "Ich würde zwischen den Positionen hin- und herschwanken; keine Richtung erscheint mir wirklich überzeugend."
+  ]
+ },
+ {
+  "id": 42,
+  "scene": "Bei Beschaffung und Ansiedlung von Unternehmen stellst du dir die Frage, ob kleine einheimische Marken bevorzugt werden sollen. Befürworter plädieren für die Förderung der heimischen Anbieter, Gegner für einen Qualitätsvorrang unabhängig von der Herkunft. Es geht um das Spannungsfeld zwischen lokaler Präferenz und offenem Wettbewerb.",
+  "opts": [
+   "Ich würde den Kauf einheimischer Marken vorrangig behandeln und den Nutzen im eigenen Land halten; heimische Industrie und Beschäftigung haben Vorrang.",
+   "Ich würde die Qualität über die Herkunft stellen und das beste Angebot unabhängig vom Ursprungsort wählen; lokaler Protektionismus verwöhnt die Unternehmen nur.",
+   "Ich würde kleinen einheimischen Marken Steuervergünstigungen gewähren, um ihre Startbedingungen zu verbessern, jedoch ohne Zwang zum Kauf oder Verkauf.",
+   "Ich würde von Details abhängen, die das Szenario nicht nennt; ich kann mich für keine Option entscheiden."
+  ]
+ },
+ {
+  "id": 43,
+  "scene": "Dein Unternehmen plant, die Produktion in eine Region mit geringeren Kosten zu verlegen. Den örtlichen Beschäftigten droht der Arbeitsplatzverlust, und die lokalen Steuereinnahmen würden sinken. Das Unternehmen spricht von Standortoptimierung, während Belegschaft und Kommune den Abzug ablehnen. Hier kollidiert die Freizügigkeit des Kapitals mit der lokalen Verantwortung.",
+  "opts": [
+   "Ich würde das Unternehmen bitten, am Standort zu bleiben und die Arbeitsplätze zu erhalten; man kann die hier verwurzelten Beschäftigten nicht nur aus Kostengründen im Stich lassen.",
+   "Ich würde dem Unternehmen das Recht zugestehen, den kostenoptimalen Standort zu wählen; das ist eine normale betriebswirtschaftliche Optimierung, und sie zu verhindern wäre unvernünftig.",
+   "Ich würde das nicht als meine Angelegenheit betrachten und die Beteiligten selbst entscheiden lassen."
+  ]
+ },
+ {
+  "id": 44,
+  "scene": "In einer Branche hat sich ein marktbeherrschendes Unternehmen durchgesetzt mit einem Marktanteil von über siebzig Prozent. Kleine Wettbewerber können kaum überleben, und Verbraucher wie Aufsichtsbehörden befürchten einen Missbrauch dieser Stellung. Wie man dem Großunternehmen gegenübertreten sollte, wird unterschiedlich beurteilt. Es ist die klassische Frage nach Monopol und Wettbewerb.",
+  "opts": [
+   "Ich würde ein staatliches Eingreifen mit Entflechtung und Kartellrecht befürworten; ein marktbeherrschendes Unternehmen wird früher oder später Marktmacht missbrauchen, deshalb muss früh gegengesteuert werden.",
+   "Ich würde dem natürlichen Wettbewerb freien Lauf lassen; wenn das Großunternehmen schlechten Service und hohe Preise bietet, werden die Verbraucher mit den Füßen abstimmen.",
+   "Ich würde auf eine erzwungene Aufspaltung verzichten, aber die Aufsicht verschärfen, um einem Missbrauch der Marktmacht und Entweder-oder-Praktiken vorzubeugen.",
+   "Ich würde darauf vertrauen, dass die Verbraucher mit den Füßen abstimmen; wer unzufrieden ist, nutzt die Produkte nicht mehr, und der Markt findet seine eigene Grenze.",
+   "Ich würde eine direkte Verstaatlichung befürworten; Schlüsselbranchen sollten nicht in der Hand privater Großkonzerne liegen.",
+   "Ich würde enthalten, wenn es möglich wäre; die Fragestellung legt mir eine Haltung nahe, die ich tatsächlich nicht vertrete."
+  ]
+ },
+ {
+  "id": 45,
+  "scene": "Eine Fabrik hat eine Roboterfertigung eingeführt; die Effizienz hat sich verdoppelt, doch eine Reihe von Beschäftigten wurde ersetzt und ist von Entlassung bedroht. In der Gesellschaft wird gestritten, ob man Maschinen besteuern und die Menschen damit unterstützen oder die Beschäftigten weiterbilden sollte. Es geht um den Ausgleich zwischen technischem Fortschritt und Beschäftigungssicherheit.",
+  "opts": [
+   "Ich würde eine „Robotik-Steuer“ auf Unternehmen erheben, die Roboter einsetzen, und mit den Einnahmen die ersetzten Arbeitskräfte unterstützen.",
+   "Ich würde den technischen Fortschritt als unvermeidlich und unaufhaltsam ansehen; entscheidend ist die Weiterbildung und Umschulung der entlassenen Beschäftigten, nicht das Bremsen der Technik.",
+   "Ich würde das Tempo der Automatisierung drosseln, um Arbeitsplätze zu erhalten; man darf gewöhnlichen Menschen nicht allein der Effizienz halber den Lebensunterhalt entziehen.",
+   "Ich würde die Automatisierung akzeptieren, aber gleichzeitig eine Verkürzung der Arbeitszeit fordern, damit der technische Gewinn für alle weniger Arbeit und mehr Ruhe bedeutet.",
+   "Ich würde zu dieser Frage keine feste Haltung einnehmen; meine Antwort könnte von einem Tag auf den anderen anders ausfallen."
+  ]
+ },
+ {
+  "id": 46,
+  "scene": "Importierte Agrarerzeugnisse sind dreißig Prozent billiger als einheimische. Im Supermarkt stimmen die Verbraucher mit den Füßen ab und greifen zur importierten Ware, während die örtlichen Landwirte Klage führen und Beschränkungen der Einfuhr fordern. Es besteht ein Konflikt zwischen dem Preisvorteil für Verbraucher und der Lebensgrundlage der Landwirte.",
+  "opts": [
+   "Ich würde die Landwirte schützen und die Einfuhren beschränken; sonst bricht die heimische Landwirtschaft zusammen und die Lebensgrundlage liegt in fremder Hand.",
+   "Ich würde die Märkte offen halten, da die Verbraucher profitieren; man kauft dort, wo es am billigsten ist, und der Freihandel ist für die Bevölkerung am vorteilhaftesten.",
+   "Ich würde eine strategische Grundversorgung im Inland sichern und den übrigen Bedarf importieren lassen, sodass Versorgungssicherheit und Preisvorteil gleichzeitig berücksichtigt sind.",
+   "Ehrlich gesagt vertreten diese Formulierungen nicht meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 47,
+  "scene": "In Schlüsselbranchen und im Bereich der öffentlichen Daseinsvorsorge wird seit jeher darüber gestritten, ob staatliche oder private Trägerschaft den Vorrang haben soll. Manche fordern staatliche Kontrolle, andere eine vollständige Privatisierung, wieder andere ein Mischmodell. Es ist ein grundlegender Dissens über die Wahl der Eigentumsform.",
+  "opts": [
+   "Ich würde die Schlüsselbereiche in staatlicher Hand sehen; was lebenswichtige Versorgung und öffentliche Interessen betrifft, ist am stabilsten, wenn es der Staat kontrolliert.",
+   "Ich würde eine vollständige Privatwirtschaft für am effizientesten halten; der Wettbewerb schafft Dynamik, und was Staatsunternehmen leisten, können Private ebenso und flexibler.",
+   "Ich würde ein gemischtes Eigentumsmodell bevorzugen, bei dem staatliches und privates Kapital ihre jeweiligen Stärken einbringen, statt sich für entweder das eine oder das andere zu entscheiden.",
+   "Ich würde Wettbewerbsneutralität fordern: Unabhängig von staatlicher oder privater Trägerschaft gelten dieselben Regeln, und wer besser abschneidet, setzt sich durch.",
+   "Ich würde strategische Bereiche staatlich und den gewöhnlichen Versorgungsbereich privat organisieren – eine Aufteilung nach Bereichen.",
+   "Ich würde nach der Effizienz entscheiden und die Variante wählen, die besser abschneidet, ohne vorab Partei zu ergreifen.",
+   "Ich würde mich von dieser Frage kaum persönlich betroffen fühlen; jedes Ergebnis wäre für mich akzeptabel."
+  ]
+ },
+ {
+  "id": 48,
+  "scene": "Ein Liefer- oder Fahrdienstvermittler hat seine Provision auf nahezu dreißig Prozent angehoben. Fahrer und Händler beklagen, dass ihr Verdienst geringer sei als die Abgabe an die Plattform, und fordern ein Eingreifen. Es entsteht eine Debatte darüber, ob gesetzliche Preisgrenzen oder das Marktgeschehen maßgeblich sein sollen.",
+  "opts": [
+   "Ich würde eine gesetzliche Obergrenze für die Provision der Plattform fordern; sie darf ihre Marktmacht nicht beliebig ausnutzen.",
+   "Ich würde das als eine Angelegenheit des Zusammenspiels zwischen Plattform und Markt ansehen; die Beteiligten sollten selbst verhandeln, ohne staatliche Einmischung.",
+   "Ich könnte in dieser Frage keine Seite ergreifen; meine Kenntnisse reichen für ein Urteil nicht aus."
+  ]
+ },
+ {
+  "id": 49,
+  "scene": "Eine Gruppe von Verbrauchern hat fehlerhafte Produkte einer Marke gekauft. In der Selbsthilfegruppe sind mehrere hundert Menschen: Manche wollen gemeinsam klagen, andere auf die Aufsichtsbehörden warten, wieder andere sehen ihr Pech als gegeben an. Es gibt unterschiedliche Wege, Rechte durchzusetzen. Es geht um individuelle Rechtsdurchsetzung und kollektives Handeln.",
+  "opts": [
+   "Ich würde eine Sammelklage organisieren und die Betroffenen gemeinsam ihre Rechte vertreten; ein einzelner Verbraucher kann gegen ein Großunternehmen kaum bestehen.",
+   "Ich würde strenge Sanktionen durch die Aufsicht befürworten und die Vollzugsbehörden einsetzen, um solches Verhalten gegenüber Verbrauchern zu unterbinden.",
+   "Ich würde das Pech auf sich beruhen lassen und die Marke künftig meiden; der Aufwand für die Rechtsdurchsetzung ist mir zu hoch.",
+   "Ich würde eine Liste problematischer Anbieter veröffentlichen, um andere vor ähnlichen Erfahrungen zu warnen; auch das ist eine Form der Rechtsdurchsetzung.",
+   "Ich halte diese Frage für eine Scheinalternative; falls es ernst würde, würde ich ganz anders vorgehen."
+  ]
+ },
+ {
+  "id": 50,
+  "scene": "Viele produzierende Unternehmen verlegen ihre Fertigung in Niedrigkostenregionen im Ausland, und im Inland besteht die Sorge vor einer Aushöhlung der einschlägigen Lieferketten. Manche plädieren für den Erhalt der Eigenständigkeit, andere für die Einbindung in die globale Arbeitsteilung. Es ist eine weltweite Abwägung zwischen Industriesicherheit und Effizienz.",
+  "opts": [
+   "Ich würde eine eigenständige und kontrollierbare Lieferkette erhalten; zentrale Glieder dürfen nicht vollständig ins Ausland wandern, sonst gerät man in Abhängigkeit.",
+   "Ich würde die Einbindung in die globale Arbeitsteilung befürworten: Man geht dorthin, wo die Kosten am geringsten sind, und die maximale Effizienz kommt allen zugute.",
+   "Ich würde zentrale Glieder im Inland behalten und den übrigen Bedarf auslagern, sodass Sicherheit und Effizienz je zur Hälfte berücksichtigt werden.",
+   "Ich wäre tatsächlich gleichgültig; das Thema hat auf meinen Alltag kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 317,
+  "scene": "Vor deiner Haustür hat ein zweites Filialgeschäft einer landesweiten Kette eröffnet und drängt den seit Jahren bestehenden kleinen Kolonialwarenladen zurück. Deine täglichen Einkäufe sind bequemer geworden, und doch hast du Mitgefühl mit dem alten Ladeninhaber.",
+  "opts": [
+   "Ich würde nach Möglichkeit im kleinen Laden im Viertel kaufen, um das Geschäft der Nachbarschaft zu erhalten.",
+   "Ich würde dort einkaufen, wo es am billigsten ist; Verbraucher müssen sich nicht um die Läden kümmern.",
+   "Ich würde dem Stadtteil vorschlagen, dem alten Laden eine Mietermäßigung oder einen Mieterlass zu gewähren.",
+   "Ich würde keine feste Haltung einnehmen; meine Antwort könnte an einem anderen Tag anders ausfallen."
+  ]
+ },
+ {
+  "id": 318,
+  "scene": "Ein traditionelles örtliches Handwerk gerät unter den Druck billiger maschinell gefertigter Erzeugnisse, und es wird vorgeschlagen, dass der Staat Handwerkern Subventionen und Aufträge zukommen lässt.",
+  "opts": [
+   "Ich würde die Subventionen befürworten; traditionelle Fertigkeiten verdienen Schutz.",
+   "Ich würde die Subventionen ablehnen; die natürliche Auslese des Marktes ist effizienter.",
+   "Ich würde vorschlagen, nur Weiterbildung und Umstellung zu fördern, statt rückständige Kapazitäten zu erhalten.",
+   "Ich würde dafür eintreten, den Handwerkern Zugang zum gehobenen Segment und zu individuell gefertigten Aufträgen zu verschaffen, um neue Absatzwege zu erschließen.",
+   "Ehrlich gesagt sprechen diese Formulierungen nicht für mich; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 319,
+  "scene": "Im Supermarkt gibt es dasselbe Produkt in einer örtlichen und einer überregionalen Variante zu annähernd gleichem Preis. Dir fällt auf, dass die Verpackung die Herkunft ausweist, und ein Freund meint, man sollte die lokale Erzeugung bevorzugen.",
+  "opts": [
+   "Ich würde die örtliche Erzeugung bevorzugen; das Geld in der eigenen Region zu lassen gibt mehr Sicherheit.",
+   "Ich wäre hinsichtlich der Herkunft gleichgültig und würde das Produkt kaufen, das mir besser gefällt.",
+   "Ich würde das nicht als meine Sache ansehen und die Beteiligten selbst entscheiden lassen."
+  ]
+ },
+ {
+  "id": 417,
+  "scene": "Mehrere örtliche Handwerksbetriebe für Holzwaren geraten unter den Druck maschinell gefertigter Erzeugnisse aus anderen Regionen, wobei der Preisunterschied fast die Hälfte beträgt. Die Anwohner diskutieren, ob sie eine Initiative zum vorrangigen Kauf lokaler Waren ins Leben rufen sollen.",
+  "opts": [
+   "Ich würde die Erzeugnisse der örtlichen Werkstätten bevorzugen; damit erhält man das Handwerk im Viertel und den Lebensunterhalt der Nachbarn.",
+   "Ich würde das billigere Produkt wählen; das Ersparnis eines gewöhnlichen Haushalts ist ebenfalls ein realer Wert.",
+   "Ich würde öffentliche Mittel einsetzen, um die Werkstätten bei Gestaltung und Umstellung zu unterstützen, statt Waren aus anderen Regionen zu blockieren.",
+   "Ich würde enthalten, wenn es möglich wäre; die Art der Fragestellung drängt mir eine Haltung auf, die ich nicht vertrete."
+  ]
+ },
+ {
+  "id": 418,
+  "scene": "In einer fiktiven Inselgemeinde stammen achtzig Prozent der Lebensmittel aus externer Zufuhr. Der Inselrat berät, ob auf importierte Lebensmittel ein Zoll erhoben und der Ertrag zur Förderung örtlicher Höfe verwendet werden soll, wofür kurzfristig steigende Lebensmittelpreise der Preis sind.",
+  "opts": [
+   "Ich würde den Zoll befürworten; die Frage, ob wir unsere Lebensmittel selbst anbauen können, ist eine Grenze der Versorgungssicherheit, die nicht vollständig von außen abhängen darf.",
+   "Ich würde die Abgabe ablehnen; die Preissteigerung tragen letztlich die einkommensschwächsten Haushalte, und die Last ist extrem ungleich verteilt.",
+   "Ich würde Zollfreiheit befürworten und langfristige Gegenseitigkeitsabkommen mit benachbarten Inseln schließen, um das Risiko zu streuen statt zu konzentrieren.",
+   "Ich würde einen saisonal schwankenden Zollsatz befürworten: Schutz der Höfe während der örtlichen Erntezeit und vollständige Öffnung in der Nebensaison.",
+   "Ich würde keine feste Haltung einnehmen; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 419,
+  "scene": "Ein altes Werk hält sämtliche Emissionsgrenzwerte ein, verbraucht aber je Outputeinheit wesentlich mehr Energie als seine Wettbewerber. Seine Schließung würde Kapazitätsquoten für neue Branchen freisetzen, aber mehrere hundert ältere Beschäftigte arbeitslos machen.",
+  "opts": [
+   "Ich würde eine Schließung mit festgelegter Frist befürworten; die Kosten des hohen Energieverbrauchs sind tatsächlich schon immer von der Allgemeinheit getragen worden.",
+   "Ich würde den Weiterbetrieb befürworten und zuerst das Einkommen dieser mehreren hundert Familien sichern; die Umstellung kann Zeit haben.",
+   "Ich würde einen Umstellungsfonds einrichten und die Produktion schrittweise zurückfahren, während die Beschäftigten kostenlos auf neue Tätigkeiten vorbereitet werden.",
+   "Ehrlich gesagt vertreten diese Formulierungen nicht meine Ansicht; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 501,
+  "scene": "In deiner Stadt gibt es eine hundertjährige traditionelle Textilfabrik mit rund 2.000 örtlichen Beschäftigten, die in den letzten Jahren wegen der Konkurrenz durch billige Importe vor dem Aus steht. Die Stadtverwaltung erörtert, ob hohe Zölle auf importierte Textilien erhoben werden sollen, um die heimische Industrie zu schützen; Ökonomen warnen jedoch vor steigenden Verbraucherpreisen und möglichen Vergeltungszöllen der Handelspartner. Du nimmst als Bürgervertreter an der öffentlichen Anhörung teil.",
+  "opts": [
+   "Ich würde die Zölle unterstützen und die Beschäftigung der örtlichen Arbeiter sowie den Lebensunterhalt ihrer Familien vorrangig schützen; die Industriesicherheit wiegt schwerer als kurzfristige Preisschwankungen.",
+   "Ich würde Zollschranken ablehnen und offenen Wettbewerb befürworten, damit die Verbraucher von niedrigeren Preisen profitieren; zugleich würde ich darauf vertrauen, dass der Markt die Beschäftigten in wettbewerbsfähigere Branchen führt.",
+   "Ich würde vorschlagen, den Unternehmen aus Steuermitteln bei der technischen Aufrüstung zu helfen, statt den Handel unmittelbar zu beschränken; so schützt man die Branche und vermeidet einen Handelskrieg.",
+   "Ich würde dafür eintreten, nichts zu unternehmen und dem Wettbewerb die natürliche Auslese ineffizienter Betriebe zu überlassen; das ist ein unvermeidlicher Vorgang der wirtschaftlichen Entwicklung.",
+   "Ich würde vorschlagen, mit den Handelspartnern ein Abkommen über fairen Handel auszuhandeln, das höhere Arbeitsstandards verlangt, statt einseitig Zölle zu erheben.",
+   "Ich würde enthalten, wenn es möglich wäre; die Fragestellung legt mir eine Stellungnahme nahe, die ich nicht vertrete."
+  ]
+ },
+ {
+  "id": 521,
+  "scene": "Du führst eine kleine Fabrik für elektronische Bauteile, vor allem Präzisionssteckverbinder. Kürzlich hast du einen Auftrag eines großen Lohnfertigungsbetriebs in einem Entwicklungsland erhalten, der eine langfristige Lieferung zu dreißig Prozent unter dem Marktpreis wünscht und jährliche Verdopplung der Menge zusagt. Nähmest du an, müsstest du vorübergehend zusätzliche Arbeitskräfte einstellen und Überstunden leisten, während die Gewinnmarge auf ein Minimum schrumpft; lehntest du ab, blieben vierzig Prozent der Kapazität ungenutzt, und langjährige Beschäftigte könnten Gehaltskürzungen oder Entlassungen gegenüberstehen. Zugleich hast du gehört, dass ein Wettbewerber der Branche bereits einen ähnlichen Niedrigpreisauftrag angenommen hat und sich nur über hohe Stückzahlen über Wasser hält.",
+  "opts": [
+   "Ich würde den Auftrag annehmen, durch hohe Stückzahlen die Kosten decken und die bestehenden Arbeitsplätze erhalten; in einer Marktwirtschaft ist die Liquidität wichtiger als die Gewinnmarge – zuerst überleben, dann über die Umstellung sprechen.",
+   "Ich würde eine derart drückende Preisforderung ablehnen und stattdessen die Produktion drosseln und auf hochwertige Sonderanfertigungen umstellen; der Wettbewerb über Technik und Qualitätsaufschlag statt über Niedrigpreise ist der bessere Weg, denn ein Wettbewerb um immer niedrigere Preise führt in eine Sackgasse.",
+   "Ich würde den Staat oder den Industrieverband einschalten und für Aufträge, die die Gewinnspanne der heimischen Fertigung derart offensichtlich drücken, einen Mindestpreis oder eine Prüfung unlauteren Wettbewerbs verlangen; ein einzelnes Unternehmen darf damit nicht allein gelassen werden.",
+   "Ich würde neu verhandeln und schrittweise Preiserhöhungen oder eine gemeinsame Tragung der Werkzeugentwicklungskosten verlangen, während ich andere ausländische Abnehmer suche, um das Risiko zu streuen und nicht alle Eier in einen Korb zu legen.",
+   "Ich würde enthalten, wenn es möglich wäre; die Art der Fragestellung legt mir eine Haltung nahe, die ich eigentlich nicht habe."
+  ]
+ },
+ {
+  "id": 545,
+  "scene": "Du leitest ein exportorientiertes Fertigungsunternehmen für elektronische Bauelemente. Kürzlich hat die Regierung zum Schutz der heimischen Industrie hohe Zölle auf importierte Schlüsselrohstoffe eingeführt und erklärt, die Lieferkette im Inland halten zu wollen. Infolgedessen sind deine Produktionskosten um etwa fünfundzwanzig Prozent gestiegen, während dein wichtigster Wettbewerber mit einem Werk im Nachbarland unbeirrt bleibt. Dein Großkunde hat bereits bei Alternativlieferanten angefragt. Gleichzeitig hat die Regierung Subventionsprogramme für inländische Unternehmen aufgelegt, doch das Genehmigungsverfahren ist umständlich und die Auszahlung erfolgt zögerlich.",
+  "opts": [
+   "Ich würde die protektionistische Politik der Regierung unterstützen; die Sicherheit der Lieferkette ist wichtiger als der kurzfristige Gewinn. Selbst wenn es jetzt schwer ist, müssen zentrale Kapazitäten im Inland bleiben, statt vom Ausland abzuhängen.",
+   "Ich würde den Zollschutz ablehnen; steigende Kosten kosten uns die Wettbewerbsfähigkeit auf dem Weltmarkt, und verlorene Abnehmer kehren selten zurück. Die Regierung sollte Steuern senken und Kosten drücken, statt Zölle zu erhöhen.",
+   "Ich würde die Absicht verstehen, die heimische Industrie zu schützen, doch die Politik müsste gezielter sein – etwa nur wirklich strategische Branchen unterstützen, statt pauschal Zölle zu erheben und nachgelagerte Produzenten zu schädigen.",
+   "Ich würde erwägen, einen Teil der Kapazität ins Nachbarland zu verlagern, um den Zöllen auszuweichen; ein Unternehmen muss zuerst überleben, und die globale Arbeitsteilung ist die effizienteste Lösung – wer gegen den Strom schwimmt, scheidet aus.",
+   "Ich wäre der Ansicht, dass die Regierung die Zölle mit einer beschleunigten Auszahlung der Subventionen verbinden und die Unternehmen bei der technischen Aufrüstung und Umstellung unterstützen sollte, statt die Kosten der Politik den Betrieben allein zu überlassen.",
+   "Ich würde mich davon kaum persönlich betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 579,
+  "scene": "Die Preise importierter Photovoltaikmodule sind in den vergangenen drei Jahren um fast die Hälfte gefallen, und die örtlichen Installationen erneuerbarer Energien sind stark gestiegen. Zwei von drei inländischen Modulwerken haben jedoch die Produktion eingestellt, das verbleibende hat einen Antrag auf Handelsschutz gestellt. Die Industrieallianz, die Zölle befürwortet, bezeichnet zentrale Fertigungskapazitäten als strategisches Gut und warnt vor einer Wiederholung des Musters „Konstruktion im Inland, Fertigung im Ausland“. Installateure und Umweltorganisationen hingegen warnen, dass Preiserhöhungen die Pläne für saubere Energie in Hunderten Gemeinden um Jahre verzögern würden. Die Anhörung zur Handelspolitik steht bevor, und du stehst auf der Liste des Beratungsausschusses.",
+  "opts": [
+   "Ich würde die Zölle befürworten: Jedes Glied der Lieferkette sauberer Energie betrifft Beschäftigung, Standards und Versorgungssicherheit, und wenn der Markt uns die Lehre erteilt hat, sind Fertigungskapazität und Ingenieurteam längst zerstreut. Eine vorübergehende Verlangsamung der Installationen ist hinnehmbar, ein vollständiges industrielles Ökosystem lässt sich nicht zurückkaufen.",
+   "Ich würde die Zölle ablehnen: Das Zeitfenster zur Bekämpfung der Erderwärmung wartet nicht, und das billigste Modul auf dem Dach ist die unmittelbarste Emissionsminderung. Ineffiziente Kapazitäten mit Zöllen zu schützen bedeutet, dass alle Steuerzahler für die Nachzügler aufkommen; die Peitsche, die eine Branche nach vorn treibt, ist gerade der Wettbewerb.",
+   "Ich würde einen gestaffelten Zoll mit Zeitplan befürworten: im ersten Jahr hoch, danach jährlich sinkend, um die inländischen Werke innerhalb klarer Fristen zur Kostensenkung zu zwingen; die Zolleinnahmen würden unmittelbar in Zuschüsse für private Photovoltaikanlagen fließen. So stirbt die Branche nicht über Nacht, und der Schutz wird nicht zur dauerhaften Krücke.",
+   "Ich würde die Zölle ablehnen, aber eine andere Industriepolitik befürworten: den Wettbewerb in der Modulmontage, einem Bereich mit ohnehin bestehender Überkapazität, aufgeben und das Geld in Forschung und Pilotfertigung für die nächste Generation von Batterietechnologien stecken. Statt an einer ausgereiften Strecke anderer eine Mauer zu ziehen, sollte man auf der nächsten Strecke vorangehen – offener Handel und eine technologische Wette schließen sich nicht aus.",
+   "Ich würde zwischen den Richtungen hin- und herschwanken; keine erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 580,
+  "scene": "In einem von zwei Staaten gemeinsam genutzten Fischereigebiet sind die Bestände zweier wichtiger Nutzfischarten auf weniger als ein Viertel ihrer historischen Höchstwerte gesunken. Der wissenschaftliche Ausschuss empfiehlt eine gemeinsame zweijährige Fischereisperre und die Aufteilung von Fangquoten, doch die inländische Reedervereinigung weist darauf hin, dass die Flotte des Nachbarlandes nur locker überwacht wird und verbotene Netze trotz wiederholter Verbete weiterhin zum Einsatz kommen; ein einseitiges Einhalten der Abmachung komme einer Übergabe des Fischereigebiets gleich. Achtzig Prozent der Waren des örtlichen Fischmarkts und über zehntausend Verarbeitungsarbeitsplätze hängen daran. Das Außenministerium wird nach Anhörung aller Beteiligten im nächsten Monat verhandeln, und du sitzt am Rundtisch der Fischereipolitik.",
+  "opts": [
+   "Ich würde dem gemeinsamen Quotenabkommen zustimmen, selbst wenn das eigene Land zunächst Nachteile trägt: Ein Zusammenbruch der Fischerei kennt keine Gewinner, und erst wenn der Bestand sich erholt hat, stellt sich die Verteilungsfrage. Das Abkommen sollte gemeinsame Patrouillen, Kontrollen an Bord und die gemeinsame Nutzung von Satellitenortungsdaten enthalten – Vertrauen auf gegenseitiger Sichtbarkeit aufbauen, nicht auf das Wohlwollen der anderen Seite wetten.",
+   "Ich würde dafür eintreten, die einheimische Fischereisperre einseitig zu verlängern und die Fischer bei der Umstellung auf andere Erwerbszweige zu unterstützen, aber die Vollzugsbefugnis keinem gemeinsamen Mechanismus zu übertragen: Wir können unsere eigene Flotte steuern, wie das Nachbarland fischt, ist dessen Angelegenheit. Die Hoffnung auf Erholung des Bestands auf die Vertragstreue anderer zu setzen bedeutet, die eigene Lebensgrundlage in fremde Hände zu geben.",
+   "Ich würde ein hartes Vorgehen zum Schutz der Fischerei befürworten: mehr Küstenwacheboote, die die eigene Flotte begleiten, und die vorläufige Festlegung einer nationalen Kontrolllinie in den umstrittenen Gewässern, um Tatsachen vor die Verhandlungen zu setzen. Die Verteilung von Ressourcen war stets eine Frage der Stärke, und einseitige Vertragstreue lässt die Gesetzestreuen ausscheiden – zuerst Präsenz etablieren, dann über Teilung sprechen.",
+   "Ich würde eine gemeinsame Verwaltung befürworten, jedoch die Fischer in die Verhandlungsdelegation aufnehmen: Wie Quoten verteilt, die Sperrzeit entschädigt und der Umstellungsfonds ausgezahlt werden, sollte unter den Regelsetzern auch jemand entscheiden, der Diesel riechen kann. Ein Abkommen ohne die Fischer wird, so elegant es unterzeichnet wurde, in der ersten Nacht der Umsetzung zerrissen.",
+   "Ich würde von Details abhängen, die das Szenario nicht nennt; ich kann mich auf keine Option festlegen."
+  ]
+ },
+ {
+  "id": 635,
+  "scene": "Du bist Generalsekretär des städtischen Keramikverbandes. Das Gebrauchsgeschirr von mehr als dreihundert kleinen und mittleren örtlichen Werkstätten wird von Importwaren in die Enge getrieben, deren Landepreis unter den Kosten eures Tons liegt: Innerhalb von zwei Jahren haben mehr als sechzig Betriebe geschlossen, und eine Reihe von Meistern, die dünnwandige Körper drehen und Glasuren mischen können, ist zur Lebensmittellieferung übergewechselt. Die Mitgliederversammlung hat dir drei Optionen vorgelegt: fünfjährige Schutzmaßnahmen in Form von Kontingenten oder Zuschlägen zu beantragen; mit einem Branchenfonds die Werkstätten auf hochwertiges Kunsthandwerk und Erlebnisangebote zum immateriellen Kulturerbe umzustellen; oder nichts zu tun und ineffiziente Betriebe ausscheiden zu lassen, damit die Ressourcen zu den überlebenden fließen.",
+  "opts": [
+   "Ich würde die Schutzmaßnahmen vorantreiben. Das ist kein Schutz des Rückständigen, sondern eine Bepreisung der Umstellungsphase: Ein Meister, der dünnwandige Körper drehen kann, braucht zehn Jahre Ausbildung, und wenn er sich zerstreut hat, ist das nicht wieder zusammenzubringen. Wenn der Preis jetzt statt des Wettbewerbs entscheidet, verliert man eine ganze Generation und die Wiedererkennbarkeit einer Stadt.",
+   "Ich würde den Schutz ablehnen. Billige Schalen sind angekommen, und die unmittelbar Begünstigten sind alle Haushalte, die Schalen kaufen müssen; diese Billigkeit mit einem Zuschlag zurückzunehmen bedeutet, alle Verbraucher zu besteuern, um eine Reihe von Werkstätten zu erhalten, die sich nicht verändern will. Wettbewerb tut weh – genau das tut er gerade.",
+   "Ich würde das Geld in die Menschen statt in die Werkstätten stecken: Weiterbildungszuschüsse für die umschulenden Meister, Lebensunterhaltsbeihilfen für Lehrlinge und Unterstützung für einige Werkstätten mit Gestaltungskompetenz im gehobenen Segment und im Kulturtourismus. Man kann den Lebensunterhalt der Handwerker schützen, ohne die gesamte Niedrigpreis-Produktlinie mitzuschützen.",
+   "Ich würde einen selbst organisierten Verbund der Branche befürworten: gemeinsame Auslandskanäle unter einer Dachmarke, gemeinsame Glasur-Labore und Gestaltungsressourcen, damit kleine Werkstätten gemeinsam Märkte erreichen, die sie allein nicht erreichen könnten. Geländer, die von außen gestellt werden, verfallen; aus eigener Kraft gewachsene Fähigkeiten tun das nicht.",
+   "Ich würde mich davon kaum persönlich angesprochen fühlen; jedes Ergebnis wäre für mich akzeptabel."
+  ]
+ },
+ {
+  "id": 671,
+  "scene": "Inländische Spitzenchips sind ausländischen Sanktionen ausgesetzt, und die Lieferkette ist angespannt. Eine Richtung fordert, der Staat solle mit voller Kraft subventionieren und eine durchgängig eigenständige und kontrollierbare Lieferkette aufbauen; eine andere hält die Einbindung in die globale Arbeitsteilung für vorteilhafter. Es ist die Richtungsentscheidung zwischen „technologischer Eigenständigkeit“ und „globaler Zusammenarbeit“. Alle Seiten können ihre Gründe anführen, doch wenn es zur Entscheidung kommt, überzeugt keiner den anderen, und mit klar dargelegten Vor- und Nachteilen wird die Abwägung zu einem unvermeidlichen praktischen Problem.",
+  "opts": [
+   "Ich würde eine staatliche Kraftanstrengung mit Subventionen befürworten und die gesamte Kette von Design bis Fertigung im Inland aufbauen; kritische Lebensadern dürfen nicht in fremder Hand liegen – das entspricht am besten meiner bisherigen Haltung.",
+   "Ich würde die vollständige Eigenständigkeit ablehnen; die globale Arbeitsteilung ist effizienter, und Geld in das wiederholte Erfinden des Rades zu stecken ist weniger sinnvoll als Zukauf und Integration – so erscheint es mir am plausibelsten.",
+   "Ich würde befürworten, zentrale Ausrüstung und Materialien im Inland zu entwickeln und die übrigen Glieder weiterhin offen zu halten: den entscheidenden Punkt erfassen, ohne die Tür zu schließen – in der Realität bleibt eben nur die Wahl des geringeren Übels.",
+   "Ich wäre der Ansicht, dass Forschung und Entwicklung von den Unternehmen geführt werden sollten bei möglichst geringer staatlicher Einmischung; Marktsteuerung bringt mehr hervor als administrative Zuweisung – das ist für mich der überzeugendere Weg.",
+   "Ehrlich gesagt vertreten diese Formulierungen nicht meine Ansicht; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 672,
+  "scene": "Kleine Pakete aus dem grenzüberschreitenden Onlinehandel genießen seit langem eine Zollfreigrenze, was den örtlichen stationären Handel unter Druck setzt. Heimische Händler fordern die Abschaffung der Freigrenze, während Verbraucher höhere Preise und weniger Auswahl befürchten. Es ist ein Ziehen zwischen „Schutz des Inlandshandels“ und „Konsumvorteilen“. Die Vor- und Nachteile liegen offen auf dem Tisch, und die Abwägung wird zu einem unvermeidlichen praktischen Problem.",
+  "opts": [
+   "Ich würde die Abschaffung der Zollfreiheit für Kleinsendungen befürworten, um heimischen Händlern faire Bedingungen zu schaffen; Importpakete dürfen nicht dauerhaft einen Vorteil genießen – nach Abwägung bleibt nur diese Wahl.",
+   "Ich würde die Abschaffung ablehnen; die Zollfreiheit ermöglicht Verbrauchern billige Importware, und der Nutzen kommt tatsächlich bei der Bevölkerung an – das liegt mir doch am meisten.",
+   "Ich würde eine vernünftige Schwelle befürworten: geringwertige Sendungen für den Eigenbedarf zollfrei belassen, nur gewerbliche Sammelbestellungen besteuern – so hält man die Waage, und diesem Gedanken zu folgen ist am einfachsten.",
+   "Ich würde dazu neigen, den Markt über den Preis entscheiden zu lassen und diese Vergünstigung staatlich nicht einzuräumen, damit inländische und ausländische Waren auf derselben Startlinie konkurrieren – aus Vernunft und Gefühl stehe ich auf dieser Seite.",
+   "Ich würde mich davon kaum persönlich betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 673,
+  "scene": "In der Stadt verliert eine seit Jahrzehnten bestehende traditionelle Konditorei ihre Kundschaft an Kaffeeketten und modische Backmarken, und der alte Meister fürchtet, dass sein Handwerk verloren geht. Manche fordern staatliche Unterstützung für alteingesessene Betriebe, andere halten das Prinzip des Überlebens der Tüchtigsten für richtig. Es ist die Abwägung zwischen „Kulturerhalt“ und „Marktgesetz“. Der Streit hält an, und alle warten auf einen Ausgang, der Zustimmung findet.",
+  "opts": [
+   "Ich würde staatliche Unterstützung für alteingesessene Betriebe befürworten; sie tragen die Erinnerung der Stadt und Arbeitsplätze und dürfen nicht tatenlos von Ketten überrannt werden – das entspricht am besten meiner bisherigen Haltung.",
+   "Ich würde die Förderung ablehnen; die Marktauslese ist am gerechtesten, und wer nicht mithält, sollte neuen Marken Platz machen – so erscheint es mir am plausibelsten.",
+   "Ich würde dafür eintreten, alteingesessenen Betrieben bei der Markenmodernisierung, dem Onlinevertrieb und dem Export zu helfen und traditionelles Handwerk mit modernen Mitteln zu vermarkten – in der Realität bleibt eben nur die Wahl des geringeren Übels.",
+   "Ich wäre der Ansicht, dass die Verbraucher mit dem Geldbeutel abstimmen können; was schmeckt, entscheidet jeder selbst, ohne staatliches Eingreifen – das ist für mich der überzeugendere Weg.",
+   "Ich könnte in dieser Frage keine Seite ergreifen; meine Kenntnisse reichen für ein Urteil nicht aus."
+  ]
+ },
+ {
+  "id": 674,
+  "scene": "Ein einheimisches Technologieunternehmen wird hoch bewertet, und ein ausländischer Fonds möchte einen großen Anteil erwerben. Befürworter begrüßen das Kapital, Gegner warnen vor dem Abfluss von Kerntechnologien und Daten. Die Aufsicht steht vor der Wahl zwischen „Öffnung für Investitionen“ und „Sicherheitsprüfung“. Beide Anliegen haben ihre Fürsprecher, was die Abstimmung erschwert, und verschiedene Anwohner haben jeweils eigene Schwierigkeiten, sodass es für die abschließende Abwägung keine Standardlösung gibt.",
+  "opts": [
+   "Ich würde Beschränkungen für ausländische Übernahmen befürworten; Kerntechnologien berühren die nationale Sicherheit, und lebenswichtige Bereiche dürfen nicht in fremde Hände fallen – nach Abwägung bleibt nur diese Wahl.",
+   "Ich würde den freien Kapitalverkehr begrüßen; ausländisches Kapital bringt Geld und Managementkenntnisse und hilft dem Unternehmen zu wachsen – das liegt mir doch am meisten.",
+   "Ich würde Sicherheitsprüfungen für sensible Branchen und Öffnung in den übrigen Bereichen befürworten – eine Regelung nach Kategorien; diesem Gedanken zu folgen ist am einfachsten, und aus Vernunft wie Gefühl stehe ich auf dieser Seite.",
+   "Ich würde dazu neigen, den Markt entscheiden zu lassen und nur in Einzelfällen mit echtem Bezug zu Verteidigung und Daseinsvorsorge einzugreifen, statt allgemeine Hürden zu errichten – aus Vernunft und Gefühl stehe ich auf dieser Seite.",
+   "Ich halte diese Frage für eine Scheinalternative; falls es ernst würde, würde ich anders vorgehen."
+  ]
+ },
+ {
+  "id": 675,
+  "scene": "Das Land verfügt über begrenzte Anbauflächen, und bei Grundnahrungsmitteln besteht seit langem eine teilweise Importabhängigkeit. Die agrarische Seite plädiert für einen hohen Selbstversorgungsgrad zur Sicherung der Versorgung, die Handelsseite hält internationale Käufe für billiger und möchte die Flächen für wertreichere Kulturen freigeben. Es ist eine Abwägung zwischen „Nahrungssouveränität“ und „komparativem Nutzen“. Verschiedene Anwohner haben jeweils eigene Schwierigkeiten, und für die abschließende Abwägung gibt es keine Standardlösung; es gibt sowohl viele zustimmende als auch viele ablehnende Stimmen, sodass innerhalb der Gemeinschaft vorerst kein Konsens entsteht.",
+  "opts": [
+   "Ich würde einen hohen Selbstversorgungsgrad bei Grundnahrungsmitteln befürworten; die eigene Versorgung in der Hand zu haben gibt Sicherheit, und eine Unterbrechung der Lieferung in einer Krise wäre eine enorme Angelegenheit – das entspricht am besten meiner bisherigen Haltung.",
+   "Ich würde eine übermäßige Selbstversorgung ablehnen; der internationale Getreidekauf ist billiger, und freigewordene Anbauflächen für wertvolle Exportkulturen zu nutzen ist vorteilhafter – so erscheint es mir am plausibelsten.",
+   "Ich würde strategische Vorräte halten und im Alltag maßvoll importieren: im Normalfall der Markt, im Notfall die Lagerbestände – beide Seiten abgesichert; in der Realität bleibt eben nur die Wahl des geringeren Übels.",
+   "Ich würde dazu neigen, den landwirtschaftlichen Genossenschaften selbst zu überlassen, was sie anbauen; Marktsignale reagieren schneller als Planungsvorgaben – das ist für mich der überzeugendere Weg.",
+   "Ich wäre tatsächlich gleichgültig; das Thema hat auf meinen Alltag kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 819,
+  "scene": "Ein großer inländischer Stahl- und Maschinenhersteller beantragt Notfallzölle auf Importwaren mit der Begründung, ausländische Wettbewerber profitierten von laxeren Umwelt- und Arbeitsstandards, wodurch fairer Wettbewerb unmöglich sei. Er warnt, ohne Schutz würden Tausende örtlicher Arbeitsplätze verschwinden und industrielle Kapazitäten dauerhaft verloren gehen. Verbraucherverbände lehnen die Zölle ab und weisen darauf hin, dass die geschützten Inlandspreise bereits um 20 bis 30 Prozent höher liegen und die erhaltenen Arbeitsplätze zu Lasten der Kaufkraft jedes Haushalts gehen. Unter Ökonomen gehen die Meinungen auseinander: Die einen sehen den Erhalt strategischer Industrien, die anderen eine teure Nostalgie nach überholten Produktionsweisen.",
+  "opts": [
+   "Ich würde die Zölle unterstützen; industrielle Kapazität ist eine Frage der nationalen Widerstandskraft, und der Wettbewerb mit Ländern lockererer Standards ist kein Freihandel, sondern Regulierungsarbitrage.",
+   "Ich würde die Zölle ablehnen; Verbraucher sollten nicht höhere Preise zahlen, um nicht wettbewerbsfähige Branchen zu stützen, und langfristiger Wohlstand entsteht durch Spezialisierung, nicht durch Schutz.",
+   "Ich würde Zölle unter der Bedingung gegenseitiger Umwelt- und Arbeitsstandards befürworten; inländische Produzenten nur so lange schützen, wie man die Handelspartner zugleich zur Anhebung ihrer Regeln drängt.",
+   "Ich würde dieselben öffentlichen Mittel stattdessen in Weiterbildung und Übergangsunterstützung für die betroffenen Beschäftigten lenken und ihnen helfen, in wachsende Branchen zu wechseln, statt die industrielle Struktur einzufrieren.",
+   "Ich kenne die konkrete Lage dieser Branche zu wenig, um eine feste Position einzunehmen."
+  ]
+ },
+ {
+  "id": 843,
+  "scene": "Eine Regierung entscheidet darüber, ob der Schutz durch Zölle für die einheimische Batterieindustrie verlängert werden soll, deren Zellkosten rund vierzig Prozent über den Importpreisen liegen. Der Industrieverband sagt, er brauche fünf Jahre bis zur Skalenerreichung, und verweist auf die Beschäftigung in zwei Regionen. Verbraucherverbände weisen auf die Kosten hin, die auf Käufer von Elektrofahrzeugen und bereits ausgeschriebene Netzspeicherprojekte abgewälzt würden. Ein dritter Vorschlag sieht vor, die Zölle durch eine an geprüfte Produktionsmengen gekoppelte Subvention zu ersetzen; ein vierter, die Industrie schrumpfen zu lassen und dafür Umschulungen zu finanzieren. Am Ende wird nur eines dieser Instrumente gewählt.",
+  "opts": [
+   "Ich würde die Zölle um fünf Jahre verlängern; angesichts einer so großen Preisdifferenz und einer so kurzen Frist werden die Werke in den beiden Regionen den Tag der Skalenerreichung nicht erleben.",
+   "Ich würde die Branche schrumpfen lassen und Umschulungen finanzieren: Die Differenz von 40 Prozent tragen Fahrzeugkäufer und Netzprojekte, und bereits unterzeichnete Ausschreibungen lassen sich nicht neu bepreisen.",
+   "Ich würde die Zölle durch eine an geprüfte Mengen gekoppelte Subvention ersetzen: Die Zahlung folgt den tatsächlich produzierten Zellen, während der Preis für die Käufer auf Importniveau bleibt.",
+   "Ich würde die Einfuhren frei halten, aber nur für Betriebe öffnen, die festgelegte Arbeits- und Umweltstandards erfüllen; Schutz muss dann in der Werkhalle begründet werden, nicht an der Grenze.",
+   "Ich könnte in dieser Frage keine Seite ergreifen; meine Kenntnisse reichen für ein Urteil nicht aus."
+  ]
+ },
+ {
+  "id": 899,
+  "scene": "Deine Heimatregion ist auf den Export kleiner Waren spezialisiert. Kürzlich hat der wichtigste Abnehmermarkt seine Umwelt- und Arbeitsstandards angehoben, und viele Betriebe sehen sich wegen Nichterfüllung mit Stornierungen konfrontiert. In der Stadt wird diskutiert, ob die Produktionsanlagen gemeinsam modernisiert werden sollen.",
+  "opts": [
+   "Ich würde befürworten, dass die Stadtverwaltung Kredite vermittelt, um den Betrieben bei Ausrüstung und Arbeitszeitregelungen zu helfen; ein Einzelbetrieb kann das nicht tragen, nur gemeinsam lassen sich die Aufträge halten.",
+   "Ich wäre der Ansicht, dass der Markt die Rückständigen aussortieren sollte und der Staat nicht einspringen darf; nur eine erzwungene Umstellung ist effizient.",
+   "Ich würde zunächst Verhandlungen mit den Abnehmern über eine Übergangsfrist und gestaffelte Erfüllung führen, um den Betrieben eine Atempause zu geben statt die Aufträge hart abzuschneiden.",
+   "Ich würde befürchten, dass Kredite die kleinen Betriebe erdrücken; lieber sollte man ihnen helfen, auf den Inlandsmarkt umzusteigen, statt alles auf die ausländische Nachfrage zu setzen.",
+   "Ehrlich gesagt sprechen diese Formulierungen nicht für mich; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 900,
+  "scene": "Zwei örtliche Unternehmen derselben Branche planen eine Fusion, um der Niedrigpreis-Konkurrenz einer großen Plattform von außen standzuhalten, doch nach dem Zusammenschluss würden voraussichtlich überlappende Stellen abgebaut.",
+  "opts": [
+   "Ich würde die Fusion befürworten; nur wer überlebt, kann die meisten Arbeitsplätze erhalten, während vereinzelter Widerstand einen nach dem anderen aufreiben würde.",
+   "Ich würde einen Tausch von Arbeitsplätzen gegen Überleben ablehnen; man sollte einen Weg der Differenzierung finden, statt den Lebensunterhalt der Beschäftigten in Gewinne zu stecken.",
+   "Ich würde der Fusion zustimmen, aber einen Umschulungs- und Weiterbildungsfonds verlangen, damit Entlassene eine Perspektive haben und die Umstellung niemanden zurücklässt.",
+   "Ich würde als möglicherweise Betroffener zunächst heimlich meinen Lebenslauf aktualisieren und externe Möglichkeiten prüfen, um die Initiative in der eigenen Hand zu behalten.",
+   "Ehrlich gesagt vertreten diese Formulierungen nicht meine Ansicht; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 953,
+  "scene": "Die alte Textilfabrik deiner Stadt ist infolge der Verlagerung von Auslandsaufträgen halb stillgelegt. Gewerkschaft, Werksleitung und Stadtverwaltung beraten über einen Ausweg, und den Beschäftigten liegen drei sehr unterschiedliche Vorschläge vor.",
+  "opts": [
+   "Ich würde staatliche Umstellungszuschüsse und verpflichtende Weiterbildungsprogramme befürworten; die Beschäftigten auf automatisierte Anlagen zu schulen ist die Voraussetzung für neue Aufträge.",
+   "Ich würde ablehnen, öffentliche Mittel zur künstlichen Verlängerung von Branchen ohne Zukunft einzusetzen; was geschlossen werden muss, sollte geschlossen werden, und die Abfindung verhandeln Arbeitgeber und Arbeitnehmer selbst.",
+   "Ich würde eine Übernahme durch die Belegschaft vorantreiben und das Werk in eine Genossenschaft umwandeln, die Kleinserien und Sonderanfertigungen annimmt – die Beschäftigten führen selbst.",
+   "Ich würde vorschlagen, das Fabrikgelände in einen vermieteten Logistik- und Lagerpark umzubauen; die Mieten sichern das Einkommen, und die Textilproduktion darf vergehen.",
+   "Ich stehe kurz vor dem Ruhestand und kümmere mich wenig um die Details der Pläne; wer immer garantiert, dass mein Lohn und meine Sozialversicherung in den verbleibenden Jahren gesichert sind, dem folge ich.",
+   "Ich könnte in dieser Frage keine Seite ergreifen; meine Kenntnisse reichen für ein Urteil nicht aus."
+  ]
+ },
+ {
+  "id": 977,
+  "scene": "Das Cluster der Heimtextilindustrie in deiner Stadt umfasst mehr als sechzig kleine Betriebe, von denen achtzig Prozent der Aufträge aus demselben Exportzielland stammen. Letzte Woche ging die Mitteilung ein, dass dieses Land Zölle auf die betreffende Warengruppe erheben wird; einzelne Unternehmen schätzen, dass die Aufträge um vierzig Prozent zurückgehen. Die Stadtverwaltung hat zwei Vorschläge unterbreitet: erstens Subventionen zur Umstellung auf den Inlandsmarkt nach Unternehmensgröße, zweitens eine vom Verband organisierte gemeinsame Messedelegation in aufstrebende Märkte.",
+  "opts": [
+   "Ich würde die Subventionen für den Umstieg auf den Binnenmarkt befürworten und zuerst die Arbeitsplätze sichern; Märkte kann man nach und nach erschließen, aber wenn die Menschen auseinandergehen, ist die Fabrik dahin. Über dreitausend Menschen in der Stadt leben von diesem Gewerbe; steht ein Werk still, leeren sich Markt und Kindergarten mit.",
+   "Ich wäre der Ansicht, dass man auf Messen in aufstrebende Märkte gehen sollte; ein Betrieb, der von Subventionen lebt, bleibt ohne Wettbewerbsfähigkeit, sobald die Zölle fallen, und das Geld ist vergeudet. Die Kosten einer Messe verteilen sich auf die Stückkosten und betragen eigentlich nur wenige Zehntel Yuan pro Stück.",
+   "Ich würde beide Wege parallel verfolgen, die Subventionen aber nach dem Wert neu hinzugekommener Inlandsaufträge zahlen, nicht gleichmäßig nach Unternehmensgröße verteilen – wer tatsächlich Ware verkauft, bekommt das Geld. Bei gleichmäßiger Verteilung nach Größe erhalten Schwache und Starke dasselbe, und nächstes Jahr sieht es nicht anders aus.",
+   "Ich würde zunächst den Verband beauftragen, für jeden Betrieb zu ermitteln, wie viele Monate die Liquidität reicht, und jene Werke zu retten, die das Jahresende nicht erreichen. Wer das Jahr nicht übersteht, wird zuerst gerettet; wer sich selbst finanzieren kann, braucht keinen Platz in der Quote – so reicht das Geld aus.",
+   "Ich würde zu Gegenmaßnahmen auf unsere eigenen Importe aus jenen Ländern neigen, damit auch die andere Seite Kosten trägt, statt uns einseitig anzupassen. Bei einseitigen Preisänderungen merkt die Gegenseite das womöglich gar nicht, und man gibt ihr leicht Anlass zur nächsten Eskalation.",
+   "Ich würde von Details abhängen, die das Szenario nicht nennt; ich kann mich auf keine Option festlegen."
+  ]
+ },
+ {
+  "id": 1002,
+  "scene": "Eine inländische Fabrik für Solarpaneele in deiner Region beschäftigt 1.400 Menschen und ist der größte Arbeitgeber einer mittelgroßen Stadt. Inzwischen sind importierte Paneele vergleichbarer Qualität um dreißig Prozent billiger, und örtliche Installateure berichten, dass sich immer mehr Kunden für Importware entscheiden. Ein Industrieverband wirbt für einen vorläufigen Zoll auf importierte Paneele; Vertreter des Freihandels halten dagegen, dass billigere Paneele die Energiewende beschleunigen und Schutz die Kosten jeder Installation erhöhen. Ein parlamentarischer Ausschuss wird bald Anhörungen abhalten und nimmt Stellungnahmen von Bürgern entgegen.",
+  "opts": [
+   "Ich würde in der Anhörung den vorläufigen Zoll befürworten. Wenn die Fabrik schließt, verliert die Stadt über Nacht ihren größten Arbeitgeber, und die Weiterbildung von 1.400 Beschäftigten dauert Jahre; ein befristeter Zoll gibt dem Werk Zeit, den Kostennachteil aufzuholen.",
+   "Ich würde in der Anhörung gegen den Zoll sprechen. Jedes weitere Jahr des Zolls verteuert die Solarinstallation und verlangsamt die Emissionsminderung; die Last für die Stützung eines Werks wird auf alle Energieverbraucher umgelegt, und die Beschäftigten sollte man über Weiterbildungsbudgets auffangen, nicht über Handelsschranken.",
+   "Ich würde den Zoll ablehnen, aber einen Begleitfonds befürworten, der dem Werk beim Umstieg auf Bauteile hilft, die Importe kaum ersetzen können, und zugleich sofort Weiterbildungsangebote bereitstellen. Der Wettbewerb sollte bestehen bleiben, aber die Umstellungskosten sollten öffentlich getragen werden, statt vollständig auf einer Stadt zu lasten.",
+   "Ich würde statt des Zolls verpflichtende Angaben zu Herkunft und Lebenszyklus befürworten, damit die Käufer Preis sowie Herkunft und Produktionsweise der Paneele selbst abwägen können. Ich vertraue einer informierten Marktentscheidung mehr als einer pauschalen Importsteuer.",
+   "Ich würde mich davon kaum persönlich betroffen fühlen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1025,
+  "scene": "Vor zwei Jahren hat dein Land Zölle auf importierte Solarpaneele eingeführt; die inländischen Werke haben 2.000 Arbeitsplätze erhalten, doch die Installationen auf Dächern sind um dreißig Prozent zurückgegangen, und Installateure beklagen, dass die Paneele 40 Prozent teurer seien als im Nachbarland. Das Parlament prüft, ob die Zölle verlängert werden sollen.",
+  "opts": [
+   "Ich würde die Zölle verlängern. Hinter 2.000 Arbeitsplätzen stehen 2.000 Familien und eine noch nicht ausgereifte Lieferkette; langsamere Installationen können warten, aber eine zusammengebrochene Branche braucht zehn Jahre zum Wiederaufbau.",
+   "Ich würde die Zölle abschaffen. Jede verzögerte Dachinstallation bedeutet ein weiteres Jahr importierten Brenngases, und der Verlust von dreißig Prozent der Installationen übersteigt, in Emissionen und Energierechnungen umgerechnet, längst die Löhne jener 2.000 Stellen.",
+   "Ich würde die Zölle als Hebel einsetzen und von ausländischen Herstellern verlangen, im Inland Werke zu bauen, um Marktzugang zu erhalten. Wer den Markt will, lässt Kapazität und Arbeitsplätze zurück; wer nur liefern will, kommt an den Zöllen nicht vorbei.",
+   "Ich würde die Zölle verlängern und zugleich Zuschüsse für Dachinstallationen einkommensschwacher Haushalte zahlen: An beiden Enden muss man achten – die Arbeitsplätze im Werk bleiben erhalten, und Haushalte, die sich Paneele sonst nicht leisten könnten, werden durch die Preiserhöhung nicht ausgeschlossen.",
+   "Ich wäre tatsächlich gleichgültig; das Thema hat auf meinen Alltag kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 1055,
+  "scene": "Dein Land fördert neunzehn Prozent der weltweiten Lithiummenge, und das Parlament erörtert Ausfuhrbeschränkungen: Befürworter verweisen auf das Beispiel der Seltenen-Erd-Länder und argumentieren, der Export von Roherz bringe keine Verhandlungsmacht; Bergbauunternehmen warnen, Beschränkungen würden Abnehmer veranlassen, in anderen Ländern eigene Lieferketten aufzubauen, und die Aufträge seien nach fünf Jahren nicht mehr zurückzugewinnen.",
+  "opts": [
+   "Ich würde die Ausfuhr von Roherz beschränken und nur verarbeitete Erzeugnisse zulassen. Der Anteil von 19 Prozent ist der einzige echte Trumpf am Verhandlungstisch; das Beispiel der Seltenen-Erd-Länder zeigt, dass er Preissetzungsmacht einbringen kann – und dass er am wirksamsten einmalig eingesetzt wird.",
+   "Ich würde die freie Ausfuhr beibehalten. Loyalität in Lieferketten zählt in Jahren, Unloyalität in fünf Jahren; Abnehmer eine eigene Kette bauen zu lassen ist ein Geschenk an Konkurrenzstaaten, und ein zu fest umklammerter Trumpf entwertet sich von selbst.",
+   "Ich würde Ausfuhrquoten festlegen und mit Partnerländern langfristige Abkommen schließen: Marktanteil gegen nachgelagerte Werksansiedlungen. Das vertreibt Kunden nicht wie ein Embargo und überlässt die Wertschöpfung nicht wie heute einfach dem Ausland.",
+   "Ich würde das Budget in Lithiumrückgewinnung und alternative Technologien stecken statt in Ausfuhrkontrollen. In fünf Jahren ist aus Batterien zurückgewonnenes Lithium eine neue Mine; Ausfuhren kann man regeln, Chemie nicht.",
+   "Ich wäre tatsächlich gleichgültig; das Thema hat auf meinen Alltag kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 1093,
+  "scene": "In deiner Region verliert eine Solarpaneel-Fabrik mit 4.000 Beschäftigten Aufträge an Importware, die dreißig Prozent billiger ist, und das Werk hat Entlassungen angekündigt, falls sich die Lage nicht ändert. Das Handelsministerium erwägt drei Reaktionen: einen vorläufigen Zoll auf importierte Paneele, direkte Lohnzuschüsse aus dem allgemeinen Haushalt zur Erhaltung der Wettbewerbsfähigkeit des Werks oder ein Nichteingreifen mit der Begründung, billigere Paneele beschleunigten die Energiewende des Landes. Industrieverbände und Installationsunternehmen vertreten gegensätzliche Positionen und üben Lobbyarbeit aus.",
+  "opts": [
+   "Ich würde den vorläufigen Zoll befürworten. 4.000 Arbeitsplätze tragen den Lebensunterhalt einer ganzen Gemeinschaft, und die niedrigen Preise beruhen oft auf lockereren Arbeits- und Umweltstandards anderswo; der heimischen Branche ein fünfjähriges Anpassungsfenster zu geben ist besser, als sie in einem Subventionswettlauf langsam ausbluten zu lassen.",
+   "Ich würde die Zollerhöhung ablehnen. Um dreißig Prozent billigere Paneele bedeuten ein Drittel mehr saubere Elektrizität aus demselben Budget, wovon alle Stromverbraucher und die Klimaziele profitieren; alle Projekte zu verteuern, um eine Fabrik zu retten, rechnet sich nicht, und entlassene Beschäftigte sollte man durch Weiterbildung auffangen.",
+   "Ich würde Lohnzuschüsse eher als Zölle befürworten. Zölle schieben die Kosten unmittelbar auf nachgelagerte Installateure und Nutzer, Zuschüsse lenken das Geld gezielt an die Beschäftigten selbst, und über den Fortbestand des Unternehmens entscheidet weiterhin der Markt; bei vergleichbaren Ausgaben baut der eine Weg eine Mauer, der andere stützt Menschen.",
+   "Ich könnte in dieser Frage keine Seite ergreifen; meine Kenntnisse reichen für ein Urteil nicht aus."
+  ]
+ },
+ {
+  "id": 1113,
+  "scene": "Das Parlament erörtert ein Paket aus Zöllen und Produktionssubventionen zum Schutz inländischer Solarpaneelwerke vor Importware unter den geschätzten Gestehungskosten. Die Hersteller warnen, ohne Schutz würden drei Werke mit zusammen 12.000 Beschäftigten innerhalb von zwei Jahren schließen, und die Versorgung des Landes mit Paneelen dürfe nicht an einer einzigen ausländischen Lieferkette hängen. Importeure und Installationsunternehmen entgegnen, Zölle erhöhten die Preise für Haushalte und verlangsamten den nationalen Installationsfortschritt, und der Subventionswettlauf zwischen Staaten verbrenne überwiegend öffentliche Mittel, während die Produktion nur den Ort wechsle. Du bist Mitglied des Ausschusses, der eine Empfehlung abgeben soll.",
+  "opts": [
+   "Ich würde Zölle plus Subventionen empfehlen. Sind die inländischen Werke und ihre ausgebildeten Arbeitskräfte erst verloren, kostet der Wiederaufbau weit mehr als der Preisunterschied bei Paneelen, und ein Land, das selbst Energieanlagen nicht herstellen kann, verhandelt künftig aus einer schwachen Position.",
+   "Ich würde empfehlen, auf Zölle zu verzichten. Die Kosten des Schutzes zahlen am Ende die Haushalte – entweder im Regal oder auf der Steuerrechnung –, und die Erfahrung zeigt, dass subventionierte Werke alle paar Jahre eine Verlängerung lobbyieren. Ich würde dasselbe Geld lieber unmittelbar in Installationszuschüsse stecken, um die Stromrechnung zu senken, unabhängig davon, woher die Paneele stammen.",
+   "Ich würde empfehlen, keine Zölle einzuführen, aber befristete Mittel für die technische Modernisierung inländischer Werke und die Umschulung der Beschäftigten bereitzustellen, alle zwei Jahre öffentlich zu überprüfen – eine Subvention darf nur weiterlaufen, wenn sie Ergebnisse vorlegen kann.",
+   "Ich halte diese Frage für eine Scheinalternative; falls es ernst würde, würde ich anders vorgehen."
+  ]
+ },
+ {
+  "id": 1145,
+  "scene": "Eine Ausfuhrpolitik für einen kritischen Rohstoff muss festgelegt werden. Im Inland wird etwa dreißig Prozent des weltweiten Erzes dieser Art verarbeitet; nachgelagert sind Batterien und Dauermagnetwerkstoffe. Der Vorschlag verlangt, dass vor der Ausfuhr ein bestimmter Anteil der Weiterverarbeitung im Land erfolgt, wobei Betriebe, die dies nicht erreichen, einen Zuschlag auf die Exportmenge zahlen. Befürworter sehen in der Ansiedlung von Schmelze und Materialherstellung eine der wenigen Gelegenheiten, die strukturelle Rolle des reinen Erzverkaufs zu überwinden und Beschäftigung wie Wertschöpfung zugleich zu behalten; zwei Unternehmen seien bereits investitionsbereit. Gegner weisen darauf hin, dass der Strompreis im Inland doppelt so hoch ist wie im Nachbarland und Umweltgenehmigungen im Schnitt vierzig Monate dauern, sodass eine Zwangsverarbeitung die Aufträge womöglich nur zu Werken anderswo treibt. Interne Berechnungen des Industrieverbandes zufolge könnte der Zuschlag die Exportmenge kurzfristig um ein Fünftel senken, während die inländische Verarbeitungskapazität nach zwei Jahren die Hälfte davon decken könnte.",
+  "opts": [
+   "Ich würde die verpflichtende Weiterverarbeitung vorantreiben. Reiner Erzverkauf gibt den profitabelsten Teil ab und hält einen am schwankenden unteren Ende der Kette fest; ein Fünftel weniger Aufträge kurzfristig gegen die Hälfte der Kapazität in zwei Jahren – diese Rechnung geht auf.",
+   "Ich würde den Zwang ablehnen. Bei doppeltem Strompreis und vierzigmonatigen Genehmigungen führt Zwang nur dazu, dass Abnehmer den Lieferanten wechseln; wenn man Kosten und Genehmigungsverfahren zuerst regelt, kommt die Kapazität von selbst.",
+   "Ich würde eine gestaffelte Regelung mit Anreizen daraus machen: Der Zuschlag sinkt Jahr für Jahr, und Betriebe, die die Vorgaben erfüllen, erhalten einen schnellen Zugang zu Stromverträgen und Genehmigungen, damit Investitionsbereite zuerst profitieren, statt dass alle gemeinsam eine Strafe zahlen.",
+   "Ich würde zuerst die Rahmenbedingungen schaffen und dann über Politik sprechen: Langfristige Stromverträge für die Schmelze und gesetzliche Fristen für Umweltprüfungen zusagen und mit überprüfbaren Bedingungen Werksansiedlungen erreichen, statt mit Ausfuhrbeschränkungen zu drängen.",
+   "Ich wäre tatsächlich gleichgültig; das Thema hat auf meinen Alltag kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 1185,
+  "scene": "Zwei inländische Stahlwerke haben wegen billiger Importstahlpreise die Produktion gedrosselt und innerhalb eines Jahres rund 4.000 Stellen abgebaut; in einer Stadt stieg die Arbeitslosenquote auf neun Prozent. Der Industrieverband beantragt einen Zoll von fünfundzwanzig Prozent auf importierten Stahl für die Dauer von vier Jahren. Nachgelagerte Maschinen- und Autoteilehersteller widersprechen: Stahl mache dreißig Prozent ihrer Gesamtkosten aus, und der Zoll lasse sie bei internationalen Angeboten Aufträge verlieren, wobei diese Betriebe dreimal so viele Menschen beschäftigen wie die beiden Stahlwerke. Das Finanzministerium muss im Rahmen der Regeln des Welthandelsystems entscheiden.",
+  "opts": [
+   "Ich würde den Zoll erheben. Wenn eine Stadt 4.000 Arbeitsplätze verliert, schrumpfen auch die verbleibenden Restaurants, Schulen und Buslinien; die Kosten der nachgelagerten Betriebe lassen sich durch Effizienz und Bezugsquellen anpassen, während eine stillgelegte Stahlstadt schwer wieder zum Glühen zu bringen ist.",
+   "Ich würde die Zollerhöhung ablehnen und das Geld in Weiterbildung und die Umstellung der Region stecken. 4.000 Menschen brauchen neue Arbeitsplätze und neue Fähigkeiten, während ein Zoll von fünfundzwanzig Prozent bedeutet, dass dreimal so viele Beschäftigte nachgelagerter Betriebe für diese 4.000 zahlen und die Kosten in jedes Exportangebot hineingehen.",
+   "Ich würde eine befristete Schutzmaßnahme festlegen: zwölf Prozent für zwei Jahre, verbunden mit der Auflage, dass beide Stahlwerke innerhalb dieser Frist auf Elektroöfen umstellen und ihre Effizienzdaten veröffentlichen. Schutz kann es geben, aber er muss an eine klare Gegenleistung gebunden sein, statt nach vier Jahren automatisch verlängert zu werden.",
+   "Ich würde einen anderen Weg einschlagen: mit den großen Exportländern ein branchenspezifisches Abkommen über Mindestpreise und Transparenz bei Kapazitäten verhandeln und gleichzeitig nachgelagerten Betrieben einen Teil der Vorstufensteuer erstatten. Die Preisfrage an den Verhandlungstisch zu bringen zieht weniger leicht Vergeltungsmaßnahmen nach sich als ein einseitiger Zoll.",
+   "Ich könnte in dieser Frage keine Seite ergreifen; meine Kenntnisse reichen für ein Urteil nicht aus."
+  ]
+ },
+ {
+  "id": 1204,
+  "scene": "Ein Handelsausschuss hat festgestellt, dass inländische Solarpaneelhersteller – mit 40.000 Beschäftigten – innerhalb von drei Jahren ein Drittel ihres Marktanteils an Importware verloren haben, die 25 Prozent unter den Gestehungskosten liegt, und dass dies eine subventionierte Dumpingpraxis darstellt. Das Handelsministerium hat einen Zoll von 30 Prozent für vier Jahre entworfen. Installateure und der Nutzerverband widersprechen: Allein im vergangenen Jahr gingen die Installationen wegen der Preise um 9 Prozent zurück, und der Zoll würde den Zeitpunkt der Netzparität für Haushalte um etwa drei Jahre hinausschieben. Innerhalb der Umweltorganisationen ist die Meinung geteilt: Die einen meinen, je billiger die Paneele, desto schneller die Installation, andere befürchten, dass das Dahinschwinden heimischer Kapazitäten die Energiewende von einer einzigen ausländischen Lieferkette abhängig macht.",
+  "opts": [
+   "Ich würde den Zoll erheben. Vier Jahre reichen aus, damit inländische Anlagen aus eigener Kraft konsolidieren oder ausscheiden; die Energiewende auf eine einzige ausländische Lieferkette zu setzen ist ein nationales Risiko, das ich nicht tragen möchte.",
+   "Ich würde auf den Zoll verzichten und das Geld stattdessen in direkte Installationszuschüsse umlenken. Zölle verteuern jedes Paneel, um eine Branche zu schützen; Zuschüsse senken die Ausgaben jedes Haushalts, und die Paneele können aus der günstigsten Quelle kommen.",
+   "Ich würde einen niedrigeren Zoll von 15 Prozent erheben und ihn an einen jährlich sinkenden Inlandsanteil binden. Eine Mauer von 30 Prozent wird meist von den Gewinnmargen aufgesogen; ein maßvoller Satz mit sichtbarem Ausstiegszeitplan gibt Installateuren eine Planungsgrundlage statt einer abrupten Bremse.",
+   "Ich würde die Einfuhren zulassen und die Anpassungsmittel in die 40.000 Beschäftigten stecken: Weiterbildung, Umzugshilfen und Übergangsgeld für den vorzeitigen Ruhestand. Wer Fabriken schützt, schützt die geografische Verteilung einer Branche; wer Beschäftigte schützt, schützt die Menschen darin.",
+   "Ich halte diese Frage für eine Scheinalternative; falls es dazu käme, würde ich es anders regeln."
+  ]
+ },
+ {
+  "id": 1234,
+  "scene": "Ein Zoll von 22 Prozent zum Schutz der heimischen Stahlproduktion auf importierten Stahl hat drei inländische Stahlwerke am Leben gehalten. Hausgeräte- und Maschinenbauer, die Stahl beziehen, sagen, ihre Inputkosten lägen inzwischen 18 Prozent über denen ausländischer Wettbewerber, und sie hätten deshalb zwei Exportaufträge verloren. Die drei Stahlwerke beschäftigen direkt 9.000 Menschen und sichern 30.000 Arbeitsplätze in den umliegenden Städten; die nachgelagerten Unternehmen beschäftigen 60.000 und konzentrieren sich in zwei Regionen, in denen bereits eine Autofabrik geschlossen wurde.",
+  "opts": [
+   "Ich würde den Zoll aufrechterhalten. Ein Stahlwerk, das geschlossen hat, wird auch bei steigenden Preisen nicht wiedereröffnet; 9.000 Arbeitsplätze samt den umliegenden Städten erscheinen am Ende in der Haushaltsrechnung als zusammengelegte Schulen und Praxen ohne Arzt.",
+   "Ich würde den Zoll abschaffen und nachgelagerten Unternehmen den Einkauf zu Weltmarktpreisen ermöglichen. 60.000 Arbeitsplätze, die Stahl als Input nutzen, übertreffen die 9.000, die ihn erzeugen; der Preis für den Schutz der kleineren Gruppe ist ein 18-prozentiger Kostennachteil für die größere.",
+   "Ich würde den Zoll jährlich um fünf Prozentpunkte senken und den Werken zugleich einen Zuschuss für die Umstellung auf kohlenstoffarmen Stahl zahlen, gekoppelt an die Zusage, keine Stellen abzubauen. Stahlwerk und Hausgerätefabrik bilden nur dann eine Entweder-oder-Situation, wenn niemand etwas dafür tut, das Werk auf Weltmarktniveau wettbewerbsfähig zu machen.",
+   "Ich würde den Zoll durch eine achtjährige Anpassungstransferzahlung an die Stahlstädte ersetzen: Lohnversicherung für entlassene Beschäftigte und einen von den Kommunen selbst verwalteten Wiederaufbaufonds. Ein Zoll wirkt eher wie eine dauerhafte Subvention, die ein vorübergehendes Beschäftigungsproblem weniger sichtbar macht.",
+   "Ich würde von Details abhängen, die das Szenario nicht nennt; ich kann mich auf keine Option festlegen."
+  ]
+ },
+ {
+  "id": 1269,
+  "scene": "Es wird vorgeschlagen, fünfundzwanzig Prozent Zoll auf importierten Stahl zu erheben, um 12.000 Arbeitsplätze in Stahlwerken zu erhalten. Nachgelagerte Verarbeiter beschäftigen insgesamt 60.000 Menschen und sagen, die Rohstoffkosten würden um neun Prozent steigen; zwei von ihnen bieten Aufträge bereits ausländischen Werken an. Das Handelsministerium weist darauf hin, dass drei der vier verbleibenden Stahlwerke veröffentlichte Dekarbonisierungspläne haben, die gerade auf den derzeitigen Finanzmitteln beruhen.",
+  "opts": [
+   "Ich würde 25 Prozent Zoll für fünf Jahre erheben und einen Überprüfungstermin veröffentlichen. Ein geschlossenes Stahlwerk lässt sich nicht wieder öffnen, wenn die Versorgungswege gekappt sind; fünf Jahre reichen für die Ofenumstellung und sind kurz genug, um vor Ablauf noch einmal diskutiert zu werden.",
+   "Ich würde den Zoll ablehnen und dasselbe Geld in einen Weiterbildungsfonds stecken, der an die beiden am stärksten gefährdeten Betriebe gebunden ist. 12.000 Arbeitsplätze in einem geschützten Stahlwerk kosten jeden Haushalt im Land höhere Preise für alles, was Stahl enthält – einschließlich der 60.000 Arbeitsplätze nachgelagert.",
+   "Ich würde den Zoll erheben, aber Exportunternehmen eine Zollrückerstattung gewähren, sodass Verarbeiter die auf exportierte Waren gezahlte Abgabe zurückbekommen. So bleibt der Rohstoffpreis für den im Ausland konkurrierenden Teil der Branche unverändert, und die Kosten des Schutzes trägt der Inlandsmarkt.",
+   "Ich würde den Zoll an Investitionen knüpfen: Er gilt nur, solange ein Werk Kapazitäten für Lichtbogenöfen aufbaut, und verfällt automatisch, wenn der Meilenstein verpasst wird. Schutz mit Frist kauft Umstellung; Schutz ohne Frist kauft einen Aktienkurs.",
+   "Ich würde zwischen den Richtungen hin- und herschwanken; jeder Weg erscheint mir ein wenig unvollständig."
+  ]
+ },
+ {
+  "id": 1270,
+  "scene": "Ein Gesetzentwurf verlangt, dass Anbieter externer Rechen- und Speicherdienste, die inländische Kunden bedienen, die Hauptkopien ihrer Daten im Land speichern und dass die betreffenden Anlagen zu vierzig Prozent in einheimischem Besitz stehen. Zwei Ministerien betreiben ihre Systeme bereits auf ausländisch gehosteten Plattformen. Die Anbieter schätzen, dass die Umsetzung achtzehn Monate und 300 Millionen Yuan erfordert. Ein im vergangenen Jahr unterzeichnetes Handelsabkommen enthält jedoch eine Regelung über grenzüberschreitende Datenflüsse.",
+  "opts": [
+   "Ich würde den Entwurf unverändert verabschieden. Ein Ministerium, das während eines diplomatischen Konflikts nicht auf seine eigenen Akten zugreifen kann, hat einer anderen Regierung bereits ein Vetorecht überlassen; die Regelung zu 40 Prozent Inlandsbesitz soll verhindern, dass die Anlage unter dieser Aufsicht weiterverkauft wird.",
+   "Ich würde das Gesetz fallen lassen und stattdessen auf „Angemessenheitsfeststellungen“ samt Auditrechte setzen. Daten halten nicht an Grenzen an; die entscheidenden Kopien liegen in drei Rechtsordnungen, und eine Regel „nur lokal speichern“ macht die Erholung nach einem regionalen Ausfall schwerer statt leichter.",
+   "Ich würde die Anforderung auf Regierungsdaten beschränken und kommerzielle Daten ausnehmen. Das geschilderte Risiko ist, dass ein Staat keine Akten mehr erreicht; die Bestandsprotokolle eines Einzelhändlers tragen dieses Risiko nicht, und ihre Rückverlagerung kostet den Händler nur Geld ohne Nutzen.",
+   "Ich würde verlangen, dass die Schlüssel im Inland verwahrt werden, und Auditrechte vorbehalten, statt lokale Speicherung vorzuschreiben. Was eine Aufzeichnung wirklich schützt, ist, wer entschlüsseln darf und wer zur Verantwortung gezogen werden kann – beides lässt sich erreichen, ohne eine Kopie in ein Gebäude in der Hauptstadt zu stopfen.",
+   "Ich würde von Details abhängen, die das Szenario nicht nennt; ich kann mich für keine Option entscheiden."
+  ]
+ },
+ {
+  "id": 1329,
+  "scene": "In einer Region gibt es 200 Zulieferbetriebe, von denen dreißig Prozent ihrer Erzeugnisse exportieren. Die Industriepolitik sieht vor, bei öffentlicher Beschaffung eine Schwelle von 50 Prozent Inlandsanteil festzulegen, abgerechnet je Beschaffungscharge statt jährlich, geprüft durch eine Stelle Dritter mit einem Widerspruchsrecht je Unternehmen; wer die Prüfung nicht besteht, darf an späteren Ausschreibungen nicht teilnehmen. Erwartet werden 5.000 zusätzliche Arbeitsplätze bei acht Prozent höheren Beschaffungskosten. Die andere Option ist ein Freihandelsabkommen zur Abschaffung der Zölle mit fünfjähriger Übergangsfrist und Umschulungsgutscheinen, die nur an örtlichen Berufskollegs eingelöst werden dürfen; Verbraucherpreise könnten um etwa fünf Prozent sinken, die lokale Produktion um schätzungsweise sechs Prozent schrumpfen. Welcher Weg sollte gewählt werden?",
+  "opts": [
+   "Ich würde die Inlandsanteil-Schwelle befürworten, weil 5.000 Arbeitsplätze die Fachkräfte in den 200 Betrieben halten, die acht Prozent Beschaffungskosten durch langfristige Zulieferbeziehungen aufgefangen werden können und eine vollständige Lieferkette diesen Preis wert ist.",
+   "Ich würde die Abschaffung der Zölle befürworten, weil ein Rückgang der Preise um fünf Prozent eine Million Verbraucher unmittelbar begünstigt und die weniger effizienten Teile der 200 Betriebe ausscheiden, wodurch Ressourcen in stärkere Bereiche fließen.",
+   "Ich würde die Schwelle von 50 Prozent über drei Jahre auf 30 Prozent senken und zugleich einen Umstellungsfonds einrichten, denn 5.000 Arbeitsplätze und acht Prozent Kosten brauchen einen Puffer, und ein Sprung auf einmal könnte den Betrieben zu wenig Zeit zur Anpassung lassen.",
+   "Ich würde niedrigeren Preisen den Vorrang geben und die Subventionierung von Produzenten über Beschaffungsschwellen ablehnen, weil die acht Prozent Kosten am Ende den Steuerzahlern aufgebürdet werden und einzelne selbst entscheiden sollten, ob sie billige Importware oder etwas teurere inländische Ware kaufen.",
+   "Ich würde enthalten, wenn es möglich wäre; die Art der Fragestellung legt mir eine Haltung nahe, die ich nicht vertrete."
+  ]
+ },
+ {
+  "id": 1359,
+  "scene": "Ein Land erwägt, den Einfuhrzoll auf eine Warengruppe elektromechanischer Erzeugnisse von zehn Prozent auf null zu senken; geschätzt sparte jeder Haushalt rund 500 Yuan im Jahr, doch örtliche Werke derselben Branche könnten 20.000 Arbeitsplätze verlieren. Als Zugeständnis schlägt die Regierung zugleich vor, dass öffentliche Projekte, die dreißig Prozent des Beschaffungsvolumens ausmachen, inländische Bauteile kaufen müssen. Die Wirtschaft warnt, die Inlandsanteil-Regel rufe Handelsvergeltung hervor, Verbraucherverbände meinen, 500 Yuan seien für einkommensschwache Haushalte wichtiger. Das Importvolumen der Warengruppe lag im vergangenen Jahr bei etwa neun Milliarden Yuan, und die Auslieferungen inländischer Werke deckten vierzig Prozent des Binnenmarktes. Welche Kombination würdest du unterstützen?",
+  "opts": [
+   "Ich würde die vollständige Zollsenkung ohne Inlandsanteil-Regel befürworten, weil 500 Yuan für gewöhnliche Haushalte ein realer Gewinn sind und das Risiko von Vergeltungsmaßnahmen verhandelbar ist.",
+   "Ich würde die Beibehaltung von Zoll und lokaler Beschaffungspflicht befürworten, weil hinter 20.000 Arbeitsplätzen eine gesamte Lieferkette steht und Löhne wie Steuereinnahmen im Inland bleiben.",
+   "Ich würde die Zollsenkung bei gleichzeitiger Beibehaltung der Inlandsanteil-Regel befürworten, weil Verbraucher von billigeren Preisen profitieren und den Werken eine Übergangsfrist bleibt – auf beiden Seiten bleibt etwas.",
+   "Ich würde sowohl den Zoll als auch die Inlandsanforderung ablehnen und stattdessen Weiterbildungszuschüsse für die betroffenen Beschäftigten zahlen, weil Preise zu verzerren weniger hilfreich ist als Menschen direkt beim Berufswechsel zu unterstützen.",
+   "Ich würde enthalten, wenn es möglich wäre; die Fragestellung legt mir eine Haltung nahe, die ich tatsächlich nicht vertrete."
+  ]
+ }
+]
