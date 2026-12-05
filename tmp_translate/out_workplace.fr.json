@@ -1,0 +1,504 @@
+[
+ {
+  "id": 11,
+  "scene": "Un imprévu survient à l'approche de la mise en ligne d'un projet : l'entreprise exige soudainement que toute l'équipe travaille la fin de semaine sans rémunération, en précisant qu'il n'y aura ni récupération ni paiement des heures supplémentaires. Le responsable interpole tout le monde dans le groupe : « il faut avoir une vision d'ensemble ». Vous constatez qu'il s'agit de la troisième fois en deux mois. D'un côté se trouve l'intérêt collectif du projet, de l'autre le droit au repos et la rétribution d'un travail mobilisé sans compensation.",
+  "opts": [
+   "Je suivrais les instructions et resterais travailler : quand le projet est urgent, l'intérêt collectif prime, et la capacité de l'équipe à passer le cap compte plus que ma fin de semaine.",
+   "Je demanderais à l'entreprise de payer les heures supplémentaires conformément à la loi ; sans rémunération raisonnable, je refuserais de travailler gratuitement — mon temps de repos et mon travail ne se donnent pas pour rien.",
+   "Je ne dirais rien ouvertement, mais je commencerais discrètement à actualiser mon CV et à chercher des opportunités ailleurs : une entreprise qui abuse ainsi des heures supplémentaires ne peut pas durer.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 12,
+  "scene": "Le département doit supprimer un tiers des postes ; le responsable vous confie le droit de proposer la liste et vous demande de désigner qui reste et qui part. Les personnes maintenues sont toutes connues, et celles qui doivent partir peuvent être des collègues côtoyés depuis des années : quelle que soit la méthode, quelqu'un sera blessé. La question porte sur le fondement de la décision — ancienneté, compétence, situation familiale ou hasard.",
+  "opts": [
+   "Je proposerais un classement selon l'ancienneté d'embauche : les nouveaux partiraient en premier et les anciens seraient conservés, la stabilité de l'équipe et la transmission de l'expérience comptant davantage.",
+   "Je préconiserais le mérite : resteraient ceux qui produisent le plus et qui sont irremplaçables, les sentiments et l'ancienneté ne devant pas primer sur l'efficacité.",
+   "Je proposerais de protéger en priorité la personne qui est la seule source de revenus de son foyer : le chômage serait une catastrophe pour sa famille, et il faut faire preuve d'humanité.",
+   "Je suggérerais de tirer au sort pour décider des départs et des maintiens : le hasard ferait le choix, ce qui serait le moins contestable et ne donnerait l'impression de viser personne.",
+   "Cela ne me concerne guère ; toute issue me conviendrait."
+  ]
+ },
+ {
+  "id": 13,
+  "scene": "Un collègue de la même équipe vous confie régulièrement ses propres tâches, prétextant que « vous connaissez mieux le dossier » ou que vous pouvez « rendre un petit service ». Votre charge est déjà pleine, tandis que l'autre considère cela de plus en plus comme allant de soi. Refuser, c'est craindre de tendre les relations ; accepter, c'est s'épuiser. Le tiraillement oppose le sens des limites personnelles au coût de la complaisance.",
+  "opts": [
+   "Je clarifierais oralement la répartition des tâches avec lui, en précisant ce qui relève de ma responsabilité et ce qu'il doit faire lui-même, et je refuserais directement les demandes supplémentaires injustifiées.",
+   "Je supporterais la situation sans heurt, de peur que la querelle ne rende la collaboration plus difficile ensuite ; j'assumerais un peu plus et encaisserais silencieusement le désavantage.",
+   "Je ne saurais prendre position : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 14,
+  "scene": "L'entreprise s'apprête à déployer un algorithme de planification qui, selon elle, répartirait automatiquement les effectifs selon la fréquentation, économiserait le temps de planification manuelle des responsables et garantirait « plus d'équité ». Parmi les employés de première ligne, certains craignent un système inhumain qui traite les personnes comme des pièces, tandis que d'autres estiment ne plus avoir à se soucier de l'humeur du responsable. Sont en jeu l'efficacité, la prise en compte des personnes et la question de qui décide des règles.",
+  "opts": [
+   "Je soutiendrais le déploiement de l'algorithme : la planification est rapide, impartiale et réduit les coûts de main-d'œuvre, ce qui vaut mieux que les décisions arbitraires des responsables.",
+   "Je craindrais un algorithme froid et inhumain, incapable de tenir compte du congé de maternité, des contraintes physiologiques ou des urgences familiales ; il conviendrait de préserver une marge d'ajustement manuel.",
+   "Je demanderais que des représentants des employés participent à l'élaboration des règles de planification : le service technique ne saurait décider seul de nos horaires.",
+   "Cela m'est vraiment indifférent : la planification relève de la direction, qu'elle soit informatique ou humaine, cela ne me concerne guère.",
+   "Je demanderais à l'entreprise de rendre la logique de l'algorithme publique et explicable : ce ne doit pas être une boîte noire, et je dois connaître le motif de mon affectation de nuit.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 15,
+  "scene": "À l'occasion d'un rapprochement comptable fortuit, vous constatez un écart d'environ 20 % entre votre salaire et celui d'un collègue masculin occupant le même poste avec la même ancienneté, alors que vos compétences et vos résultats sont comparables. Vous en êtes contrarié, sans savoir s'il faut réagir ou se taire. Sont en jeu l'égalité de rémunération pour un même travail, la négociation individuelle et le risque de représailles.",
+  "opts": [
+   "Je saisirais le service des ressources humaines pour demander une régularisation : à travail égal, la rémunération ne doit pas être inférieure au seul motif qu'on est une femme.",
+   "Je n'invoquerais pas le genre : je négocierais moi-même une augmentation en présentant mes résultats, la compétence étant reconnue partout.",
+   "Je renoncerais à réagir, de peur d'être marginalisé et privé des bons projets ; je supporterais silencieusement ce désavantage.",
+   "Je m'unirais aux collègues du même poste pour demander à l'entreprise de publier les fourchettes de rémunération : l'égalité de salaire à poste égal demande une garantie institutionnelle, et l'isolement est trop faible.",
+   "Ce choix me paraît artificiel ; le cas échéant, je procéderais autrement."
+  ]
+ },
+ {
+  "id": 16,
+  "scene": "La conjoncture économique se dégrade et l'entreprise a réduit de plus de moitié le budget de formation des nouveaux employés ; le responsable vous demande, en tant qu'ancien, votre avis et d'éventuelles solutions moins coûteuses. Certains souhaitent préserver l'investissement dans le développement des compétences, d'autres estiment que les dépenses de l'entreprise doivent être rentables. L'arbitrage se situe entre « développement des employés » et « contrainte de coûts ».",
+  "opts": [
+   "Je proposerais de passer à un dispositif interne de tutorat entre anciens et nouveaux : transmettre l'expérience sans coût, le budget fût-il réduit, la formation ne doit pas s'interrompre.",
+   "Je maintiendrais la part centrale de la formation : c'est un investissement dans les talents de l'entreprise, et sa suppression ralentirait la montée en compétence des nouveaux, entraînant une perte plus grande.",
+   "Je soutiendrais que, même en difficulté, l'entreprise doit garantir l'investissement dans la croissance des employés : la formation n'est pas facultative, c'est une responsabilité de l'employeur.",
+   "Cela m'est vraiment indifférent : cela influence à peine ma vie."
+  ]
+ },
+ {
+  "id": 17,
+  "scene": "Plusieurs entreprises du secteur envisageraient une réduction des avantages sociaux ; plusieurs collègues discutent en privé de la création d'un syndicat dans l'entreprise pour négocier collectivement les conditions avec la direction. Certains veulent prendre l'initiative, d'autres se contenteraient de suivre, et d'autres encore misent sur l'action individuelle. Est en jeu la négociation collective face au rapport de forces individuel.",
+  "opts": [
+   "Je prendrais l'initiative de créer le syndicat : unis, nous négocierions les avantages avec la direction, l'isolement rendant trop facile la pression sur chacun.",
+   "Je serais disposé à participer et à négocier avec les autres, mais je laisserais à d'autres le soin de prendre l'initiative et les risques.",
+   "Je m'opposerais à la création d'un syndicat : les avantages doivent se négocier individuellement avec le responsable, et le collectif ne ferait que détériorer la relation avec l'entreprise.",
+   "Je craindrais d'être repéré et sanctionné ; j'attendrais de voir venir sans me hâter de prendre parti.",
+   "Je préférerais écrire directement des suggestions à la direction et passer par la communication interne pour améliorer les conditions, sans recourir à l'affrontement.",
+   "Cela m'est indifférent : je suivrais la décision commune, qui prenne ou non l'initiative.",
+   "Cela ne me concerne guère ; toute issue me conviendrait."
+  ]
+ },
+ {
+  "id": 18,
+  "scene": "À l'approche du contrôle trimestriel, le responsable suggère d'« embellir » les chiffres peu flatteurs du rapport pour passer l'examen. Vous savez que cela franchit une ligne rouge en matière de conformité, mais l'ordre émane directement du supérieur et refuser fait craindre des représailles. Le dilemme oppose l'intégrité, la conformité et l'obéissance à la hiérarchie.",
+  "opts": [
+   "Je refuserais d'obéir et expliquerais au responsable les risques juridiques et réputationnels d'une falsification : il ne saurait être question de préparer une bombe à retardement pour passer l'échéance.",
+   "Je suivrais la consigne du supérieur et transmettrais des données arrangées selon ses vues : ce que demande la hiérarchie, je le fournis, sans prendre d'initiative.",
+   "Je signalerais anonymement la situation au service de conformité ou à l'audit, sans affrontement direct mais en portant le problème à la lumière.",
+   "Je proposerais un compromis : présenter les données avec une formulation vague, satisfaire à la demande sans falsification ouverte, et passer outre.",
+   "J'hésiterais encore : aucune des deux directions ne me semblerait tout à fait juste."
+  ]
+ },
+ {
+  "id": 19,
+  "scene": "Le contrat de travail signé à l'embauche comporte une clause interdisant « toute activité parallèle pendant la durée du contrat », alors que vous souhaitez réellement mener le soir et la fin de semaine de petits projets personnels rémunérés. Vous hésitez entre respecter l'engagement et considérer le temps hors travail comme vôtre. Est en jeu l'esprit contractuel face à l'appartenance du temps privé.",
+  "opts": [
+   "Je respecterais le contrat et renoncerais à toute activité parallèle : ce qui est signé noir sur blanc doit être honoré, pour éviter tout litige.",
+   "Je considérerais que le temps après le travail m'appartient et que le contrat ne couvre pas les heures au-delà de la durée légale de huit heures ; une activité discrète en dehors de celles-ci ne regarderait personne.",
+   "Cela dépendrait de détails que le scénario ne précise pas ; je ne pourrais choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 20,
+  "scene": "L'entreprise recueille les avis sur la question « poursuivre le télétravail de manière permanente ou revenir au bureau » ; chaque camp a ses partisans — les uns trouvent les trajets pénibles, les autres estiment la collaboration plus fluide au bureau. Les avis divergent sur le choix et sur une éventuelle prise en charge par l'entreprise. L'arbitrage oppose efficacité, collaboration et flexibilité.",
+  "opts": [
+   "Je pencherais pour le télétravail : les trajets économisés et la liberté d'organiser son rythme rendent le travail plus efficace, et l'on peut bien travailler de chez soi.",
+   "Je pencherais pour le présentiel : la communication en face à face est fluide et l'équipe plus facile à gérer, une atmosphère de collaboration que le télétravail ne saurait égaler.",
+   "Je préconiserais de laisser chaque équipe décider : les situations diffèrent d'un groupe à l'autre, et il ne faut pas appliquer une règle unique.",
+   "Je demanderais à l'entreprise de prendre en charge les frais d'internet, d'électricité et de poste de travail de mon domicile : travailler chez soi, c'est encore travailler pour l'entreprise, et le coût ne doit pas reposer entièrement sur moi.",
+   "Cela m'est indifférent : je ferais selon les consignes de l'entreprise, télétravail ou présentiel.",
+   "Je ne saurais prendre position : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 305,
+  "scene": "Une habitude s'est installée dans l'entreprise : après le travail, le responsable confie fréquemment des tâches dans le groupe, et ne pas répondre est considéré comme un manque d'engagement. Vous constatez que de nombreux collègues ne le souhaitent pas vraiment, mais personne n'ose s'arrêter le premier.",
+  "opts": [
+   "Je serais le premier à me déconnecter à l'heure et proposerais, en réunion hebdomadaire, de limiter les contacts en dehors du temps de travail.",
+   "Je répondrais comme d'habitude : après tout, toucher un salaire implique de se conformer aux consignes.",
+   "Je m'entendrais discrètement avec des collègues pour partir tous à l'heure, afin de changer la culture par les faits.",
+   "Je saisirais les ressources humaines pour demander que le droit à la déconnexion soit inscrit dans le règlement.",
+   "Cela ne me concerne guère : je laisserais les parties prenantes décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 306,
+  "scene": "Vous remarquez qu'un collègue de la même équipe transfère souvent ses tâches à d'autres et part à l'heure. Le responsable d'équipe ne semble pas s'en apercevoir, et les autres membres comblent discrètement les lacunes.",
+  "opts": [
+   "Je signalerais la situation au responsable de façon factuelle : une telle affaire ne doit pas être réglée en privé entre nous.",
+   "J'assumerais moi-même un peu plus pour préserver une harmonie superficielle au sein de l'équipe.",
+   "Je clarifierais directement avec ce collègue les limites de la répartition des tâches.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble m'attribuer une position que je n'ai pas."
+  ]
+ },
+ {
+  "id": 307,
+  "scene": "L'entreprise s'apprête à instaurer la confidentialité des salaires, avec sanction à la clé. Vous estimez que la question de savoir si les collègues peuvent connaître les rémunérations des uns et des autres touche directement au sentiment d'équité.",
+  "opts": [
+   "Je soutiendrais la transparence des salaires : au grand jour, les discriminations sont plus faciles à repérer.",
+   "Je m'y opposerais : le revenu est une donnée personnelle qui ne devrait pas être l'objet de comparaisons.",
+   "Je n'ai pas de position fixe là-dessus ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 308,
+  "scene": "L'entreprise a annoncé à tous les employés le retour obligatoire au bureau dès le mois prochain, avec suppression du télétravail. Vous habitez loin et constatez une efficacité supérieure à distance, mais la direction insiste sur la nécessité des échanges en face à face.",
+  "opts": [
+   "J'accepterais la consigne : l'entreprise a le droit de décider des modalités de travail.",
+   "Je demanderais des horaires flexibles, en proposant de prouver ma valeur par les résultats plutôt que par ma présence au bureau.",
+   "Je m'unirais à des collègues pour signer une pétition demandant le maintien de l'option télétravail.",
+   "J'envisagerais de rejoindre une équipe qui autorise le télétravail.",
+   "J'accepterais d'installer un logiciel de contrôle et de pointage pour me conformer à la gestion ; les données diraient l'efficacité.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 405,
+  "scene": "L'entreprise a annoncé l'installation d'un logiciel de gestion des comportements sur tous les ordinateurs de bureau : captures d'écran, niveau d'activité au clavier et durée d'utilisation des logiciels seraient enregistrés, sans indication de la durée de conservation des données. Certains collègues y sont indifférents, d'autres s'en estiment offensés.",
+  "opts": [
+   "Je procéderais à l'installation comme d'habitude : l'équipement appartient à l'entreprise et le temps de travail est rémunéré, l'enregistrement reste dans des limites raisonnables.",
+   "Je demanderais avec plusieurs collègues que l'entreprise précise par écrit le périmètre de collecte, les finalités et le délai de suppression.",
+   "Je transférerais toutes mes affaires personnelles sur mon téléphone : la séparation entre privé et professionnel éviterait d'affronter l'entreprise.",
+   "Je consulterais un guichet de conseil en droit du travail pour savoir si cette surveillance dépasse les bornes et, si nécessaire, engagerais une démarche formelle.",
+   "Cela dépendrait de détails que le scénario ne précise pas ; je ne pourrais choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 406,
+  "scene": "Dans un groupe de six personnes, il n'y a que deux distinctions à attribuer en fin d'année. L'un des collègues affiche une productivité nettement plus faible, mais fait preuve de sincérité et aide souvent les autres à terminer les tâches ingrates. Le responsable d'équipe a demandé à chacun de donner son avis en privé.",
+  "opts": [
+   "Je proposerais un classement selon des données de performance mesurables : les plus productifs recevraient les distinctions, les critères flous étant les plus blessants.",
+   "Je proposerais de répartir la prime également : les résultats d'un projet ne sauraient être attribués à une seule personne.",
+   "Je proposerais d'abord d'accorder à ce collègue une période d'amélioration accompagnée : avant de juger, il faut lui donner une chance de progresser.",
+   "Cela ne me concerne guère : je laisserais les parties prenantes décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 407,
+  "scene": "Une entreprise de taille moyenne débat du maintien à long terme du télétravail. La direction s'inquiète de l'efficacité de la collaboration et de la discipline, tandis que les jeunes employés ont calculé le temps gagné sur les trajets et ne souhaitent pas revenir à une présence quotidienne au bureau.",
+  "opts": [
+   "Je soutiendrais le télétravail intégral, avec une évaluation fondée uniquement sur les livrables : chacun organiserait sa journée comme il l'entend.",
+   "Je soutiendrais un régime hybride : deux jours fixes par semaine au bureau pour les tâches nécessitant le face-à-face, le reste à distance.",
+   "Je soutiendrais le retour à une présence unifiée au bureau avec un pointage strict : la discipline est la condition d'une collaboration efficace.",
+   "Je soutiendrais la mise en place de statistiques de temps de connexion et d'activité, afin de juger par les données si le télétravail est efficace.",
+   "Je soutiendrais que chaque équipe fixe ses règles selon son rythme d'activité, le siège ne devant pas imposer une règle uniforme.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble m'attribuer une position que je n'ai pas."
+  ]
+ },
+ {
+  "id": 408,
+  "scene": "Des livreurs à domicile souhaitent créer un groupe autonome pour négocier avec la plateforme les tarifs unitaires, les indemnités en cas de mauvais temps et la procédure de réclamation. La plateforme répond que l'acceptation des courses est entièrement volontaire et qu'elle refuse la négociation collective.",
+  "opts": [
+   "Je soutiendrais la création du groupe autonome : que d'un côté on fixe seul le prix et que l'autre ne puisse qu'accepter est déséquilibré en soi.",
+   "Je considérerais que l'acceptation des courses est volontaire : si le prix paraît trop bas, on peut changer de plateforme ou de métier — c'est là un choix.",
+   "Je considérerais qu'il revient aux règles uniformes du secteur de fixer un tarif unitaire minimal et une limite de durée de travail ininterrompue.",
+   "Je n'ai pas de position fixe là-dessus ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 542,
+  "scene": "Vous êtes un cadre intermédiaire dans une entreprise technologique qui vient d'instaurer le régime 996 (de 9 heures à 21 heures, six jours par semaine), affirmant vouloir lancer un nouveau produit avant ses concurrents. Certains employés se plaignent en privé d'épuisement physique et mental, et quelques-uns actualisent discrètement leur CV ; d'autres comprennent la démarche, estimant qu'une jeune entreprise fonctionne ainsi et que ceux qui tiennent deviendront les vétérans de la suite. Le directeur général a laissé entendre que les évaluations annuelles et les promotions favoriseraient les plus investis. Dans votre équipe figurent des employés récemment mariés qui envisagent d'avoir un enfant, et de jeunes célibataires prêts à s'investir.",
+  "opts": [
+   "J'appliquerais strictement le règlement de l'entreprise : le milieu professionnel est une arène, une récompense élevée exige un engagement élevé, ceux qui ne le supportent pas peuvent partir et ceux qui restent en sortiront renforcés.",
+   "Je signalerais à la hiérarchie l'épuisement des employés et recommanderais au moins une journée complète de repos par semaine : à long terme, le surmenage réduit la productivité et accroît la rotation du personnel, ce qui coûte autant à l'entreprise qu'aux salariés.",
+   "Je gérerais avec souplesse au sein de l'équipe : déplacer les tâches non urgentes vers les horaires normaux, éviter d'imposer des heures supplémentaires et assumer moi-même une part de la pression lorsque la question vient d'en haut.",
+   "Je considérerais que les pouvoirs publics devraient légiférer pour limiter les heures supplémentaires excessives : on ne peut s'en remettre entièrement à la bonne volonté des entreprises, le pouvoir de négociation des travailleurs étant trop faible, une intervention extérieure est nécessaire pour protéger les droits fondamentaux.",
+   "Je soutiendrais le principe d'une rémunération proportionnelle à l'effort, mais sur une base volontaire : l'entreprise pourrait offrir des heures supplémentaires bien payées pour attirer les volontaires, les autres travaillant aux horaires normaux, le marché s'accordant ainsi avec les choix de chacun.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble m'attribuer une position que je n'ai pas."
+  ]
+ },
+ {
+  "id": 573,
+  "scene": "Le fondateur d'une entreprise technologique a annoncé l'instauration d'un système de performance « 271 » : chaque trimestre, l'ensemble du personnel serait noté selon une répartition obligatoire, les 10 % les moins bien classés entrant dans une phase d'amélioration, et deux classements consécutifs en bas de liste entraînant la résiliation du contrat. Il invoque le précédent d'entreprises de référence et affirme que « qui paie un salaire élevé doit exiger un standard élevé ». La directrice des ressources humaines a calculé en privé que les personnes écartées sont surtout de jeunes employés de moins de deux ans d'ancienneté et des salariés d'âge moyen devant aller chercher leurs enfants, tandis que quelques vétérans aux résultats médiocres mais très anciens restent intouchables. Membre de la réunion de direction, vous devez prendre position.",
+  "opts": [
+   "Je soutiendrais le déploiement : la concurrence ne connaît pas la sensiblerie, la répartition obligatoire a produit l'efficacité des entreprises de référence et la vitalité de l'organisation vient précisément de la circulation des personnes. Le vrai problème est l'équité d'exécution : publier les critères, maintenir des voies de recours et veiller à ce que ce soient les faibles performances, et non la faible ancienneté, qui soient écartées.",
+   "Je m'opposerais au classement obligatoire : la performance de l'équipe repose sur la confiance et l'entraide ; dès que les collègues deviennent des concurrents, qui acceptera encore de partager son expérience ou de porter secours ? Les ingénieurs recrutés à grand frais finiraient par se méfier les uns des autres. La gestion de la performance devrait porter sur le travail, non sur le rang, et le coût de la destruction d'une culture collaborative est bien supérieur à celui des 10 % de « vitalité ».",
+   "Je soutiendrais une réforme du système de performance, mais sous une autre forme : supprimer la répartition obligatoire, passer à des objectifs transparents et à des retours fréquents, et orienter vers une mutation ou une sortie les personnes dont la performance reste durablement insuffisante. Ce qui est demandé, c'est qu'aucun coin ne permette de se laisser vivre, non qu'un groupe soit désigné chaque trimestre pour occuper le bas de liste.",
+   "Je défendrais d'abord la délimitation de la protection des travailleurs : l'éviction pour motif de performance transfère le risque économique sur les salariés. Je pousserais à négocier avec le syndicat pour exiger, pendant la phase d'amélioration, le maintien de la formation, la priorité de mutation et une indemnité de départ décente. Un système peut être compétitif, mais le plancher doit être inscrit dans la convention collective.",
+   "Je n'ai pas de position fixe là-dessus ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 574,
+  "scene": "Le mois dernier, l'algorithme de une plateforme de VTC a réduit de 14 % le tarif au kilomètre des courses en ville, invoquant « l'efficacité de la répartition et le renforcement de la compétitivité ». Parmi plus de trois mille chauffeurs de VTC, certains ont appelé à une déconnexion collective lors d'une pointe du matin, et le mouvement s'est propagé rapidement. Le responsable des opérations de la plateforme a averti que le refus de courses et la déconnexion nuiraient à la note de service et que les comptes restés longtemps inactifs pourraient être définitivement privés de missions ; dans les groupes de chauffeurs circulait un tableau comparatif des tarifs des différentes plateformes. Votre cousin conduit un VTC depuis six ans et lui restent neuf années de remboursement d'hypothèque ; il vous demande quoi faire.",
+  "opts": [
+   "Je soutiendrais l'organisation des chauffeurs : un chauffeur isolé n'a aucun pouvoir de négociation face à l'algorithme, seule l'action collective constitue un levier réel. Il faudrait en profiter pour promouvoir la reconnaissance légale d'un syndicat de chauffeurs et mettre à la table des négociations les règles tarifaires, le plafond de commission et la procédure de suspension de compte — cela compte bien plus qu'une journée de déconnexion.",
+   "Je l'inviterais à continuer de travailler comme d'habitude : la baisse de prix tient surtout à la concurrence accrue et à l'évolution de l'offre et de la demande, le prix étant un signal de marché. Si la part reversée par la plateforme est réellement déraisonnable, les chauffeurs partiront chez les concurrents et l'algorithme se corrigera de lui-même ; s'opposer à la loi du prix par une action collective risque de tout perdre sur les deux fronts.",
+   "Je préconiserais l'intervention des autorités de régulation dans les règles mêmes : exiger des plateformes qu'elles publient la logique de leurs algorithmes de répartition et de tarification, fixer un plafond de commission et imposer un recours humain avant toute suspension de compte. Les chauffeurs peuvent accepter un revenu qui fluctue avec le marché, mais non une boîte noire dont les règles leur sont invisibles — c'est la protection du travail à l'ère numérique.",
+   "Je conseillerais aux chauffeurs de raisonner à long terme : faire de cette déconnexion une prise de position, mais trouver la vraie sortie dans la constitution de données de négociation — coûts des trajets, revenus horaires, taux d'accidents — en organisant l'information de manière inverse avec des outils de type plateforme, pour que chaque cycle de négociation repose sur des preuves plutôt que sur l'émotion.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 632,
+  "scene": "Vous dirigez l'équipe commerciale d'une région orientale dans une entreprise de dispositifs médicaux. À lui seul, un employé chevronné porte près de 40 % du chiffre d'affaires du groupe, et ses relations avec plusieurs hôpitaux de premier rang sont aussi solides que des actifs immobilisés ; pourtant, cinq nouveaux recrutés ont quitté son équipe en deux ans, et le même mot revient sans cesse dans les entretiens de sortie : humiliation. Il n'a frappé personne et n'a enfreint aucune ligne du règlement intérieur ; il se contente de confier les tâches les plus ardues aux débutants, puis de se moquer des résultats devant tout le groupe. La réunion de bilan mensuelle approche, et la consigne du siège est de juger sur les résultats. Les deux autres responsables d'équipe confient en privé que, si rien n'est fait, il faudra continuer à recruter.",
+  "opts": [
+   "Je lui adresserais un avertissement clair et écrit : désigner les comportements précis, prévoir trois mois d'accompagnement à la communication et, en cas de récidive, le muter à un poste individuel sans encadrement. Ses résultats reposent sur la scène que l'équipe a construite pour lui ; la façon dont il traite les gens sur cette scène ne saurait être exonérée par les résultats.",
+   "Je le maintiendrais en poste : l'entreprise paie pour des résultats, non pour un caractère ; si un adulte quitte l'entreprise parce qu'on lui a adressé deux remarques, le recrutement aurait dû évaluer la résistance au stress. Remplacer le plus gros contributeur répartirait la perte sur la prime de toute l'équipe — qui compensera cela pour les deux responsables ?",
+   "Je demanderais au siège de le transformer en gestionnaire de comptes stratégiques indépendant : conserver ses relations et son chiffre d'affaires tout en le retirant de la position où il accueille les débutants. L'autorité hiérarchique est quelque chose dont on peut se passer, la production n'a pas à être sacrifiée avec elle.",
+   "Je commencerais par chiffrer la note et l'intégrerais au rapport de bilan : cinq recrues en deux ans, les coûts de recrutement, le coût irrécupérable de trois mois de formation, la perte lors de la transmission des relations clients et le temps de montée en charge du dernier repreneur. Pour convaincre son supérieur, nul besoin d'argument : la facture suffit.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble m'attribuer une position que je n'ai pas."
+  ]
+ },
+ {
+  "id": 656,
+  "scene": "Dans une jeune entreprise du numérique, la culture des 996 prévaut : le responsable explique lors de la réunion matinale que les jeunes doivent se battre et que l'entreprise verse des heures supplémentaires. Les salariés mariés avec des enfants en souffrent, tandis que les célibataires y voient un moyen de gagner davantage. Le tiraillement permanent oppose « récompense de l'effort » et « droit au repos des travailleurs » ; chaque revendication a ses partisans, ce qui rend la conciliation particulièrement difficile.",
+  "opts": [
+   "Je soutiendrais un effort modéré, à condition que l'entreprise paie réellement les heures supplémentaires et n'exerce aucune contrainte : produire davantage pour gagner davantage et mettre de l'argent de côté quand on est jeune est une bonne chose.",
+   "Je m'opposerais aux longues heures imposées : le droit du travail protège le repos, et échanger des heures contre de la production épuise les personnes ; l'entreprise doit respecter cette ligne rouge.",
+   "Je préconiserais que les représentants syndicaux négocient les horaires et la rémunération avec la direction : la négociation collective offre plus d'assurance et de poids que la confrontation individuelle avec le responsable.",
+   "Je considérerais que les pouvoirs publics devraient légiférer pour fixer une durée maximale de travail hebdomadaire et sanctionner strictement les infractions : l'action individuelle des salariés est trop faible.",
+   "J'hésiterais encore : aucune des deux directions ne me semblerait tout à fait juste."
+  ]
+ },
+ {
+  "id": 657,
+  "scene": "Une entreprise de distribution a mis en place un système de planification et d'évaluation algorithmiques : chaque commande traitée et chaque geste d'un employé sont notés en temps réel, les derniers du classement subissant automatiquement une baisse de salaire. Les employés se plaignent de ne pas connaître les critères de notation et de n'avoir aucun recours, tandis que la direction affirme que les données sont le plus objectif qui soit. Le conflit oppose « efficacité avant tout » et « transparence de l'algorithme » ; chaque salarié a ses difficultés, et l'équilibre final n'a pas de réponse standard.",
+  "opts": [
+   "Je soutiendrais l'évaluation par les données : l'algorithme ne tient pas compte des faveurs et applique des critères uniformes, plus justes que la notation subjective d'un responsable, avec une efficacité nettement supérieure.",
+   "Je m'opposerais à l'algorithme boîte noire : si la logique de notation n'est pas publiée, il doit exister un recours humain, et les employés ont le droit de savoir pourquoi des points leur sont retirés.",
+   "Je considérerais que les employés doivent pouvoir consulter leur notation et former un recours : seule la transparence du processus emporte l'adhésion, le système ne saurait avoir le dernier mot.",
+   "Je préconiserais que les pouvoirs publics soumettent les algorithmes à régulation, en obligeant les entreprises à divulguer leurs modèles d'évaluation et à prévenir la discrimination, afin de ne pas laisser les machines trancher à la place des humains.",
+   "Cela dépendrait de détails que le scénario ne précise pas ; je ne pourrais choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 658,
+  "scene": "Une usine de fabrication, confrontée à des fluctuations saisonnières de ses commandes, souhaite remplacer une partie des employés permanents par des travailleurs intérimaires pour réduire les coûts de main-d'œuvre et ajuster les effectifs avec souplesse. Les employés permanents craignent d'être marginalisés, tandis que les intérimaires valorisent la possibilité d'entrer dans l'entreprise. L'arbitrage oppose « souplesse d'embauche » et « stabilité de l'emploi » ; les voix pour et contre sont nombreuses et la communauté peine à dégager un consensus.",
+  "opts": [
+   "Je soutiendrais la souplesse d'embauche : les pics et creux saisonniers sont nets, l'intérim réduit les coûts et préserve la compétitivité, et l'entreprise ne peut faire vivre tout le monde que si elle survit.",
+   "Je m'opposerais à l'abus de l'intérim : permanents et intérimaires font le même travail sans les mêmes droits, et la stabilité de l'emploi doit être garantie aux travailleurs.",
+   "Je préconiserais d'autoriser l'intérim, mais avec une obligation légale d'égalité de rémunération et de quotas de titularisation, afin qu'il ne devienne une faille permettant d'embaucher à bas coût.",
+   "Je considérerais que le recours à l'intérim ou à des employés permanents relève du pouvoir de gestion de l'entreprise, le marché éliminant naturellement les sociétés dont les pratiques sociales sont mauvaises.",
+   "Cela ne me concerne guère : je laisserais les parties prenantes décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 659,
+  "scene": "Avec la généralisation du télétravail, une entreprise exige des employés à domicile qu'installent un logiciel de surveillance enregistrant en temps réel l'activité de l'écran et les mouvements du clavier et de la souris, affirmant vouloir garantir l'efficacité. Les employés ont le sentiment qu'une paire d'yeux a été installée chez eux, tandis que la direction dit les données destinées uniquement à l'évaluation. La tension oppose « efficacité de la gestion » et « respect de la vie privée à domicile » ; chacun a des arguments, mais au moment de trancher, personne ne parvient à convaincre les autres.",
+  "opts": [
+   "Je soutiendrais l'installation de la surveillance : le télétravail invite à la paresse et l'entreprise qui paie les salaires est en droit de voir le déroulement du travail, sans quoi le télétravail devient un moyen de contourner les règles.",
+   "Je m'y opposerais : le domicile est un espace privé, la surveillance de l'écran porte atteinte à la vie personnelle, et l'évaluation des résultats suffit — il ne faut pas franchir cette limite.",
+   "Je préférerais ne juger que les livrables, sans surveiller le processus, en laissant aux employés l'autonomie sur leur organisation et leur rythme : l'efficacité s'en trouve accrue.",
+   "Je préconiserais que les représentants des employés et l'entreprise négocient une liste écrite des limites de la surveillance — ce qui peut être enregistré et ce qui est exclu — et la consignent noir sur blanc.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble m'attribuer une position que je n'ai pas."
+  ]
+ },
+ {
+  "id": 660,
+  "scene": "De nombreuses offres d'emploi précisent « moins de 35 ans de préférence » et les candidats d'âge moyen voient leurs CV rester sans réponse. De jeunes responsables du recrutement y voient un arbitrage entre expérience et coût ; les candidats recalés y voient une discrimination fondée sur l'âge. Le conflit oppose « liberté d'embauche » et « équité dans l'accès à l'emploi » ; les avantages et les inconvénients sont évidents, et l'arbitrage reste une difficulté concrète incontournable.",
+  "opts": [
+   "Je comprendrais la liberté de l'employeur : au-delà de 35 ans, les prétentions salariales sont plus élevées et les charges familiales plus lourdes, la prise en compte du coût est bien réelle.",
+   "Je m'opposerais à toute ligne d'âge : c'est une discrimination flagrante, qu'il faut interdire par la loi avec un dispositif de signalement pour garantir l'équité.",
+   "Je considérerais que le marché élimine naturellement les préjugés : les entreprises qui filtrent par âge ne retiennent pas les talents et en pâtissent à long terme.",
+   "Je préconiserais que les employés s'organisent pour surveiller les recrutements et signalent les offres manifestement discriminatoires, en exerçant une pression collective.",
+   "Je n'ai pas de position fixe là-dessus ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 816,
+  "scene": "Votre entreprise a annoncé qu'elle installerait, dès le mois prochain, un logiciel d'enregistrement des frappes au clavier et des captures d'écran périodiques sur les ordinateurs de tous les employés à distance, invoquant une baisse des indicateurs de productivité. Certains collègues l'acceptent comme le prix du travail à domicile ; d'autres estiment qu'il transforme leur bureau à domicile en zone de surveillance et détruit la confiance. La direction affirme que les données ne seront examinées qu'en cas d'alerte de performance, mais que la politique s'applique à tous. Vous avez la possibilité de revenir au bureau à plein temps pour échapper à la surveillance, au prix de trajets plus longs et de moins de temps en famille. La date limite pour choisir est vendredi.",
+  "opts": [
+   "J'accepterais la surveillance et poursuivrais le télétravail : l'entreprise paie mon temps et a le droit de vérifier ma productivité ; si je travaille assidûment, je n'ai rien à cacher.",
+   "Je refuserais l'installation et reviendrais au bureau : une surveillance à mon propre domicile franchit une limite que je ne suis pas prêt à accepter, même si cela me coûte du temps de trajet et de la souplesse.",
+   "Je préconiserais une approche de négociation collective : l'équipe négocierait des indicateurs fondés sur les résultats plutôt qu'une surveillance, en mesurant les livrables plutôt que les frappes au clavier.",
+   "Je chercherais un autre emploi offrant une politique de télétravail fondée sur la confiance ; le marché propose des alternatives, et je préférerais voter avec mes pieds plutôt que d'accepter des conditions que je juge indignes.",
+   "Je n'aurais pas encore décidé : les deux options comportent des coûts réels et je serais encore en train de les peser."
+  ]
+ },
+ {
+  "id": 851,
+  "scene": "Vous siègez au comité des ressources humaines d'une entreprise de logiciels. La productivité a baissé le trimestre dernier, et le directeur des opérations propose de déployer un outil d'analyse enregistrant l'activité au clavier, la durée des prises de parole en réunion et le respect des agenda pour les 2 000 employés, avec un tableau de bord classant les équipes. Les responsables d'équipe sont partagés : certains estiment que les données révéleraient une surcharge que les employés cachent, d'autres qu'il s'agirait d'une couche de surveillance empoisonnant la confiance. Vous devez exprimer votre position avant le vote.",
+  "opts": [
+   "Je déploierais l'outil dans son intégralité : des données comparables entre équipes sont le seul moyen de savoir qui est réellement surchargé et qui se laisse vivre, l'équité reposant sur la mesure.",
+   "Je soutiendrais le déploiement, à condition que les données d'activité brutes restent entre les mains de l'employé et que les responsables ne voient que des indicateurs agrégés de charge, et non des classements individuels.",
+   "Je rejetterais le projet et demanderais plutôt à chaque équipe de fixer ses propres objectifs de production et d'examiner les progrès lors de rétrospectives publiques, en jugeant sur les résultats plutôt que sur les frappes au clavier.",
+   "Je ferais trancher par un vote de l'ensemble du personnel, après publication de la documentation complète de l'outil : ceux qui sont mesurés doivent fixer eux-mêmes les règles.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 871,
+  "scene": "Un cabinet comptable de 1 200 personnes est saisi par son comité social d'une demande d'essai de la semaine de quatre jours à plein salaire. Les projections des associés sont diamétralement opposées : soit une baisse de 4 % du chiffre d'affaires, soit un gain de productivité de 10 %, selon la manière dont les réunions et les passations sont restructurées. Deux clients représentant chacun un cinquième du chiffre d'affaires ont déjà annoncé qu'ils transféreraient leurs comptes en cas de ralentissement des réponses. Vous êtes membre du conseil et devez décider.",
+  "opts": [
+   "J'approuverais un essai d'un an accompagné d'un projet de refonte des processus : si le mécanisme de productivité est réel, les données le montreront, et le coût de la guerre des talents est déjà intégré.",
+   "Je refuserais et proposerais plutôt une formule de 40 heures compressées sur quatre jours : mêmes horaires, même couverture client, sans faire de l'expérience sur un cinquième du chiffre d'affaires de l'entreprise.",
+   "Je limiterais l'essai à un bureau de 150 personnes et n'élargirais qu'au vu des résultats mesurés, en préservant entièrement les deux clients structurants de toute expérimentation.",
+   "J'approuverais la mesure à titre permanent sans essai préalable : les travailleurs du savoir ont déjà, en moyenne, moins de quatre jours de travail réellement productifs, et faire semblant du contraire ne fait que gonfler les calendriers.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 893,
+  "scene": "Depuis deux mois, votre équipe travaille jusqu'au soir pour terminer un projet, et votre responsable laisse entendre qu'il s'agit d'une « période d'effort » où les congés sont déconseillés. Vous commencez à souffrir d'insomnie et votre temps familial se réduit.",
+  "opts": [
+   "Je présenterais à mon responsable, lors d'un entretien individuel, ma charge de travail et mes problèmes de sommeil, et proposerais un nouveau calendrier ou des renforts, en clarifiant d'abord les échéances.",
+   "J'accepterais cette période intensive, mais conserverais un relevé de mes heures : si ma santé se dégrade, je l'utiliserais pour réclamer la rémunération des heures supplémentaires, en donnant d'abord la priorité au projet.",
+   "Je prendrais l'initiative de proposer dans le service une « journée sans réunion ni heures supplémentaires » et un dispositif de récupération, pour que chacun puisse souffler et réduire la pression par un accord collectif.",
+   "Je travaillerais simplement selon les horaires prévus au contrat, en partant à l'heure et en traitant le reste le lendemain, en maintenant la limite fixée par l'écrit.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 894,
+  "scene": "Un nouveau collègue très compétent mais au style de communication abrupt arrive dans l'entreprise et rejette fréquemment les propositions des autres en réunion. Vous devez collaborer avec lui sur une livraison importante et craignez que les frictions nuisent au résultat.",
+  "opts": [
+   "Je l'inviterais en privé à parler de nos habitudes de travail, en disant que j'apprécie la franchise mais que je préfère entendre l'exposé complet avant de porter un jugement, pour aligner nos méthodes à l'avance.",
+   "Je demanderais au responsable de modifier la répartition des tâches, en confiant à chacun des modules indépendants pour limiter les affrontements : la structure permet d'éviter le conflit de personnalités.",
+   "Je lancerais un « pacte de retour d'information » au sein de l'équipe : avant de donner un avis, on reformule le point de l'autre, afin de fluidifier la communication par des règles.",
+   "Je ravalerais mon agacement et suivrais son rythme pour bien livrer, en mettant de côté mes sentiments personnels : le résultat compte plus que l'entente.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 974,
+  "scene": "Votre entreprise de logiciels expérimente la semaine de quatre jours à salaire inchangé, avec fermeture le vendredi. Après trois mois, les livraisons de l'équipe produit n'ont pas fléchi et le taux de défauts a même diminué ; mais l'équipe du service client est sous tension, les clients étant toujours présents cinq jours sur cinq, et deux personnes ont déjà démissionné. La direction doit décider de maintenir le dispositif pour tous, de revenir à cinq jours, ou de le moduler par équipe.",
+  "opts": [
+   "Je soutiendrais le maintien de la semaine de quatre jours pour tous : le service client pourrait renforcer les effectifs ou décaler les plannings, les difficultés d'une équipe ne devant pas faire reculer l'ensemble du dispositif. Ce qui manque au service client, ce sont des personnes, non un problème de règlement ; il faut d'abord compléter le planning avant de conclure.",
+   "Je considérerais qu'il faut revenir à cinq jours : les délais de réponse aux clients comptent davantage que l'organisation du repos des employés, et les démissions au service client l'ont montré. Si les clients ne trouvent personne le vendredi, les commandes iront à un fournisseur joignable à tout moment.",
+   "Je pencherais pour une organisation par équipe : quatre jours pour le produit, cinq pour le service client, chacun choisissant selon son rythme d'activité. Le produit peut passer à quatre jours parce que ses livraisons se comptent par trimestre ; le service client se compte à l'heure, un rythme différent.",
+   "Je souhaiterais disposer de trois mois de données sur les livraisons, les défauts et la rotation du personnel, puis voter sur le maintien ou non. Ce n'est qu'en comparant les données des deux équipes qu'on distingue un problème de règlement d'un problème de planning.",
+   "Je suggérerais que le service client passe à quatre jours avec des journées plus longues, sans réduire la couverture client, tout en conservant un jour de repos supplémentaire, avec un temps de passation prévu au planning. De 8 heures à 19 heures, avec une heure de passation, la plupart des appels entrants seraient couverts.",
+   "Ce choix me paraît artificiel ; le cas échéant, je procéderais autrement."
+  ]
+ },
+ {
+  "id": 995,
+  "scene": "Votre usine s'apprête à installer une ligne automatisée capable de remplacer trente postes d'assemblage. La direction s'engage à ne procéder à aucun licenciement et à muter les travailleurs concernés vers le contrôle qualité et l'entrepôt, mais ces postes sont payés 20 % de moins et exigent trois mois de recyclage, pendant lesquels seul le salaire de base est versé. Parmi les personnes touchées, la moitié a plus de quarante ans et la plupart n'ont jamais effectué qu'une seule étape de l'assemblage.",
+  "opts": [
+   "Je soutiendrais la demande du syndicat : une mutation ne doit pas s'accompagner d'une baisse de salaire que les travailleurs n'ont pas choisie, et la rémunération antérieure doit être maintenue. Trente personnes, ce sont trente foyers ; 800 yuans de moins par mois, et l'hypothèque devient serrée.",
+   "J'accepterais la baisse de salaire liée à la mutation : quand le poste change, la rémunération suit le poste, c'est la norme, et rester dans l'usine est plus sûr que chercher ailleurs. Les postes d'assemblage analogues sont rares cette année, et les CV de quadragénaires ne reçoivent guère de réponse.",
+   "Je proposerais une indemnité de transition sur trois ans, décroissante chaque année, avec un salaire à 80 % pendant la formation, pour laisser aux mutés le temps de s'adapter. Trois mois au salaire de base seulement, cela équivaut à 40 % de moins sur un trimestre, ce que le budget familial ne supporte pas.",
+   "Je souhaiterais obtenir la répartition par âge et par qualification des salariés dont le poste est supprimé : les plus de quarante ans devraient bénéficier d'un dispositif de mutation distinct. Un collègue de quarante-neuf ans, par exemple, mettrait bien plus de temps que les jeunes à réapprendre à lire des plans.",
+   "Je craindrais que le nouveau poste ne soit à son tour automatisé dans quelques années et demanderais à la direction un plan de succession des postes sur cinq ans avant de signer. L'équipement de contrôle a été acheté l'an dernier ; si la machine est remplacée dans trois ans, les compétences acquises seront perdues.",
+   "Cela m'est vraiment indifférent : cela influence à peine ma vie."
+  ]
+ },
+ {
+  "id": 1022,
+  "scene": "Votre entreprise de 300 personnes a adopté un système de présélection des CV par intelligence artificielle, réduisant le délai de recrutement de six semaines à neuf jours. Des candidats recalés qui ont comparé leurs résultats constatent que les profils comportant deux années d'interruption de carrière reçoivent systématiquement une note plus faible, et les courriers de refus sont des modèles générés automatiquement, sans coordonnées de contact.",
+  "opts": [
+   "Je conserverais le système, mais publierais les critères de notation et offrirais à chaque candidat recalé une voie de recours humain. L'efficacité vaut la peine d'être recherchée, mais une décision que personne ne peut interroger ne devrait pas fermer des portes.",
+   "J'étendrais son usage. Une présélection en neuf jours signifie que les candidats ne consument pas leurs économies en attendant ; le biais de notation lié aux interruptions peut être corrigé par un réglage du modèle, qui reste globalement plus constant qu'un recruteur fatigué.",
+   "Je reviendrais à la présélection humaine. La lecture des CV est un coût de main-d'œuvre qu'une entreprise de cette taille peut supporter ; échanger deux semaines contre un modèle qui ne comprend pas les interruptions de carrière est un mauvais calcul.",
+   "Je laisserais l'IA classer les candidats dans une réserve, toute décision de rejet devant être signée et assumée par un recruteur identifié. La machine peut aligner les personnes, mais c'est un humain qui doit fermer la porte, afin qu'en cas d'erreur un nom puisse être cité.",
+   "Cela ne me concerne guère ; toute issue me conviendrait."
+  ]
+ },
+ {
+  "id": 1052,
+  "scene": "Un essai de la semaine de quatre jours dans quatre entreprises du pays arrive à son terme après un an : production stable, baisse de 22 % de la rotation du personnel, hausse de 8 % des réclamations de clients. La fédération syndicale pousse pour une généralisation législative, tandis que l'association des employeurs demande le maintien du caractère volontaire.",
+  "opts": [
+   "Je légiférerais pour généraliser la mesure. Une production stable signifie que ce cinquième des heures était déjà perdu, et une baisse de 22 % de la rotation du personnel représente des économies réelles sur les coûts de recrutement.",
+   "Je maintiendrais le caractère volontaire. L'échantillon de quatre entreprises ne peut décider du planning de milliers de sociétés ; dans les secteurs à forte présence client, la formule à quatre jours relève d'un autre calcul, et une loi uniforme supprimerait la souplesse en même temps que les heures.",
+   "Je ferais avancer le dispositif par la négociation collective sectorielle, la loi ne fixant que le cadre. Quatre jours dans une mine et quatre jours dans une agence de publicité ne sont pas les mêmes quatre jours : il faut laisser ceux qui sont au plus près du planning négocier leur propre version.",
+   "Je n'interviendrais pas sur l'organisation du temps de travail. Ceux qui veulent quatre jours prennent des postes à quatre jours, ceux qui veulent cinq jours de salaire conservent des postes à cinq jours ; le marché du travail se scinde de lui-même, sans qu'une loi ait à choisir une voie pour tous.",
+   "Cela ne me concerne guère ; toute issue me conviendrait."
+  ]
+ },
+ {
+  "id": 1091,
+  "scene": "Vous êtes en finale pour deux postes au sein du même entrepôt logistique. Le contrat A offre un salaire mensuel fixe, avec des plannings de rotation publiés deux semaines à l'avance. Le contrat B propose un taux horaire de base plus élevé, mais lie votre planning et votre rémunération horaire à un algorithme de prévision de la demande : les jours de pointe prévus, vous pouvez gagner 60 % de plus ; les jours creux, vous pouvez être renvoyé chez vous après deux heures, sans rémunération. Deux collègues déjà sous le contrat B disent que leur revenu mensuel oscille entre l'aisance et le minimum vital.",
+  "opts": [
+   "Je signerais le contrat à salaire fixe. Pouvoir savoir à l'avance ce que je gagnerai le mois prochain me permet d'organiser le loyer, les remboursements et les affaires familiales ; la prime de pointe est attrayante en apparence, mais le risque de fluctuation du revenu repose en fin de compte sur les salariés qui ont le moins de pouvoir de négociation.",
+   "Je choisirais le contrat algorithmique et donnerais le maximum. Je suis jeune, sans charges de famille, et gagner 60 % de plus les jours de pointe est exactement ce qu'il me faut ; la fluctuation est un coût que j'ai évalué et que je consens à porter moi-même, en assumant seul un mauvais pari.",
+   "Je ne signerais aucun des deux contrats sur la seule lecture du texte : je demanderais d'abord à des collègues de réclamer à l'entreprise la publication de ses règles de tarification et de répartition. Sans critères transparents, la prime annoncée peut être redéfinie à tout moment ; des normes vérifiables doivent précéder le choix.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 1111,
+  "scene": "L'entreprise de logistique où vous travaillez a déployé un système d'IA qui note en continu les employés de l'entrepôt à partir des journaux de scan, des images de caméras et des chronomètres de tâches. Chaque vendredi, le dixième des salariés les moins bien notés reçoit automatiquement un avertissement écrit, et les notes alimentent les décisions de promotion et d'affectation des postes. Le syndicat exige la publication des critères de notation et la possibilité pour chaque employé de contester une note auprès d'un examinateur humain dans les 48 heures. La direction répond que l'algorithme est plus impartial que l'impression personnelle d'un responsable, que la publication des critères permettrait à certains de contourner le système et qu'un droit de recours en 48 heures submergerait les responsables de terrain. Vous avez été désigné par vos collègues comme représentant des employés dans la négociation.",
+  "opts": [
+   "Je maintiendrais l'intégralité de la revendication syndicale. On ne peut contester ce qu'on ne voit pas : les critères doivent être publiés et chaque note doit pouvoir être examinée par une personne humaine dans un délai de quelques jours. Si cela ralentit le système, c'est un coût que l'entreprise a accepté en choisissant de classer les gens automatiquement.",
+   "Je convaincrais le syndicat d'accepter le système. Une règle transparente appliquée à tous traite les anciens et les nouveaux de la même manière, tandis que l'appréciation discrétionnaire des responsables favorisait autrefois discrètement ceux qui s'entendaient avec le chef d'équipe. Garder les pondérations exactes au sein de l'entreprise est un compromis raisonnable en échange de cette cohérence.",
+   "Je négocierais une clause intermédiaire : l'entreprise publierait les dimensions mesurées et leurs pondérations approximatives, sans divulguer le modèle lui-même ; une commission de recours composée de deux employés et d'un responsable examinerait mensuellement les notes contestées. Si la commission constate des erreurs répétées du même type, la charge de la preuve du correctif incomberait à l'entreprise.",
+   "Cela ne me concerne guère ; toute issue me conviendrait."
+  ]
+ },
+ {
+  "id": 1142,
+  "scene": "Une entreprise de deux mille salariés doit fixer son mode de travail pour l'an prochain. Les données montrent qu'un jour de télétravail produit en moyenne 4 % de moins qu'un jour au bureau, mais que la rotation du personnel est inférieure de 30 %, les délais de recrutement plus courts d'un tiers, et que l'entreprise peut atteindre des candidats hors du rayon de déplacement quotidien. La direction propose au moins quatre jours de présence par semaine, arguant que l'accompagnement des nouveaux, la coordination interservices et le traitement des imprévus ralentissent nettement à distance ; une enquête interne recueille l'avis de 60 % des responsables. Le questionnaire des employés indique que, si quatre jours de présence étaient imposés, 20 % d'entre eux commenceraient à chercher un autre emploi, principalement parmi ceux ayant des obligations de garde d'enfants et un trajet simple de plus d'une heure. Le service financier estime que chaque point de rotation évité fait économiser chaque année un montant correspondant au salaire annuel de trente personnes en coûts de recrutement et de passation.",
+  "opts": [
+   "J'exigerais les quatre jours de présence. Un écart de production de 4 % n'est pas négligeable, et le coût du ralentissement de l'accompagnement des nouveaux et de la coordination interservices n'apparaît jamais dans les états financiers ; la rotation peut être améliorée par la gestion, mais une coordination perdue est difficile à reconstituer.",
+   "Je préserverais la souplesse du télétravail. Le coût de recrutement et de passation évité grâce à une baisse de 30 % de la rotation vaut plus que 4 % de production ; le problème tient à la refonte des processus d'accompagnement pour le travail à distance, non au retour des employés au bureau.",
+   "Je distinguerais selon les postes : quatre jours de présence pour les fonctions nécessitant une coordination et un accompagnement soutenus, libre choix pour les postes à livraison autonome, avec publication des choix et des résultats d'équipe afin que le dispositif converge de lui-même.",
+   "Je confierais la décision aux équipes : l'entreprise ne fixerait que les indicateurs de résultat et un plancher de réunions, chaque équipe votant ses propres jours de présence et portant elle-même les coûts comme les bénéfices de ce choix.",
+   "Cela ne me concerne guère ; toute issue me conviendrait."
+  ]
+ },
+ {
+  "id": 1182,
+  "scene": "Une entreprise de deux mille salariés exigera dès le mois prochain une présence de quatre jours par semaine au bureau, après trois ans de télétravail intégral. La direction invoque des données internes : les nouveaux recrutés mettent cinq semaines de plus qu'avant la pandémie pour être opérationnels, et les projets interservices respectent moins souvent les délais. L'enquête auprès des employés montre que six personnes sur dix ayant un trajet simple de plus de cinquante minutes envisagent de partir, avec une proportion plus élevée de femmes et de parents d'enfants scolarisés. Le service des ressources humaines estime que leur remplacement coûterait environ 2 % du chiffre d'affaires annuel.",
+  "opts": [
+   "J'appliquerais les quatre jours de présence. Les cinq semaines supplémentaires d'accompagnement d'un nouveau ne se compensent pas par des réunions à distance : ce qui manque, c'est d'être assis à côté de quelqu'un qui traite un imprévu ; l'entreprise ne peut pas laisser chaque promotion apprendre seule les processus pour ménager un groupe.",
+   "Je supprimerais la règle uniforme et laisserais chaque équipe fixer son rythme par trimestre, le responsable organisant les jours de présence selon les phases du projet et le domicile des membres, l'entreprise ne jugeant que les livrables. Traiter la présence comme un outil de gestion plutôt que comme une clause disciplinaire permet de préserver la collaboration sans pousser à la démission ceux qui ont cinquante minutes de trajet.",
+   "Je maintiendrais le télétravail intégral et investirais le loyer économisé dans des outils de collaboration et une semaine de regroupement par trimestre : tout le monde se rendrait dans une même ville pour cinq jours de planification, de revue et de recrutement. Le face-à-face a bien une valeur, mais quatre semaines par an donnent aux gens une raison de voyager que quatre jours par semaine n'offrent pas.",
+   "Je transigerais : deux jours de référence par semaine avec présence de tous, le reste au choix, accompagnés d'une indemnité de déplacement et d'horaires flexibles inscrits dans le règlement. Ce qui m'inquiète, ce sont les cinquante minutes de trajet et le conflit avec l'heure de récupération des enfants ; le nombre de jours n'y change rien, alors que l'indemnité et la souplesse répondent précisément à ces deux points.",
+   "Cela m'est vraiment indifférent : cela influence à peine ma vie."
+  ]
+ },
+ {
+  "id": 1221,
+  "scene": "L'équipe d'ingénierie d'une entreprise moyenne spécialisée dans l'export répond aux appels de clients de trois continents. Un projet de loi interdirait aux employeurs de contacter les salariés en dehors des heures contractuelles, sauf urgence formellement déclarée, avec une amende par infraction. La direction affirme que ses deux plus gros clients attendent une réponse le jour même et que, si la loi est adoptée, deux lignes de produits seraient transférées à un partenaire à l'étranger. La section syndicale soutient le texte mais souhaite une exception pour les tournées d'astreinte rémunérées, au motif qu'un travail nocturne inscrit au planning et payé n'est pas la même chose qu'un message reçu à 23 heures.",
+  "opts": [
+   "Je soutiendrais l'interdiction sans exception. Le fait d'être joignable à tout moment en dehors des heures de travail ne trouve aucune contrepartie dans le salaire, et le coût en revient à ceux qui ont des enfants ou un second emploi ; si une fonction exige réellement une réponse nocturne, il faut inscrire les nuits au planning et les rémunérer, plutôt que de faire irruption dans le soir de quelqu'un.",
+   "Je m'opposerais au projet de loi. Les horaires et la rémunération sont précisément l'objet du contrat, et deux personnes d'une même équipe peuvent vouloir des réponses opposées : l'une souhaite la prime d'astreinte, l'autre le silence. Une limite légale unique retire le choix à celui qui le voulait.",
+   "Je ferais adopter le texte avec l'exception syndicale : les tournées d'astreinte autorisées à condition d'être planifiées un mois à l'avance, limitées à six nuits par mois, payées au double du taux et dont le tableau serait visible par tous les salariés. Une disponibilité inscrite au planning et rémunérée est un service ; un message absent du tableau est une intrusion, et les deux peuvent être distingués par la règle.",
+   "Je renoncerais à la législation et laisserais la négociation collective sectorielle fixer la règle : employeurs et syndicats de chaque branche négocieraient les plages de réponse et les compensations, l'accord liant l'ensemble du secteur. Des règles écrites par branche s'adaptent mieux à la garde de nuit d'un hôpital et à la semaine de livraison d'une équipe logicielle qu'une norme nationale unique.",
+   "Cela ne me concerne guère ; toute issue me conviendrait."
+  ]
+ },
+ {
+  "id": 1251,
+  "scene": "Une chaîne de distribution de 260 magasins est passée il y a deux ans à une planification algorithmique, le système ajustant les effectifs aux prévisions de ventes heure par heure. Depuis, 34 % des vacations ne sont publiées que moins de 72 heures avant leur début, et le nombre d'heures hebdomadaires varie en moyenne de 11 heures d'une semaine à l'autre. L'entreprise affirme que le système a réduit de 19 % ses coûts d'heures supplémentaires. Un projet de loi exigerait un préavis de 14 jours, le paiement de quatre heures pour toute vacation annulée avec moins d'une journée de préavis, et une garantie d'heures hebdomadaires minimales pour les salariés qui la souhaitent.",
+  "opts": [
+   "J'adopterais les trois mesures. Un planning publié seulement 72 heures à l'avance est une semaine qu'on ne peut organiser autour d'une garde d'enfants, d'un cours ou d'un second emploi ; les quatre heures d'indemnisation font enfin supporter le coût d'une annulation à celui qui la provoque.",
+   "Je refuserais l'obligation de préavis et conserverais la planification prévisionnelle. Un magasin qui dimensionne ses effectifs sur la moyenne du mois dernier plutôt que sur la météo de demain laisserait du personnel debout dans un rayon vide ; les 19 % économisés sur les heures supplémentaires seraient de toute façon repris ailleurs dans la masse salariale.",
+   "J'imposerais les 14 jours de préavis et les quatre heures d'indemnisation, mais rendrais la garantie d'heures minimales facultative, avec une prime pour ceux qui y renoncent. Dans un même magasin, deux personnes veulent ici des choses opposées ; une règle qui donne le même contrat aux deux retire le choix à l'une d'elles.",
+   "Je demanderais à l'entreprise de transmettre ses données de planification à un comité social, qui fixerait le délai de préavis magasin par magasin. Un délai national unique ne convient ni à un magasin de station touristique ni à un magasin voisin d'un parc de bureaux ; ceux qui savent derrière quel comptoir ils travaillent, ce sont les personnes au comptoir.",
+   "Ce choix me paraît artificiel ; le cas échéant, je procéderais autrement."
+  ]
+ },
+ {
+  "id": 1263,
+  "scene": "Une entreprise de logistique de 400 salariés installe un logiciel qui enregistre les frappes au clavier, prend une capture d'écran toutes les dix minutes et note l'activité de chaque employé. La direction cite un écart de 22 % entre les heures enregistrées et les tickets traités dans deux équipes. Les employés font valoir que 60 d'entre eux répondent au téléphone et que la frappe y est par nature intermittente. Le prestataire conserve 90 jours de captures sur un serveur contrôlé par l'entreprise.",
+  "opts": [
+   "Je refuserais l'installation et gérerais par les résultats : tickets clos, taux d'erreurs, réclamations pour cent appels. Une capture prouve seulement que quelqu'un était devant le clavier, non qu'une palette est partie à l'heure ; l'indicateur qui décide de la rémunération devrait être celui que le client ressent.",
+   "J'autoriserais un essai de 90 jours dans les deux équipes signalées, avec communication des résultats à ces équipes avant toute décision. Si l'écart vient du planning, les données le montreront en un mois ; sinon, l'entreprise aura passé un trimestre à infirmer une hypothèse.",
+   "J'installerais le logiciel dans toute l'entreprise, à une condition : les responsables seraient notés avec les mêmes indicateurs, et leurs notes publiées aux côtés de celles de tous. Une mesure appliquée seulement vers le bas est un système de surveillance ; appliquée à tous les niveaux, elle devient un rapport de production que chacun peut contester.",
+   "Je ferais décider chaque équipe par vote secret, pour une durée d'un an. Les deux équipes où l'écart existe voteraient probablement oui, l'équipe du service client non ; et cette différence est précisément l'information dont l'entreprise manque aujourd'hui.",
+   "Cela m'est vraiment indifférent : cela influence à peine ma vie."
+  ]
+ },
+ {
+  "id": 1264,
+  "scene": "Dans une entreprise d'ingénierie de 900 salariés, un écart de salaire de 14 % entre hommes et femmes subsiste à grade égal, que ni l'ancienneté ni le poste n'expliquent. Le comité social propose de publier la fourchette et l'échelon de rémunération de chaque employé sur l'intranet de l'entreprise. Le directeur financier souhaite ne publier que les fourchettes, car les chiffres individuels permettraient aux concurrents de reconstituer toute la structure salariale. Les recruteurs font remarquer que les candidats demandent déjà la fourchette avant de postuler.",
+  "opts": [
+   "Je publierais les chiffres individuels. Si un écart de 14 % que personne n'explique peut perdurer, c'est parce que les chiffres restent enfermés dans un classeur ; dès qu'un collègue voit l'échelon supérieur au sien, quelqu'un doit produire l'explication.",
+   "Je publierais les fourchettes et les échelons, avec en plus un audit annuel par un organisme extérieur dont les conclusions iraient au comité social. L'audit est l'étape qui transforme la publication en correction : un écart visible et non corrigé pendant trois ans cesse d'être une négligence.",
+   "Je maintiendrais la confidentialité des salaires et la négociation individuelle. Toute structure publiée devient un plafond que les responsables de recrutement ressortent face aux candidats ; et ce sont justement ceux qui savent négocier que la grille fixe traite le plus mal.",
+   "Je publierais les fourchettes, interdirais de demander aux candidats leur historique salarial et soumettrais chaque augmentation à une revue de grade. Publier sans règle sur la manière dont le chiffre évolue rend l'écart seulement plus lisible, non plus étroit.",
+   "Franchement, aucune de ces réponses ne me correspond ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 1326,
+  "scene": "Dans un secteur de services comptant environ 800 000 travailleurs, 60 % sont rémunérés à la tâche et leur revenu mensuel peut varier de 40 %. L'autorité de tutelle envisage un plancher de rémunération de 28 yuans par heure, modulé selon les villes avec une majoration de 10 % dans les villes où le coût de la vie est élevé, le complément étant versé par les plateformes en fonction du nombre de courses et publié chaque mois ; les travailleurs ayant accepté moins de 60 heures de courses pendant trois mois consécutifs en seraient exclus. En cas de refus de paiement de la part de la plateforme, le travailleur pourrait demander une médiation auprès d'un point d'arbitrage sectoriel, avec un délai de traitement de 15 jours ouvrés. La solution alternative consisterait à ne promouvoir qu'une assurance accidents du travail volontaire, coûtant environ 300 millions de yuans par an, couvrant moins de la moitié des travailleurs et n'incluant pas la perte de revenu. Faut-il inscrire le salaire horaire minimal dans une règle obligatoire ?",
+  "opts": [
+   "Je soutiendrais le plancher obligatoire : 60 % des travailleurs subissent des variations de revenu de 40 %, et 28 yuans par heure garantiraient un revenu de base même en période creuse ; 1,2 milliard de yuans répartis sur les courses n'est pas un fardeau excessif.",
+   "Je m'opposerais à l'obligation et choisirais une assurance volontaire accompagnée de transparence de l'information : beaucoup de travailleurs choisissent librement leurs horaires selon le volume de courses, et un plancher de 28 yuans pourrait inciter les plateformes à réduire la répartition, le coût de 1,2 milliard de yuans finissant par être répercuté sur les prix.",
+   "Je prévoirais une période de transition de six mois, en essayant d'abord le plancher de 28 yuans pour les travailleurs les plus actifs, puis en évaluant un élargissement : 1,2 milliard de yuans n'est qu'une estimation, et une démarche par étapes permet de voir les changements réels dans la répartition des courses.",
+   "Je laisserais la décision aux syndicats sectoriels et aux entreprises, sans fixer directement 28 yuans : le coût de la vie diffère du simple au double selon les villes, et un plancher uniforme pourrait priver les travailleurs des zones moins chères de leurs courses.",
+   "J'hésiterais encore : aucune des deux directions ne me semblerait tout à fait juste."
+  ]
+ },
+ {
+  "id": 1356,
+  "scene": "Une entreprise de service client évalue ses employés par un système automatique : pour atteindre les objectifs, il faut traiter 80 appels par jour et afficher un taux de satisfaction supérieur à 95 %, les 10 % de salariés les moins bien classés étant automatiquement placés en disponibilité. La direction affirme que ce dispositif a réduit de 15 % la durée moyenne de traitement ; les représentants des employés demandent la publication des pondérations de notation et la possibilité de contester une erreur d'évaluation, avec révision par un responsable. L'entreprise craint que la publication des règles n'invite à contourner le système ; en période de disponibilité, les salariés ne perçoivent que 60 % du salaire de base, et l'absence d'amélioration après trois mois entraîne la résiliation du contrat. Vous devez choisir entre le maintien de la gestion algorithmique avec publication des seuls résultats, et la publication des pondérations accompagnée d'un contrôle humain.",
+  "opts": [
+   "Je soutiendrais la publication des pondérations et l'ajout d'un contrôle humain : perdre son emploi pour une seule erreur d'évaluation est trop sévère, et un responsable peut corriger le jugement d'un simple coup d'œil au contexte.",
+   "Je soutiendrais le maintien de l'algorithme : la durée de traitement a baissé de 15 %, et une fois les pondérations publiées, chacun s'efforcerait de cocher les indicateurs, au détriment du service.",
+   "Je soutiendrais la publication de la notation, mais avec une participation du syndicat à la fixation des pondérations : un recours individuel est trop faible, il faut que les employés s'assoient ensemble à la table.",
+   "Je laisserais l'entreprise décider seule de sa méthode d'évaluation, dès lors qu'elle paie selon le contrat ; un employé mécontent peut chercher ailleurs, l'appréciation du personnel relevant de la liberté de gestion.",
+   "J'hésiterais encore : aucune des deux directions ne me semblerait tout à fait juste."
+  ]
+ }
+]
