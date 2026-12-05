@@ -1181,5 +1181,59 @@
     "t_en": "I can't really take a side here — I don't know enough about this to judge."
    }
   ]
+ },
+ {
+  "id": 1371,
+  "scene": "某地正在考虑设立离婚冷静期：协议离婚的夫妻须先申请，三十天后再共同确认。支持者称它减少了仓促离婚；批评者称它拖延家暴受害者脱离婚姻，并干涉成年人的自主决定。邻近地区试点数据显示，约四分之一的申请在冷静期后没有再办理。立法机构须决定通过、否决，或附例外通过。",
+  "scene_en": "A region is considering a cooling-off period for divorce: couples filing for a no-fault divorce would apply first and confirm again thirty days later. Supporters say it reduces impulsive divorces; critics say it delays victims of domestic violence from leaving and interferes with adults' own decisions. Data from a nearby pilot showed about one quarter of applications were not renewed after the wait. The legislature must decide whether to adopt the rule, reject it, or adopt it with exemptions.",
+  "options": [
+   {
+    "t": "我会通过冷静期，因为解除婚姻会影响一个家庭和其中的子女，三十天给了当事人重新考虑仓促决定的余地，试点中也有约四分之一的申请没有继续。",
+    "t_en": "I would adopt the cooling-off period, because ending a marriage affects a family and any children, and thirty days gives room to reconsider a hasty step."
+   },
+   {
+    "t": "我会否决，因为成年人应自由决定自己的婚姻，强制等待在这个选择面前设置了障碍，还可能让身处危险关系的人多熬一个月。",
+    "t_en": "I would reject it, because adults should be free to decide their own marriages and a mandatory wait places an obstacle in front of that choice."
+   },
+   {
+    "t": "我会附例外通过，对家暴等情形予以豁免，这样防止仓促离婚的规定就不会反过来把人困在危险之中，兼顾两方面的诉求。",
+    "t_en": "I would adopt it with exemptions for domestic violence and similar cases, so the protection against hasty divorce does not trap anyone in danger."
+   },
+   {
+    "t": "我会让冷静期由当事人自愿选择，想要时间的夫妻可以采用，但法律不强制所有人都等待，把是否需要的判断留给当事人。",
+    "t_en": "I would make the cooling-off period optional, so couples may choose it if they want time but are not forced into it by law."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1391,
+  "scene": "某国正在推广婚前财产协议，让夫妻事先约定婚前及婚后财产的归属与分割。支持者称这类协议减少离婚后的纠纷、保护个人财产权；批评者说它削弱了婚姻作为共同体的观念，并对从事无偿家务的一方不利。调查显示，这类协议最常被资产较多的夫妻采用。",
+  "scene_en": "A country is promoting prenuptial agreements that let couples state in advance how property acquired before and during marriage will be divided. Supporters say such agreements reduce disputes after a divorce and protect individual property rights; critics say they weaken the idea of marriage as a shared partnership and disadvantage the spouse who did unpaid care work. A survey found the agreements were most often used by couples with substantial assets.",
+  "options": [
+   {
+    "t": "我会支持这类协议，因为婚姻并不消灭个人财产权，事先说清楚的约定能减少日后的纠纷，也让双方在财产问题上心里有数。",
+    "t_en": "I would support the agreements, because marriage does not erase individual property rights and a clear agreement prevents disputes later."
+   },
+   {
+    "t": "我会反对推广，因为婚姻是共同关系，一开始就强调财产分割会侵蚀彼此的信任，把结合当成一场需要防范的交易。这会改变婚姻的意味。",
+    "t_en": "I would oppose promoting them, because marriage is a shared partnership and stressing property division from the start can erode trust."
+   },
+   {
+    "t": "我会支持，但前提是承认无偿家务劳动的价值，使协议不会让承担照护的一方在分开时两手空空，只保护了有收入的一方。",
+    "t_en": "I would support them only if the value of unpaid care work is recognised, so an agreement does not leave the caregiving spouse empty-handed."
+   },
+   {
+    "t": "我会让夫妻自愿签订，法律提供模板即可，国家不必主动推广这种做法，把是否签订的决定留给每个家庭自己。法律提供模板已足够。",
+    "t_en": "I would leave it to couples to sign voluntarily and have the law provide templates, without the state actively pushing the practice."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
  }
 ]

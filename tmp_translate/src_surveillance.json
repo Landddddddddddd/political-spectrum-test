@@ -1177,5 +1177,59 @@
     "t_en": "I can't really take a side here — I don't know enough about this to judge."
    }
   ]
+ },
+ {
+  "id": 1363,
+  "scene": "某市在中心广场和地铁站部署了人脸识别摄像头，称系统有助于抓捕在逃人员和寻找走失儿童，警方已报告多起借助该系统破获的案件。一个公民自由组织指出，误匹配率约为百分之零点三，而且误匹配更多地落在某一个族群身上；匹配到的图像会保留九十天。市议会正在权衡扩建、加约束保留还是撤除，争论集中在公共安全与大规模采集生物特征数据之间。",
+  "scene_en": "A city has deployed facial-recognition cameras in its central square and metro stations, saying the system helps apprehend fugitives and locate missing children. Police report several cases solved with its help. A civil-liberties group points out that the false-match rate is about point-three percent and that false matches fall disproportionately on one ethnic group; matched images are retained for ninety days. The city council is weighing whether to expand the network, keep it with safeguards, or shut it down, amid arguments about public safety versus mass collection of biometric data.",
+  "options": [
+   {
+    "t": "我会保留乃至扩建这张网络，因为集中的识别系统能在短时间内锁定逃犯或找回走失儿童，而且每一次匹配结果都由人工再核对一遍，不会仅凭机器就采取行动。",
+    "t_en": "I would keep and even expand the network, because a centralised system can locate a fugitive or a missing child quickly, and every match is checked by a person."
+   },
+   {
+    "t": "我会撤除这套系统，因为人脸是无法更改的身份标识，人们在公共场合被扫描时，从未有机会同意把自己的生物信息交给系统存储和使用。",
+    "t_en": "I would shut it down, because a face is an unchangeable identifier and people are scanned in public without ever consenting to have it stored."
+   },
+   {
+    "t": "我会保留系统，但把图像保留期从九十天缩短到七天，并禁止一切与刑侦无关的用途，这样既留下追查线索的可能，也明显缩小了数据被滥用的空间。",
+    "t_en": "I would keep it but cut retention from ninety days to seven and bar all uses unrelated to criminal investigation, which narrows the room for misuse."
+   },
+   {
+    "t": "我会要求由市议会逐处审批摄像头的布设位置，而不是让警方自行决定把镜头装在哪里、对准谁，以免权力的边界变得模糊。",
+    "t_en": "I would require the council to approve each camera location case by case, rather than letting the police decide where to point them on their own."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1383,
+  "scene": "某公司计划在办公电脑安装监控软件，记录键盘输入并定期截屏，称这是防止数据泄露所必需。员工认为持续记录侵犯隐私、制造不信任氛围。法务部门指出，有些岗位确实处理敏感数据，而大多数并不。一个团队的试点显示，软件没有抓到任何真实泄露，却存储了数百张日常工作的截图。",
+  "scene_en": "A company plans to install monitoring software on office computers that logs keystrokes and takes periodic screenshots, saying it is needed to prevent data leaks. Employees say the constant recording invades their privacy and creates an atmosphere of distrust. The legal department notes that some roles handle genuinely sensitive data while most do not. A trial in one team found the software caught no actual leak but produced hundreds of stored screenshots of routine work.",
+  "options": [
+   {
+    "t": "我会在全公司安装，因为公司有权保护自己的数据资产，集中系统让任何泄露都可追溯，试点没抓到泄露并不能说明风险不存在。",
+    "t_en": "I would install it across the company, because the firm has a right to protect its data assets and a central system makes any leak traceable."
+   },
+   {
+    "t": "我会拒绝安装，因为记录每一次按键都侵犯个人隐私，应该有明确边界，而不是覆盖全体员工，何况试点只留下了一堆无用的截图。",
+    "t_en": "I would reject it, because logging every keystroke invades personal privacy and should have a clear boundary rather than covering everyone."
+   },
+   {
+    "t": "我会只监控那些确实处理敏感数据的岗位，并事先告知相关员工，普通岗位一律不监控，让措施与真实风险相匹配。而不是人人被无差别对待。",
+    "t_en": "I would monitor only roles that handle sensitive data and tell those employees in advance, leaving ordinary staff unmonitored. That matches the measure to the real risk involved."
+   },
+   {
+    "t": "我不会采用，因为基于信任、以结果为导向的管理方式比记录一切的监督更有效，试点也表明它抓不到泄露却增加了员工的不信任。",
+    "t_en": "I would not use it, because a trust-based, results-focused way of working is more effective than surveillance that records everything."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
  }
 ]

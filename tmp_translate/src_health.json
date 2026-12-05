@@ -1216,5 +1216,32 @@
     "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
    }
   ]
+ },
+ {
+  "id": 1407,
+  "scene": "一项公共医疗系统正在决定是否报销一种罕见病的新基因疗法。这种治疗能为少数患者延长数年生命，但其价格足以支付候诊名单上数百人的常规手术和长期照护。一些临床人员认为，医疗系统应优先资助单位资金健康收益最大的治疗；患者团体则说，罕见病患者不应因为价格被挡在医疗之外。委员会必须确定自己的规则。",
+  "scene_en": "A publicly funded health service is deciding whether to cover a new gene therapy for a rare disease. The treatment can add several years of life for a small number of patients, but its price would pay for routine operations and long-term care for hundreds of others on the waiting list. Some clinicians argue that a health service should fund treatments that give the most health gain per unit of money; patient groups argue that rare-disease patients should not be priced out of care. The board must set its rule.",
+  "options": [
+   {
+    "t": "我会纳入报销，因为对罕见病患者来说多出的几年生命很实在，公共医疗系统不应仅因为某种病少见，就把这些患者排除在可治疗范围之外。",
+    "t_en": "I would cover it, because a few years of life for a patient with a rare disease matters and a public system should not exclude people simply because their condition is uncommon."
+   },
+   {
+    "t": "我不会按这个价格报销，因为同一笔预算能让数百名患者得到常规治疗，医疗系统必须交代清楚把钱花在一处，就放弃了另一处的哪些治疗。",
+    "t_en": "I would not cover it at that price, because the same budget could fund routine care for hundreds of patients and a health service has to account for what it gives up."
+   },
+   {
+    "t": "我会要求厂商降价或分担费用后再纳入，因为这种疗法确有价值，但按现价报销会挤掉太多其他治疗，谈成一个双方分担的方案才能兼顾两头。",
+    "t_en": "I would cover it only if the manufacturer lowers the price or shares the cost, because the therapy has value but the current price displaces too much other care."
+   },
+   {
+    "t": "我会交给一个独立评审组来决定，由它同时衡量患者的获益和对其他患者的代价，因为委员会不应在个案压力下临时作决定，固定的规则对所有病种才公平。",
+    "t_en": "I would leave the decision to an independent panel that weighs both the gain to the patient and the cost to other patients, because the board should not decide case by case under pressure."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "This is not really my concern; let the people involved decide."
+   }
+  ]
  }
 ]

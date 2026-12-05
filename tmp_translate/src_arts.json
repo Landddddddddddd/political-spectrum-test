@@ -1185,5 +1185,59 @@
     "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
    }
   ]
+ },
+ {
+  "id": 1373,
+  "scene": "某城拟把年度预算的百分之零点五用于城市雕塑和公共壁画。艺术家欢迎这一项目，认为它让艺术进入日常生活；部分居民则说医疗和学校仍有缺口，这笔钱应优先用于基本服务。文化部门称公共艺术提升城市认同、吸引游客。调查显示各收入群体的支持大致各占一半。",
+  "scene_en": "A city plans to spend half a percent of its annual budget on public sculptures and murals. Artists welcome the programme as a way to bring art into everyday life, while some residents argue that with gaps still remaining in healthcare and schools, the money should go to basic services first. The culture department says public art raises city identity and draws visitors. A survey found support split roughly evenly across income groups.",
+  "options": [
+   {
+    "t": "我会支持这笔支出，因为公共艺术能塑造共同的城市认同、改善日常空间品质，这是一种由所有人共享的财富，并不只是装饰。",
+    "t_en": "I would support the spending, because public art builds a shared identity and improves the quality of everyday space, which is a form of common wealth."
+   },
+   {
+    "t": "我会反对这笔支出，因为基本服务仍有明显缺口，医疗和学校应优先于装饰性项目获得资金，等民生补足之后再谈艺术也不迟。",
+    "t_en": "I would oppose it, because basic services still have gaps and healthcare and schools should be funded before decorative projects."
+   },
+   {
+    "t": "我会反对公共出资，把艺术交给市场和私人赞助，让有意愿的人自己出钱支持，而不必动用每个人都要缴纳的公共预算。公共资金应留在更紧要处。",
+    "t_en": "I would oppose public funding and leave art to the market and private patrons, who can support it without drawing on the public budget."
+   },
+   {
+    "t": "我会保留项目，但让市民投票决定具体作品，使公共艺术真正反映社区的偏好，而不是由少数官员开出的名单来决定。作品才更能体现公共性。",
+    "t_en": "I would keep it but let residents vote on the specific projects, so the art reflects the community rather than an official shortlist."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1393,
+  "scene": "某历史街区正考虑引入商业开发，几栋老建筑将被改造成商铺和咖啡馆。保护团体称改造破坏了街区风貌；开发商认为活化利用带来了维护建筑所需的资金。部分居民欢迎这种活力，另一些担心租金上涨和拥挤。规划部门须在保护与再利用之间划出边界。",
+  "scene_en": "A historic district is being considered for commercial redevelopment, with several old buildings to be turned into shops and cafes. Preservation groups say the change destroys the character of the neighbourhood, while developers argue that active use brings the buildings the money needed for maintenance. Some residents welcome the activity; others fear rising rents and crowding. The planning authority must set the boundary between protection and reuse.",
+  "options": [
+   {
+    "t": "我会限制商业开发，因为街区的历史风貌属于所有人，应作为整体加以保护，一旦老建筑被逐个改成商铺，原来的样子就再也回不来了。",
+    "t_en": "I would limit commercial development, because the historic character of a district belongs to everyone and should be preserved as a whole."
+   },
+   {
+    "t": "我会允许活化利用，因为让建筑投入使用能产生维护它们所需的资金，也给街区带来人气，空置失修反而更容易让老建筑塌坏。",
+    "t_en": "I would allow active reuse, because bringing buildings into use generates the funds that keep them standing and brings life to the area."
+   },
+   {
+    "t": "我会让居民和专家共同划定边界，使规划反映本地的知识和情感，而不是由一个部门关起门来决定哪些能改、哪些必须保留。",
+    "t_en": "I would have residents and experts jointly set the boundary, so the plan reflects local knowledge rather than a single authority's decision."
+   },
+   {
+    "t": "我会允许开发，但对业态和外观设定规则，使街区在获得商业活力的同时保留原有风貌，让利用与保护并行而不是二选一。",
+    "t_en": "I would allow it with rules on shop types and facades, so the area can be commercially used while its appearance is kept intact."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
  }
 ]

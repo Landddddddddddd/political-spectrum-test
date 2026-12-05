@@ -1181,5 +1181,59 @@
     "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
    }
   ]
+ },
+ {
+  "id": 1361,
+  "scene": "某中学在考场安装了人工智能摄像头。系统会自动标记东张西望、手部动作异常等可疑行为，每一次标记都先由真人监考老师复核，之后才采取行动。标记率约为百分之八，上学期一千二百次标记中约九十六次最终查实为作弊。校方称系统减少了作弊、也减轻了监考负担；家长组织则担心学生在每场考试里都被算法全程盯着，误报还会留下记录。校董会正在决定是保留、限制还是撤除这套系统。",
+  "scene_en": "A middle school has installed AI cameras in its exam halls. The system flags suspicious movements such as looking around or unusual hand gestures, and a human invigilator reviews every flag before any action is taken. The flag rate is about eight percent, and of twelve hundred flags last term roughly ninety-six led to a confirmed cheating finding. The school says the system cuts down on cheating and reduces the burden on invigilators, while a parents' group worries that students are watched by an algorithm throughout every exam and that false flags leave a lasting record. The school board is now deciding whether to keep, limit, or remove the system.",
+  "options": [
+   {
+    "t": "我会保留这套系统，因为统一的标准覆盖每一间考场，能抓住疲惫的监考老师可能漏掉的作弊行为；而每一次误报都要经过人工复核才会处理，不会直接算到学生头上。",
+    "t_en": "I would keep the system, because a single standard applied to every exam hall catches cheating that a tired invigilator might miss, and human review corrects the false flags."
+   },
+   {
+    "t": "我会撤除这套系统，因为在整场考试里被算法盯着，等于把每个学生都预先当成了嫌疑人；即使误报后来经过复核澄清，那条记录也可能长期留在档案里跟着他们。",
+    "t_en": "I would remove it, because being watched by an algorithm through an entire exam treats every student as suspect, and even a reviewed flag leaves a record that follows them."
+   },
+   {
+    "t": "我会保留摄像头，但改变它的用法：只有当老师现场发现异常并报告之后，才调取相关录像回看，不再让算法对每一名学生做实时可疑标记。",
+    "t_en": "I would keep the cameras but only review footage after a teacher reports an incident, so there is no real-time algorithmic flagging of every student."
+   },
+   {
+    "t": "我会规定它只在大考中使用，日常小测验一律不用，因为维护考试的公信力和保护学生被平等对待的信任感都是真实的需求，两者需要兼顾而不是偏废一端。",
+    "t_en": "I would use it only in major exams and not in daily quizzes, because the need for exam integrity and the cost to students' sense of trust are both real and should be balanced."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1381,
+  "scene": "某中学禁止学生在校使用智能手机，要求到校时统一上交、放学时归还。校长称禁令减少了课堂分心和学生之间的网络欺凌。部分学生反对，认为这切断了白天与家长的联系，也剥夺了学习自我管理的机会。一项家长调查显示微弱多数支持，担忧主要集中在依赖手机安排接送的家庭。校方须在维持、放宽或撤除禁令之间选择。",
+  "scene_en": "A secondary school has banned smartphones on campus. Phones must be handed in at the start of the day and returned at dismissal. The head teacher says the ban reduces distraction in class and online bullying among students. Some students object that it cuts off contact with parents during the day and denies them a chance to learn self-management. A survey of parents found a narrow majority in favour, with concerns concentrated among families who rely on phones to arrange pickups.",
+  "options": [
+   {
+    "t": "我会维持禁令，因为到校收手机消除了课堂分心，也减少了蔓延到在校时间的网络欺凌，让学生把注意力放回学习和面对面的相处上。",
+    "t_en": "I would keep the ban, because collecting phones at the gate removes classroom distraction and much of the online harassment that spills into school hours."
+   },
+   {
+    "t": "我会撤除禁令，因为学生应当学会管理自己的设备，全面禁止剥夺了他们练习自我控制的机会，也把本可教会他们的责任推给了规定。",
+    "t_en": "I would remove it, because students should learn to manage their own devices and a total ban denies them the chance to practise that self-control."
+   },
+   {
+    "t": "我会允许课间使用手机、上课时禁用，这样既保留与家长联系的可能，也保护了课堂时间不被打扰，还能让学生逐步学会分场合使用。",
+    "t_en": "I would allow phones at break times but not in lessons, which keeps contact with parents available while protecting class time."
+   },
+   {
+    "t": "我会维持禁令，但提供只能联系家人的基础款手机，保留与家庭的联系而不带来智能手机的干扰，兼顾安全沟通与专注学习。",
+    "t_en": "I would keep the ban but offer basic phones for contact, so the link to family stays without the distraction that a smartphone brings."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
  }
 ]

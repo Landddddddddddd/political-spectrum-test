@@ -1197,5 +1197,59 @@
     "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
    }
   ]
+ },
+ {
+  "id": 1379,
+  "scene": "某应用商店对应用内购买抽成百分之三十。开发者组织提出抗议，要求降低抽成并允许使用第三方支付。平台称抽成用于内容审核、安全和基础设施。监管机构正考虑立法设定抽成上限。小开发者称这一抽成几乎让他们没有利润，平台则说市场是它建起来的，有权自定条款。",
+  "scene_en": "An app store takes a thirty percent commission on in-app purchases. A developers' association has protested and asked for a lower rate and the right to use third-party payment. The platform says the commission funds review, security and infrastructure. A regulator is considering legislation to cap the commission. Small developers say the rate leaves them almost no margin, while the platform argues it built the market and may set its own terms.",
+  "options": [
+   {
+    "t": "我会反对立法限价，因为平台与开发者是商业关系，抽成比例应由双方协商决定，而不是由法律直接规定一个统一数字。市场协商更有弹性。",
+    "t_en": "I would oppose legislating a price cap, because the platform and developers are in a commercial relationship that should be settled by negotiation, not by law."
+   },
+   {
+    "t": "我会支持设定法定上限，因为平台占据支配地位，开发者缺乏议价能力，需要外部约束防止它榨取超出对方承受能力的收益。",
+    "t_en": "I would support a legal cap, because the platform holds a dominant position and needs outside limits to stop it extracting more than developers can bear."
+   },
+   {
+    "t": "我会推动降低抽成，但具体比例由平台自主决定，同时允许开发者接入第三方支付，给他们多一条不依赖单一渠道的路。竞争会自然带来下行压力。",
+    "t_en": "I would push for a lower rate but let the platform set it, while allowing developers to use third-party payment options."
+   },
+   {
+    "t": "我会支持设定上限，并对小开发者进一步减免，让刚起步的创作者不会被高额抽成挤出市场，保留创新的空间。这有利于长期生态。",
+    "t_en": "I would support a capped rate with deeper cuts for small developers, so that smaller creators are not squeezed out of the market."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1399,
+  "scene": "某短视频平台正在增加一键关闭个性化推荐的功能，改按时间顺序展示内容。支持者称它让用户真正掌控算法；平台担心启用率低、用户使用时长下降。小规模试验发现，一小部分用户开启了这一选项，这些用户在应用上花的时间更少，但报告的满意度更高。",
+  "scene_en": "A short-video platform is adding a one-click option that turns off personalised recommendations and shows content in chronological order instead. Supporters say it gives users real control over the algorithm; the platform worries uptake will be low and that engagement will fall. A small trial found that a modest share of users switched the option on and those users spent less time on the app but reported higher satisfaction.",
+  "options": [
+   {
+    "t": "我会提供该选项，因为用户应能决定算法是否影响自己看到的内容，这种掌控本身就很有价值，试验中开启它的人满意度也更高。",
+    "t_en": "I would offer the option, because users should be able to decide whether an algorithm shapes what they see, and control over that is valuable."
+   },
+   {
+    "t": "我会交给平台决定，因为产品设计是商业决策，市场会回报用户真正想要的东西，如果需求足够大，平台自然会保留这一功能。",
+    "t_en": "I would leave it to the platform, because product design is a business decision and the market will reward whatever users actually want."
+   },
+   {
+    "t": "我会要求所有平台提供该选项，让用户的自主权由规则保障，而不是取决于各家公司是否愿意，避免有人因为找不到关闭入口而被迫接受推荐。",
+    "t_en": "I would require all platforms to offer the option, so user autonomy is protected by rule rather than left to each company's choice."
+   },
+   {
+    "t": "我会支持提供但不强制，预期头部平台会在用户要求下加入这个功能，让需求自然推动改进，而不必用统一规则约束所有平台。",
+    "t_en": "I would support offering it without mandating it, expecting leading platforms to add it as users ask for it, rather than forcing a uniform rule."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
  }
 ]

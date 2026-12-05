@@ -1216,5 +1216,32 @@
     "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
    }
   ]
+ },
+ {
+  "id": 1408,
+  "scene": "一家公司复盘晋升数据后发现，尽管入门级招聘大致均衡，女性在高级职位中的比例仍偏低。公司正考虑在领导力培训项目中为女性保留部分名额。支持者说这一措施纠正的正是公司数据所显示的差距；反对者说它排除了合格男性，把人按群体而非个人能力来对待。董事会须决定是否设置保留名额。",
+  "scene_en": "After reviewing promotion data, a company finds that women are underrepresented in senior roles even though entry-level hiring is roughly balanced. It is considering reserving a share of places in a leadership training programme for women. Supporters say the measure corrects a gap the company own data documents; opponents say it excludes qualified men and treats people by group rather than by individual merit. The board must decide whether to adopt the reserved places.",
+  "options": [
+   {
+    "t": "我会保留名额，因为公司自己的数据已经显示出持续的差距，针对这一证据设计的措施，比笼统承诺公平晋升更可信，也更容易检验效果。",
+    "t_en": "I would reserve the places, because the company own data shows a persistent gap and a measure tied to that evidence is more credible than a general pledge to promote fairly."
+   },
+   {
+    "t": "我不会保留名额，因为培训机会应当给最强的候选人，按性别筛选会把同样合格的男性排除在外，这样一来只是换了一种不公平。",
+    "t_en": "I would not reserve places, because a training slot should go to the strongest candidate and selecting by gender excludes men who are equally qualified."
+   },
+   {
+    "t": "我会保持公开选拔，但每年公布晋升数据，因为透明度能让公司追踪差距是否在缩小，而不必按群体分配名额，把注意力放在结果而不是配额上。",
+    "t_en": "I would keep selection open but publish promotion data each year, because transparency lets the company track whether the gap is closing without assigning places by group."
+   },
+   {
+    "t": "我会只设一个培训周期的名额，之后复盘数据，因为这项措施应当接受检验，看它是否缩小了原本要解决的差距，而不是一旦设立就长期保留。",
+    "t_en": "I would reserve places only for one training cycle and review the data afterwards, because the measure should be tested against the gap it is meant to close rather than become permanent."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "If abstaining is allowed I will abstain; the wording seems to push me toward a stance."
+   }
+  ]
  }
 ]

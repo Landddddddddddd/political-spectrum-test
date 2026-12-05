@@ -1193,5 +1193,59 @@
     "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
    }
   ]
+ },
+ {
+  "id": 1369,
+  "scene": "某社交平台要求人工智能生成的图片和文章必须显著标注，未标注的内容会被限流。创作者反对，认为标注损害作品完整性，而且「人工智能辅助」与「人工智能生成」的界限很难划清。平台称规定是为了遏制虚假信息。最近一部多人协作的短片因为其中一个镜头用了生成画面而被标记，引发了对标注范围的重新讨论。",
+  "scene_en": "A social platform now requires that AI-generated images and articles carry a clear label, with unlabelled posts losing reach. Creators object that a label damages the integrity of a work and that the line between 'AI-assisted' and 'AI-generated' is hard to draw. The platform says the rule curbs misinformation. A recent case saw a collaboratively edited film flagged because one scene used generated imagery, prompting calls to rethink what must be labelled.",
+  "options": [
+   {
+    "t": "我会支持强制标注，因为受众有权知道自己看到的内容来自哪里，清楚的来源信息能减少误导性材料被当作真实记录转发和扩散。",
+    "t_en": "I would support mandatory labelling, because audiences should know where content came from and clear source information reduces the spread of misleading material."
+   },
+   {
+    "t": "我会反对强制标注，因为创作者应自行决定是否说明所用工具，强制贴上标签是对表达自由的干涉，也可能改变作品的呈现效果。",
+    "t_en": "I would oppose it, because a creator should decide whether to name the tools they used and a forced label intrudes on freedom of expression."
+   },
+   {
+    "t": "我会只要求标注完全由人工智能生成的内容，由人主导创作的作品不强制标注，这样界限在执行中清楚得多，也减少了误伤。",
+    "t_en": "I would label only work that is entirely AI-generated, leaving human-led work unlabelled, which makes the boundary much clearer to apply."
+   },
+   {
+    "t": "我会把标准交给行业共同商定，而不是由单一平台自行决定，以免标注规则完全取决于一家公司的判断和商业利益。多方参与才更有公信力。",
+    "t_en": "I would leave the standard to the industry rather than a single platform, so that labelling rules are not set by one company's own judgment."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1389,
+  "scene": "某报计划把深度报道放到付费墙后，只保留简讯免费。支持者称优质报道需要经费，读者应为之付费；批评者称重要信息不应被付费门槛挡住，这会拉大有能力获取新闻与无能力者之间的差距。该报自身的调查显示，即便在改动之前，读者群也已偏向较高收入群体。",
+  "scene_en": "A newspaper plans to put its in-depth reporting behind a paywall, keeping only brief news free. Supporters say quality reporting needs funding and readers should pay for it; critics say important information should not sit behind a payment barrier and that this widens the gap between those who can afford news and those who cannot. The paper's own survey found its readership skewed toward higher-income groups even before the change.",
+  "options": [
+   {
+    "t": "我会支持付费墙，因为优质新闻是读者可以选择付费的产品，付费能让媒体不必完全依赖广告，从而支撑起独立的深度报道。",
+    "t_en": "I would support the paywall, because good journalism is a product readers can choose to fund, and paying for it supports independent reporting."
+   },
+   {
+    "t": "我会反对，因为重大公共信息应当免费获取，付费墙会加深不同收入群体之间的信息鸿沟，让本就弱势的人更加不了解公共事务。",
+    "t_en": "I would oppose it, because major public information should be free and a paywall deepens the information gap between income groups."
+   },
+   {
+    "t": "我会对涉及公共利益的报道保持免费，其他内容收费，把公民所需的信息与商业性文章区分开，既维持运营也保障知情权。",
+    "t_en": "I would keep reporting on matters of public interest free while charging for other content, separating civic information from commercial articles."
+   },
+   {
+    "t": "我会要求一定比例的深度报道保持免费，即使在付费模式下也保护公众的知情权，避免重要议题只有付费者才能读到。知情权不该被价格决定。",
+    "t_en": "I would require a share of in-depth reporting to stay free, so the public's right to be informed is protected even under a paid model."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
  }
 ]

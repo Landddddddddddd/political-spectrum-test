@@ -1185,5 +1185,59 @@
     "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
    }
   ]
+ },
+ {
+  "id": 1374,
+  "scene": "某国允许归化运动员代表国家参加国际比赛，近年引入多名外籍选手。支持者称体育人才流动在全球化时代是常态，也能提高竞技水平；批评者称这挤占了本土选手的机会，削弱了国家队的代表性。体育联合会正在考虑收紧居住年限要求，还是维持规则不变。",
+  "scene_en": "A country allows naturalised athletes to represent it in international competition, and has in recent years brought in several foreign-born competitors. Supporters say the movement of sporting talent is normal in a globalised world and raises the standard of competition; critics say it takes places from home-grown athletes and weakens what a national team represents. The sports federation is considering tightening the residency requirement or leaving the rule unchanged.",
+  "options": [
+   {
+    "t": "我会允许归化运动员，因为体育人才和其他职业一样跨国流动，保持开放能提高整体竞技水平，也让观众看到更高水平的比赛。",
+    "t_en": "I would allow naturalised athletes, because sporting talent moves across borders like any other profession and openness raises the level of competition."
+   },
+   {
+    "t": "我会限制归化，因为国家队应优先考虑本国培养的选手，代表一个国家参赛意味着与该国有真实的联系，而不只是一纸资格。",
+    "t_en": "I would restrict it, because a national team should give priority to athletes developed at home and representing a country implies a genuine bond."
+   },
+   {
+    "t": "我会允许归化但设定居住年限门槛，确保运动员在代表这个国家出赛之前，已经与它建立了真实而持续的联系。而不只是一纸形式上的资格。",
+    "t_en": "I would allow it with a residency threshold, so that an athlete has a real connection to the country before wearing its colours."
+   },
+   {
+    "t": "我会让各项目协会自行制定规则，因为归化运动员在团体项目和个人项目中的位置并不相同，统一标准难以照顾这些差异。",
+    "t_en": "I would let each sport's federation set its own rule, since the place of naturalised athletes differs between team and individual sports."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1394,
+  "scene": "某体育联合会正在考虑一项规则，允许运动员按性别认同参加相应组别，此举引发分歧。支持者称承认个人身份是基本尊重；另一些人担心身体差异会影响某些项目的公平。工作组指出，这一问题在接触性项目、力量项目和耐力项目之间并不相同。联合会须决定采用统一规则，还是交由各项目自行决定。",
+  "scene_en": "A sports federation is considering a rule allowing athletes to compete in the category matching their gender identity, a proposal that has drawn disagreement. Supporters say recognising a person's identity is a matter of basic respect; others worry that physical differences can affect fairness in certain events. A working group noted that the issue differs between contact sports, strength events and endurance races. The federation must decide whether to adopt one rule or leave it to each sport.",
+  "options": [
+   {
+    "t": "我会允许按性别认同参赛，因为承认一个人自身的身份是基本尊重与尊严的问题，让运动员以自己认同的身份参赛，关系到他们能否安心训练。",
+    "t_en": "I would allow athletes to compete by gender identity, because recognising a person's own identity is a matter of basic respect and dignity."
+   },
+   {
+    "t": "我会维持按生理标准分组，因为竞赛公平要求比赛结果不由显著的身体差异来决定，尤其在力量和接触性项目里，这一点直接关系到成绩。",
+    "t_en": "I would keep categories based on physical criteria, because fairness in competition requires that events not be decided by large physical differences."
+   },
+   {
+    "t": "我会让各项目自定规则，因为公平问题在接触性、力量和耐力项目中的表现并不相同，由了解本项目的协会来判断比统一规定更稳妥。",
+    "t_en": "I would let each sport set its own rule, since the fairness question looks different in contact sports, strength events and endurance races."
+   },
+   {
+    "t": "我会在现有组别之外增设公开组，让不同身份的运动员都有参赛机会，用增加选项的方式来缓解争议，而不是要求某一方让步。",
+    "t_en": "I would create an open category in addition to existing ones, so athletes of different identities all have a chance to compete."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
  }
 ]

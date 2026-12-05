@@ -1181,5 +1181,59 @@
     "t_en": "I'm genuinely indifferent — this barely affects my life either way."
    }
   ]
+ },
+ {
+  "id": 1365,
+  "scene": "某地法院试行量刑辅助系统，根据罪名和前科给出刑期建议。法官可以偏离建议，但须写出理由。试行一年后，法官在百分之十五的案件中偏离了建议。支持者称工具减少了同案不同判；批评者担心它压缩法官的裁量空间，而且辩方看不到建议背后的逻辑。司法部门正在决定是把工具定为强制、可选，还是停用。",
+  "scene_en": "A regional court is trialling a sentencing-assistance system that suggests a term based on the offence and prior record. Judges may depart from the suggestion but must write a reasoned explanation. After one year, judges departed in fifteen percent of cases. Supporters say the tool reduces unequal sentences for similar crimes; critics worry it narrows judicial discretion and that the logic behind a suggestion is not visible to the defence. The justice ministry is deciding whether to make the tool mandatory, optional, or drop it.",
+  "options": [
+   {
+    "t": "我会主张强制使用，因为统一的量刑标准能缩小相似案件之间的判决差距，让当事人对结果有更稳定的预期，也减少因人而异的随意性。",
+    "t_en": "I would make it mandatory, because one consistent sentencing standard reduces the gap between similar cases and makes the process more predictable."
+   },
+   {
+    "t": "我会保持工具可选，因为法官必须保留权衡具体人情的裁量权，算法只应提供参考，而不应成为束缚法庭判断的硬性约束。",
+    "t_en": "I would keep it optional, because a judge must retain discretion to weigh the circumstances of a person, and an algorithm should never bind a court."
+   },
+   {
+    "t": "我会要求系统的逻辑开源、可供辩方查阅，因为如果被告看不到刑期建议是怎么算出来的，就无法质询其中的依据，判决也就谈不上公平。",
+    "t_en": "I would require the system's logic to be open and inspectable by the defence, because a sentence cannot be fair if the accused cannot see how it was reached."
+   },
+   {
+    "t": "我会把它定位为纯粹的参考，并要求法官偏离时写明理由，这样既保留了量刑的一致性，也给个案的特殊情况留下了公平处理的空间。",
+    "t_en": "I would keep it only as a reference and require written reasons for any departure, which balances consistency with fairness in individual cases."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1385,
+  "scene": "某地正在扩大认罪认罚从宽制度：被告人认罪并接受量刑建议的，可以获得较轻处罚。检方称它清理了积案、加快了诉讼。辩护律师担心无辜者为了避免审判后更重的刑期而认罪。研究发现，该制度大幅缩短了办案时间，但后来被改判的案件中有一小部分起初是认罪的。",
+  "scene_en": "A region is expanding a leniency scheme under which a defendant who pleads guilty and accepts a sentence may receive a lighter one. Prosecutors say it clears a backlog and speeds up the courts. Defence lawyers worry that an innocent person might plead guilty to avoid the risk of a harsher sentence after trial. A study found that the scheme cut case processing time substantially but that a small share of later overturned convictions had begun with a guilty plea.",
+  "options": [
+   {
+    "t": "我会支持该制度，因为它显著提高了司法效率，让被告、受害者和法院都更快了结案件，减少长时间等待带来的不确定性。效率本身也是司法的一部分。",
+    "t_en": "I would support the scheme, because it makes the courts far more efficient and resolves cases quickly for everyone involved."
+   },
+   {
+    "t": "我会对它保持谨慎，因为认罪必须自愿且有证据支撑，否则无辜者可能为了避免更重的判决而被迫认罪，被改判的案件正说明这一风险。",
+    "t_en": "I would be cautious about it, because guilt must be voluntary and backed by evidence, or an innocent person can be pushed into pleading guilty."
+   },
+   {
+    "t": "我会要求法官审查认罪是否真正自愿，而不是由检方单方决定从宽幅度，让司法审查在关键环节发挥作用，防止出现被迫认罪。",
+    "t_en": "I would require a judge to examine whether a plea is genuinely voluntary, rather than letting prosecutors set the leniency on their own."
+   },
+   {
+    "t": "我会支持该制度，但设最低证据门槛，使认罪本身永远不能成为定罪的唯一依据，这样效率与防止错案可以兼顾。两者并非不可兼得。",
+    "t_en": "I would support it only with a minimum evidence threshold, so that a confession alone can never be the sole basis for a conviction."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
  }
 ]

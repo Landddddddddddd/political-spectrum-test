@@ -1173,5 +1173,59 @@
     "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
    }
   ]
+ },
+ {
+  "id": 1372,
+  "scene": "某地拟要求蛋鸡养殖场从笼养改为散养。这一改变会使生产成本上升约百分之三十，鸡蛋价格上涨约百分之十五。动物福利团体称笼养剥夺了蛋鸡的自然行为；养殖户称成本会转嫁给消费者，小户无力承担改造。调查显示消费者愿意多付一点钱，但在是否应强制改造上意见分歧。",
+  "scene_en": "A region proposes requiring egg farms to shift from cage housing to free-range systems. The change raises production costs by about thirty percent and would lift egg prices by roughly fifteen percent. Animal-welfare groups say cages deny hens their natural behaviour; farmers say the cost is passed to consumers and small producers cannot afford the conversion. A survey found consumers willing to pay a little more but divided on whether the change should be mandatory.",
+  "options": [
+   {
+    "t": "我会要求改为散养，因为一个社会如何对待它所饲养的动物反映了它的关怀水准，而笼养剥夺了蛋鸡基本的自然行为，值得为此付出代价。",
+    "t_en": "I would require the shift to free-range, because how a society treats animals it farms reflects its standard of care and cages deny basic natural behaviour."
+   },
+   {
+    "t": "我会反对强制改造，因为消费者可以用钱包作出选择，养殖方式应由承担实际成本的经营者决定，统一规定会忽视各家的差异。",
+    "t_en": "I would oppose a mandate, because consumers should choose with their wallets and the farming method is a decision for producers facing real costs."
+   },
+   {
+    "t": "我会要求改造，但给小养殖户补贴和过渡期，这样成本就不会全部转嫁给消费者，也不会一股脑压在经营者身上导致他们退出。",
+    "t_en": "I would require it but offer small farms subsidies and a transition period, so the cost is not passed entirely to consumers or dumped on producers."
+   },
+   {
+    "t": "我会通过产品标签让买家自行选择，而不是用法律为所有养殖场规定单一方式，让愿意为散养付钱的人用消费来表达偏好。",
+    "t_en": "I would leave it to product labelling and let buyers choose, rather than legislating one method for every farm. Let consumer preference decide the pace of change."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1392,
+  "scene": "某科研机构计划用动物实验研发一种新药，称计算机模拟等替代方法尚不成熟，无法取代动物实验。动物福利团体要求逐步淘汰并加大对替代方法的投入。一份伦理审查发现，该机构已遵循替代、减少和优化的原则，但五年间实验动物数量并未下降。争议在于这些实验是否仍属正当。",
+  "scene_en": "A research institute plans animal experiments to develop a new drug, saying that computer simulations and other alternatives are not yet mature enough to replace them. Animal-welfare groups demand a phase-out and greater funding for alternative methods. An ethics review found that the institute already applies the principles of replacement, reduction and refinement, but that the number of animals used had not fallen in five years. The dispute is over whether the experiments remain justified.",
+  "options": [
+   {
+    "t": "我会在严格伦理审查下允许实验，因为医学进步目前仍有赖于动物实验，而且该机构已在遵循福利原则，全面叫停可能为时过早。",
+    "t_en": "I would allow the experiments under strict ethical review, because medical progress still depends on them and the welfare rules are being followed."
+   },
+   {
+    "t": "我会推动逐步淘汰，因为资金应投入替代方法的研发，让它们最终能够完全取代动物实验，而五年不减的数量说明现有原则力度不够。",
+    "t_en": "I would push for a phase-out, because money should go into alternative methods that can eventually remove the need for animal testing altogether."
+   },
+   {
+    "t": "我会允许，但用独立审查机构和公开数据来强制执行替代、减少、优化三项原则，让外界能检验动物数量是否真的在下降。透明是约束的前提。",
+    "t_en": "I would allow them but enforce the three principles of replacement, reduction and refinement with an independent review body and published numbers."
+   },
+   {
+    "t": "我会把伦理边界交给研究者和同行评议，由市场和学术监督来约束，而不是用详尽的国家规定介入每一个实验决定。专业判断有自己的价值。",
+    "t_en": "I would leave the ethical boundary to researchers and peer review, with market and academic scrutiny rather than detailed state rules."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
  }
 ]

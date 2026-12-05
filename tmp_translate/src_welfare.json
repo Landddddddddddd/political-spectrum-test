@@ -1193,5 +1193,59 @@
     "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
    }
   ]
+ },
+ {
+  "id": 1370,
+  "scene": "某市拟把失业救济金与参加职业培训挂钩，要求领取者每月完成不少于二十小时培训。政府称试点让再就业率提高了百分之八；工会认为这抬高了领取门槛，而且培训质量参差不齐。部分试点者很快找到工作，另一些人说课程重复了他们已有的技能。市议会须决定培训是强制、自愿，还是取消挂钩、改用其他激励。",
+  "scene_en": "A city proposes tying unemployment benefits to participation in job training, requiring claimants to complete at least twenty hours a month. The government says a pilot raised the re-employment rate by eight percent; unions argue the requirement makes benefits harder to claim and that training quality varies widely. Some pilot participants found placements quickly, while others said the courses repeated skills they already had. The council must decide whether to make training mandatory, voluntary, or drop the link and use other incentives.",
+  "options": [
+   {
+    "t": "我会把参加培训设为领取条件，因为救助的目的应是帮助人重新回到工作岗位，而不是长期把人维持在失业状态里，试点的再就业数据也支持这一点。",
+    "t_en": "I would make training a condition, because support should help people return to work rather than maintain them in unemployment over the long term."
+   },
+   {
+    "t": "我会反对附加条件，因为失业救济是基本的安全网，增设门槛等于把额外负担转给本就陷入困境的人，而培训质量还难以保证。",
+    "t_en": "I would oppose attaching conditions, because unemployment benefit is a basic safety net and adding hurdles shifts the burden onto people already in difficulty."
+   },
+   {
+    "t": "我会让培训保持自愿但给予奖励，用激励而不是惩罚的方式，让领取者根据自己的情况决定是否参加，而不是被迫完成小时数。",
+    "t_en": "I would make training voluntary but reward it, offering incentives rather than punishment so claimants choose for themselves whether to take part."
+   },
+   {
+    "t": "我会取消培训挂钩，改为就业后发放一次性补贴，这样既减少了对救济的长期依赖，也不必去监督领取者如何度过每一天。",
+    "t_en": "I would drop the training link and pay a one-off bonus after employment, which reduces dependence on benefits without policing claimants' time."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1390,
+  "scene": "某国正考虑把部分养老金储备投入资本市场，以填补预计出现的资金缺口。支持者称专业运营能提高收益、缓解财政压力；反对者警告养老金是人们输不起的钱，市场有真实风险。审查发现，该基金国内投资组合二十年收益低但稳定，海外股票收益更高但波动也大得多。",
+  "scene_en": "A country is considering investing a portion of its pension reserve in capital markets to close a projected funding gap. Supporters say professional management raises returns and eases pressure on the budget; opponents warn that a pension is money people cannot afford to lose and that markets carry real risk. A review found that the fund's domestic portfolio had low returns but high stability over twenty years, while overseas equity returns were higher but far more volatile.",
+  "options": [
+   {
+    "t": "我会允许入市，因为专业运营能提高收益，长期减轻公共预算的负担，但应控制比例，避免把整笔储备都暴露在市场波动中。",
+    "t_en": "I would allow market investment, because professional management can raise returns and reduce the burden on the public budget over time."
+   },
+   {
+    "t": "我会反对，因为养老金是人们赖以生活的钱，应优先保证安全，而不是暴露在市场波动里，二十年的数据也显示稳定比高收益更重要。",
+    "t_en": "I would oppose it, because a pension is money people rely on to live and should be kept safe rather than exposed to market swings."
+   },
+   {
+    "t": "我会允许入市，但严格限制可投资的类别和比例，把稳健放在首位而不是追逐最高收益，让养老金在保值的前提下适度增值。",
+    "t_en": "I would allow it within strict limits on asset classes and share, keeping stability as the priority rather than chasing the highest return."
+   },
+   {
+    "t": "我不会入市，而用财政转移支付来填补缺口，让养老金永远不承担投资风险，把保值的责任放在国家财政而不是市场上。安全比收益更重要。",
+    "t_en": "I would not invest in markets and would close the gap through budget transfers instead, so pension money never carries investment risk."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
  }
 ]

@@ -1208,5 +1208,32 @@
     "t_en": "I can't really take a side here — I don't know enough about this to judge."
    }
   ]
+ },
+ {
+  "id": 1409,
+  "scene": "一座城市正在复核非暴力犯罪的量刑。一项提议用强制社区服务和缓刑替代短期监禁，理由是短期服刑会打断就业和家庭关系，却未见降低再犯率。反对者说在社区中执行的刑罚太轻，不足以体现罪行的严重性，也会被视为过于宽松。试点发现两种方式的再犯率相近。议会须决定采用哪一种作为默认做法。",
+  "scene_en": "A city is reviewing sentences for non-violent offenses. One proposal replaces short custodial terms with mandatory community service and probation, on the grounds that short prison stays disrupt employment and family ties without reducing reoffending. Opponents say that sentences served in the community are too light to mark the seriousness of the offense and will be seen as lenient. A pilot found similar reoffending rates under both approaches. The council must decide which default to adopt.",
+  "options": [
+   {
+    "t": "我会用社区服务替代短期监禁，因为试点显示再犯率没有差别，而服刑会打断工作和家庭关系，这些关系本来是帮助人不再犯事的支撑。",
+    "t_en": "I would replace short custodial terms, because the pilot showed no gain in reoffending and prison breaks the employment and family ties that help people stay out of trouble."
+   },
+   {
+    "t": "我会保留短期监禁，因为剥夺自由的刑罚能标示罪行的严重性，这是社区服务做不到的，公众也需要看到违法行为确实带来了后果。",
+    "t_en": "I would keep short prison sentences, because a custodial term marks the seriousness of an offense in a way that community service cannot, and the public needs to see that consequence."
+   },
+   {
+    "t": "我会保留两种选项，由法官按个案选择，因为纸面上相似的罪行在危害程度上可能不同，统一的默认做法会抹掉这种判断的空间。",
+    "t_en": "I would keep both options and let judges choose case by case, because offenses that look similar on paper can differ in harm and a fixed default removes that judgement."
+   },
+   {
+    "t": "我会扩大社区服务的适用，但要求有监督和有记录，因为只有公众能看到刑罚确实被执行，这种替代方式才有可信度，否则宽松的印象会削弱它。",
+    "t_en": "I would expand community service but require it to be supervised and documented, because the alternative is only credible if the public can see that the sentence is actually carried out."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I have no fixed position; my answer might be different on another day."
+   }
+  ]
  }
 ]

@@ -1185,5 +1185,59 @@
     "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
    }
   ]
+ },
+ {
+  "id": 1380,
+  "scene": "某地区约百分之八的居民使用一种少数语言。政府提议在所有公共服务窗口提供翻译，成本较高。支持者称这保障了使用者的平等访问；反对者称同样的资源可以覆盖使用人数更多的语言和群体。审查发现，翻译需求未满足的情况集中在医疗和法律服务。议会须决定项目的覆盖范围。",
+  "scene_en": "In a region, about eight percent of residents speak a minority language. The government proposes offering translation at all public-service counters, at significant cost. Supporters say it guarantees equal access for speakers of that language; opponents say the same resources could cover more widely used languages and larger groups. A review found that unmet requests for interpreters were concentrated in health and legal services. The council must decide the scope of the programme.",
+  "options": [
+   {
+    "t": "我会支持广泛提供翻译，因为让少数群体平等获得公共服务是包容社会的基本要求，不能因为人数少就让他们在窗口前语言不通。",
+    "t_en": "I would provide translation widely, because equal access to public services for a minority group is a requirement of an inclusive society."
+   },
+   {
+    "t": "我不会全面提供，因为公共预算有限，应优先覆盖使用人数更多的语言，让同样的钱服务到最多的居民，而不是平均分摊。这也是一种务实的取舍。",
+    "t_en": "I would not provide it everywhere, because resources are limited and should go first to languages used by more people, covering the greatest number."
+   },
+   {
+    "t": "我会按需求分布提供，把翻译力量集中到使用者多的窗口，而不是到处铺开、处处不足，尤其优先满足医疗和法律服务。把资源用在最需要的地方。",
+    "t_en": "I would provide it where demand is greatest, concentrating interpreters in counters with many speakers rather than spreading them thinly everywhere."
+   },
+   {
+    "t": "我会让地方按自身人口结构自行决定，而不是在所有地方强加统一要求，因为不同地区的少数语言人口差别很大。统一的方案未必处处适用。",
+    "t_en": "I would let local areas decide based on their own population mix, instead of imposing one uniform requirement everywhere. Conditions simply differ too much from place to place."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1400,
+  "scene": "某国正在考虑在议会中为某一少数群体保留若干席位，以保证其代表性。支持者称少数群体的声音需要制度性保护才能被听见；反对者称按族群分配席位削弱了平等选举权的原则，还可能固化分歧。与邻近制度的比较发现，这一做法提高了该群体的议会席位，但也强化了以族群划分的政治。",
+  "scene_en": "A country is considering reserving a number of seats in its legislature for a particular minority group to guarantee its representation. Supporters say minority voices need institutional protection to be heard; opponents say allocating seats by group membership weakens the principle of equal suffrage and may harden divisions. A comparison with a neighbouring system found it raised the group's parliamentary presence but also entrenched group-based politics.",
+  "options": [
+   {
+    "t": "我会保留席位，因为少数群体的代表性需要制度性保护，其声音才能在议会中被真正听见，否则人数上的劣势会让他们长期失语。",
+    "t_en": "I would reserve the seats, because a minority group's representation needs institutional protection if its voice is to be heard in the legislature."
+   },
+   {
+    "t": "我会反对，因为按族群分配席位削弱了人人平等的投票权，还可能把身份差异固化到政治结构中，加深而非缓解分歧。普选原则应当被维护。",
+    "t_en": "I would oppose it, because assigning seats by group membership weakens the equal vote and can deepen division rather than ease it."
+   },
+   {
+    "t": "我会只作临时安排并附复审条款，使这种安排能随着融合改善而逐步取消，既解决当下的代表不足，也不让族群划分永久化。",
+    "t_en": "I would reserve seats only as a temporary measure with a review clause, so the arrangement can be withdrawn as integration improves."
+   },
+   {
+    "t": "我会支持保留席位，因为议会应反映多元社会的构成，包括其中的少数群体，让不同群体都能在决策机构中看到自己的代表。",
+    "t_en": "I would support reserved seats, because a legislature should reflect the composition of a plural society, including its minority communities."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
  }
 ]

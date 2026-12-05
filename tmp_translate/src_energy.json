@@ -1193,5 +1193,59 @@
     "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
    }
   ]
+ },
+ {
+  "id": 1377,
+  "scene": "某沿海小镇被提议作为核电站选址，预计能以稳定、低碳的电力供应该地区五分之一的用电。选址附近的居民担心事故风险与房产贬值。在一次意见征询中，支持与反对者大致各半。能源部门须决定是否推进以及如何处理当地反对，既要考虑低碳需求，也要看到风险集中在一个社区身上。",
+  "scene_en": "A coastal town has been proposed as the site of a nuclear plant expected to supply one fifth of the region's electricity with stable, low-carbon power. Residents near the site worry about accident risk and falling property values. In a consultation, opinion split roughly evenly between supporters and opponents. The energy ministry must decide whether to proceed and how to handle local objection, given both the low-carbon need and the concentration of risk on one community.",
+  "options": [
+   {
+    "t": "我会推进建站，因为稳定的低碳基荷电力对电网可靠性和减排都至关重要，不能因为一地的反对就放弃整体的能源转型。",
+    "t_en": "I would proceed with the plant, because stable low-carbon base-load power matters both for grid reliability and for cutting emissions."
+   },
+   {
+    "t": "我会反对，因为风险集中由当地居民承担、收益却向外部扩散，不应把一个社区明确拒绝的选址强加给它。收益外溢而风险却集中，这样的安排本身就需要重新审视，居民的意愿应当被认真对待。",
+    "t_en": "I would oppose it, because the risk falls on local residents while the benefits spread outward, and a site should not be forced on a community that rejects it."
+   },
+   {
+    "t": "我会推进，但给当地居民充分补偿和搬迁选择，并公开安全评估报告，让风险和收益的分配不至于严重失衡。公开数据也便于外部监督，让居民对安全有真实的判断依据，而不是被动接受结论。",
+    "t_en": "I would proceed but provide substantial compensation and a relocation option to local residents, together with a published safety assessment."
+   },
+   {
+    "t": "我会让居民通过地方公投来决定，而不是自上而下指定选址，让真正承担风险的人拥有最后的发言权。多数决在此处未必充分，因为这关系到少数人长期的生活与安全，需要更审慎的程序。",
+    "t_en": "I would let residents decide in a local referendum rather than have the site chosen from above, so those bearing the risk have the final say."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1397,
+  "scene": "某地正在决定在分布式屋顶光伏与大型集中电站之间各投入多少。分布式光伏的支持者称它提升韧性、减少输电损耗；另一些人认为分布式发电不如集中电网稳定、也更难管理。研究发现屋顶光伏满足了相当比例的白天需求，但日落后供电骤降，而集中电站可以夜间持续运行。能源部门须确定两者的组合。",
+  "scene_en": "A region is deciding how much to invest in distributed rooftop solar versus large central power stations. Supporters of distributed solar say it improves resilience and cuts transmission losses; others say distributed generation is less stable and harder to manage than a central grid. A study found rooftop solar covered a notable share of daytime demand but that supply dropped sharply after sunset, while the central plant could run through the night. The energy authority must choose the mix.",
+  "options": [
+   {
+    "t": "我会支持分布式光伏，因为让家庭自行发电提升了能源自主，也增强了系统韧性，即使某一处出问题也不至于影响整片地区的供电。",
+    "t_en": "I would back distributed solar, because letting households generate their own power increases energy autonomy and makes the system more resilient."
+   },
+   {
+    "t": "我会倾向集中电站，因为大型机组效率更高，作为单一系统更容易可靠调度，日落后仍能持续供电，弥补分布式的不稳定。稳定供电是硬需求。",
+    "t_en": "I would favour central stations, because large plants are more efficient and easier to dispatch reliably as a single system."
+   },
+   {
+    "t": "我会两者并行，以分布式光伏为主、集中电站作为备用，让实际需求和运行数据来决定比例，而不是一开始就固定投资方向。",
+    "t_en": "I would develop both, with distributed solar as the main source and central plants held as backup, letting conditions shape the balance."
+   },
+   {
+    "t": "我会放开分布式发电的市场准入，让价格和投资回报决定建设规模，而不是由主管部门预先设定一个指标去完成。价格信号比指标更可靠。",
+    "t_en": "I would open distributed generation to the market and let prices decide how much gets built, rather than fixing a target in advance."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
  }
 ]

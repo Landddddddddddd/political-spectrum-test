@@ -1197,5 +1197,59 @@
     "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
    }
   ]
+ },
+ {
+  "id": 1364,
+  "scene": "某公司用人工智能系统筛选求职申请，系统以过去五年的录用数据训练。人力资源部门称筛选速度快了三倍，还消除了部分人为偏见。一份外部审计发现，系统对非重点院校毕业生的打分系统性偏低，因为历史录用数据本身就偏好那些学校。被筛掉的申请者从不知道原因，公司须决定保留、改造还是退回人工筛选。",
+  "scene_en": "A company uses an AI system to screen job applications, trained on its hiring data from the past five years. HR says screening is three times faster and that the system removes some human bias. An outside audit found that the system systematically scores graduates of non-elite universities lower, because the historical hiring data itself favoured those schools. The company must decide whether to keep the system, redesign it, or return to human screening, as applicants who were filtered out never learn why.",
+  "options": [
+   {
+    "t": "我会保留系统，但要求定期审计并公开它所依据的评分维度，这样这个集中的工具一旦出现偏差就能被及时发现和纠正，而不是在黑箱里持续运转。",
+    "t_en": "I would keep the system but audit it regularly and publish the criteria it uses, so that a centralised tool can be corrected when it drifts."
+   },
+   {
+    "t": "我会停用系统、退回人工初筛，因为用带有偏见的历史数据训练，等于把过去十年的偏好原封不动地锁进未来的决定里，还让被筛掉的人无从申诉。",
+    "t_en": "I would stop using it and return to human screening, because training on biased historical data simply locks last decade's preferences into tomorrow's decisions."
+   },
+   {
+    "t": "我会让每位申请者自主选择是否接受人工智能筛选，并为选择退出的人保留一条确定可用的人工审核通道，把决定权交还给当事人。",
+    "t_en": "I would let each applicant choose whether to be screened by the AI, with a guaranteed human-review route for anyone who opts out."
+   },
+   {
+    "t": "我会保留系统，因为公司有权选择自己的招聘工具，而更快的筛选对企业和认真求职的人都同样有利，问题应通过在企业内部改进来解决。",
+    "t_en": "I would keep the system on the grounds that a company may choose its own hiring tools, and faster screening benefits the firm and serious applicants alike."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1384,
+  "scene": "某养老院引入了人工智能陪护机器人，能陪老人聊天、提醒服药并监测生命体征。机构称这缓解了人手不足，健康变化时也能更快预警。部分家属担心老人与真人互动减少，健康数据还被持续采集。一项观察发现，有家人常来看望的老人很少使用机器人，而独居老人则高度依赖它。",
+  "scene_en": "An elderly-care home has introduced AI companion robots that talk with residents, remind them of medication and monitor vital signs. The provider says it eases a staffing shortage and gives faster warnings when health changes. Some relatives worry residents now interact less with real people and that health data is collected continuously. A review found that residents with regular family visits used the robot far less, while isolated residents relied on it heavily.",
+  "options": [
+   {
+    "t": "我会引入机器人，因为它们弥补了照护人手的不足，并提供人工照护者难以做到的持续监测，尤其对缺少家人探望的老人有帮助。",
+    "t_en": "I would introduce the robots, because they make up for a shortage of care staff and provide continuous monitoring that human carers cannot match."
+   },
+   {
+    "t": "我会限制其角色，因为老人需要的是与真人的互动，健康数据的采集也应保持在最低限度，机器人只应作为补充而非替代。",
+    "t_en": "I would limit their role, because older residents need real human interaction and the collection of health data should be kept to the minimum."
+   },
+   {
+    "t": "我会允许使用，但设严格规则限制采集范围并向家属公开，保护老人的隐私，让他们的数据不被拿去做与照护无关的用途。",
+    "t_en": "I would allow them under strict rules that cap what data is collected and publish it to the family, protecting residents' privacy."
+   },
+   {
+    "t": "我会把决定交给各机构，让它们按市场情况自行采购这类工具，而不由公共层面统一推动，避免一刀切地要求所有养老院采用。",
+    "t_en": "I would leave the decision to providers and let them buy such tools as the market offers, without a public push to adopt them."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
  }
 ]

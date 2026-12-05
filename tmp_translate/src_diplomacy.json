@@ -1208,5 +1208,32 @@
     "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
    }
   ]
+ },
+ {
+  "id": 1410,
+  "scene": "一国正在决定是否向一项多国维和行动派兵，而该地区与它并没有直接的战略或经济利益。支持者提到对盟友的义务和集体安全的价值；反对者指出这笔开销原本可以用于国内项目，并追问为什么要为远离本土的风险买单。议会须批准或否决这次派兵，国内也没有明确的群体在推动此事。",
+  "scene_en": "A country is deciding whether to contribute troops to a multinational peacekeeping mission in a region where it has no direct strategic or economic interest. Supporters cite obligations to allies and the value of collective security; opponents point to the cost, which would otherwise fund domestic programmes, and ask why the country should bear risks far from home. Parliament must approve or decline the deployment, with no clear domestic constituency pressing for it.",
+  "options": [
+   {
+    "t": "我会批准派兵，因为对盟友的承诺和集体安全只有在国家并未直接受威胁时也愿意出力，才算真正成立，否则遇到自己受益时就只剩口头支持。",
+    "t_en": "I would approve the deployment, because commitments to allies and collective security only mean something if a country contributes when it is not directly threatened itself."
+   },
+   {
+    "t": "我会否决，因为这笔钱应当用于国内项目，眼下也没有直接的利益受到威胁，不足以让士兵为遥远的冲突承担风险，国内也没有人要求这样做。",
+    "t_en": "I would decline, because the money should fund domestic programmes and there is no direct interest at stake to justify asking soldiers to take risks abroad."
+   },
+   {
+    "t": "我会批准派出后勤和医疗人员而非作战部队，这样既支持了行动，也不必让国家为并无直接利害的冲突承担战斗风险，同时履行了同盟义务的一部分。",
+    "t_en": "I would approve a limited contribution of logistical and medical staff rather than combat troops, because that supports the mission without asking the country to take on risks it has no direct stake in."
+   },
+   {
+    "t": "我会交由议会表决，并要求公开说明开销和风险，因为一次没有直接利益的派兵，需要由承担代价的人明确同意，而不是由少数人关起门来定下。",
+    "t_en": "I would put the decision to a vote in parliament and require a public explanation of the cost and the risks, because a deployment without a direct interest needs explicit consent from those who bear it."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I am genuinely indifferent; this barely affects my life."
+   }
+  ]
  }
 ]

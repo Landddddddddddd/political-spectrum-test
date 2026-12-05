@@ -1212,5 +1212,32 @@
     "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
    }
   ]
+ },
+ {
+  "id": 1406,
+  "scene": "某市正在决定是否批准在湿地边缘修建一座仓库。项目能带来数百个岗位和税收，但会填掉一片浅沼，而这沼地在径流进入当地河流前起过滤作用。环保团体建议缩小占地以保留整片沼地，开发商则说这样修改会让项目无利可图。规划委员会须在就业与湿地的过滤功能之间作出选择。",
+  "scene_en": "A municipality is deciding whether to approve a warehouse on the edge of a wetland. The project would bring several hundred jobs and tax revenue, but it would fill part of a shallow marsh that filters runoff before it reaches the local river. Environmental groups propose a smaller footprint that would keep the marsh intact; the developer says that revision makes the project unprofitable. The planning committee must choose between the jobs and the wetlands filtering function.",
+  "options": [
+   {
+    "t": "我会批准建仓库，因为对一个失去主要雇主的小镇来说，几百个岗位和新增税收很实际，而这片浅沼只是更大湿地的一部分，未必不可替代。",
+    "t_en": "I would approve the warehouse, because several hundred jobs and new tax revenue matter to a town that has lost its main employer, and the marsh is only one part of a larger wetland."
+   },
+   {
+    "t": "我会否决，因为承担径流过滤的沼地一旦被填掉，河流水质受到的损害是事后补救难以恢复的，几百个岗位不值得换成一条失去净化能力的河。",
+    "t_en": "I would reject it, because once the marsh that filters runoff is filled, the rivers water quality cannot be restored by any later mitigation."
+   },
+   {
+    "t": "我会支持缩小占地的方案，因为保留整片沼地就保住了过滤功能，同时仍能创造一部分岗位，不必在就业和河流之间做二选一的取舍。",
+    "t_en": "I would back the smaller footprint, because keeping the marsh intact preserves the filtering function while still allowing part of the jobs to be created."
+   },
+   {
+    "t": "我会让全镇在开发商公布缩小方案的完整成本后公投决定，因为这种取舍属于本地事务，把两边的代价摆出来，再由直接受影响的人作判断更合适。",
+    "t_en": "I would let the town decide in a public vote after the developer publishes the full cost of the smaller design, because the trade-off is local and the figures should be on the table."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth; neither direction feels right to me."
+   }
+  ]
  }
 ]

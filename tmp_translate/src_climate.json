@@ -1185,5 +1185,59 @@
     "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
    }
   ]
+ },
+ {
+  "id": 1378,
+  "scene": "某沿江城市正考虑把防洪标准从二十年一遇提高到百年一遇，这需要大规模加固堤坝并搬迁部分居民。近年极端降雨已两次突破旧标准。财政部门认为资金更适合投向预警和疏散体系，全额提高标准并不成比例。应急规划者则指出这关系到生命和财产。",
+  "scene_en": "A riverside city is considering raising its flood defence standard from a one-in-twenty-year to a one-in-hundred-year level, which requires heavy investment in levees and relocating some residents. In recent years extreme rainfall has twice overwhelmed the old standard. The finance department argues the money is better spent on warning and evacuation systems and that raising the standard fully is disproportionate. Emergency planners point to lives and property at stake.",
+  "options": [
+   {
+    "t": "我会支持提高标准，因为在气候变化之下旧的设计标准已经不再可靠，保护居民的生命和财产应当排在成本考量之前。这是底线问题。",
+    "t_en": "I would raise the standard, because under a changing climate the old design no longer holds and protecting lives and property comes first."
+   },
+   {
+    "t": "我不会资助全额升级，因为预警和疏散体系能以低得多的成本救命，堤坝标准适度提高即可，不必把资金都压在一项工程上。",
+    "t_en": "I would not fund a full upgrade, because warning and evacuation systems save lives at far lower cost and the levee standard only needs a moderate rise."
+   },
+   {
+    "t": "我会提高标准，并强制搬迁最高风险区的居民，从源头上减少暴露在洪水中的人口，而不是处处设防、处处都防不严。搬迁需要配套安置。",
+    "t_en": "I would raise the standard and make relocation mandatory in the highest-risk zones, reducing exposure at the source rather than defending everything."
+   },
+   {
+    "t": "我会依靠保险和用地分区来分担风险，让市场和管理规则共同发挥作用，而不是由政府单独出资建设一项大型工程。风险分散开更可持续。",
+    "t_en": "I would rely on insurance and land-use zoning to share the risk, rather than having the government fund one large engineering project."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1398,
+  "scene": "某国获得一笔气候适应资金，须在城市防洪与农村抗旱之间分配。城市人口和资产更集中，损失也集中；农村干旱影响范围更广但分散、也更难覆盖。评估发现，近年城市洪灾每次造成的总损失更大，而农村干旱连续数年降低了多个地区的收成。政府须决定资金如何分配。",
+  "scene_en": "A country has received a climate-adaptation fund and must divide it between flood defences in cities and drought relief in rural areas. Cities hold more people and assets, so losses there are concentrated; rural drought affects a wider area but is dispersed and harder to reach. An assessment found that recent urban floods caused larger total losses per event, while rural drought reduced harvests across several regions over consecutive years.",
+  "options": [
+   {
+    "t": "我会优先城市防洪，因为人口密集意味着更多生命和财产处于风险中，单次损失的规模也更大，把资金投在最能减少损失的地方。",
+    "t_en": "I would prioritise urban flood defences, because dense populations mean more lives and assets at stake and losses there are concentrated."
+   },
+   {
+    "t": "我会优先农村抗旱，因为农村更脆弱，独自承受反复冲击的能力也更弱，连续数年的减产需要一个有针对性的支持。脆弱地区更该被优先照顾。",
+    "t_en": "I would prioritise rural drought relief, because rural areas are more vulnerable and have less capacity to absorb repeated shocks on their own."
+   },
+   {
+    "t": "我会按评估出的风险分配，把资金投向危险和预期损失最大的地方，不论城市还是农村，让每一笔投入都对应真实的需求。",
+    "t_en": "I would allocate by measured risk, sending funds wherever the assessed danger and expected loss are greatest, whichever setting that is."
+   },
+   {
+    "t": "我会让各地通过申报项目来竞争资金，而不是由中央预先分配份额，让提出具体方案的地方获得支持，也促使资金被有效使用。",
+    "t_en": "I would let regions compete for the fund by submitting projects, rather than having the centre assign shares in advance."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
  }
 ]

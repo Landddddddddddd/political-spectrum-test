@@ -1169,5 +1169,59 @@
     "t_en": "I'm genuinely indifferent — this barely affects my life either way."
    }
   ]
+ },
+ {
+  "id": 1376,
+  "scene": "某监管机构拟收紧消费贷广告规则，要求显著标明年化利率，禁止只强调很低月供的宣传。放贷机构称规则会影响业务；监管者称它能防止年轻人背上自己无法估量的债务。曾有一轮广告把还款宣传为每天很小的金额，却把真实年化成本藏在角落。争议在于广告应被约束到什么程度。",
+  "scene_en": "A regulator proposes tighter rules on consumer-credit ads, requiring the annual interest rate to be shown prominently and banning ads that quote only a small monthly figure. Lenders say the rules would hurt their business; the regulator says they prevent young people from taking on debt they cannot gauge. One ad campaign was found to advertise repayments as a small daily amount while burying the true annual cost. The question is how far advertising should be constrained.",
+  "options": [
+   {
+    "t": "我会支持严格的披露规则，因为信息不对称会让借款人低估真实成本、陷入债务陷阱，把年化利率放到显著位置能帮他们看清代价。",
+    "t_en": "I would support strict disclosure rules, because an information gap makes borrowers underestimate the real cost and fall into a debt trap."
+   },
+   {
+    "t": "我会反对，因为成年人应对自己的借贷决定负责，现有披露已经给出了必要的数字，再加限制会压缩正当的商业空间。信息披露已足够让人判断。",
+    "t_en": "I would oppose them, because adults are responsible for their own borrowing decisions and the existing disclosure already gives the necessary figures."
+   },
+   {
+    "t": "我会要求标明利率，但把具体执行交给行业自律，这样既解决了信息问题，又避免监管机构过度干预产品的营销方式。自律与强制可以分开看。",
+    "t_en": "I would require the rate to be shown but leave enforcement to the industry, avoiding heavy-handed intervention in how products are marketed."
+   },
+   {
+    "t": "我会支持规则，并禁止向无收入者营销，保护那些最容易被诱导背上无力偿还信贷的人，而不是等他们欠债后再来补救。事前防范的成本更低。",
+    "t_en": "I would support the rules and also bar marketing to people with no income, protecting those most likely to be drawn into unaffordable credit."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1396,
+  "scene": "某监管机构正考虑把信用卡透支额度与借款人经核实的收入挂钩，以防止人们背上无力偿还的债务。银行称规则会影响业务、限制消费；监管者称它能避免债务陷阱。一项审查发现，相当比例的持卡人持有无法全额还清的欠款，且集中在收入不稳定的年轻借款人中。",
+  "scene_en": "A regulator is considering linking credit-card spending limits to a borrower's verified income, to prevent people from running up debt they cannot repay. Banks say the rule would hurt their business and restrict consumer spending; the regulator says it prevents debt traps. One review found that a significant share of cardholders carried balances they could not clear in full, concentrate among younger borrowers with irregular income.",
+  "options": [
+   {
+    "t": "我会把额度与收入挂钩，因为让人借到远超偿还能力的钱会形成债务陷阱，监管者理应防范，尤其是针对收入不稳定的年轻借款人。",
+    "t_en": "I would link limits to income, because letting people borrow far beyond what they can repay creates a debt trap the regulator should prevent."
+   },
+   {
+    "t": "我会反对，因为成年人应决定自己的借贷，银行本身已有风险控制机制，按收入设定上限会限制正常的消费信贷需求。风控本就是银行分内的事。",
+    "t_en": "I would oppose it, because adults should decide their own borrowing and banks already have their own risk controls in place."
+   },
+   {
+    "t": "我会为低收入借款人设保护上限、其他人保持自由，把规则用在风险最大的地方，这样既能防债务陷阱，也不影响大多数人的正常用卡。",
+    "t_en": "I would set protective caps for lower-income borrowers while leaving others free, targeting the rule where the risk is greatest."
+   },
+   {
+    "t": "我会把风险控制交给银行，只要求充分披露条款，而不在法律中设定借款上限，让借款人自己判断能承担多少债务。透明之外不必再多管。",
+    "t_en": "I would leave risk control to the banks and require only full disclosure of terms, rather than setting borrowing limits in law."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
  }
 ]

@@ -1173,5 +1173,59 @@
     "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
    }
   ]
+ },
+ {
+  "id": 1368,
+  "scene": "某地正在试种由公共机构培育、不附专利的抗旱基因编辑小麦。农业部门想在经历减产的干旱季节后扩大种植；环保团体要求先做长期生态评估，担心编辑过的性状会漂流到野生近缘种。评估显示试验田产量保持稳定，但附近的野生禾草并未接受基因漂流监测。农业部门须在扩大、暂缓或有监测的折中方案之间选择。",
+  "scene_en": "A region is trialling a drought-resistant gene-edited wheat developed by a public institute with no patent attached. The agriculture ministry wants to expand planting after a dry season cut harvests; environmental groups demand a long-term ecological assessment first, worried the edited trait could flow into wild relatives. A review shows yields held up in the trial plots while nearby wild grasses were not monitored for gene flow. The ministry must decide on expansion, on holding off, or on a monitored middle path.",
+  "options": [
+   {
+    "t": "我会支持扩大种植，因为抗旱品种能稳定产量，减少干旱年份对进口的依赖，这直接关系到粮食安全，而试验田的数据已经显示出效果。",
+    "t_en": "I would expand planting, because a drought-resistant variety stabilises output and cuts the need for imports in dry years, which matters to food security."
+   },
+   {
+    "t": "我会暂缓扩大，等长期评估完成再说，因为基因一旦扩散到野生近缘种就无法撤回，多收一季的产量并不值得冒这种不可逆的风险。",
+    "t_en": "I would hold off until a long assessment is done, because a gene once released into wild relatives cannot be recalled, and one season's yield is not worth that risk."
+   },
+   {
+    "t": "我会只在划定的区域内扩大，同时设置隔离带并持续监测基因流向，让几个季节积累下来的数据决定下一步是继续推广还是叫停。",
+    "t_en": "I would expand only in designated zones with buffer strips and continuous monitoring, letting data gathered over several seasons decide the next step."
+   },
+   {
+    "t": "我会改为资助小农户采用非基因编辑的节水灌溉方案，这样他们不必被迫依赖单一品种，也能在干旱中保住收成和选择的余地。",
+    "t_en": "I would fund non-gene-edited water-saving irrigation for small farmers instead, so they are not pushed toward dependence on a single seed variety."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1388,
+  "scene": "某国正在考虑要求含特定添加剂的食品在包装正面加警示标识。食品企业称，对已被判定安全的添加剂加警示会造成不必要的恐慌。消费者团体说买家有权知道自己吃的是什么。审查发现，相关添加剂已获国家食品权威机构批准，但公众对审批流程的了解程度很低。争议在于警示是帮助选择，还是只是吓人。",
+  "scene_en": "A country is considering requiring a front-of-package warning for foods containing certain additives. Food companies say the labels would cause unnecessary alarm for additives already judged safe. Consumer groups say buyers have a right to know what is in their food. A review found that the additives in question were approved by the national food authority but that public understanding of the approval process was low. The question is whether a warning helps people choose or simply frightens them.",
+  "options": [
+   {
+    "t": "我会要求加标识，因为消费者有权知道食品的成分并自行决定吃什么，把信息放到包装正面，比藏在密密麻麻的说明里更有用。",
+    "t_en": "I would require the label, because consumers have a right to know the ingredients and to decide for themselves what they eat."
+   },
+   {
+    "t": "我会反对，因为相关添加剂已通过安全审查，警示标识可能误导人们害怕获批产品，反而造成对食品安全的错误认识。已有的审批结论应被尊重。",
+    "t_en": "I would oppose it, because the additives have passed safety review and a warning label may mislead people into fearing approved products."
+   },
+   {
+    "t": "我会对获批添加剂使用中性的信息栏而不是警示标志，让人们获得必要信息的同时不产生不必要的恐慌，做到既透明又克制。",
+    "t_en": "I would use a neutral information panel for approved additives rather than a warning, so people are informed without being alarmed."
+   },
+   {
+    "t": "我会让标注保持自愿，让企业根据消费者的实际需求来决定是否标明，而不是由法律强制，市场本身会回应人们的偏好。强制未必比自发更有效。",
+    "t_en": "I would leave labelling voluntary, letting companies respond to consumer demand rather than requiring it by law. The market can respond to consumer demand on its own."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
  }
 ]

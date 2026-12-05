@@ -1185,5 +1185,59 @@
     "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
    }
   ]
+ },
+ {
+  "id": 1367,
+  "scene": "某旅游城市的短租房源三年增长了百分之四十。居民投诉噪音和匿名住客扰乱社区，租金也在上涨。市政府提议把短租限制为每年不超过九十天，并须征得邻居同意。平台称上限会打击支撑许多本地就业的旅游业。市议会须在保护长期居民与维持租赁经济之间选择。",
+  "scene_en": "In a tourism city, short-term rental listings have grown forty percent in three years. Residents complain about noise and anonymous guests disrupting their neighbourhood, and rents have risen. The city proposes limiting short-term rentals to ninety days a year and requiring neighbours' consent. The platform says the cap would damage tourism, which supports many local jobs. The council must choose between protecting long-term residents and preserving the rental economy.",
+  "options": [
+   {
+    "t": "我会支持设定天数上限，因为居住社区不是旅馆，长期住在这里的人享有安静生活的正当期待，不应让逐日更替的游客反复打扰。",
+    "t_en": "I would support the cap, because a residential neighbourhood is not a hotel and the daily life of long-term residents deserves protection."
+   },
+   {
+    "t": "我会反对设定上限，因为业主有权处置自己的房产，短租带来的收入对不少人来说是重要补充，限制会直接减少他们的生计来源。",
+    "t_en": "I would oppose the cap, because owners may do as they wish with their property and short-term rental income is an important supplement for many."
+   },
+   {
+    "t": "我会让每个社区自行投票决定是否限制短租，而不是全市一刀切，因为旅游核心区和普通住宅区受到的冲击差别很大。让受影响的人自己决定更合适。",
+    "t_en": "I would let each neighbourhood vote on whether to restrict rentals, rather than applying one blanket rule across the whole city."
+   },
+   {
+    "t": "我会保留短租但对其征税，把税收用于住房保障，让旅游带来的收益能够回馈那些正在承受租金上涨压力的本地居民。这样两边都能照顾到。",
+    "t_en": "I would keep short-term rentals but tax them and use the revenue for housing, so tourism gains are shared with residents facing higher rents."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1387,
+  "scene": "某城计划在一处核心地块配建保障性住房，以促进不同收入人群混居。地块附近的部分业主担心房价和社区风貌受影响。市政府认为核心区更靠近就业，把保障房集中建在远郊只会加深不平等。一场听证会上支持与反对者人数相当。市议会须决定保障房的比例，以及如何处理当地反对。",
+  "scene_en": "A city plans to include affordable housing units within a prime central development to promote mixed-income living. Some existing homeowners near the site worry about effects on property values and neighbourhood character. The city argues that central locations offer better access to jobs and that concentrating affordable units on the outskirts deepens inequality. A public hearing drew equal numbers of supporters and opponents. The council must decide the share of affordable units and how to handle local objection.",
+  "options": [
+   {
+    "t": "我会把保障房建在核心区，因为混合居住避免贫富分区，让低收入居民更接近就业机会，也减少把某一群体集中到远郊带来的不便。",
+    "t_en": "I would build the affordable units in the centre, because mixed-income neighbourhoods avoid separating rich and poor and give lower-income residents access to jobs."
+   },
+   {
+    "t": "我会反对，因为业主的财产权应受保护，房价下跌是实实在在的损失而不是主观感受，政策不应让少数家庭独自承担这种代价。",
+    "t_en": "I would oppose it, because homeowners' property rights deserve protection and a fall in property values is a concrete loss, not a preference."
+   },
+   {
+    "t": "我会举行听证、让周边社区协商配建比例，而不是自上而下定数字，让受影响的人参与决策，也减少项目推进中的阻力。程序正当同样重要。",
+    "t_en": "I would hold hearings and let the surrounding community negotiate the share, rather than fixing a number from above. Those directly affected should have a real say."
+   },
+   {
+    "t": "我会不受反对影响、建设相当比例的保障房，因为住房是公共服务，不应被一个社区的否决权绑架，否则城市的住房问题永远无法缓解。",
+    "t_en": "I would build a substantial share regardless of objection, because housing is a public service and should not be hostage to a neighbourhood veto."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
  }
 ]

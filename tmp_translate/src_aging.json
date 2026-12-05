@@ -1177,5 +1177,59 @@
     "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
    }
   ]
+ },
+ {
+  "id": 1375,
+  "scene": "某国计划把法定退休年龄从六十岁逐步提高到六十五岁，用十五年过渡、每年延几个月。政府称老龄化正在给养老金体系带来压力，而且人们比规定制定时更长寿。许多体力劳动者说身体无法支撑工作到六十多岁。委员会须决定推进、按工种允许提前退休，还是用激励代替法律修改。",
+  "scene_en": "A country plans to raise the statutory retirement age from sixty to sixty-five, adding a few months each year over a fifteen-year transition. The government says an ageing population is straining the pension system and people live longer than when the rule was set. Many manual workers say their bodies cannot sustain work into their sixties. A commission must decide whether to proceed, to allow early retirement by occupation, or to use incentives instead of a legal change.",
+  "options": [
+   {
+    "t": "我会支持提高退休年龄，因为人口老龄化之下若仍按原年龄退休，养老金体系将难以维持，而渐进式的过渡已经给足了准备时间。",
+    "t_en": "I would raise the retirement age, because with an ageing population the pension system cannot stay sustainable if people keep retiring at the old age."
+   },
+   {
+    "t": "我会反对统一延迟，让人按自身健康状况和职业性质决定退休时点，因为一个统一的年龄适配不了差异巨大的职业生涯。",
+    "t_en": "I would oppose a uniform rise and let people retire by their own health and occupation, since a single age fits very different working lives."
+   },
+   {
+    "t": "我会提高年龄，但为体力劳动者设立例外，区分对身体消耗大的工种与其他工种，让政策不至于压垮最吃力的一群人。差别化安排更贴合实际。",
+    "t_en": "I would raise it but create exceptions for manual workers, distinguishing occupations that take a physical toll from those that do not."
+   },
+   {
+    "t": "我不会修改法律，改用税收激励来奖励愿意多工作几年的人，把是否延迟的决定留在个人手里，而不是写入强制规定。这样阻力也更小。",
+    "t_en": "I would not change the law and would instead use tax incentives to reward those who choose to work longer, leaving the decision to individuals."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1395,
+  "scene": "某地养老预算固定，正在选择是集中投入居家养老服务，还是建设养老院。居家照护的支持者指出，多数老人更愿居家，人均成本也更低；另一些人则说重度失能者需要只有机构才能提供的全天候照护。审查发现，现行预算下居家上门服务时间被压缩，而养老院轮候名单在变长。卫生部门须确定两者的比例。",
+  "scene_en": "A region has a fixed elder-care budget and is choosing whether to concentrate it on home-care services or on building care homes. Supporters of home care note that most older people prefer to stay at home and that it costs less per person; others say that severely disabled residents need the round-the-clock care only an institution can provide. A review found home-care visits had shortened under the current budget while a care home waitlist had grown. The health authority must set the mix.",
+  "options": [
+   {
+    "t": "我会重点投入居家养老，因为多数老人更愿住在自己家里，同样的钱能覆盖更多人，现行预算下上门服务时间被压缩的问题也需要解决。",
+    "t_en": "I would concentrate on home care, because most older people prefer to stay in their own homes and it reaches more people for the same money."
+   },
+   {
+    "t": "我会保障机构养老，因为重度失能者需要上门服务无法提供的持续专业照护，轮候名单变长说明这方面的供给确实不足。",
+    "t_en": "I would protect institutional care, because severely disabled residents need continuous professional attention that home visits cannot provide. The waiting list for a place is already growing."
+   },
+   {
+    "t": "我会按需求分配，能居家者资助居家照护，重度失能者提供机构床位，让不同状况的老人各得其所，而不是把预算押在单一模式上。",
+    "t_en": "I would allocate by need, funding home care for those who can stay at home and institutional places for those with severe disabilities."
+   },
+   {
+    "t": "我会减少公共供给，鼓励家庭和市场提供养老服务，因为国家预算有限，让更多主体参与或许能缓解供给不足的压力。但基本兜底不能缺位。",
+    "t_en": "I would cut public provision and encourage families and the market to supply elder care, since the state budget is limited."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
  }
 ]
