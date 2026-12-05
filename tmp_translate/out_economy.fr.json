@@ -1,0 +1,498 @@
+[
+  {
+    "id": 31,
+    "scene": "La situation financière est tendue. Les autorités compétentes envisagent d’augmenter l’impôt sur les hauts revenus afin de subventionner les ménages à faible revenu avec les recettes supplémentaires. Le projet est soumis à consultation. Ses partisans mettent en avant la réduction des écarts, tandis que ses adversaires craignent une moindre incitation à investir et à créer de la richesse. Il s’agit du compromis classique entre redistribution et incitations.",
+    "opts": [
+      "Je soutiendrais cette mesure, car l’écart de revenus est excessif et préjudiciable ; j’utiliserais l’impôt pour réduire les inégalités entre riches et pauvres et favoriser la stabilité sociale.",
+      "Je m’y opposerais, car il faudrait réduire les impôts plutôt que les augmenter, afin de dynamiser le capital et l’entrepreneuriat et d’accroître la richesse globale.",
+      "Je privilégierais une taxation des seules consommations de luxe, sans toucher aux biens acquis par le travail, afin de réguler sans compromettre l’essentiel.",
+      "Je n’en serais pas affecté ; je paierais les impôts conformément à la loi, car un individu ne peut modifier seul la situation générale.",
+      "Je n’aurais véritablement aucun avis sur la question, qui influerait peu sur ma vie."
+    ]
+  },
+  {
+    "id": 32,
+    "scene": "La création et le relèvement régulier du salaire minimum légal font l’objet de vifs débats. Les représentants des salariés invoquent la garantie d’un revenu décent, tandis que les employeurs évoquent une pression sur les petites entreprises et l’emploi. Cette question oppose la protection d’un socle minimal à la liberté de négociation.",
+    "opts": [
+      "J’y serais favorable, avec une revalorisation régulière selon les prix, afin que les travailleurs les moins bien rémunérés disposent d’un revenu décent.",
+      "J’y serais défavorable, car les salaires devraient être déterminés par l’offre et la demande ; une fixation obligatoire nuirait aux personnes cherchant un emploi.",
+      "J’y serais favorable, mais avec des barèmes différenciés selon les régions, car les territoires développés et moins développés ne devraient pas partager un tarif unique.",
+      "Cela dépendrait de détails absents du scénario ; je ne pourrais donc souscrire à aucune de ces propositions."
+    ]
+  },
+  {
+    "id": 33,
+    "scene": "Vous gagnez par hasard cinq millions de yuans à la loterie. Après impôts, vous disposez d’une somme importante et votre entourage attend de savoir comment vous l’utiliserez. Vous hésitez entre un geste généreux envers la société et une gestion prudente pour votre famille, selon votre conception de la richesse et vos priorités.",
+    "opts": [
+      "J’en ferais don en grande partie à des projets d’intérêt général et à des personnes en difficulté, n’en conservant que de quoi vivre, car l’argent aurait plus de sens là où il est le plus nécessaire.",
+      "Je le placerais afin de constituer un patrimoine pour ma famille et de préserver des ressources pour l’avenir, car un gain exceptionnel appelle une planification à long terme.",
+      "Je ne me sentirais pas concerné et laisserais les personnes directement impliquées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 34,
+    "scene": "Une entreprise réalise un bénéfice annuel important. Le conseil d’administration et les représentants du personnel s’opposent entre la distribution de dividendes aux actionnaires et une augmentation générale des salaires. D’autres proposent l’actionnariat salarié ou la constitution d’un fonds de développement. La question porte sur l’attribution des bénéfices.",
+    "opts": [
+      "Je privilégierais une augmentation générale des salaires des salariés de base, car ceux qui travaillent devraient bénéficier les premiers des résultats plutôt que de tout voir revenir aux actionnaires.",
+      "Je trouverais normal de distribuer les bénéfices selon les parts détenues, car ceux qui ont investi et pris des risques devraient recevoir un rendement.",
+      "Je proposerais un plan d’actionnariat salarié permettant à chacun de devenir un petit actionnaire et de partager les bénéfices, ce qui renforcerait aussi la motivation.",
+      "Je conserverais ces fonds pour le développement, afin de financer l’expansion de la production et la recherche, car la solidité future de l’entreprise profiterait à tous.",
+      "Je réduirais la rémunération des dirigeants au profit des salariés de base, car les échelons supérieurs disposent déjà de revenus élevés.",
+      "Je m’abstiendrais si cette possibilité était offerte, car la formulation de la question semble présumer une position que je ne partage pas."
+    ]
+  },
+  {
+    "id": 35,
+    "scene": "L’instauration et les modalités d’un impôt sur les successions divisent les chercheurs et l’opinion publique. Ses partisans y voient un moyen de favoriser l’équité entre les générations, tandis que ses adversaires estiment qu’un patrimoine acquis légalement ne devrait pas être taxé une nouvelle fois. Cette question oppose l’équité au droit de propriété.",
+    "opts": [
+      "J’y serais favorable avec des taux élevés, afin de réduire les écarts de patrimoine accumulés entre les générations et de limiter l’influence de l’origine sociale sur le destin.",
+      "Je m’y opposerais, car le patrimoine est une propriété privée légalement acquise et sa transmission aux enfants ne devrait pas donner lieu à une nouvelle imposition.",
+      "J’exempterais les petites successions et ne taxerais que la fraction supérieure à un seuil important, afin de préserver les ménages modestes tout en corrigeant les concentrations extrêmes de richesse.",
+      "Je supprimerais entièrement cet impôt afin de respecter le droit de chacun à disposer librement de ses biens.",
+      "Je n’aurais pas de position arrêtée et ma réponse pourrait varier selon le moment."
+    ]
+  },
+  {
+    "id": 36,
+    "scene": "La durée d’indemnisation du chômage oppose deux approches : l’une préconise une protection prolongée jusqu’au retour à l’emploi, l’autre une aide limitée dans le temps pour encourager une recherche rapide. La question porte sur l’épaisseur du filet de protection sociale.",
+    "opts": [
+      "Je préconiserais une protection de longue durée, versée jusqu’au retour à l’emploi, afin de ne pas interrompre les moyens de subsistance des personnes concernées.",
+      "Je préconiserais une aide brève, offrant un délai de transition, car une indemnisation prolongée pourrait réduire l’incitation à chercher un emploi.",
+      "Je la lierais aux années de cotisation, afin que les personnes ayant contribué davantage bénéficient d’une couverture plus longue.",
+      "Aucune de ces formulations ne représenterait vraiment ma position ; je préférerais donc passer la question."
+    ]
+  },
+  {
+    "id": 37,
+    "scene": "Dans un territoire où les ressources de protection sociale sont limitées, certains proposent de conditionner les prestations au lieu de résidence ou aux cotisations locales, tandis que d’autres défendent une couverture universelle indépendante de l’origine. La question porte sur l’accès aux biens et services publics.",
+    "opts": [
+      "Je défendrais des services publics universels, accessibles sur un pied d’égalité à toutes les personnes résidant sur le territoire, sans distinction de statut.",
+      "Je donnerais la priorité aux résidents cotisant localement à la protection sociale, car les ressources limitées devraient d’abord bénéficier à ceux qui ont contribué au territoire.",
+      "Je ne me sentirais pas personnellement concerné et accepterais l’une ou l’autre issue."
+    ]
+  },
+  {
+    "id": 38,
+    "scene": "Les autorités doivent décider de l’attribution d’une subvention industrielle : soutenir les petits commerces qui emploient davantage ou les grandes entreprises plus efficaces. D’autres proposent de prendre en compte les difficultés ou d’organiser une mise aux enchères ouverte. Cette décision oppose l’efficacité à l’équité et l’aide d’urgence à la sélection par le marché.",
+    "opts": [
+      "Je soutiendrais les petits commerces, car ils emploient le plus de personnes et leur maintien préserve les emplois ordinaires.",
+      "Je soutiendrais les grandes entreprises, car leur efficacité et leur capacité d’entraînement permettent de mieux utiliser des fonds limités.",
+      "J’attribuerais les fonds selon les difficultés, en aidant d’abord les entreprises au bord de la faillite plutôt qu’en fonction de leur origine.",
+      "Je réduirais les subventions directes et privilégierais des allègements fiscaux, afin de laisser le marché déterminer quelles entreprises survivent.",
+      "Je procéderais à une mise aux enchères ouverte, en retenant les projets les plus efficaces et les mieux adaptés au coût, dans un souci de transparence et d’impartialité.",
+      "Je renoncerais à toute subvention et laisserais le marché éliminer naturellement les entreprises non viables, afin de permettre une réallocation des ressources.",
+      "Je ne pourrais prendre parti, car les informations dont je dispose sont insuffisantes pour me prononcer."
+    ]
+  },
+  {
+    "id": 39,
+    "scene": "Les explications de l’accroissement des inégalités de richesse varient : certains invoquent les institutions, d’autres l’effort individuel, ou encore l’éducation et la mondialisation. Chaque diagnostic oriente les réponses proposées et révèle des divergences de valeurs sur les causes des inégalités.",
+    "opts": [
+      "J’attribuerais surtout ce phénomène à des institutions insuffisamment équitables et à des mécanismes de redistribution à réformer, car l’effort individuel ne suffit pas à combler les failles structurelles.",
+      "J’y verrais surtout des différences d’effort et de choix personnels, qui produiraient naturellement des écarts de revenus et de patrimoine.",
+      "J’y verrais surtout des inégalités d’éducation et d’opportunités, l’origine sociale déterminant largement les conditions de départ.",
+      "J’y verrais un effet de la mondialisation, dont la circulation des capitaux et des chaînes de production accentuerait les écarts entre groupes sociaux.",
+      "Je trouverais cette question fondée sur une alternative trompeuse et, si la situation se présentait, je la traiterais autrement."
+    ]
+  },
+  {
+    "id": 40,
+    "scene": "Les ressources du budget public annuel sont limitées. Le parlement et les citoyens débattent de la priorité à accorder aux dépenses sociales, aux infrastructures et à la croissance, ou au remboursement de la dette afin d’assainir les finances. L’affectation des fonds reflète les priorités de l’action publique.",
+    "opts": [
+      "Je donnerais la priorité aux dépenses sociales, notamment aux retraites, à la santé et à l’aide minimale, car elles affectent directement les conditions de vie.",
+      "Je donnerais la priorité aux infrastructures et à la croissance, car le développement des transports, des réseaux et des industries constitue le fondement durable du financement social.",
+      "Je privilégierais d’abord le remboursement de la dette et l’assainissement budgétaire, car un équilibre durable compte plus que les dépenses immédiates.",
+      "Je n’aurais véritablement aucun avis sur la question, qui influerait peu sur ma vie."
+    ]
+  },
+  {
+    "id": 313,
+    "scene": "Votre secteur envisage l’adoption d’une norme légale relevant davantage la rémunération minimale. Les petits commerces s’inquiètent des coûts, tandis que les salariés de base attendent une meilleure protection ; les deux positions ont leurs arguments.",
+    "opts": [
+      "Je soutiendrais l’établissement d’un plancher par les pouvoirs publics afin d’éviter que certains salaires ne soient excessivement déprimés.",
+      "Je m’y opposerais au nom d’une norme uniforme, car la rémunération devrait résulter de la négociation entre l’offre et la demande.",
+      "J’hésiterais durablement entre ces orientations, car aucune ne me semblerait pleinement satisfaisante."
+    ]
+  },
+  {
+    "id": 314,
+    "scene": "La copropriété de votre quartier envisage d’augmenter de vingt pour cent les charges, en raison de la hausse des coûts de personnel. Certaines personnes âgées craignent une charge trop lourde, tandis que la copropriété menace de réduire les services si l’augmentation est refusée.",
+    "opts": [
+      "Je voterais en faveur de cette augmentation, car un environnement de qualité profite à tous.",
+      "Je m’y opposerais et demanderais d’abord la publication des comptes avant toute discussion.",
+      "Je proposerais des tarifs différenciés selon la surface, les grands logements supportant une charge plus élevée.",
+      "Je demanderais que le détail des dépenses soit publié et vérifiable afin de permettre un contrôle public.",
+      "Cela dépendrait de détails absents du scénario ; je ne pourrais donc souscrire à aucune de ces propositions."
+    ]
+  },
+  {
+    "id": 315,
+    "scene": "La coopérative à laquelle vous participez dispose d’un excédent en fin d’année. Les membres fondateurs proposent de le répartir selon les apports initiaux, tandis que ceux qui ont fourni le plus de travail souhaitent une répartition fondée sur la contribution au travail.",
+    "opts": [
+      "Je défendrais une répartition égale, car tous les membres ont traversé les mêmes difficultés.",
+      "Je défendrais une répartition selon la contribution effective, afin que le travail supplémentaire soit rémunéré équitablement.",
+      "Je proposerais de conserver la moitié de l’excédent dans un fonds commun et de répartir le reste selon les contributions.",
+      "Je ne me sentirais pas concerné et laisserais les personnes directement impliquées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 316,
+    "scene": "Un débat local porte sur une réforme fiscale : une proposition accroît l’imposition de la consommation courante, l’autre celle des revenus. Les deux affecteraient votre budget, mais dans des directions opposées.",
+    "opts": [
+      "Je privilégierais une imposition accrue des hauts revenus, car les taxes sur la consommation pèsent davantage sur les ménages modestes.",
+      "Je privilégierais les taxes sur la consommation, afin de préserver l’incitation à travailler et à conserver son revenu.",
+      "Je préconiserais une imposition légère dans les deux cas, la réduction des dépenses publiques constituant la priorité.",
+      "Je soutiendrais l’instauration d’un abattement de base, afin de garantir un revenu minimal avant toute imposition.",
+      "Je défendrais un débat public sur la fiscalité plutôt qu’une décision prise sans consultation.",
+      "Je m’abstiendrais si cette possibilité était offerte, car la formulation de la question semble présumer une position que je ne partage pas."
+    ]
+  },
+  {
+    "id": 413,
+    "scene": "Une ville fictive envisage de verser chaque mois à tous les résidents adultes de longue durée une allocation inconditionnelle destinée à couvrir les besoins de base, financée par un nouvel impôt sur la propriété. Ses partisans estiment qu’elle permettrait de refuser un emploi aux conditions dégradées, tandis que ses adversaires craignent qu’elle n’encourage l’oisiveté. Le dispositif s’appliquerait indépendamment des revenus et de la situation professionnelle, et les clivages politiques traditionnels ne suffisent pas à décrire le débat.",
+    "opts": [
+      "J’y serais favorable sans conditions, car une protection de base permettrait de quitter un emploi exploiteur.",
+      "Je m’y opposerais, car un versement inconditionnel réduirait l’incitation au travail ; une éventuelle aide devrait plutôt être liée à l’emploi.",
+      "J’y serais favorable, mais uniquement pour les personnes dont les revenus sont inférieurs à un seuil, afin de concentrer les fonds là où ils seraient les plus utiles.",
+      "Je laisserais chaque quartier financer lui-même cette allocation et en fixer le montant, plutôt que d’appliquer une norme unique à toute la ville.",
+      "Je n’aurais véritablement aucun avis sur la question, qui influerait peu sur ma vie."
+    ]
+  },
+  {
+    "id": 414,
+    "scene": "Une cité fictive envisage de taxer fortement les successions dépassant un certain montant, afin de consacrer l’intégralité des recettes à l’éducation publique. Certains chefs d’entreprises familiales y voient une double imposition d’une même richesse.",
+    "opts": [
+      "Je soutiendrais un taux élevé et l’affectation de toutes les recettes à l’éducation publique, car l’origine familiale ne devrait pas déterminer le point de départ dans la vie.",
+      "Je m’y opposerais, car les biens ont déjà été imposés lors de leur acquisition et leur transmission au sein de la famille relève de la sphère familiale.",
+      "Je soutiendrais cet impôt, mais avec un seuil très élevé afin de ne toucher qu’un très petit nombre de personnes.",
+      "J’hésiterais durablement entre ces orientations, car aucune ne me semblerait pleinement satisfaisante."
+    ]
+  },
+  {
+    "id": 415,
+    "scene": "Dans une entreprise, la rémunération annuelle du fondateur représente plusieurs centaines de fois le salaire médian d’un salarié ordinaire. Les représentants du personnel proposent d’inscrire dans les statuts un plafond au rapport entre les rémunérations les plus élevées et les plus faibles. La direction invoque la rareté des compétences et la contribution individuelle, tandis que les salariés estiment qu’un tel écart compromettrait la coopération.",
+    "opts": [
+      "Je soutiendrais un plafond de ce rapport, car un écart excessif finirait par dégrader les relations de travail.",
+      "Je m’y opposerais, car les rémunérations devraient refléter la rareté des compétences et les contributions réelles ; une limite administrative ferait fuir les talents.",
+      "Je soutiendrais la publication obligatoire de l’ensemble de la structure salariale, car la transparence créerait une obligation de justifier les écarts.",
+      "Je soutiendrais la conversion obligatoire de la fraction excédant le plafond en actions détenues par l’ensemble des salariés.",
+      "Cela dépendrait de détails absents du scénario ; je ne pourrais donc souscrire à aucune de ces propositions."
+    ]
+  },
+  {
+    "id": 416,
+    "scene": "Les loyers des commerces d’une rue ancienne augmentent depuis plusieurs années. Une cordonnerie et un restaurant ouverts depuis vingt ans ont progressivement cédé la place à des chaînes. Les habitants regrettent ces établissements tout en reconnaissant que les nouveaux commerces sont plus propres. La rue est plus animée, mais ses résidents estiment qu’ils n’ont plus les moyens de s’y attarder.",
+    "opts": [
+      "Je soutiendrais un plafonnement des hausses de loyers dans ce type de quartier afin de préserver les petits commerces et leur proximité utile.",
+      "Je laisserais aux propriétaires le droit de fixer librement leurs loyers, car un local inabordable devrait être affecté à un usage plus rentable.",
+      "Je ne me sentirais pas concerné et laisserais les personnes directement impliquées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 544,
+    "scene": "Votre ville envisage un impôt punitif sur les logements vacants afin de freiner la spéculation et d’accroître l’offre de logements. Environ douze pour cent des résidences seraient durablement inoccupées, tandis que de nombreux jeunes ne peuvent acheter et doivent louer. L’association des propriétaires y voit une atteinte au droit de propriété et une ingérence excessive de l’État ; ses partisans estiment que le logement est un besoin fondamental et non un instrument de spéculation, et que les recettes pourraient financer le logement social. Votre famille possède deux logements, dont un ancien appartement hérité de vos parents, actuellement vide.",
+    "opts": [
+      "Je soutiendrais cet impôt, car les logements sont destinés à l’habitation et non à la spéculation ; il favoriserait la mise en location des biens vacants, stabiliserait les loyers et financerait le logement social au bénéfice du plus grand nombre.",
+      "Je m’y opposerais, car il s’agit de ma propriété légitime et que l’inoccupation relève de ma décision ; un tel impôt menacerait la sécurité de la propriété et découragerait l’investissement.",
+      "Je l’accepterais avec des critères raisonnables, par exemple limités aux propriétaires d’au moins trois logements ou aux vacances de plus de cinq ans, tout en exonérant un appartement hérité comme le mien afin de ne pas pénaliser les classes moyennes.",
+      "Je préférerais assouplir l’offre de terrains et les contraintes de construction afin de laisser le marché accroître l’offre et réduire les prix sans intervention administrative excessive.",
+      "Je l’associerais à un contrôle des loyers et obligerais les propriétaires à louer ou à payer l’impôt, en consacrant les recettes à la construction de logements publics et à une progressive démarchandisation du logement.",
+      "Aucune de ces formulations ne représenterait vraiment ma position ; je préférerais donc passer la question."
+    ]
+  },
+  {
+    "id": 577,
+    "scene": "La commission des finances auditionne les parties prenantes à une réforme de l’impôt sur les successions. Actuellement, les actions et les biens immobiliers qu’un couple d’entrepreneurs transmet à sa fille unique supportent, après montage fiduciaire, une charge fiscale effective inférieure à cinq pour cent. Les statistiques montrent que le patrimoine transmis par le dixième le plus riche des ménages représente plusieurs fois la richesse totale de la moitié la plus pauvre. Les adversaires soulignent que cette richesse provient de revenus déjà imposés et qu’une nouvelle taxation pénaliserait l’épargne et l’entrepreneuriat ; les partisans estiment que l’inégalité des conditions de départ fait de la naissance un déterminant central du destin. Le greffier vous tend le microphone.",
+    "opts": [
+      "Je défendrais une forte hausse de l’impôt progressif sur les successions et la fermeture coordonnée des dispositifs d’optimisation concernant les fiducies, les donations et les structures délocalisées. J’affecterais les recettes à la maternelle et à la couverture médicale universelle afin de rapprocher les conditions de départ de chaque génération. Cet impôt viserait non le travail, mais les privilèges héréditaires.",
+      "Je défendrais le maintien d’une faible imposition, car les revenus ont déjà supporté l’impôt et qu’une nouvelle taxation porterait atteinte au droit de disposer de ses biens. La vente forcée d’actions dans les entreprises familiales entraînerait aussi des licenciements et une contraction industrielle ; punir durablement l’accumulation reviendrait à pénaliser tous.",
+      "Je soutiendrais une hausse du taux, avec une exonération et un différé pour les actifs productifs : les parts d’une entreprise maintenue en activité et conservant ses salariés pourraient bénéficier d’un report ou d’une réduction, tandis que les actifs purement financiers et les patrimoines immobiliers multiples seraient imposés strictement. Je romprais ainsi la reproduction d’une classe rentière sans affaiblir l’économie réelle.",
+      "Je mettrais en doute la capacité de cet impôt à corriger les inégalités de départ, car les plus riches pourraient l’éviter et que la charge retomberait sur les professions intermédiaires. Je privilégierais un renforcement de l’éducation et de la santé, biens publics qui agissent réellement sur l’égalité des chances, plutôt qu’une augmentation symbolique des taux.",
+      "Je trouverais cette question fondée sur une alternative trompeuse et, si la situation se présentait, je la traiterais autrement."
+    ]
+  },
+  {
+    "id": 578,
+    "scene": "L’entreprise locale de mécanique de précision, pilier économique de la commune, annonce le transfert de toute sa production dans une région où la main-d’œuvre coûte moins cher. Deux mille cent emplois disparaîtront dans l’année, mettant en difficulté les restaurants, l’auto-école et deux écoles primaires. Le maire propose dix ans d’exonérations fiscales et un terrain industriel gratuit pour la retenir. Un élu adverse calcule que chaque emploi préservé coûterait près d’un million au budget public et rappelle que l’entreprise n’a garanti aucune durée de maintien. Le conseil municipal vote ce soir, sous le regard des habitants en tenue de travail.",
+    "opts": [
+      "Je voterais contre, tout en expliquant clairement que consacrer des dizaines de millions à une entreprise déjà décidée à partir reviendrait à parier l’avenir de la commune sur le projet commercial d’un tiers. Je préférerais aider directement les personnes par des indemnités de chômage, des reconversions et un fonds destiné à attirer de nouveaux employeurs.",
+      "Je voterais pour, car deux mille cent emplois soutiennent autant de familles, leurs emprunts immobiliers et leurs frais de scolarité. Même dix années supplémentaires de transition vaudraient mieux qu’une désindustrialisation immédiate ; le coût social d’une perte de cohésion dépasse les seuls chiffres budgétaires.",
+      "Je voterais contre et refuserais toute subvention, car financer des entreprises privées avec l’argent des contribuables encouragerait des groupes puissants à exercer des pressions répétées. Je préférerais améliorer les infrastructures et simplifier les formalités pour faciliter l’arrivée du prochain investisseur.",
+      "Je proposerais un amendement prévoyant un accord juridiquement contraignant : durée de maintien, nombre minimal d’emplois, remboursement intégral des exonérations en cas de manquement et publication annuelle de son exécution. Les fonds publics doivent acheter des engagements publics vérifiables.",
+      "Je n’aurais véritablement aucun avis sur la question, qui influerait peu sur ma vie."
+    ]
+  },
+  {
+    "id": 634,
+    "scene": "Les terres collectives de votre village, qui regroupe plus de trois cents foyers, sont expropriées et une indemnité à neuf chiffres est versée. L’assemblée villageoise se réunit depuis trois nuits sans parvenir à une décision. Les jeunes actifs partis travailler ailleurs souhaitent une distribution forfaitaire par habitant, jugeant l’argent plus sûr entre leurs mains. Des anciens préfèrent conserver une partie pour créer un atelier ou investir dans une chambre froide afin de procurer des revenus annuels aux générations suivantes. D’autres demandent pourquoi les douze foyers bénéficiant de l’aide minimale et les deux personnes sous chimiothérapie ne recevraient pas une part supplémentaire. Vous êtes membre du groupe de répartition élu par les villageois et devez présenter un projet demain.",
+    "opts": [
+      "Je défendrais une distribution forfaitaire aux foyers, car l’argent collectif risque d’être dilué à chaque étape et que les habitants ne peuvent attendre des dividendes annuels. Chaque famille pourrait décider de ses priorités, entre rembourser une dette, construire ou scolariser ses enfants.",
+      "Je conserverais la majeure partie du montant sous forme d’actifs collectifs, avec un mécanisme de dividendes garanti et une aide forfaitaire aux foyers en difficulté. Une distribution intégrale épuiserait rapidement les ressources d’un village privé de terres.",
+      "Je défendrais une répartition hiérarchisée selon les besoins : une part supplémentaire pour les malades graves et les bénéficiaires de l’aide minimale, puis le reste par habitant. L’indemnité doit aussi permettre à la communauté de protéger ses membres les plus vulnérables.",
+      "Je demanderais d’abord la publication de tous les comptes et du calcul du prix par unité de surface, afin de comprendre l’origine du montant avant de débattre de sa répartition. Sans transparence, aucun projet ne saurait engager valablement les villageois.",
+      "Aucune de ces formulations ne représenterait vraiment ma position ; je préférerais donc passer la question."
+    ]
+  },
+  {
+    "id": 666,
+    "scene": "Une grande ville étudie un impôt annuel sur les détentions de plusieurs logements, dont les recettes financeraient le logement social et les services publics. Les propriétaires craignent une dévalorisation de leurs actifs, tandis que les locataires espèrent une baisse des prix. Le débat oppose la redistribution à l’efficacité économique, chaque mesure affectant différemment ses participants.",
+    "opts": [
+      "Je soutiendrais un impôt sur la propriété immobilière, car les patrimoines importants devraient contribuer davantage aux services publics afin de réduire les inégalités.",
+      "Je m’y opposerais, car cette charge serait répercutée sur les loyers et pénaliserait les classes moyennes et les locataires, tout en décourageant l’investissement immobilier.",
+      "Je le limiterais aux résidences secondaires et aux logements de luxe, avec un abattement élevé, afin de cibler les grandes fortunes sans toucher les résidences principales ordinaires.",
+      "Je privilégierais la taxe sur la valeur ajoutée et les taxes à la consommation plutôt qu’une imposition du stock immobilier, afin d’ajuster progressivement les recettes par les flux économiques.",
+      "J’hésiterais durablement entre ces orientations, car aucune ne me semblerait pleinement satisfaisante."
+    ]
+  },
+  {
+    "id": 667,
+    "scene": "Pendant un ralentissement économique, les autorités locales envisagent deux moyens de soutenir la consommation : un versement direct en espèces aux résidents ou des bons utilisables uniquement dans les commerces locaux. Les commerçants attendent une clientèle accrue, les résidents une aide directe et les services financiers évaluent l’effet de levier et le coût de chaque dispositif. Le débat oppose les transferts universels à la stimulation ciblée.",
+    "opts": [
+      "Je soutiendrais un versement direct en espèces, afin que chacun décide librement de son utilisation et bénéficie d’une aide concrète.",
+      "Je préférerais des bons locaux, car ils maintiendraient les dépenses dans les commerces de proximité et soutiendraient les petites entreprises et la restauration.",
+      "Je privilégierais des allègements fiscaux et un soutien aux entreprises, car la reprise de la production favoriserait naturellement l’emploi et les revenus.",
+      "Je demanderais une aide ciblée des secteurs les plus touchés afin de préserver l’emploi, plutôt qu’un versement uniforme à tous les individus.",
+      "Cela dépendrait de détails absents du scénario ; je ne pourrais donc souscrire à aucune de ces propositions."
+    ]
+  },
+  {
+    "id": 668,
+    "scene": "Plusieurs territoires envisagent de relever le salaire minimum. Les syndicats s’en réjouissent, tandis que les petits commerces dénoncent son coût. Ses partisans invoquent la protection des revenus les plus modestes ; ses adversaires prévoient une hausse des coûts salariaux et une réduction des embauches. Ce débat oppose un socle de protection au mécanisme de marché, sans solution unanimement reconnue.",
+    "opts": [
+      "Je soutiendrais une forte hausse du salaire minimum, car une vie décente constitue un socle que les entreprises doivent aussi financer.",
+      "Je m’y opposerais, car les commerces aux faibles marges réduiraient leurs effectifs et que les salariés les plus vulnérables risqueraient de perdre leur emploi.",
+      "Je proposerais un barème différencié selon les régions et le coût de la vie, plus élevé dans les grandes villes et plus faible dans les zones rurales.",
+      "Je laisserais les employeurs et les syndicats fixer les salaires par négociation collective, compte tenu des grandes différences entre secteurs.",
+      "Je ne me sentirais pas concerné et laisserais les personnes directement impliquées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 669,
+    "scene": "Dans les secteurs ordinairement concurrentiels, des entreprises publiques et privées se disputent les marchés. Certains souhaitent le retrait des premières afin d’améliorer l’efficacité du marché, tandis que d’autres y voient un instrument de protection sociale et de stabilité. Ce débat oppose le rôle du marché à celui de la propriété publique, chaque camp pouvant invoquer des expériences concrètes.",
+    "opts": [
+      "Je soutiendrais le retrait des entreprises publiques des secteurs concurrentiels ordinaires afin de laisser davantage de place aux entreprises privées et au marché.",
+      "Je m’y opposerais, car les entreprises publiques stabilisent les services essentiels et l’emploi et ne devraient pas être entièrement remplacées par des acteurs cherchant uniquement le profit.",
+      "Je proposerais une réforme différenciée : maintien de la propriété publique dans les secteurs stratégiques et ouverture à des capitaux mixtes ailleurs.",
+      "Je laisserais le marché sélectionner les entreprises selon leur efficacité, en limitant les distinctions fondées sur la propriété et les soutiens publics.",
+      "Je m’abstiendrais si cette possibilité était offerte, car la formulation de la question semble présumer une position que je ne partage pas."
+    ]
+  },
+  {
+    "id": 670,
+    "scene": "L’instauration d’un impôt sur les successions oppose ceux qui y voient un moyen de réduire la transmission héréditaire des inégalités et ceux qui craignent une fuite des capitaux et une moindre incitation à créer de la richesse. Certaines familles fortunées envisagent d’émigrer pour préserver leur patrimoine, tandis que les ménages modestes attendent davantage d’équité. Le débat reste vif.",
+    "opts": [
+      "Je soutiendrais cet impôt, car la transmission héréditaire accentue les écarts et que l’imposition contribuerait à égaliser les conditions de départ.",
+      "Je m’y opposerais, car un patrimoine acquis par le travail devrait revenir à la famille et qu’une forte taxation réduirait l’incitation à entreprendre et à épargner.",
+      "Je proposerais un abattement élevé et une imposition limitée aux très grandes successions, afin de préserver les familles ordinaires tout en demandant une contribution aux plus fortunés.",
+      "Je privilégierais des réductions d’impôt pour dons caritatifs, afin d’encourager les dons volontaires plutôt que le prélèvement obligatoire.",
+      "Je n’aurais pas de position arrêtée et ma réponse pourrait varier selon le moment."
+    ]
+  },
+  {
+    "id": 818,
+    "scene": "Le parlement national débat d’une forte hausse de l’impôt sur les successions. Les propositions vont d’une augmentation modérée au-delà d’un seuil à une taxation élevée captant l’essentiel des patrimoines transmis sur plusieurs générations. Les partisans invoquent le renforcement des inégalités par l’héritage et le financement possible de l’éducation et de la santé ; les adversaires défendent le droit de transmettre le fruit de son travail et craignent la vente forcée d’entreprises familiales et de fermes. L’opinion publique reste divisée entre privilège non mérité et résultat de sacrifices parentaux.",
+    "opts": [
+      "Je soutiendrais un taux élevé au-delà d’un seuil important, car les grandes transmissions créent une aristocratie héréditaire et que les recettes pourraient financer une réelle égalité des chances.",
+      "Je m’opposerais à toute hausse, car les parents travaillent aussi pour offrir un meilleur départ à leurs enfants ; taxer cette transmission pénaliserait la prévoyance et le sacrifice tout en forçant des ventes à bas prix.",
+      "Je soutiendrais une imposition modérée, avec l’exonération des petites exploitations agricoles familiales et des petites entreprises, limitée aux actifs financiers liquides afin de ne pas démanteler les unités productives.",
+      "Je proposerais de remplacer cet impôt par une enveloppe de dons autorisée pendant la vie, permettant aux parents de transmettre un montant fixe sans impôt et d’éviter une taxation unique au décès.",
+      "Je ne réfléchirais guère à la politique fiscale et n’aurais pas d’opinion arrêtée sur cette question."
+    ]
+  },
+  {
+    "id": 852,
+    "scene": "Un conseil municipal examine un nouvel impôt annuel de deux pour cent sur l’actif net personnel au-delà de dix millions d’unités monétaires locales. Les recettes prévues couvriraient entièrement le développement de l’accueil public gratuit de la petite enfance et des soins dentaires. Ses adversaires prévoient le départ des ménages concernés et une érosion de l’assiette fiscale, tandis que ses partisans soulignent la forte concentration locale de la richesse. En tant que membre du conseil, vous devez voter et justifier votre décision.",
+    "opts": [
+      "Je voterais pour, car ces services publics présenteraient des bénéfices durables sur une génération et que seuls les ménages les plus fortunés seraient concernés.",
+      "Je voterais contre, car les fortunes mobiles pourraient se déplacer et que l’appauvrissement de l’assiette priverait les programmes de financement, au détriment final des classes moyennes.",
+      "Je soutiendrais une version régionale harmonisée, afin d’éviter les déplacements vers les villes voisines et de mutualiser les recettes à l’échelle de l’agglomération.",
+      "Je proposerais d’affecter les recettes prévues à une allocation unique pour les jeunes enfants versée à tous les résidents, afin que chaque famille choisisse son usage.",
+      "Je ne me sentirais pas personnellement concerné et accepterais l’une ou l’autre issue."
+    ]
+  },
+  {
+    "id": 872,
+    "scene": "Une plateforme de livraison employant vingt-cinq mille coursiers les classe tous comme travailleurs indépendants. Un projet de loi imposerait leur requalification en salariés et augmenterait de dix-neuf pour cent les coûts de livraison. Le modèle de la plateforme prévoit quatre mille missions en moins, mais les autres coursiers bénéficieraient d’un salaire minimum, de congés maladie et d’une couverture des accidents du travail. Leurs propres enquêtes sont divisées : cinquante-cinq pour cent privilégient la flexibilité et quarante-cinq pour cent déclarent gagner moins que le salaire minimum après frais de véhicule. Vous siégez à la chambre haute.",
+    "opts": [
+      "Je voterais pour la requalification, car un modèle dont la marge repose sur le transfert des coûts d’accident aux coursiers constitue une subvention payée par leur corps.",
+      "Je voterais contre, car le statut salarial supprimerait la liberté d’organiser librement ses horaires, précisément recherchée par une partie des coursiers.",
+      "Je proposerais un troisième statut, avec des droits à protection sociale cumulés selon les heures travaillées sur la plateforme, sans horaires fixes ni pouvoir de planification patronal.",
+      "J’imposerais un revenu minimal par livraison et une assurance contre les accidents du travail, tout en conservant le statut indépendant afin de corriger les situations les plus graves sans restructurer tout le secteur.",
+      "Je ne me sentirais pas personnellement concerné et accepterais l’une ou l’autre issue."
+    ]
+  },
+  {
+    "id": 897,
+    "scene": "Votre ville envisage un impôt local supplémentaire sur les hauts revenus afin de subventionner l’accueil des jeunes enfants dans les familles à faible revenu. Les auditions publiques donnent lieu à des débats vifs.",
+    "opts": [
+      "Je soutiendrais cet impôt, car les hauts revenus contribueraient davantage à un accueil abordable de la petite enfance, ce qui renforcerait l’équité générale.",
+      "Je m’y opposerais, car les ressources devraient provenir du soutien à l’emploi et à la croissance ; une hausse fiscale risquerait de faire partir les contribuables et de réduire l’assiette.",
+      "Je soutiendrais l’orientation, tout en exigeant la publication de l’affectation et des résultats de chaque subvention afin d’établir la confiance par des dépenses transparentes.",
+      "Je préférerais des dons ciblés et un accompagnement individuel ou entrepreneurial plutôt qu’une taxation obligatoire, car la contribution volontaire serait plus durable.",
+      "Aucune de ces formulations ne représenterait vraiment ma position ; je préférerais donc passer la question."
+    ]
+  },
+  {
+    "id": 898,
+    "scene": "Une ancienne zone industrielle proche de votre quartier doit être rénovée grâce à une indemnité publique. Les résidents sont profondément divisés entre une compensation calculée selon la surface et une compensation calculée par habitant.",
+    "opts": [
+      "Je défendrais une compensation par habitant, car les familles nombreuses vivent souvent à l’étroit et l’indemnité devrait tenir compte des résidents réels.",
+      "Je défendrais une compensation selon la surface, car elle correspondrait aux droits inscrits sur les titres de propriété et limiterait les contestations.",
+      "Je proposerais de combiner les deux critères : une part minimale par habitant et un complément selon la surface, afin de protéger les ménages modestes sans léser les grandes propriétés.",
+      "Je ne participerais pas au débat et me contenterais de recevoir ma part.",
+      "Aucune de ces formulations ne représenterait vraiment ma position ; je préférerais donc passer la question."
+    ]
+  },
+  {
+    "id": 976,
+    "scene": "Votre ville envisage un impôt progressif sur les logements vacants. Les données des services d’eau et d’électricité indiquent qu’environ un logement sur dix dans le centre consomme très peu toute l’année, tandis que les loyers du même quartier ont augmenté de trente pour cent en deux ans. Un logement de deux pièces coûte désormais plus de quarante pour cent du revenu d’un jeune travailleur. Les propriétaires dénoncent une double imposition, tandis que les locataires demandent l’adoption rapide de la mesure.",
+    "opts": [
+      "Je soutiendrais cet impôt, car la mise en location des logements vides accroîtrait l’offre et favoriserait une baisse des loyers ; elle priverait aussi les propriétaires de l’argument d’une pénurie de logements.",
+      "Je m’y opposerais, car les propriétaires paient déjà un impôt foncier et répercuteraient cette nouvelle charge sur les loyers. L’appartement vide de ma tante constitue une épargne destinée au mariage de mon cousin.",
+      "Je proposerais un délai de six mois pour mettre le logement en location avant taxation, ainsi qu’un plafond lié aux loyers de référence, car les travaux et l’équipement nécessitent souvent une année entière.",
+      "Je demanderais une consultation publique sur la définition de la vacance afin d’exclure les logements en rénovation ou temporairement inoccupés pour soigner un proche, comme celui de mon oncle hospitalisé.",
+      "J’hésiterais durablement entre ces orientations, car aucune ne me semblerait pleinement satisfaisante."
+    ]
+  },
+  {
+    "id": 999,
+    "scene": "Votre comité met aux enchères un terrain industriel auquel deux entreprises sont candidates. Une usine locale implantée depuis dix-huit ans promet de rester et de conserver huit cents emplois. Une nouvelle entreprise extérieure propose quarante pour cent de plus, mais seulement trois cents emplois, les postes techniques étant pourvus par des cadres détachés de son siège. Vous êtes membre de la commission d’évaluation, qui votera la semaine prochaine.",
+    "opts": [
+      "Je soutiendrais l’usine locale, car ses huit cents emplois font vivre tout un quartier, de l’école au marché ; plus de trois cents de ses salariés y résident avec leurs enfants.",
+      "Je choisirais l’offre la plus élevée, car le terrain public doit être attribué au meilleur prix et que le surplus permettrait de terminer une route et de financer deux écoles.",
+      "Je proposerais d’évaluer conjointement le prix, le nombre d’emplois et la part d’embauches locales, avec des proportions précises et des sanctions en cas de manquement plutôt qu’une simple promesse vague.",
+      "Je demanderais à un tiers d’évaluer les contributions fiscales et les emplois des deux entreprises sur cinq ans, afin de fonder la décision sur des projections et non sur des promesses.",
+      "Je m’abstiendrais si cette possibilité était offerte, car la formulation de la question semble présumer une position que je ne partage pas."
+    ]
+  },
+  {
+    "id": 1024,
+    "scene": "L’annuaire statistique national indique une croissance du produit intérieur brut de quatre virgule huit pour cent, un coefficient de Gini de zéro virgule quarante-neuf et un chômage des jeunes de quinze pour cent. Le ministère des finances ne peut financer qu’une seule mesure phare l’année prochaine, et quatre propositions sont sur la table.",
+    "opts": [
+      "Je choisirais une réduction d’impôt pour les petites et moyennes entreprises, car l’accroissement de la richesse constitue une condition de sa redistribution et qu’un emploi supplémentaire vaut mieux qu’un transfert administrativement coûteux.",
+      "Je développerais les aides à la garde d’enfants et au logement, car le coefficient de Gini montre que la répartition compte autant que la croissance et qu’une baisse directe des coûts des ménages modestes agirait rapidement.",
+      "Je créerais un impôt sur la fortune affecté aux services publics, afin que l’accroissement des actifs supporte une imposition proportionnelle finançant écoles et hôpitaux plutôt que les salaires.",
+      "Je choisirais une expérience de revenu de base dans deux villes pendant trois ans, afin de remplacer les conjectures de longue date par des données suffisamment nombreuses.",
+      "Je trouverais cette question fondée sur une alternative trompeuse et, si la situation se présentait, je la traiterais autrement."
+    ]
+  },
+  {
+    "id": 1054,
+    "scene": "Le taux maximal de l’impôt sur les successions atteint quarante pour cent dans votre pays et son seuil n’a pas été révisé depuis dix ans. La hausse des prix immobiliers y soumet désormais les patrimoines de classes moyennes. Le ministère des finances examine quatre ajustements, tandis que les budgets d’influence des agents immobiliers battent des records.",
+    "opts": [
+      "Je relèverais les tranches supérieures, car les successions constituent une part importante des inégalités mesurées par le coefficient de Gini et ne devraient pas être moins imposées que les revenus du travail.",
+      "Je supprimerais cet impôt, car les actifs ont déjà été imposés au moins une fois et que le décès ne devrait pas déclencher une deuxième imposition ; la transmission familiale serait une allocation efficace du capital.",
+      "Je indexerais le seuil sur l’inflation sans modifier les taux, afin de restaurer le ciblage initial sur les très grandes fortunes plutôt que sur les classes moyennes frappées par la hausse immobilière.",
+      "J’instituerais une déduction pour les dons à l’éducation publique, permettant de déduire intégralement ces dons de la succession imposable et de financer directement les écoles.",
+      "Je trouverais cette question fondée sur une alternative trompeuse et, si la situation se présentait, je la traiterais autrement."
+    ]
+  },
+  {
+    "id": 1092,
+    "scene": "Un comité vend d’anciens terrains portuaires à un promoteur et reçoit un montant ponctuel équivalant à deux années de budget. Trois propositions sont examinées : distribuer une partie du montant à parts égales entre tous les résidents, développer le réseau de cliniques insuffisamment financées et de transport scolaire, ou réduire pendant cinq ans l’imposition locale des petites entreprises pour attirer des employeurs. Le choix doit être arrêté avant la fin de l’exercice budgétaire.",
+    "opts": [
+      "Je soutiendrais un dividende en espèces égal pour tous, car chacun connaît le mieux ses priorités, qu’il s’agisse de rembourser une dette ou de réparer son toit ; une distribution directe éviterait les erreurs d’un comité et aiderait les plus pressés.",
+      "Je voterais pour les cliniques et les cars scolaires, car une distribution individuelle couvrirait à peine un mois de dépenses, tandis que des soins prénataux accessibles et des transports fiables profiteraient durablement à la population.",
+      "Je choisirais cinq ans de réduction d’impôt, car les petites entreprises locales emploient beaucoup de habitants et la baisse de leurs charges favoriserait l’embauche et les salaires, contrairement à une aide ponctuelle rapidement épuisée.",
+      "Je ne me sentirais pas personnellement concerné et accepterais l’une ou l’autre issue."
+    ]
+  },
+  {
+    "id": 1112,
+    "scene": "Votre ville dispose d’un excédent budgétaire ponctuel et doit choisir entre deux dispositifs pour les enfants : une allocation universelle versée à toutes les familles avec enfants, quel que soit leur revenu, ou des bons de logement réservés aux locataires à faible revenu et soumis à une enquête sur leurs ressources. Les partisans du premier dispositif invoquent les exclusions dues aux formalités, à la stigmatisation et aux changements de situation, ainsi que le fait que chacun paie des impôts et que tous les enfants devraient en bénéficier. Ceux du second estiment qu’un budget fixe permet d’aider davantage les familles consacrant plus d’un tiers de leurs revenus au loyer. Le conseil municipal votera le mois prochain.",
+    "opts": [
+      "Je voterais pour l’allocation universelle, car toute procédure de sélection oublie certains ayants droit, souvent déjà parmi les plus fragiles, et qu’un versement à tous ne nécessite aucun contrôle d’éligibilité.",
+      "Je voterais pour les bons de logement, car une distribution universelle ne laisserait qu’une aide symbolique à la famille consacrant la moitié de ses revenus au loyer ; je préférerais sortir réellement un nombre limité de foyers de la crise.",
+      "Je proposerais un dispositif mixte : une allocation universelle modeste garantie d’abord, puis des compléments de logement ciblés sur les charges les plus lourdes, avec une inscription automatique à partir des données fiscales.",
+      "Je ne pourrais prendre parti, car les informations dont je dispose sont insuffisantes pour me prononcer."
+    ]
+  },
+  {
+    "id": 1144,
+    "scene": "Une proposition fiscale sur les successions est débattue. Le régime actuel les impose à peine, avec seulement des frais d’enregistrement fixes lors de la transmission. La proposition prévoit un abattement élevé, une imposition progressive de la fraction excédentaire et une tranche maximale au-delà de vingt fois cet abattement. Le paiement pourrait être étalé sur dix ans, avec un report et une décote pour les successions composées principalement d’actions d’une entreprise familiale en activité. Le ministère estime que les recettes couvriraient six pour cent des dépenses locales d’enseignement de base. Les objections portent sur le risque de vente forcée des actifs, notamment des entreprises en activité, et sur la manipulation possible de l’évaluation.",
+    "opts": [
+      "Je soutiendrais cette proposition, car la transmission intégrale du patrimoine accentue les inégalités de départ et qu’un abattement élevé avec un paiement sur dix ans protège déjà les ménages ordinaires et les entreprises en activité.",
+      "Je m’y opposerais, car la vente forcée d’une entreprise ferait perdre des emplois et toute une chaîne de sous-traitance, tandis que les patrimoines les plus complexes pourraient manipuler l’évaluation.",
+      "Je limiterais l’imposition aux biens immobiliers et exonérerais explicitement les parts d’entreprises familiales, à condition de ne pas licencier ni délocaliser pendant cinq ans, sous peine de rattrapage fiscal avec intérêts.",
+      "Je commencerais par publier une méthode commune d’évaluation avec un contrôle indépendant, afin que l’administration fiscale et les tribunaux retiennent la même valeur, avant de fixer les taux.",
+      "Je trouverais cette question fondée sur une alternative trompeuse et, si la situation se présentait, je la traiterais autrement."
+    ]
+  },
+  {
+    "id": 1184,
+    "scene": "Une proposition prévoit un impôt annuel de un pour cent sur l’actif net des ménages dépassant dix millions, concernant environ douze mille foyers et produisant des recettes équivalant à six pour cent du budget national de l’enseignement de base. Le ministère rappelle que soixante-dix pour cent de ces actifs sont des actions et des biens immobiliers, ce qui exige un nouveau dispositif d’évaluation et de recouvrement. Des conseillers fiscaux présentent déjà des solutions de relocalisation à leurs clients et deux pays voisins n’imposent pas ces actifs. Les partisans estiment que les recettes combleraient le manque d’enseignants dans les écoles rurales.",
+    "opts": [
+      "Je soutiendrais cet impôt, car deux points prélevés sur une fortune d’un million représentent peu, mais sur un salaire mensuel de cinq mille ils équivalent au loyer ; les recettes financeraient directement des postes d’enseignants ruraux et les contributions comme les bénéfices seraient identifiables.",
+      "Je m’y opposerais et agirais sur les dépenses : suppression des doublons de construction et des échelons administratifs dans le budget éducatif, avec une aide ciblée aux postes d’enseignement. Un nouvel impôt coûteux à administrer rapporterait moins que son coût pendant ses premières années.",
+      "Je soutiendrais cet impôt avec une taxe de sortie et une méthode d’évaluation fixe : règlement des sommes dues avant tout départ, évaluation des actions sur la moyenne de trois ans et déclaration des biens immobiliers avec contrôles ciblés, afin de ne pas taxer surtout les moins mobiles.",
+      "Je choisirais un impôt annuel sur la valeur évaluée des terrains et bâtiments, remplaçant une partie des taxes de transaction, car la hausse des valeurs foncières provient largement des investissements publics environnants et serait plus facile à évaluer et à contrôler.",
+      "Je ne me sentirais pas personnellement concerné et accepterais l’une ou l’autre issue."
+    ]
+  },
+  {
+    "id": 1203,
+    "scene": "Une province a mené pendant deux ans une expérience de revenu garanti : six mille foyers à faible revenu recevaient chaque mois un montant fixe sans obligation de travailler. Les données administratives montrent une baisse de trois points de pourcentage de l’emploi des bénéficiaires, concentrée chez les parents de jeunes enfants et les personnes de plus de cinquante-huit ans, une diminution de douze pour cent des visites aux urgences pour hypertension et une amélioration de la scolarisation de leurs enfants. Le ministère doit choisir entre étendre le dispositif à deux cent mille foyers pour zéro virgule quatre pour cent du budget provincial, prolonger l’expérience d’un an ou y mettre fin pour financer une aide à la garde d’enfants davantage liée à l’emploi.",
+    "opts": [
+      "Je l’étendrais à deux cent mille foyers, car la baisse de l’emploi concerne surtout des personnes occupées à de jeunes enfants ou proches de la retraite, et non un retrait massif d’actifs, tandis que la baisse des urgences produit des économies dans d’autres budgets.",
+      "Je prolongerais l’expérience d’un an, car deux années ne permettent pas de distinguer ses effets de la situation du marché du travail après la récession et qu’une extension prématurée créerait un transfert difficile à réduire ultérieurement.",
+      "J’y mettrais fin pour financer des places de garde d’enfants, car le transfert améliore le quotidien sans modifier durablement les trajectoires de revenu, tandis qu’une place de garde permet à un parent d’accepter un emploi auparavant inaccessible.",
+      "Je conserverais le transfert en le réduisant progressivement selon les revenus plutôt qu’en le supprimant au-delà d’un seuil, afin de tester directement l’effet de seuil qui fait perdre l’intégralité de l’aide en cas de reprise d’une activité réduite.",
+      "Je ne pourrais prendre parti, car les informations dont je dispose sont insuffisantes pour me prononcer."
+    ]
+  },
+  {
+    "id": 1233,
+    "scene": "L’impôt sur les successions a été supprimé il y a vingt ans. Une proposition le rétablirait à vingt-cinq pour cent au-delà d’un million par héritier, avec un allègement pour une entreprise familiale restant dans la famille pendant cinq ans. Les organisations agricoles soulignent qu’une exploitation de soixante hectares dépasse désormais le seuil alors qu’elle ne rapporte que quarante mille par an. Le ministère estime que la taxe rapporterait zéro virgule six pour cent du produit intérieur brut, soit approximativement le coût de l’allocation pour enfants qu’elle financerait.",
+    "opts": [
+      "Je rétablirais l’impôt à ce seuil, car une succession est souvent le plus important capital reçu sans contrepartie et que le premier million, correspondant approximativement à un logement, resterait exonéré.",
+      "Je maintiendrais sa suppression et imposerais plutôt la plus-value lors de la vente de l’actif, car une taxation au décès force à vendre ce qui doit être transmis et peut faire disparaître l’exploitation elle-même.",
+      "Je rétablirais l’impôt avec un report pour les actifs productifs : aucune somme ne serait due avant la vente ou la cessation de l’activité, les intérêts étant calculés au taux des obligations publiques, afin d’éviter une vente urgente du cheptel.",
+      "Je rétablirais l’impôt et affecterais toutes les recettes à une allocation de départ versée à chaque enfant à dix-huit ans, afin de financer une ressource initiale pour ceux qui n’héritent de rien.",
+      "Je ne me sentirais pas personnellement concerné et accepterais l’une ou l’autre issue."
+    ]
+  },
+  {
+    "id": 1267,
+    "scene": "Un pays impose à trente pour cent les successions dépassant un million, avec des allègements pour les exploitations agricoles et les entreprises familiales. Cet impôt rapporte zéro virgule quatre pour cent des recettes fiscales totales. Les autorités constatent que la moitié provient de neuf cents successions, surtout de biens urbains, et que les allègements ont protégé douze grands patrimoines qui n’étaient pas des exploitations au moment de la transmission.",
+    "opts": [
+      "Je réduirais le seuil à cinquante mille et affecterais les recettes à des places de garde d’enfants, car une assiette élargie permettrait de faire supporter un taux plus faible par davantage de contribuables.",
+      "Je supprimerais cet impôt et le remplacerais par une taxe foncière annuelle au taux fixé localement, car une taxation unique au décès avantage ceux qui peuvent préparer leur succession longtemps à l’avance avec des conseils coûteux.",
+      "Je conserverais l’impôt mais supprimerais la réévaluation de la valeur fiscale au décès, afin d’imposer les plus-values latentes lors de la transmission, notamment pour les biens urbains jamais vendus, sans toucher aux exploitations en activité.",
+      "Je relèverais le seuil à trois millions et conditionnerais l’allègement agricole à une exploitation effective, avec des contrôles, afin d’éviter que de simples propriétés foncières bénéficient d’un régime destiné aux agriculteurs.",
+      "Je trouverais ce choix fondé sur une fausse alternative et traiterais la situation autrement."
+    ]
+  },
+  {
+    "id": 1268,
+    "scene": "Une région de deux millions d’habitants propose de verser huit cents yuans par mois pendant trois ans à cinq mille adultes tirés au sort, en intégrant l’aide actuelle au logement à ce paiement. Les autorités estiment que trente pour cent des bénéficiaires actuels recevraient moins en espèces, car cette aide diminue progressivement selon le loyer. Il ne s’agit donc pas d’une nouvelle dépense, mais d’une autre forme de distribution des aides existantes.",
+    "opts": [
+      "Je mènerais l’expérience telle quelle, sans conditions, car son objet est d’observer les comportements lorsque l’argent n’est pas lié à un comportement ; l’ajouterait une réduction progressive pour protéger les trente pour cent modifierait la question étudiée et augmenterait le coût par observation.",
+      "Je conserverais l’aide au logement et ajouterais un complément dans les zones aux loyers élevés, car remplacer une aide variable par un montant fixe transférerait des ressources des locataires des quartiers chers vers ceux des quartiers moins chers sans décision démocratique explicite.",
+      "Je testerais plutôt un impôt négatif, réduisant le versement de quarante centimes par unité de revenu gagnée, afin de cibler les revenus les plus faibles à moindre coût plutôt que de verser le même montant à tous les participants.",
+      "Je commencerais par une région et déciderais de toute extension selon les résultats publiés, favorables ou non au dispositif ; une expérience nationale de trois ans sans règle de décision préétablie ne serait qu’un programme en quête de justification.",
+      "Je n’y verrais personnellement aucun inconvénient, car cela ne modifierait guère ma vie."
+    ]
+  },
+  {
+    "id": 1328,
+    "scene": "Une région dispose d’environ douze milliards de yuans de recettes fiscales librement affectables. Le plan A consacre dix pour cent, soit un virgule deux milliard, à des versements individuels couvrant un million de résidents à raison de mille deux cents yuans par an, répartis en deux échéances après inscription communautaire. L’inscription vérifie la durée de résidence, les nouveaux arrivés devant attendre six mois, et interdit les doubles demandes par adresse ainsi que la transmission des comptes. Le plan B affecte la même somme à une baisse de deux points du taux d’imposition de base pour tous les salariés, sans remboursement rétroactif, mais soixante pour cent des bénéfices reviendraient aux trente pour cent les mieux rémunérés. Quelle répartition préféreriez-vous ?",
+    "opts": [
+      "Je soutiendrais le versement individuel, car mille deux cents yuans constituent un amortisseur réel pour les foyers à faible revenu, tandis que soixante pour cent de la baisse d’impôt bénéficieraient aux trente pour cent les plus riches sans réduire automatiquement les écarts.",
+      "Je soutiendrais la baisse de deux points, car une distribution de un virgule deux milliard n’améliorerait pas l’incitation à gagner, alors qu’une baisse d’impôt encouragerait les plus aisés à investir et élargirait à terme l’assiette finançant les services publics.",
+      "Je réaffecterais cette somme à une aide ciblée aux quarante pour cent de foyers les plus modestes, avec vérification des actifs, afin de concentrer les ressources sur les besoins les plus importants.",
+      "Je placerais cette somme dans des comptes individuels de développement que les résidents pourraient utiliser pour la formation ou la santé, plutôt qu’un versement immédiat rapidement consommé.",
+      "Je ne me sentirais pas concerné et laisserais les personnes directement impliquées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 1358,
+    "scene": "Une région distribue à des foyers à faible revenu des bons alimentaires d’une valeur mensuelle de mille yuans par personne, utilisables uniquement pour certains produits et couvrant environ cent mille personnes, pour un budget annuel de un virgule deux milliard. Un nouveau projet remplacerait ces bons par un montant équivalent en espèces sans restriction d’usage, réduisant les coûts administratifs de huit à trois pour cent. Ses adversaires craignent l’achat de tabac ou d’alcool au détriment de l’alimentation des enfants, tandis que ses partisans estiment que cette somme permettrait de payer l’électricité. Le projet prévoit aussi un point trimestriel, les aides non réclamées étant perdues. Quelle distribution préféreriez-vous ?",
+    "opts": [
+      "Je choisirais les espèces, car la baisse des coûts administratifs de huit à trois pour cent permettrait d’aider davantage de personnes.",
+      "Je conserverais les bons alimentaires, car leur usage restrictif garantirait une dépense alimentaire et préserverait la nutrition des enfants sans dépendre de la seule volonté individuelle.",
+      "Je choisirais les espèces avec une obligation de formation professionnelle, afin d’associer l’aide à une perspective d’insertion durable et d’éviter une dépendance prolongée.",
+      "Je remplacerais cette aide par une subvention salariale, car rendre le travail suffisamment rémunérateur pour couvrir les besoins du foyer serait moins contestable.",
+      "Je ne me sentirais pas concerné et laisserais les personnes directement impliquées décider elles-mêmes."
+    ]
+  }
+]
