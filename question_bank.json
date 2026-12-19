@@ -72816,5 +72816,1845 @@
        "tags": []
      }
    ]
+ },
+ {
+   "domain": "贸易产业",
+   "scene_en": "A country's shoe industry is shrinking as cheaper imports flood the market. The government is weighing a temporary tariff on imported shoes. Factory workers say the tariff protects their jobs and the towns built around the plants. Retailers and consumer groups say it would raise prices for ordinary families. A trade committee must recommend a position before the vote.",
+   "scene": "随着更便宜的进口鞋大量涌入，某国的制鞋业正在萎缩。政府正在考虑对进口鞋征收一道临时关税。工厂工人说关税能保住他们的岗位和围绕工厂建起来的城镇；零售商与消费者团体则说，这会抬高普通家庭要付的价格。贸易委员会必须在表决前给出建议。两方都承认产业在变，分歧只在于该由谁承担调整的代价。",
+   "options": [
+     {
+       "t": "我会支持这道临时关税，因为让工厂继续开工，能保住工资和那些城镇用来办学校、诊所的本地税基，这对靠单一产业生活的人尤其重要。",
+       "t_en": "I would support the temporary tariff, because keeping the plants open preserves wages and the local tax base that these towns rely on to fund schools and clinics.",
+       "tags": [
+         "NAT:N",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会反对这道关税，因为对进口货征税会抬升每个家庭买鞋要付的价格，而好处却集中在一个行业里，等于让众多消费者替少数生产者埋单。",
+       "t_en": "I would oppose the tariff, because a tax on imports raises the price every household pays for shoes, while the benefit is concentrated in a single industry.",
+       "tags": [
+         "ECO:R",
+         "NAT:C"
+       ]
+     },
+     {
+       "t": "我会给关税设一个固定的退出时间表，并配上再培训，因为一项永不结束的临时保护只是在推迟调整，不如让工人在明确期限内准备转行。",
+       "t_en": "I would phase the tariff out on a fixed schedule and pair it with retraining, because a protection that never ends only delays the adjustment workers must make.",
+       "tags": [
+         "ECO:R",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我只在关税配套一份降本计划时才同意，因为公共资金应当扶持一个有能力立足的产业，而不是长期养活缺乏竞争力的产业，那样只会把负担留到以后。",
+       "t_en": "I would approve it only if the tariff is tied to a plan for cutting costs, since public money should build a viable industry rather than preserve an uncompetitive one.",
+       "tags": [
+         "ENV:G",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+       "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Trade & Industry",
+   "id": 1451
+ },
+ {
+   "domain": "贸易产业",
+   "scene_en": "A foreign company is trying to buy a domestic battery maker that holds several key patents. The government must decide whether to approve the deal. Supporters say the investment brings capital, jobs and access to new markets. Critics say transferring strategic technology abroad could weaken the country's future bargaining power. An independent review board must decide.",
+   "scene": "一家外国公司正试图收购一家持有数项关键专利的本国电池制造商。政府必须决定是否批准这笔交易。支持者说这笔投资带来资本、就业和进入新市场的渠道；批评者说把战略技术转到境外，可能削弱本国未来的议价能力。独立审查委员会必须作出决定。双方都承认资金与技术各有所长，争点是这笔交易该设哪些条件。",
+   "options": [
+     {
+       "t": "我会批准这笔出售，因为带来的资金和销售网络能帮助这家公司成长，而它单靠本国资本很难做到这一点，工人也能保住岗位。",
+       "t_en": "I would approve the sale, because the capital and distribution network can help the company grow in ways it could not manage with domestic money alone.",
+       "tags": [
+         "ECO:R",
+         "NAT:C"
+       ]
+     },
+     {
+       "t": "我会否决这笔出售，因为一旦关键专利离开本国，日后围绕供货和定价的谈判就不再握在我们手里，这种损失日后很难补回来。",
+       "t_en": "I would block the sale, because once the key patents leave the country, future negotiations over supply and pricing will no longer be in our hands.",
+       "tags": [
+         "NAT:N",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会有条件地批准，要求专利在本国保持授权、岗位在固定期限内保留，这样投资就不会以失去控制力为代价，各方也能接受。",
+       "t_en": "I would allow it with conditions, requiring the patents to stay licensed domestically and jobs to be kept for a fixed period, so investment does not come at the price of control.",
+       "tags": [
+         "NAT:N",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我会公布清晰的审查标准并让决定依标准作出，因为可预期的规则对买家更公平，也好过受政治左右的个案判断，那样谁都难以规划。",
+       "t_en": "I would publish clear review criteria and let the decision follow them, because a predictable rule is fairer to buyers than a case-by-case judgment shaped by politics.",
+       "tags": [
+         "GOV:A",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "这事我没啥代入感，哪种结果我都能接受。",
+       "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Trade & Industry",
+   "id": 1452
+ },
+ {
+   "domain": "贸易产业",
+   "scene_en": "A government is considering subsidies to help an old steel town shift toward cleaner production. The plan would cover part of the cost of new equipment. Supporters say it protects jobs while cutting emissions. Critics say the same money could be spent elsewhere and that an industry unable to compete should adapt on its own rather than rely on aid.",
+   "scene": "政府正在考虑发放补贴，帮助一座老钢铁城转向更清洁的生产方式。计划将承担新设备的一部分费用。支持者说这既保住就业又减少排放；批评者说同样的钱可以花在别处，一个缺乏竞争力的产业应当自己调整，而不是依赖援助。两方都希望这座城镇有出路，争点在于该不该用公共资金引导转型的方向。",
+   "options": [
+     {
+       "t": "我会发放这笔补贴，因为它让这座城镇在达到更清洁标准的同时保住熟练工人，而不是关掉工厂、把就业和技术一并丢掉。",
+       "t_en": "I would grant the subsidy, because it lets the town keep its skilled workforce while meeting cleaner standards, instead of closing plants and losing both at once.",
+       "tags": [
+         "ENV:G",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会拒绝这笔补贴，因为扶持一个自身无法竞争的产业只是推迟改变，反而让这座城镇在以后更加被动，调整的成本最终更高。",
+       "t_en": "I would refuse the subsidy, because propping up an industry that cannot compete on its own only postpones the change and leaves the town more exposed later.",
+       "tags": [
+         "ECO:R",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会把补贴与可测量的减排挂钩，因为公共资金应当买到经过核实的环境效果，而不只是几台回报不明的新机器。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would tie the subsidy to measurable emission cuts, because public money should buy a verified environmental result, not just new machines with an uncertain payoff. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "ENV:S",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会把更多钱花在再培训和收入支持上，而不是设备，因为需要保护的是这些工人本身，而不是他们恰好使用的某项技术。",
+       "t_en": "I would spend more on retraining and income support than on equipment, because the people are what need protecting, not the particular technology they happen to use.",
+       "tags": [
+         "ECO:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "这题我站不了边，了解得不够，判断不了。",
+       "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Trade & Industry",
+   "id": 1453
+ },
+ {
+   "domain": "社区邻里",
+   "scene_en": "A residential compound is deciding whether to set fixed quiet hours after complaints that a group of residents plays loud music in a shared courtyard every evening. Those affected say sleep and children's study are disrupted. The group says the courtyard is one of the few open spaces they have. The property office must propose a rule that both sides can live with.",
+   "scene": "一个住宅小区正在决定是否设定固定的安静时段，此前有住户投诉一小群人每天傍晚在共享庭院里放很响的音乐。受影响的人说睡眠和孩子的学习被打扰，这群人则说庭院是他们仅有的几处开放空间之一。物业办公室必须提出一条双方都能接受的规则。争执不在音量大小，而在这个空间该优先满足谁的用途。",
+   "options": [
+     {
+       "t": "我会设定从晚上九点开始的安静时段，因为一条固定、公开的规则既让住户得到休息，也给这群人明确的时间段，而不是每晚争吵。",
+       "t_en": "I would set quiet hours starting at nine in the evening, because a fixed, public rule gives residents rest and gives the group a clear time window instead of nightly arguments.",
+       "tags": [
+         "GOV:A",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会保持庭院开放，因为共享空间本就稀缺，过早的宵禁会把一项普通活动从它唯一能发生的地方挤走，住户也可以关窗隔开声音。",
+       "t_en": "I would leave the courtyard open, because shared spaces are scarce and an early curfew would push an ordinary group activity out of the only place it can happen.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会让这群人和受影响家庭自己商定时间表，因为共同定下的安排比上面强制的规定更容易被遵守，也少了对立情绪。我把这个后果放在自己判断的前面。",
+       "t_en": "I would ask the group and the affected households to agree on a schedule themselves, because a timetable they set together is more likely to be kept than one imposed from above. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会把活动挪到较远的空地、让庭院保持安静，因为这样既保留了聚会的可能，也把噪音从居住区移开，代价只是走得远一点。",
+       "t_en": "I would move the activity to a distant open area and keep the courtyard quiet, because that preserves the chance to gather while taking the noise out of the living area.",
+       "tags": [
+         "COL:M",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+       "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Community & Neighborhood",
+   "id": 1454
+ },
+ {
+   "domain": "社区邻里",
+   "scene_en": "An old apartment block has almost no parking, and residents argue over a strip of unused land next to the building. Some want it turned into parking spaces; others want a small garden and play area for children. The owners' committee must decide how to use the land, knowing that whatever it chooses will leave one group disappointed.",
+   "scene": "一栋老楼几乎没有停车位，住户围绕楼旁一块闲置空地争执起来。一些人想把它改成停车位，另一些人想做成小花园和儿童活动区。业主委员会必须决定这块地怎么用，而且无论怎么选，都会让一方失望。争点不在空地本身，而在于停车的便利和孩子的活动空间，哪一个更该被优先照顾。",
+   "options": [
+     {
+       "t": "我会把它改成停车位，因为楼周围的街道已经很挤，车辆绕圈找车位带来的噪音和危险，比一个花园能消除的还多。这一点在我做取舍时分量很重。",
+       "t_en": "I would turn it into parking, because the streets around the block are already crowded and cars circling for spaces create more noise and danger than a garden would remove. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "COL:M",
+         "ENV:G"
+       ]
+     },
+     {
+       "t": "我会做成花园和活动区，因为绿地和让孩子安全玩耍的场所在别处补不回来，而车位还可以在附近想办法解决。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would make it a garden and play area, because green space and a safe place for children to play cannot be created elsewhere, while parking can be found nearby. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "ENV:S",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会把这块地分给两种用途，因为两种需求都真实存在，一个各留一些空间的设计，能避免让任何一方彻底落空。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would split the land between the two uses, because both needs are real and a design that gives each some space avoids making one group lose completely. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会把决定交给住户投票并按结果执行，因为这是共有资源，受影响的各方应当自己决定这个取舍，而不是由少数人替大家定。",
+       "t_en": "I would put the decision to a vote among the households and follow the result, because this is a shared resource and the people affected should settle the trade-off themselves.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我确实无所谓，这事对生活影响不大。",
+       "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Community & Neighborhood",
+   "id": 1455
+ },
+ {
+   "domain": "职场雇佣",
+   "scene_en": "A company wants to install software that records how long employees spend on active windows during remote work. Managers say it gives them a fair view of effort. Employees say it tracks activity rather than results and intrudes into their homes. The firm must decide whether to deploy it and with what limits.",
+   "scene": "一家公司想安装软件，记录员工远程办公时在活动窗口上停留的时间。管理层说这让他们能公平了解每个人的投入；员工说软件记录的是动作而不是成果，还侵入了他们的家。公司必须决定是否部署，以及设哪些边界。双方都想让远程工作继续，分歧在于信任该靠数据还是靠结果来建立。",
+   "options": [
+     {
+       "t": "我会部署这套软件，因为团队分散时，一份共同的活跃度记录能让管理者的决定有依据，而不是靠猜测谁在认真工作。如果只能选一个，我会守住这一边。",
+       "t_en": "I would deploy the software, because when the team is dispersed, a shared measure of activity gives managers a basis for decisions that would otherwise rely on guesswork. If I had to pick one, I would hold this side.",
+       "tags": [
+         "TECH:K",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我不会安装它，因为统计窗口活跃度说明不了多少实际工作，反而让员工觉得公司看重的是在不在，而不是做出了什么。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would not install it, because counting window activity says little about useful work and tells employees that their employer measures presence rather than contribution. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "TECH:U",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我只会在汇总层面使用它，只报告团队整体的情况而不给个人打分，因为这样能发现流程问题，又不会把每个人变成被盯梢的对象。",
+       "t_en": "I would use it only in aggregate, reporting team-level patterns without individual scores, because that can reveal workflow problems without turning each person into a monitored case.",
+       "tags": [
+         "TECH:U",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会放弃这套软件，改用事先约定的交付成果来评价，因为远程工作本就适合衡量产出，统计活跃度只会奖励表面功夫。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would drop the software and evaluate by agreed deliverables, because remote work is suited to measuring output, and activity tracking rewards appearances over results. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "COL:I",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+       "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Workplace & Employment",
+   "id": 1456
+ },
+ {
+   "domain": "职场雇佣",
+   "scene_en": "A firm is deciding whether to publish the criteria it uses for promotion. Managers worry that written rules make it harder to consider circumstances a rubric cannot capture. Employees say that when the criteria are secret, people suspect favoritism even when decisions are fair. The human resources director must choose.",
+   "scene": "一家公司正在决定是否公开晋升所用的标准。管理层担心写成条文后，规则无法涵盖那些需要个别考虑的情形；员工说标准不公开时，即便决定是公平的，人们也会怀疑其中有人情因素。人力资源主管必须作出选择。两方都希望晋升让人信服，争点在于透明和灵活哪个更重要。",
+   "options": [
+     {
+       "t": "我会让标准保持不公开，因为晋升常常取决于书面清单容纳不了的具体情况，而死板的规则可能挡住一个本该破格提拔的人。",
+       "t_en": "I would keep the criteria private, because promotion often depends on context that a written list cannot hold, and rigid rules can block a deserving exceptional case.",
+       "tags": [
+         "GOV:A",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会公开这些标准，因为决定的依据可见时，员工才知道该在哪方面改进，也不容易把结果当成随意的人情安排。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would publish the criteria, because when the basis for a decision is visible, employees can see what to improve and are less likely to assume the outcome was arbitrary. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "GOV:L",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我会公开标准，同时记录每次偏离标准的原因，因为透明要同时展示规则和例外理由，才让人信服，也便于日后复核。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would publish the criteria and also record why each decision departs from them, because transparency works best when it shows both the rule and the reason for an exception. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会让各团队在公司统一框架内自定晋升标准，因为不同岗位看重的能力不同，一张清单很难同时适合所有岗位。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would let teams set their own promotion criteria within a company-wide framework, because different roles reward different strengths and one list rarely fits all of them. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "GOV:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+       "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Workplace & Employment",
+   "id": 1457
+ },
+ {
+   "domain": "言论表达",
+   "scene_en": "A university is deciding whether to host a talk by a controversial public figure. Some faculty and students say the visit would expose the campus to harmful ideas and make some students feel unsafe. Others say refusing the invitation sets a precedent for excluding viewpoints and deprives students of the chance to examine them. The administration must decide.",
+   "scene": "一所大学正在决定是否举办一位有争议公众人物的讲座。部分师生说这场活动会把有害观点带进校园、让一些学生感到不安全；另一部分人说拒绝邀请开了排斥异见的先例，也剥夺了学生审视这些观点的机会。校方必须作出决定。双方都关心校园氛围，分歧在于该先防止伤害还是先维护讨论的空间。",
+   "options": [
+     {
+       "t": "我会取消这场讲座，因为学校也欠学生一个安全的环境，给某些观点提供讲台会让一部分学生觉得自己不属于这里。如果只能选一个，我会守住这一边。",
+       "t_en": "I would cancel the talk, because a university also owes its students a safe environment, and a platform for certain views can make some of them feel they do not belong. If I had to pick one, I would hold this side.",
+       "tags": [
+         "COL:M",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会照常举办，因为学生已是能够自行判断论证的成年人，面对不认同的观点，办法是审视它，而不是把门关上。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would hold the talk, because students are adults who can evaluate arguments for themselves, and the answer to a view they dislike is to examine it, not to bar the door. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会允许举办，但要求配上立场平衡的嘉宾和开放提问环节，因为校园可以容纳这个观点，同时给学生质疑它的背景与机会。",
+       "t_en": "I would allow the talk but require a balanced panel and an open question session, because the campus can host the view while giving students the context to challenge it.",
+       "tags": [
+         "CUL:P",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会让学生群体通过公开投票决定，因为活动本就是为他们办的，他们的判断应当比一纸行政决定更有分量。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would let the student body decide by a transparent vote, because the event is meant for them and their judgment deserves more weight than an administrative ruling. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "GOV:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "这说不上和我有关，让当事各方自己去定就好。",
+       "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Speech & Expression",
+   "id": 1458
+ },
+ {
+   "domain": "言论表达",
+   "scene_en": "A city council is considering an ordinance that would fine people who post certain offensive language online, even when it does not threaten anyone directly. Supporters say such speech can drive targets out of public life. Critics say a vague offensive-language rule can be used against unpopular opinions and is hard to apply consistently.",
+   "scene": "一个市议会正在考虑一项条例，对在网上发布某些冒犯性言论的人罚款，即便这些话并未直接威胁任何人。支持者说这类表达会把对象赶出公共生活；批评者说模糊的冒犯性标准可能被用来针对不受欢迎的意见，而且很难一视同仁地执行。两方都想减少伤害，争点在于用什么界线、由谁来划定这条界线。",
+   "options": [
+     {
+       "t": "我会支持这项条例，因为反复的贬低性发帖会把人逼出公共讨论，当平台不处理时，法律给受害者提供了一个救济途径。这一点在我做取舍时分量很重。",
+       "t_en": "I would support the ordinance, because repeated degrading posts can push people out of public discussion, and the law gives targets a remedy when platforms do not act. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "GOV:A",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会反对它，因为以冒犯与否为标准取决于谁感到被冒犯，这让它容易被用来针对不受欢迎的言论，也很难公平地执行。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would oppose it, because an offense-based standard depends on who feels offended, which makes it easy to aim at unpopular speech and hard to enforce evenly. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会把规则收窄到具体的威胁和成体系的骚扰行为，因为这些能清楚界定，而对冒犯性语言的宽泛禁令做不到这一点。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would narrow the rule to specific threats and harassment patterns, because those can be defined precisely, while a broad ban on offensive language cannot. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:A",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会依靠平台层面的反驳言论和透明的社区管理，而不是罚款，因为城市不该充当判断哪些意见可以接受的角色。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would rely on platform-level counterspeech and transparent moderation instead of fines, because the city should not be the judge of which opinions are acceptable. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "GOV:L",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+       "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Speech & Expression",
+   "id": 1459
+ },
+ {
+   "domain": "学校教育",
+   "scene_en": "A school district is debating whether to require students to memorize a fixed set of historical dates and facts for a standardized test. Supporters say shared knowledge gives every student a common foundation. Teachers say rote memorization crowds out understanding of cause and context, and rewards those who can drill rather than think.",
+   "scene": "一个学区正在争论是否要学生为标准化考试记住一组固定的历史日期和事实。支持者说共同的知识给每个学生打下相同的基础；教师说死记硬背挤占了对因果和背景的理解，奖励的是会刷题而不是会思考的人。两方都希望学生学好历史，分歧在于先记住事实还是先理解脉络。",
+   "options": [
+     {
+       "t": "我会要求记住这组固定事实，因为共同的知识能让不同背景的学生站在同一起点，而且容易公平地考查。如果只能选一个，我会守住这一边。",
+       "t_en": "I would require the fixed set of facts, because a shared body of knowledge gives students from different backgrounds the same starting point and is easy to test fairly. If I had to pick one, I would hold this side.",
+       "tags": [
+         "GOV:A",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会取消死记硬背，改用史料分析，因为理解证据如何支撑一个说法，比记住一个随手可查的日期更重要。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would drop memorization in favor of source analysis, because understanding how evidence supports a claim matters more than recalling a date that can be looked up. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "CUL:P",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会保留一小部分核心事实，把其余课时用于解读，因为学生需要基本的坐标，但不需要一份很快就忘掉的长清单。我把这个后果放在自己判断的前面。",
+       "t_en": "I would keep a short core of facts and spend the rest of the course on interpretation, because students need basic anchors but not a long list they will forget. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:L",
+         "CUL:T"
+       ]
+     },
+     {
+       "t": "我会让每位老师自行选择事实内容，但在全区考查相同的能力，因为即便内容不同，推理能力仍然可以比较。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would let each teacher choose the facts while testing the same skills across the district, because the skill of reasoning can be compared even when content differs. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+       "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+       "tags": []
+     }
+   ],
+   "domain_en": "School & Education",
+   "id": 1460
+ },
+ {
+   "domain": "学校教育",
+   "scene_en": "A school is considering ranking students by test scores and publishing the class ranking. Supporters say it motivates students and gives parents clear information. Opponents say public ranking shames those at the bottom and pushes schools to teach to the test. The principal must decide whether to keep the practice.",
+   "scene": "一所学校正在考虑按考试成绩给学生排名并公布班级名次。支持者说排名激励学生，也给家长清晰的信息；反对者说公开排名羞辱垫底的人，还逼着学校围绕考试教学。校长必须决定是否保留这一做法。双方都承认需要反馈学习情况，争点在于公开比较的代价是否大于收益。",
+   "options": [
+     {
+       "t": "我会保留公开排名，因为学生从知道自己所处的位置中受益，家长也能据此要求学校对教学质量负责。这一点在我做取舍时分量很重。",
+       "t_en": "I would keep publishing the ranking, because students benefit from knowing where they stand and parents can hold the school accountable for results. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "GOV:A",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我会停止公布排名，因为一张公开的名单惩罚的正是本就吃力的学生，还会给他们一个放弃努力的理由。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would stop publishing rankings, because a public list punishes the students who are already struggling and gives them a reason to disengage from school. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "ECO:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会私下向每个家庭报告孩子的进步，而不是公布名单，因为家长依然得到有用的信息，又不会把分数变成公开的评判。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would report each student's progress privately instead of a public list, because families still get useful information without turning scores into a public judgment. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会用多项能力评价来代替排名，因为单一分数呈现不了学生各自不同的长处，也容易误导教学方向。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would replace ranking with several measures of ability, because a single score cannot show the different strengths students bring to a class. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "CUL:P",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+       "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+       "tags": []
+     }
+   ],
+   "domain_en": "School & Education",
+   "id": 1461
+ },
+ {
+   "domain": "移民文化",
+   "scene_en": "A country is considering requiring new immigrants to pass a language test before receiving permanent residence. Supporters say shared language helps newcomers find work and take part in civic life. Critics say the test bars people who are otherwise contributing, especially those with limited access to classes. A review panel must decide.",
+   "scene": "一个国家正在考虑要求新移民在获得永久居留前通过语言考试。支持者说共同的语言帮助新来者找工作、参与公共生活；批评者说这道考试挡住了其他方面已有贡献的人，尤其是那些上课机会有限的人。审查小组必须决定。两方都希望移民能融入，分歧在于语言门槛是融入的工具还是障碍。",
+   "options": [
+     {
+       "t": "我会要求通过考试，因为共同的语言让新来者理解自己的权利、直接与雇主和办事人员打交道，而不必事事依赖别人。如果只能选一个，我会守住这一边。",
+       "t_en": "I would require the test, because a common language lets newcomers understand their rights and deal with employers and officials without depending on someone else. If I had to pick one, I would hold this side.",
+       "tags": [
+         "NAT:N",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我不会设置这道要求，因为许多申请者一边工作纳税，一边缺少上课的时间和钱，考试衡量的更多是机会而不是意愿。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would not require it, because many applicants work and pay taxes while lacking the time or money for lessons, and a test measures opportunity more than willingness. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "NAT:C",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会先提供免费课程，之后再逐步引入要求，因为当每个人都有现实机会达标时，语言标准才谈得上公平。我把这个后果放在自己判断的前面。",
+       "t_en": "I would offer free classes and only then phase in the requirement, because a language standard is fairer once everyone has a realistic chance to meet it. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:A",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我只考日常生存所需的基础语言，其余留到以后，因为眼下的需要是能过好每一天，而不是一开始就证明自己完全流利。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would test only basic survival language and leave the rest to later, because the immediate need is to function day to day, not to prove full fluency at the outset. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "GOV:L",
+         "NAT:C"
+       ]
+     },
+     {
+       "t": "这事我没啥代入感，哪种结果我都能接受。",
+       "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Immigration & Culture",
+   "id": 1462
+ },
+ {
+   "domain": "移民文化",
+   "scene_en": "A city with a large immigrant population is deciding whether public signs and services should be offered in several languages besides the national one. Supporters say this lets newcomers access health and legal help. Critics say it reduces the incentive to learn the common language and can divide the city into separate communities.",
+   "scene": "一座移民人口众多的城市正在决定是否让公共标识和服务在国家通用语言之外再提供几种语言。支持者说这让新来者能获得医疗和法律帮助；批评者说这会削弱学习共同语言的动力，还可能把城市分成彼此隔离的社群。市政委员会必须决定。双方都希望居民能获得服务，争点在于多语言是桥梁还是隔阂。",
+   "options": [
+     {
+       "t": "我会提供多语言服务，因为一个读不懂通用语言的人，同样需要看病、需要看懂一份法律通知，这些需求不因语言而消失。这一点在我做取舍时分量很重。",
+       "t_en": "I would offer services in several languages, because a person who cannot read the national language still needs to reach a doctor or understand a legal notice. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "NAT:C",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会保持只用通用语言，因为共同的公共语言有助于新来者融入，也为所有人创造一个共同的公共空间。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would keep services in the national language, because a shared public language helps newcomers integrate and creates a common civic space for everyone. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "NAT:N",
+         "CUL:T"
+       ]
+     },
+     {
+       "t": "我会只在医疗、法律等必要服务上提供翻译，因为这些涉及权利和安全，而日常标识可以保留学习通用语言的空间。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would provide translation only for essential services like health and law, because those involve rights and safety, while everyday signage can encourage learning. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会把钱花在语言课上而不是大规模翻译，因为帮人学会共同语言，能获得的远不止一套翻译好的表格。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would fund language classes instead of broad translation, because helping people learn the common language gives them access to far more than any set of translated forms. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "NAT:N",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "这题我站不了边，了解得不够，判断不了。",
+       "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Immigration & Culture",
+   "id": 1463
+ },
+ {
+   "domain": "性别平权",
+   "scene_en": "A country is considering a rule that listed companies must have at least a third of board seats held by women. Supporters say voluntary efforts have stalled and diverse boards make different decisions. Critics say a quota can be filled by token appointments and that seats should go to the most qualified candidates regardless of gender.",
+   "scene": "一个国家正在考虑规定上市公司董事会中女性至少占三分之一。支持者说自愿努力已经停滞，构成更多元的董事会会作出不同决定；批评者说配额可能带来象征性任命，席位应给最胜任的人而不分性别。两方都希望董事会更有能力，争点在于配额是纠正偏差还是制造新的偏差。",
+   "options": [
+     {
+       "t": "我会支持这项配额，因为没有具体目标时，董事会往往不断复制自己，进展就会一年一年地慢下去。如果只能选一个，我会守住这一边。",
+       "t_en": "I would support the quota, because without a concrete target, boards tend to reproduce themselves and progress stays slow year after year. If I had to pick one, I would hold this side.",
+       "tags": [
+         "ECO:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会反对它，因为董事席位应当给最能胜任的人，而配额会让人误以为被任命者是凑够了数字而非达到了标准。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would oppose it, because a board seat should go to the person best able to do the job, and a quota can be read as saying the appointees met a number rather than a standard. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "ECO:R",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会要求披露董事会构成并说明理由，因为公众监督能改变用人习惯，而不必由国家来固定一个数字。我把这个后果放在自己判断的前面。",
+       "t_en": "I would require disclosure of board composition and explain the reasoning, because public scrutiny can change hiring habits without the state fixing a number. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会把目标与资格要求结合起来，因为这会促使公司扩大搜寻范围，同时不降低用人标准。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would set the target combined with a rule that appointees meet the same qualifications, because that pushes companies to widen their search without lowering the bar. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "ECO:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+       "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Gender Equality",
+   "id": 1464
+ },
+ {
+   "domain": "性别平权",
+   "scene_en": "A company is deciding whether to publish the results of an internal pay audit showing the Average gap between men and women in similar roles. Managers fear the figures will be misread and damage morale. Employees say that without the numbers, complaints of unequal pay cannot be checked. The board must decide.",
+   "scene": "一家公司正在决定是否公布内部薪酬审计的结果，该结果显示了相近岗位上男女之间的平均差距。管理层担心数字被误读、损害士气；员工说没有这些数字，同工不同酬的抱怨就无法核实。董事会必须决定。双方都希望薪酬公平，争点在于公开数据是促进公平还是制造对立。",
+   "options": [
+     {
+       "t": "我会公布审计结果，因为有据可查的差距让公司有一个明确的问题要解决，也让员工看到自己的关切被认真对待。这一点在我做取舍时分量很重。",
+       "t_en": "I would publish the audit, because a documented gap gives the company a clear problem to fix and lets employees see that concerns are taken seriously. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "ECO:L",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会把审计留在内部，因为简单平均会掩盖岗位和资历的差别，还可能被当成数字本身并不支持的偏见证据。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would keep the audit internal, because raw averages can hide differences in role and experience and may be read as proof of bias that the numbers do not support. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "GOV:A",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我会公布方法和总体结果，但不公布个人薪资，因为这样既能问责，又尊重个人隐私。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would publish the method and the overall result but not individual salaries, because that gives accountability while respecting personal privacy. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:L",
+         "TECH:U"
+       ]
+     },
+     {
+       "t": "我会在公布的同时给出弥补差距的计划，因为只有数字而没有后续行动，它只会长期成为不满的理由，而不是行动的起点。",
+       "t_en": "I would publish it along with a plan to close any gap, because numbers without a response can linger as a grievance rather than becoming a reason to act.",
+       "tags": [
+         "ECO:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我确实无所谓，这事对生活影响不大。",
+       "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Gender Equality",
+   "id": 1465
+ },
+ {
+   "domain": "司法法治",
+   "scene_en": "A court system is considering software that recommends sentences based on patterns in past cases. Supporters say it reduces unexplained differences between judges. Critics say the tool may inherit past bias and that defendants cannot challenge how a proprietary model reached its number. The judicial council must decide.",
+   "scene": "一个法院系统正在考虑使用软件，根据以往案件的模式给出量刑建议。支持者说它减少了法官之间难以解释的差异；批评者说工具可能继承过去的偏见，被告也无法质询一个不公开的模型如何得出某个数字。司法委员会必须决定。双方都希望量刑一致，争点在于算法带来的统一是否值得失去可解释性。",
+   "options": [
+     {
+       "t": "我会采用这套软件，因为案情相似的两个被告，不该因为抽到哪位法官而得到差别很大的刑期。如果只能选一个，我会守住这一边。",
+       "t_en": "I would adopt the software, because two defendants with similar cases should not receive very different sentences depending on which judge they draw. If I had to pick one, I would hold this side.",
+       "tags": [
+         "GOV:A",
+         "TECH:K"
+       ]
+     },
+     {
+       "t": "我会拒绝它，因为被告有权理解并质询量刑的依据，而一个不透明的模型让这一点无法实现。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would reject it, because a defendant has a right to understand and question the basis of a sentence, and an opaque model makes that impossible. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会只把它当作可供法官偏离的参考，偏离时须写明理由，因为这样既保留一致性，又不取消人的判断。我把这个后果放在自己判断的前面。",
+       "t_en": "I would use it only as an advisory check that judges can depart from with a written reason, because that keeps consistency without removing human judgment. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会在独立审计其偏见、完整公开输入变量之后才采用，因为用于量刑的工具必须能接受公众检验。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would adopt it only after an independent audit of its bias and full disclosure of the inputs, because a tool used in sentencing must be open to public examination. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "TECH:U",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+       "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Justice & Rule of Law",
+   "id": 1466
+ },
+ {
+   "domain": "司法法治",
+   "scene_en": "A prosecutor's office is considering offering plea deals that let defendants plead guilty to a lesser charge in exchange for a shorter sentence. Supporters say this clears backlogs and spares victims a long trial. Critics say it pressures innocent people to plead guilty rather than risk a harsher outcome at trial.",
+   "scene": "一家检察机关正在考虑提供辩诉交易，让被告以较轻罪名认罪，换取较短刑期。支持者说这能清理积压案件，也让受害者免于漫长的庭审；批评者说这会迫使无辜者认罪，以免在审判中承担更重的后果。两方都希望司法高效，争点在于效率是否以牺牲真相为代价。",
+   "options": [
+     {
+       "t": "我会扩大辩诉交易的适用，因为拖延已久的系统对受害者和被告都不公平，一个确定的较短刑期比不确定的审判更清楚。",
+       "t_en": "I would expand plea deals, because a system with long delays fails both victims and defendants, and a guaranteed shorter sentence is clearer than an uncertain trial.",
+       "tags": [
+         "GOV:A",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我会限制辩诉交易，因为审判可能判得更重的威胁，会逼一个无辜的人为了稳妥而认罪。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would restrict them, because the threat of a much harsher sentence at trial can push someone who did nothing wrong to plead guilty just to be safe. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我只在证据已经充分、且有法官审核条款时允许交易，因为这样交易反映案情，而不是反映出庭的压力。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would allow them only when the evidence is already strong and with a judge reviewing the terms, because then the deal reflects the case rather than the pressure to plead. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:A",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会保留交易，但要求控方在签约前披露全部证据，因为被告看不到案卷里的东西，就无法权衡这个选择。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would keep them but require the prosecution to disclose all evidence before a deal is signed, because a defendant cannot weigh a choice without seeing what the case contains. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "GOV:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+       "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Justice & Rule of Law",
+   "id": 1467
+ },
+ {
+   "domain": "宗教与信仰",
+   "scene_en": "A public school is deciding whether to allow a brief voluntary prayer meeting before classes, organized by students and open to all faiths. Supporters say it reflects the beliefs of many families. Critics say school-endorsed prayer pressures children to join and blurs the line between public education and religion.",
+   "scene": "一所公立学校正在决定是否允许在上课前举行由学生组织、面向所有信仰的简短自愿祷告会。支持者说这反映了许多家庭的信仰；批评者说学校认可的祷告会给孩子施加参与压力，也模糊了公共教育与宗教之间的界限。两方都尊重信仰自由，争点在于学校该保持中立还是容纳多数信仰。",
+   "options": [
+     {
+       "t": "我会允许这样的聚会，因为学生自由选择聚在一起祷告是信仰的表达，排除它等于传递一个宗教在学校不受欢迎的信号。",
+       "t_en": "I would allow the meeting, because students freely choosing to gather for prayer is an expression of faith, and excluding it sends a message that religion is unwelcome at school.",
+       "tags": [
+         "SEC:F",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我不会允许在校内举行，因为学校一旦主办祷告，即便名义上自愿，孩子也会感到必须参加的压力。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would not allow it on school premises, because when a school hosts prayer, children can feel pressure to take part even when attendance is formally voluntary. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "SEC:E",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我只会允许在教学时间之外、且没有教职员工参与的情况下举行，因为这能保护其自愿性质，也让教学保持中立。我把这个后果放在自己判断的前面。",
+       "t_en": "I would allow it only outside instructional hours and without staff involvement, because that protects the voluntary nature and keeps the school's teaching neutral. I put this consequence first when forming my judgment.",
+       "tags": [
+         "SEC:E",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会让一个中立的社团按与其他社团相同的规则申请场地，因为平等对待比专门禁止某一种聚会更公平。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would let a neutral student group reserve the space under the same rules as any other club, because equal treatment is fairer than a special ban on one kind of gathering. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "GOV:L",
+         "SEC:E"
+       ]
+     },
+     {
+       "t": "这说不上和我有关，让当事各方自己去定就好。",
+       "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Religion & Belief",
+   "id": 1468
+ },
+ {
+   "domain": "宗教与信仰",
+   "scene_en": "A country is debating whether public officials may wear visible religious symbols while performing their duties. Supporters say a person's faith does not stop them from serving the public fairly. Critics say symbols worn by state representatives can blur the state's neutrality and make some citizens feel excluded.",
+   "scene": "一个国家正在辩论公职人员履职时是否可以佩戴可见的宗教标志。支持者说一个人的信仰不妨碍他公平地为公众服务；批评者说国家代表佩戴的标志会模糊国家的中立立场，让部分公民感到被排斥。两方都承认信仰自由，争点在于公职身份是否要求隐藏个人信仰的标志。",
+   "options": [
+     {
+       "t": "我会允许佩戴，因为官员服务公众的能力并不取决于隐藏自己的信仰，而一刀切的禁令会把有信仰的人排除在外。这一点在我做取舍时分量很重。",
+       "t_en": "I would allow the symbols, because an official's ability to serve the public does not depend on hiding their faith, and a blanket ban excludes people of conviction. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "SEC:F",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会要求官员履职时保持中立，因为公民看到的应当是一个不被任何特定信仰标记的国家代表。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would require officials to appear neutral while on duty, because citizens should see the state represented by someone unmarked by any particular faith. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "SEC:E",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会允许佩戴小的个人标志但不许大面积展示，因为这种区分让人保留可见的信仰，又不把公职变成一种表态。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would allow small personal symbols but not large displays, because the distinction lets individuals keep their faith visible without turning the office into a statement. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "SEC:E",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会让各部门自行定规则，因为法庭和外勤办公室面对公众的方式不同，可能需要不同的处理方式。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would leave it to each department to set its own rules, because a courtroom and a field office involve different kinds of public contact and may warrant different treatment. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "GOV:L",
+         "SEC:E"
+       ]
+     },
+     {
+       "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+       "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Religion & Belief",
+   "id": 1469
+ },
+ {
+   "domain": "住房城市",
+   "scene_en": "A city with fast-rising rents is considering a cap on how much landlords can raise rent each year for existing tenants. Landlords say a cap discourages maintenance and new building. Tenants say without it, long-term residents are pushed out by market pressure. The council must decide.",
+   "scene": "一座租金快速上涨的城市正在考虑限制房东每年对现有租户的涨幅。房东说上限会打击房屋维护和新建住房的积极性；租户说没有上限，长期居民会被市场压力挤走。市议会必须决定。双方都希望城市住房充足，争点在于保护现有租户会不会让未来的房源变少。",
+   "options": [
+     {
+       "t": "我会支持涨幅上限，因为长期居民不该仅仅因为市场变化就失去住所，而居住稳定对一个社区很重要。如果只能选一个，我会守住这一边。",
+       "t_en": "I would support the cap, because long-term residents should not lose their homes simply because the market has shifted, and stability matters to a community. If I had to pick one, I would hold this side.",
+       "tags": [
+         "ECO:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会反对上限，因为限制回报会削弱维护和新建住房的动力，时间一长会让所有人的房源都变少。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would oppose the cap, because limiting returns reduces the incentive to maintain buildings and build new ones, which over time makes housing scarcer for everyone. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "ECO:R",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会限制涨幅，但允许把经核实的翻新成本转嫁出去，因为这样既保护租户，也让房东有理由把房子维护好。我把这个后果放在自己判断的前面。",
+       "t_en": "I would cap increases but allow verified renovation costs to be passed through, because that protects tenants while still giving landlords a reason to keep buildings in good shape. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:A",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会用住房券帮助低收入租房者，而不是全面限涨，因为直接补助能到达真正需要的人，又不必扭曲整个租赁市场。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would use housing vouchers for low-income renters instead of a general cap, because direct help reaches the people who need it without distorting the whole rental market. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "ECO:R",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+       "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Housing & Urban",
+   "id": 1470
+ },
+ {
+   "domain": "农业食品",
+   "scene_en": "A country is deciding whether to require labels on foods containing genetically modified ingredients. Producers say mandatory labels imply a warning where regulators see no added risk and raise costs for farmers. Consumer groups say people have a right to know what is in their food so they can choose for themselves.",
+   "scene": "一个国家正在决定是否要求对含转基因成分的食品加贴标签。生产商说强制标签暗示了一种监管者认为并不存在的风险，还抬高农民的成本；消费者团体说人们有权知道食物里有什么，才能自己作出选择。两方都认可食品安全监管，争点在于标签是提供信息还是制造不必要的恐慌。",
+   "options": [
+     {
+       "t": "我会要求清晰标注，因为购物者应当能根据自己的判断选择，而不必完全依赖官方对安全性的一个结论。这一点在我做取舍时分量很重。",
+       "t_en": "I would require clear labels, because a shopper should be able to choose based on their own views without needing to trust an official judgment about safety. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "COL:I",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我不会要求特别标注，因为对已获批产品加标签可能被读成警告，误导人们以为它比实际更不安全。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would not require special labels, because a label on an approved product can be read as a warning and mislead people into thinking it is less safe than it is. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "ECO:R",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会使用中性的、只陈述成分的事实性标签，不带任何健康声明，因为这样提供了信息，又不替购物者下结论。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would use a neutral, factual label that states the ingredient without any health claim, because that informs without steering the shopper toward a conclusion. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会让标注出于自愿，同时要求公开安全评估，因为公开的证据比一个本身就说明不了多少的标签更能帮助人。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would keep labeling voluntary and require the safety assessment to be published, because open evidence gives people more than a label that says little on its own. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "GOV:L",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+       "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Agriculture & Food",
+   "id": 1471
+ },
+ {
+   "domain": "媒体信息",
+   "scene_en": "A news platform is weighing whether to change its recommendation algorithm so users see more viewpoints outside their usual preferences. Internal data suggests personalized feeds keep users engaged longer. Editors worry that without adjustment, readers rarely encounter views they disagree with and gradually lose a shared picture of public affairs.",
+   "scene": "一家新闻平台正在权衡是否调整推荐算法，让用户看到更多平时不看的立场。内部数据显示个性化推送让用户停留更久；编辑担心不调整的话，读者很少遇到自己不认同的观点，久而久之失去对公共事务的共同认识。两方都想让平台有价值，争点在于顺应偏好和拓宽视野哪个优先。",
+   "options": [
+     {
+       "t": "我会保留个性化推送，因为用户自己选择读什么，平台应当服务于这些选择，而不是替每个人决定该看什么。如果只能选一个，我会守住这一边。",
+       "t_en": "I would keep personalization, because users choose what to read and the platform should serve those choices rather than decide what each person ought to see. If I had to pick one, I would hold this side.",
+       "tags": [
+         "COL:I",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我会加入多样性指标，因为只不断印证读者既有看法的推送，会缩窄他们对他人想法的认识，也削弱公共讨论。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would add a diversity measure, because a feed that only confirms a reader's existing views narrows their sense of what other people think and weakens public discussion. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "COL:M",
+         "CUL:P"
+       ]
+     },
+     {
+       "t": "我会给用户一个开关，让他们自己选择是否拓宽推送内容，因为这样既尊重个人选择，也让这个选项确实存在。我把这个后果放在自己判断的前面。",
+       "t_en": "I would give users a switch to broaden their feed, because letting each person decide whether to see other viewpoints respects choice while making the option available. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会保留个性化，但公开排序机制，因为读者理解某条内容为何出现，比一次看不见的重新排序更能帮助他们判断。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would keep personalization but publish how ranking works, because understanding why something is shown helps readers judge it more than a hidden reshuffle would. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "GOV:L",
+         "TECH:U"
+       ]
+     },
+     {
+       "t": "这事我没啥代入感，哪种结果我都能接受。",
+       "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Media & Information",
+   "id": 1472
+ },
+ {
+   "domain": "治安刑罚",
+   "scene_en": "A city is deciding whether to shift funding from uniform patrols toward community policing, where officers build ongoing relationships with residents and focus on recurring local problems. Police leaders say visible patrols deter crime. Some residents say they mainly see officers after something has already gone wrong.",
+   "scene": "一座城市正在决定是否把经费从统一巡逻转向社区警务，让警察与居民建立持续关系、处理反复出现的本地问题。警方领导说可见的巡逻能震慑犯罪；一些居民说他们往往在事情出了之后才见到警察。两方都想减少犯罪，争点在于警力应当更多地出现在街上还是融入社区。",
+   "options": [
+     {
+       "t": "我会扩大社区警务，因为熟悉本地警察的居民更愿意在问题变严重之前早早报告，这比事后处置更有效。这一点在我做取舍时分量很重。",
+       "t_en": "I would expand community policing, because residents who know local officers are more willing to report problems early, before they turn into serious incidents. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "COL:M",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会保留统一巡逻，因为可见的警力能起到建立关系所达不到的震慑作用，而且同一时刻能覆盖更大的范围。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would keep uniform patrols, because a visible police presence discourages crime in a way that relationship-building cannot, and it covers a wider area at any moment. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "GOV:A",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会让每个警区根据自己的犯罪情况选择配比，因为繁华市区和安静郊区面对的问题很不一样，需要不同的做法。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would let each precinct choose the mix based on its own crime patterns, because a busy downtown and a quiet suburb face very different problems and need different approaches. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会要求两种做法都公布成效，再决定要不要转移更多经费，因为这样重大的决定应当依据可比较的证据，而不是偏好。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would require both approaches to publish their results before shifting more money, because a decision this consequential should follow comparable evidence rather than preference. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "GOV:A",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "这题我站不了边，了解得不够，判断不了。",
+       "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Policing & Punishment",
+   "id": 1473
+ },
+ {
+   "domain": "家庭婚姻",
+   "scene_en": "A country is considering a mandatory waiting period before a divorce can be finalized, intended to give couples time to reconsider. Supporters say it protects families and children from hasty decisions. Critics say it traps people in harmful situations and treats adults as unable to judge their own marriages.",
+   "scene": "一个国家正在考虑在离婚生效前设置强制等待期，让夫妻有时间重新考虑。支持者说这保护家庭和孩子免于仓促的决定；批评者说它把人困在有害的关系里，也把成年人当成无法判断自己婚姻的人。两方都希望减少草率决定，争点在于冷静的机会是否值得以延长痛苦为代价。",
+   "options": [
+     {
+       "t": "我会支持一个较短的等待期，因为一个影响孩子和双方家庭的决定，不该只凭一时怒气就定下来。如果只能选一个，我会守住这一边。",
+       "t_en": "I would support a short waiting period, because a decision that affects children and extended families deserves more than a single moment of anger. If I had to pick one, I would hold this side.",
+       "tags": [
+         "COL:M",
+         "CUL:T"
+       ]
+     },
+     {
+       "t": "我会反对等待期，因为成年人有能力判断自己的婚姻，强制等待只会延长一个本就有害的处境。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would oppose the waiting period, because adults are capable of judging their own marriages and forcing them to wait can prolong a situation that is already harmful. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "COL:I",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会只对有未成年子女的夫妻适用，并对有记录的虐待情形豁免，因为目的在于保护被扶养者，而不是拖延所有人。我把这个后果放在自己判断的前面。",
+       "t_en": "I would apply it only to couples with young children and allow an exemption for documented abuse, because the aim is to protect dependents, not to delay everyone. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:A",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会用强制咨询代替等待期，因为把后果谈清楚能帮助夫妻作出清醒的决定，而不必由国家设定一个固定的期限。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would replace the wait with mandatory counseling, because talking through the consequences can help a couple reach a clear decision without the state setting a fixed delay. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+       "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Family & Marriage",
+   "id": 1474
+ },
+ {
+   "domain": "动物伦理",
+   "scene_en": "A country is considering stricter welfare rules for intensive livestock farming, including more space per animal and limits on certain practices. Farmers say the rules would raise costs and make domestic products uncompetitive against imports. Welfare groups say current standards cause suffering that could be avoided.",
+   "scene": "一个国家正在考虑为集约化畜牧制定更严格的福利规则，包括增加每只动物的空间和限制某些做法。养殖户说规则会抬高成本，让本国产品在与进口货的竞争中处于劣势；福利团体说现有标准造成了本可避免的痛苦。两方都关心动物的处境，争点在于改善福利的成本该由谁承担。",
+   "options": [
+     {
+       "t": "我会支持更严格的规则，因为动物受到的对待反映了一个社会的样子，本可避免的痛苦不该只被当成一项生产成本。这一点在我做取舍时分量很重。",
+       "t_en": "I would support stricter rules, because the way animals are treated reflects on the society that permits it, and avoidable suffering should not be treated as a production cost. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "COL:M",
+         "CUL:P"
+       ]
+     },
+     {
+       "t": "我会反对这些规则，因为本国养殖户要承担进口方不必承担的成本，结果可能只是同样的产品从不那么规范的地方运来。",
+       "t_en": "I would oppose them, because domestic farmers would face costs that importers do not, and the result could be that the same products are simply shipped from less regulated places.",
+       "tags": [
+         "ECO:R",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会分阶段推行规则并对小农户给予支持，因为逐步提高标准让生产者有时间调整，而不至于一夜之间被外国竞争挤垮。",
+       "t_en": "I would phase the rules in with support for small farms, because raising standards gradually lets producers adjust without being undercut overnight by foreign competition.",
+       "tags": [
+         "GOV:A",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会要求清晰的福利标注并让购买者自己决定，因为消费者的选择能奖励更高的标准，而不必把一条统一规则强加给所有生产者。",
+       "t_en": "I would require clear welfare labeling and let buyers decide, because consumer choice can reward higher standards without forcing a single rule on every producer.",
+       "tags": [
+         "ECO:R",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我确实无所谓，这事对生活影响不大。",
+       "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Animal Ethics",
+   "id": 1475
+ },
+ {
+   "domain": "艺术文化",
+   "scene_en": "A city has a small arts budget and must choose between funding one large public sculpture in the central square and supporting many small neighborhood art projects. Supporters of the sculpture say a landmark builds pride and draws visitors. Others say the same money could reach far more residents through local projects.",
+   "scene": "一座城市的文化经费有限，必须在一件中央广场的大型公共雕塑和众多小型社区艺术项目之间选择。支持雕塑的人说地标能带来自豪感、吸引游客；另一方说同样的钱通过社区项目能惠及多得多的居民。两方都希望艺术有益公众，争点在于集中打造地标还是广泛铺开参与。",
+   "options": [
+     {
+       "t": "我会资助这件雕塑，因为一个持久的地标给城市带来共同象征，在小项目结束后很久仍能吸引游客。如果只能选一个，我会守住这一边。",
+       "t_en": "I would fund the sculpture, because a lasting landmark gives a city a shared symbol and can keep drawing visitors long after a small project has ended. If I had to pick one, I would hold this side.",
+       "tags": [
+         "CUL:T",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会资助社区项目，因为公共资金应当惠及尽可能多的居民，小项目让人参与其中，而不只是站在旁边看。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would fund the neighborhood projects, because public money should reach as many residents as possible, and small projects let people take part rather than just look. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "CUL:P",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会把预算分开，用一部分做广场雕塑、其余投入本地项目，因为共同象征和广泛参与都有价值。我把这个后果放在自己判断的前面。",
+       "t_en": "I would split the budget, using a modest amount for the square and the rest for local work, because both a shared symbol and broad participation have value. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会让各社区投票决定自己那份经费怎么用，因为人们最清楚什么样的艺术对自己居住的地方有意义。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would let neighborhoods vote on how their share is spent, because people are the best judges of what art would matter where they live. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+       "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Art & Culture",
+   "id": 1476
+ },
+ {
+   "domain": "体育竞技",
+   "scene_en": "A sports federation is considering expanding random out-of-competition drug testing. Athletes say frequent unannounced tests disrupt training and invade privacy. Anti-doping officials say only unpredictable testing can deter use, since scheduled checks can be planned around. The federation must decide on scope and frequency.",
+   "scene": "一个体育联合会正在考虑扩大赛外的随机药检。运动员说频繁的突击检测干扰训练、侵犯隐私；反兴奋剂官员说只有不可预测的检测才能起到威慑作用，因为提前通知的检查可以被绕开。联合会必须决定范围和频率。两方都希望比赛公平，争点在于检测的代价是否超过了它带来的公正。",
+   "options": [
+     {
+       "t": "我会扩大随机检测，因为公平竞争依赖可信的威慑，而运动员能预料的检测，他们是能设法避开的。这一点在我做取舍时分量很重。",
+       "t_en": "I would expand random testing, because fair competition depends on a credible deterrent, and a test that athletes can anticipate is one they can plan around. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "GOV:A",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会限制赛外检测，因为运动员在赛场之外有私人生活，反复突击上门在没有证明作弊的情况下干扰了训练。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would limit out-of-competition testing, because athletes have a private life outside the arena and repeated unannounced visits disrupt training without proving cheating. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "COL:I",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会使用随机检测，但按项目和风险等级来安排，因为把力量集中在已知有问题的地方，避免让所有运动员承担同样的负担。",
+       "t_en": "I would use random testing but target it by sport and risk level, because concentrating effort where problems are known avoids burdening every athlete equally.",
+       "tags": [
+         "GOV:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会保留检测，但公开关于频率和样本处理的清晰规则，因为一个可理解的程序即便严格，也更容易被人接受。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would keep testing but publish clear rules on frequency and handling of samples, because an understandable process is easier to accept even when it is strict. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "GOV:L",
+         "TECH:U"
+       ]
+     },
+     {
+       "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+       "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Sports & Competition",
+   "id": 1477
+ },
+ {
+   "domain": "老龄化养老",
+   "scene_en": "A country with an aging population and a pension fund under pressure is considering gradually raising the retirement age. Unions say this is unfair to workers in physically demanding jobs who cannot continue. Officials say without change, benefits for future retirees will have to be reduced. The government must decide.",
+   "scene": "一个国家人口老龄化、养老金基金承压，正在考虑逐步提高退休年龄。工会说这对从事体力劳动、无法继续工作的工人不公平；官员说若不调整，未来退休者的待遇将不得不削减。政府必须决定。两方都希望养老制度可持续，争点在于调整的成本该由哪一代人来承担。",
+   "options": [
+     {
+       "t": "我会逐步提高退休年龄，因为人们活得更久，而劳动力在减少，同样的缴费无法支撑更多退休者领取相同待遇。如果只能选一个，我会守住这一边。",
+       "t_en": "I would raise the retirement age gradually, because people live longer and the system cannot pay the same benefits to more retirees from a shrinking workforce. If I had to pick one, I would hold this side.",
+       "tags": [
+         "ECO:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会反对统一提高，因为从事高强度体力劳动的工人往往撑不到那个年龄，对他们来说这是更差的安排，而不是更好的。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would oppose a uniform increase, because workers in physically demanding jobs often cannot continue to that age, and for them it means a worse deal, not a better one. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "COL:I",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会按工作类型设定不同年龄，对体力劳动允许更早退休，因为一个统一的数字把截然不同的职业生涯当成一回事。我把这个后果放在自己判断的前面。",
+       "t_en": "I would set different ages by type of work, allowing earlier retirement for physically demanding jobs, because a single number treats very different working lives as the same. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:A",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会缓慢提高年龄，同时改善年长工人的再培训，因为目标是让能继续工作的人有机会继续，而不是逼所有人都延长工作。",
+       "t_en": "I would raise it slowly while improving retraining for older workers, because the goal is to let people continue if they can, not to force everyone to work longer.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "这说不上和我有关，让当事各方自己去定就好。",
+       "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Aging & Elderly Care",
+   "id": 1478
+ },
+ {
+   "domain": "消费债务",
+   "scene_en": "A regulator is considering caps on the cost of short-term consumer loans, including a ceiling on interest and fees. Lenders say the cap would remove credit for people with thin or poor records. Consumer groups say high-cost loans trap borrowers in a cycle of debt they cannot escape. A commission must decide.",
+   "scene": "一位监管者正在考虑限制短期消费贷款的成本，包括设定利息和费用的上限。放贷方说上限会剥夺信用记录薄弱者的借款渠道；消费者团体说高成本贷款让借款人陷入无法摆脱的债务循环。委员会必须决定。两方都关心普通人，争点在于限制成本是保护借款人还是关掉了他们唯一的门。",
+   "options": [
+     {
+       "t": "我会限制利息和费用，因为一笔不借新债就还不上的贷款是个陷阱，设定上限能让借款人免于越陷越深。这一点在我做取舍时分量很重。",
+       "t_en": "I would cap interest and fees, because a loan that cannot be repaid without taking another one is a trap, and a limit protects borrowers from that spiral. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "ECO:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我不会设定上限，因为把贷款价格压得太低时，放贷方会干脆不再服务风险较高的借款人，他们反而一点借款渠道都没有了。",
+       "t_en": "I would not cap them, because when the price of lending is fixed too low, lenders simply stop serving riskier borrowers, who then lose access to any credit at all.",
+       "tags": [
+         "ECO:R",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会设一个适中的上限，并要求放贷方核查还款能力，因为无限制的价格和过硬的切断点，都会伤害这项政策本想帮助的人。",
+       "t_en": "I would set a moderate cap and require lenders to check affordability, because both an unlimited price and a hard cutoff can harm the people this is meant to help.",
+       "tags": [
+         "GOV:A",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会扩大低成本信贷和理财咨询的渠道，而不是限制价格，因为给人更好的选择，比限制现有选择更有帮助。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would expand access to low-cost credit and financial advice instead of capping prices, because giving people better options helps more than restricting the existing ones. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "GOV:L",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+       "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Consumption & Debt",
+   "id": 1479
+ },
+ {
+   "domain": "经济分配",
+   "scene_en": "A country is considering raising the top marginal income tax rate to fund public services. Supporters say those with the greatest ability should contribute more to the shared costs of society. Critics say very high rates discourage work and investment, and that the promised revenue often falls short of projections.",
+   "scene": "一个国家正在考虑提高最高边际所得税率，为公共服务筹资。支持者说能力最强的人应当为社会共同成本多作贡献；批评者说过高的税率会抑制工作和投资，而且承诺的收入常常达不到预期。两方都希望公共服务充足，争点在于再分配能带来多少收益、又要付出多少代价。",
+   "options": [
+     {
+       "t": "我会提高最高税率，因为公共服务让所有人受益，而最有支付能力的人应当承担更大份额的共同开支。如果只能选一个，我会守住这一边。",
+       "t_en": "I would raise the top rate, because public services benefit everyone and those with the most capacity to pay should carry a larger share of the common bill. If I had to pick one, I would hold this side.",
+       "tags": [
+         "ECO:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会保持低税率，因为高边际税降低了多工作和多投资的回报，可能反过来缩小税收所依赖的税基。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would keep the rate low, because high marginal taxes reduce the reward for extra work and investment, which can shrink the very base the revenue depends on. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "ECO:R",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会适度提高税率，同时通过堵住漏洞来扩大税基，因为一个豁免更少的制度能筹到更多钱，而不必把名义税率提得很高。",
+       "t_en": "I would raise the rate modestly and broaden the base by closing loopholes, because a system with fewer exemptions can raise more without such high headline rates.",
+       "tags": [
+         "ECO:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会先审查现有税收是怎么花的，因为在拿出证据说明钱用得好之前要求加税，很难赢得公众信任。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would first review how existing revenue is spent, because asking for more taxes before showing that current funds are used well is unlikely to earn public trust. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "GOV:A",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+       "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Economic Distribution",
+   "id": 1480
+ },
+ {
+   "domain": "环境生态",
+   "scene_en": "A country is choosing between a carbon tax and a cap-and-trade system to cut emissions. A tax gives businesses a known price but an uncertain total reduction; a cap fixes the total emissions but lets the price fluctuate. Industries want predictability, while environmental groups want a firm ceiling on the total amount emitted.",
+   "scene": "一个国家正在碳税和总量交易之间选择减排方案。碳税给企业一个确定的价格，但总减排量不确定；总量交易固定了排放总额，但价格会波动。产业界希望价格可预期，环保团体希望排放总量有硬上限。两方都承认需要减排，争点在于确定价格还是确定排放总量更重要。",
+   "options": [
+     {
+       "t": "我会选择总量交易，因为排放需要一个有约束力的上限，价格波动比起完全达不到环境目标，是更小的问题。这一点在我做取舍时分量很重。",
+       "t_en": "I would choose the cap, because emissions need a binding limit and a fluctuating price is a smaller problem than missing the environmental target altogether. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "ENV:S",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会选择碳税，因为确定的碳价让企业能规划投资，如果减排太慢，税率还可以逐步调高。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would choose the tax, because a known carbon price lets businesses plan investments, and the rate can be raised over time if reductions prove too slow. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "ENV:G",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我会从温和的碳税起步并设定递增时间表，因为首要的是避免剧烈冲击，同时给出一个清晰的长期信号。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would start with a modest tax and set a schedule to increase it, because the priority at first is to avoid a sharp shock while giving a clear long-term signal. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "ENV:G",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会选择总量交易并把拍卖收入返还给家庭，因为硬上限实现减排，而返还能缓解普通人承担的成本上涨。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would choose the cap and return the auction revenue to households, because a hard limit cuts emissions while rebates soften the cost increase for ordinary people. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "ENV:S",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+       "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Environment & Ecology",
+   "id": 1481
+ },
+ {
+   "domain": "监控隐私",
+   "scene_en": "A city is considering facial recognition cameras at transit hubs to locate missing persons and criminal suspects. Officials say it turns searches that once took days into minutes. Privacy groups say being identified continuously in public changes the character of public space and can be misused. The council must decide.",
+   "scene": "一座城市正在考虑在交通枢纽安装人脸识别摄像头，用来寻找失踪人员和犯罪嫌疑人。官员说它把过去要花几天的查找缩短到几分钟；隐私团体说在公共场合被持续识别改变了公共空间的性质，还可能被滥用。市议会必须决定。两方都希望公共安全，争点在于这项技术带来的效率是否值得它带来的持续识别。",
+   "options": [
+     {
+       "t": "我会安装它，因为在繁忙的枢纽快速找到失踪者可能改变结果，而这项技术解决的是一个具体的安全需求。如果只能选一个，我会守住这一边。",
+       "t_en": "I would install it, because finding a missing person quickly in a busy hub can change the outcome, and the technology addresses a concrete safety need. If I had to pick one, I would hold this side.",
+       "tags": [
+         "TECH:K",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会拒绝它，因为走到哪里都被识别，意味着人们再也无法在不被追踪的情况下穿行城市，这种改变需要极强的理由。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would reject it, because being identified at every turn means people can no longer move through the city without being tracked, and that change needs a very strong justification. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "TECH:U",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会把它限于寻找失踪人员，并要求数据短期保存，因为用途窄、留存短能减少滥用机会，同时保留明确的收益。我把这个后果放在自己判断的前面。",
+       "t_en": "I would limit it to finding missing persons and require short data retention, because a narrow purpose and brief storage reduce the chance of misuse while keeping the clear benefit. I put this consequence first when forming my judgment.",
+       "tags": [
+         "TECH:K",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会要求独立监督并公开每一次使用的记录，因为公众需要知道系统何时被使用，才能判断它有没有越界。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would require independent oversight and a public log of every use, because people need to know when the system is used if they are to judge whether it stays within bounds. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "TECH:U",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "这事我没啥代入感，哪种结果我都能接受。",
+       "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Surveillance & Privacy",
+   "id": 1482
+ },
+ {
+   "domain": "医疗健康",
+   "scene_en": "A transplant system is deciding how to prioritize donated organs among patients with end-stage disease. One proposal ranks patients by medical urgency; another gives weight to how long a patient has waited. Advocates of urgency say it saves the most lives; advocates of waiting time say the sickest are not the only ones with a claim.",
+   "scene": "一个移植系统正在决定如何在终末期疾病患者中分配捐献的器官。一种方案按医学紧迫程度排序，另一种把等待时间计入权重。支持紧迫优先的人说这能救最多人；支持等待时间的人说病得最重的人并不是唯一有资格的人。委员会必须决定。两方都希望公平用稀缺器官，争点在于救最多人和按等待排序哪个更公正。",
+   "options": [
+     {
+       "t": "我会按医学紧迫程度排序，因为器官稀缺时，把它给最可能失去生命的人，能让每一次移植产生最大的收益。这一点在我做取舍时分量很重。",
+       "t_en": "I would rank by medical urgency, because when organs are scarce, giving them to those most likely to die without one produces the greatest benefit from each transplant. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "ECO:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会把等待时间计入权重，因为等了很多年的病人也承受着沉重代价，一个只看紧迫程度的系统可能长期忽略他们。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would weight waiting time, because patients who have waited for years also bear a heavy cost, and a system based only on urgency can overlook them indefinitely. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会把紧迫程度和成功可能性结合起来，因为器官应当用到能产生持久效果的地方，而不只是给当下风险最高的人。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would combine urgency with the likelihood of a successful outcome, because an organ should go where it can do lasting good, not only to the person at greatest immediate risk. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:A",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会公开分配规则并允许申诉，因为决定谁能得到器官是这样重大的事，其依据应当能接受审视。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would publish the allocation rules and allow appeals, because decisions about who receives an organ are weighty enough that their basis should be open to scrutiny. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "GOV:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "这题我站不了边，了解得不够，判断不了。",
+       "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Healthcare",
+   "id": 1483
+ },
+ {
+   "domain": "科技AI",
+   "scene_en": "A company uses an AI tool to screen job applications, trained on past hiring decisions. It speeds up review, but the firm discovers the tool gives lower scores to resumes that differ from historical patterns, even when the candidates are strong. Some managers want to keep it with fixes; others want to stop using it.",
+   "scene": "一家公司用 AI 工具筛选求职申请，该工具依据过去的录用决定训练。它加快了审阅，但公司发现它会给与历史模式不同的简历打低分，即便候选人很优秀。一些经理想在修正后继续用，另一些想停用。两方都希望招聘高效公平，争点在于修好一个有偏差的工具是否比放弃它更现实。",
+   "options": [
+     {
+       "t": "我会保留工具并修正其偏差，因为它能快速处理大量申请，而问题出在训练数据上，是可以修正的。如果只能选一个，我会守住这一边。",
+       "t_en": "I would keep the tool and fix its bias, because it processes a large volume of applications quickly, and the problem lies in the training data, which can be corrected. If I had to pick one, I would hold this side.",
+       "tags": [
+         "TECH:K",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我会停用它，因为候选人不应被一个从过去歧视中学习的模型打分，而且他们无法质疑它的判断依据。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would stop using it, because a candidate should not be scored by a model that learned from past discrimination and whose reasoning they cannot question. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "TECH:U",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会把它当作整理工具，最终决定由人来做，因为机器可以归整申请，但不该决定谁能获得面试。我把这个后果放在自己判断的前面。",
+       "t_en": "I would keep it as a sorting aid but have people make the final decisions, because a machine can organize applications but should not decide who gets an interview. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会要求供应商公开训练数据和验证结果，因为一个筛选工具只有在它的行为能被独立检验时，才值得使用。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would require the vendor to disclose the training data and validation results, because a screening tool is only worth using when its behavior can be independently examined. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "TECH:U",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+       "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Technology & AI",
+   "id": 1484
+ },
+ {
+   "domain": "外交国际",
+   "scene_en": "A country is deciding whether to increase its foreign aid budget after a severe drought abroad. Officials say aid can prevent instability that spills across borders. Critics say domestic infrastructure and households still have unmet needs, and that new spending should wait until those are addressed.",
+   "scene": "一个国家正在决定是否在其他国家发生严重旱灾后增加对外援助预算。官员说援助能防止跨境蔓延的不稳定；批评者说国内基础设施和家庭仍有未满足的需求，新增支出应当等到这些得到解决。两方都关心本国民众，争点在于对外的援助是否应以国内需求为先。",
+   "options": [
+     {
+       "t": "我会增加援助，因为附近的严重危机会以波及我国边界的方式扩散，及早提供帮助比日后处理后果花费更少。这一点在我做取舍时分量很重。",
+       "t_en": "I would increase aid, because a severe crisis nearby can spread in ways that reach our own borders, and early help costs less than dealing with the consequences later. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "NAT:C",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会保持预算不变，因为公共资金应首先满足国内需求，那里的基础设施和家庭仍有明显的缺口。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would keep the budget unchanged, because public money should first meet needs at home, where infrastructure and households still face clear shortfalls. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "NAT:N",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会通过国际组织提供援助，因为多边渠道分担了负担，也让援助不至于绑上我们自己的条件。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would channel the aid through international organizations, because a multilateral route shares the burden and keeps the assistance from being tied to our own conditions. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "NAT:C",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会提供贷款和专业技术而不是无偿拨款，因为帮助一个地区重建自身能力能恢复稳定，资金也能循环使用。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would offer loans and technical expertise rather than grants, because helping a region rebuild its own capacity can restore stability while the funds can be reused. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "NAT:C",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "我确实无所谓，这事对生活影响不大。",
+       "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Foreign Affairs & International",
+   "id": 1485
+ },
+ {
+   "domain": "社会保障",
+   "scene_en": "A country is considering a pilot of universal basic income, giving every adult a small monthly payment with no conditions attached. Supporters say it reduces insecurity and gives people room to retrain or care for family. Critics say the cost would require large tax increases and may reduce the willingness to work.",
+   "scene": "一个国家正在考虑全民基本收入试点，每月无条件给每个成年人一笔小额款项。支持者说它减少不安全感，让人有余力再培训或照顾家人；批评者说成本需要大幅加税，还可能降低工作的意愿。两方都希望减少贫困，争点在于无条件发放是给人自由还是削弱了工作的动力。",
+   "options": [
+     {
+       "t": "我会支持这个试点，因为一份有保障的最低收入让人能安心再培训或照顾家人，而不必害怕毫无依靠。如果只能选一个，我会守住这一边。",
+       "t_en": "I would support the pilot, because a guaranteed floor lets people retrain or care for relatives without the fear of having nothing to fall back on. If I had to pick one, I would hold this side.",
+       "tags": [
+         "ECO:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会反对它，因为给每个成年人发钱意味着把大笔资金送给并不需要的人，而这些钱来自有工作者缴纳的税。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would oppose it, because paying every adult means sending large sums to people who do not need them, funded by taxes that fall on those who do work. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "ECO:R",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会小范围试点并仔细评估，因为效果还不确定，有限试验的证据比直接全国铺开更可靠。我把这个后果放在自己判断的前面。",
+       "t_en": "I would pilot it on a small scale with careful evaluation, because the effects are uncertain and evidence from a limited trial is a better basis than a national rollout. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:L",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会改用负所得税，因为把支持集中在收入最低者身上，比给所有人发同样的钱更高效地减少贫困。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would use a negative income tax instead, because concentrating support on the lowest earners reduces poverty more efficiently than paying everyone the same amount. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "ECO:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+       "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Social Security",
+   "id": 1486
+ },
+ {
+   "domain": "能源基建",
+   "scene_en": "A country needs new baseload power and is considering a nuclear plant near a coastal town. Supporters say it provides reliable low-carbon electricity. Residents worry about safety and about the long-term storage of waste. A nearby tourism-dependent community fears visitors will stay away for years after any incident.",
+   "scene": "一个国家需要新的基荷电力，正在考虑在沿海城镇附近建核电站。支持者说它提供可靠的低碳电力；居民担心安全和废料的长期储存，附近依赖旅游的社区担心一旦出事游客会多年不来。监管机构必须决定。两方都需要能源，争点在于稳定低碳的电力是否值得当地承担这些风险。",
+   "options": [
+     {
+       "t": "我会批准建站，因为稳定低碳的电力同时支撑经济和减排目标，而现代设计的安全标准远比早期严格。这一点在我做取舍时分量很重。",
+       "t_en": "I would approve the plant, because reliable low-carbon power supports both the economy and emission goals, and modern designs meet far stricter safety standards than earlier ones. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "ENV:G",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会否决这个选址，因为一旦出事，影响会延续当地社区几代人，而长期废料储存至今没有各方都接受的方案。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would reject the site, because an accident would affect the local community for generations, and no fully accepted solution for long-term waste storage yet exists. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "ENV:S",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会要求公开听证和独立安全评估后再决定，因为对当地影响如此之大的项目，不该在没有居民真正参与的情况下推进。",
+       "t_en": "I would require public hearings and an independent safety review before deciding, because a project with this much local impact should not proceed without genuine community involvement.",
+       "tags": [
+         "GOV:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会先比较可再生能源加储能的成本，因为如果它们能以可接受成本提供同样稳定的电力，就不必承担核电的风险。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would first compare the cost of renewables plus storage, because if those can provide equally reliable power at an acceptable cost, the nuclear risks need not be taken. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "ENV:G",
+         "ECO:R"
+       ]
+     },
+     {
+       "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+       "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Energy & Infrastructure",
+   "id": 1487
+ },
+ {
+   "domain": "气候灾害",
+   "scene_en": "A coastal city faces repeated flooding and is considering buying out homes in the worst-affected neighborhood and restoring the land to wetland. Some residents want to stay and protect their homes with stronger defenses. Officials say paying for repeated disaster recovery is becoming unsustainable.",
+   "scene": "一座沿海城市反复遭受洪水，正在考虑收购受灾最严重社区的房子，把土地恢复为湿地。一些居民想留下，用更坚固的防护保护家园；官员说反复为灾害重建买单正变得难以为继。市政议会必须决定。两方都想减少损失，争点在于退让换来的长期安全是否值得社区因此散开。",
+   "options": [
+     {
+       "t": "我会支持收购并恢复湿地，因为湿地能吸收洪水，而反复修筑防护的长期花费，比把土地还给水更高。如果只能选一个，我会守住这一边。",
+       "t_en": "I would support the buyout and wetland restoration, because wetland absorbs floodwater and repeated defenses cost more over time than giving the land back to water. If I had to pick one, I would hold this side.",
+       "tags": [
+         "ENV:S",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会反对让人迁走，因为社区的历史和关系扎根在一个地方，一笔收购款重建不了会失去的生活。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would oppose moving people out, because a community's history and ties are rooted in a place, and a buyout payment cannot rebuild the life that would be lost. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "COL:M",
+         "CUL:T"
+       ]
+     },
+     {
+       "t": "我会让居民集体决定，因为留下或离开的代价主要由他们承担，外部方案不该代替他们对家园的判断。我把这个后果放在自己判断的前面。",
+       "t_en": "I would let residents decide collectively, because the costs of staying or leaving fall mainly on them, and an outside plan should not substitute for their judgment of home. I put this consequence first when forming my judgment.",
+       "tags": [
+         "GOV:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会资助更坚固的防护和预警，而不是收购，因为这样既保住社区完整，也减少反复洪水造成的损失。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would fund stronger defenses and early warning instead of a buyout, because that keeps the community intact while reducing the losses that repeated floods cause. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "ENV:G",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "这说不上和我有关，让当事各方自己去定就好。",
+       "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Climate & Disasters",
+   "id": 1488
+ },
+ {
+   "domain": "数字平台",
+   "scene_en": "A large online platform is deciding how firmly to remove harmful but legally ambiguous content. A stricter approach reduces abuse but risks taking down legitimate expression. A looser approach protects expression but leaves users exposed to harm. Regulators are considering requiring the platform to publish transparency reports.",
+   "scene": "一家大型在线平台正在决定对有害但法律上界限模糊的内容采取多强的删除力度。更严格的做法减少滥用，但可能误删正当表达；更宽松的做法保护表达，却让用户暴露在伤害中。监管者正在考虑要求平台发布透明度报告。两方都希望平台安全，争点在于由谁来判断模糊内容的界线。",
+   "options": [
+     {
+       "t": "我会更积极地删除，因为用户不该为了使用一个服务就不得不接触明显有害的内容，而这样规模的平台负有责任。这一点在我做取舍时分量很重。",
+       "t_en": "I would remove more aggressively, because users should not have to encounter material that is plainly harmful simply to use a service, and a platform of this scale carries responsibility. This weighs heavily on me when I make the choice.",
+       "tags": [
+         "GOV:A",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我会把删除范围收窄，因为判断模糊言论容易出错，正当表达一旦被删就很难恢复，还会让其他人自我噤声。我更在意的是它会怎样影响日常的生活。",
+       "t_en": "I would keep removal narrow, because judging ambiguous speech is error-prone, and once legitimate expression is taken down it is hard to restore, which chills others. What matters more to me is how it affects everyday life.",
+       "tags": [
+         "GOV:L",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "我会要求清晰的规则和一个申诉流程，因为当用户能看到标准、能对错误提出质疑时，删除决定更容易被接受。这不是轻松的选择，但我更认可这个方向。",
+       "t_en": "I would require clear rules and an appeals process, because a decision is easier to accept when users can see the standard and challenge a mistake. It is not an easy choice, but I favour this direction.",
+       "tags": [
+         "GOV:L",
+         "GOV:A"
+       ]
+     },
+     {
+       "t": "我会给用户自己的过滤工具，而不是集中删除，因为不同的人对界线的划定不同，个人过滤引发的争议更少。这个判断也许不完美，但它贴合我在意的东西。",
+       "t_en": "I would give users their own filtering tools instead of central removal, because different people draw the line in different places and personal filters cause less dispute. This judgment may not be perfect, but it fits what I care about.",
+       "tags": [
+         "ECO:R",
+         "COL:I"
+       ]
+     },
+     {
+       "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+       "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Digital Platforms",
+   "id": 1489
+ },
+ {
+   "domain": "少数群体",
+   "scene_en": "A country is considering funding schools that teach in a minority language alongside the national language. Supporters say a language survives only when institutions use it every day. Critics say separate schools may limit children's opportunities in the wider economy and deepen separation between communities.",
+   "scene": "一个国家正在考虑资助用少数民族语言、同时教授国家通用语言的学校。支持者说一种语言只有在机构日常使用时才能存续；批评者说单独的学校可能限制孩子在更大经济中的机会，也加深社群之间的分隔。议会必须决定。两方都希望孩子有前途，争点在于保护语言会不会以牺牲机会和共融为代价。",
+   "options": [
+     {
+       "t": "我会资助这类学校，因为一种语言一旦不再于日常机构中使用就会消失，而对这个社群来说，它承载着身份认同。如果只能选一个，我会守住这一边。",
+       "t_en": "I would fund the schools, because a language disappears once it stops being used in daily institutions, and for the community it carries their identity. If I had to pick one, I would hold this side.",
+       "tags": [
+         "CUL:P",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我不会资助单独的学校，因为孩子需要通用语言才能在更大的经济中竞争，按语言把他们分开会限制选择。我不追求面面俱到，先抓住最要紧的这一条。",
+       "t_en": "I would not fund separate schools, because children need the national language to compete in the wider economy, and separating them by language can limit their options. I do not aim to cover everything; I seize the most urgent point first.",
+       "tags": [
+         "NAT:N",
+         "ECO:L"
+       ]
+     },
+     {
+       "t": "我会资助双语项目，而不是单独的学校，因为保留本族语言和掌握通用语言并不冲突，两者可以一起学。我把这个后果放在自己判断的前面。",
+       "t_en": "I would fund bilingual programs rather than separate schools, because keeping the home language and mastering the national one are not in conflict and can be learned together. I put this consequence first when forming my judgment.",
+       "tags": [
+         "CUL:P",
+         "GOV:L"
+       ]
+     },
+     {
+       "t": "我会让每个社群自己决定是否办这样的学校，因为语言的存续取决于社群自身的投入，外部规定无法创造这种投入。我会按这个方向去处理，哪怕代价并不小。",
+       "t_en": "I would let each community decide whether to run such a school, because language preservation depends on the community's own commitment, which outside rules cannot create. I would act in this direction even if the cost is not small.",
+       "tags": [
+         "GOV:L",
+         "COL:M"
+       ]
+     },
+     {
+       "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+       "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+       "tags": []
+     }
+   ],
+   "domain_en": "Minority Groups",
+   "id": 1490
  }
 ]
