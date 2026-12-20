@@ -1,0 +1,546 @@
+[
+ {
+  "id": 91,
+  "scene": "Ob die medizinische Versorgung vollständig kostenlos und staatlich finanziert sein sollte, darüber gibt es unterschiedliche Konzepte – kostenlos für alle, marktorientiert mit ergänzender Versicherung, grundlegend kostenlos mit Selbstzahlung für besondere Leistungen, überwiegend persönliche Verantwortung. Dies ist die grundlegende Ausrichtung der Gesundheitsfinanzierung.",
+  "opts": [
+   "Kostenlos für alle: Wer arm ist, sollte nicht auf einen Arztbesuch verzichten müssen; die öffentliche Gesundheitsversorgung muss ein Auffangnetz bilden.",
+   "Marktorientiert mit ergänzender Versicherung: höhere Effizienz und mehr Auswahl.",
+   "Grundversorgung kostenlos, besondere Leistungen auf eigene Kosten: ein Auffangnetz und zugleich Auswahlmöglichkeiten.",
+   "Überwiegend persönliche Verantwortung: die eigene Gesundheit selbst bezahlen und nicht alles auf die öffentliche Hand abwälzen.",
+   "Mir ist das tatsächlich gleichgültig; es hat wenig Auswirkungen auf mein Leben."
+  ]
+ },
+ {
+  "id": 92,
+  "scene": "Bei der Einführung eines Impfstoffs ist umstritten, ob die Impfung verpflichtend sein soll – verpflichtend zum Schutz der Allgemeinheit, freiwillig als persönliche Entscheidung oder nur für Hochrisikogruppen verpflichtend. Dies ist ein Ringen zwischen öffentlicher Immunität und individueller Autonomie.",
+  "opts": [
+   "Die Impfung sollte verpflichtend sein: Im Interesse der Herdenimmunität muss die persönliche Freiheit der öffentlichen Gesundheit weichen.",
+   "Freiwillig: Ob ich mich impfen lasse, ist meine eigene Entscheidung und mein eigenes körperliches Risiko; ich sollte nicht gezwungen werden.",
+   "Nur für Hochrisikogruppen verpflichtend, für die übrige Bevölkerung freiwillig – das ist zielgenauer.",
+   "Bei dieser Frage schwank ich immer wieder; keine Richtung erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 93,
+  "scene": "Ob Diagnose und Behandlung nach der Traditionellen Chinesischen Medizin in die Krankenversicherung aufgenommen werden sollten, ist umstritten – Aufnahme zum Erhalt der Tradition, oder nur evidenzbasierte westliche Medizin. Dies ist die Spannung zwischen medizinischer Inklusion und traditioneller Wissenschaft.",
+  "opts": [
+   "Sollte in die Krankenversicherung aufgenommen werden: Die TCM ist eine einheimische traditionelle Medizin und sollte für normale Menschen bezahlbar sein.",
+   "Nur evidenzbasierte westliche Medizin sollte erstattet werden; das Geld der Krankenversicherung sollte in Behandlungen mit eindeutiger Evidenz fließen.",
+   "Das hängt von Details ab, die in dem Szenario nicht genannt sind; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 94,
+  "scene": "Wenn nur ein knappes Transplantationsorgan für mehrere wartende Patienten zur Verfügung steht, wird die Zuteilung zum Problem – Warteschlange, Dringlichkeit, gesellschaftlicher Beitrag, Losverfahren oder Zahlungsfähigkeit. Dies ist die grundlegende Ethik der Verteilung lebenswichtiger Ressourcen.",
+  "opts": [
+   "Nach der Dauer der Warteschlange: Wer zuerst kommt, wird zuerst bedient – das ist am wenigsten umstritten.",
+   "Nach der Dringlichkeit: Wer am stärksten gefährdet ist, wird zuerst gerettet; Effizienz rettet die meisten Leben.",
+   "Nach dem gesellschaftlichen Beitrag: Wer mehr beigetragen hat, hat Vorrang – das spiegelt eine Wertorientierung wider.",
+   "Losverfahren: Alles hängt vom Zufall ab; das ist am gleichsten, und niemand kann von Ungerechtigkeit sprechen.",
+   "Nach der Zahlungsfähigkeit: Wer bezahlen kann, bekommt es zuerst – Marktlogik.",
+   "Das geht mich eigentlich nichts an; ich würde die Beteiligten das selbst entscheiden lassen."
+  ]
+ },
+ {
+  "id": 95,
+  "scene": "Ein terminal erkrankter Patient äußerte den Wunsch, weitere Wiederbelebungsmaßnahmen abzulehnen und in Ruhe zu versterben; Angehörige und Ärzte sind unterschiedlicher Meinung – Autonomie, maximale Rettungsbemühungen, Gültigkeit einer Vorausverfügung oder Entscheidung durch die Angehörigen. Dies ist der Konflikt zwischen Autonomie und Fürsorge am Lebensende.",
+  "opts": [
+   "Der Patient entscheidet selbst; der Körper gehört ihm, und das Recht, eine Behandlung abzulehnen, sollte respektiert werden.",
+   "Es sollte alles für eine Rettung versucht werden; solange ein Funke Hoffnung besteht, darf man nicht aufgeben – das Leben steht an erster Stelle.",
+   "Eine zu Lebzeiten verfasste Vorausverfügung sollte gültig sein; der im Voraus schriftlich geäußerte Wille muss befolgt werden.",
+   "Die Angehörigen sollten entscheiden; sie kennen den Patienten am besten und können diese Verantwortung am ehesten tragen.",
+   "Wenn ich mich enthalten könnte, würde ich es tun; die Art, wie diese Frage gestellt ist, drängt mir eine Haltung auf, die ich eigentlich nicht habe."
+  ]
+ },
+ {
+  "id": 96,
+  "scene": "Mit zunehmenden psychischen Gesundheitsproblemen wird die Frage, ob psychologische Beratung und Therapie in die Krankenversicherung aufgenommen werden sollten, zum Thema – gleichwertige Abdeckung, Selbstzahlung oder teilweise Abdeckung. Dies ist eine Abwägung zwischen psychischer Gesundheit und Ressourcenverteilung.",
+  "opts": [
+   "Sollte gleichwertig in die Krankenversicherung aufgenommen werden: Psychische und körperliche Gesundheit sind gleich wichtig und dürfen nicht unterschiedlich behandelt werden.",
+   "Selbstzahlung genügt: Für psychische Probleme ist man selbst verantwortlich; man sollte das Budget der Krankenversicherung nicht belasten.",
+   "Teilweise Abdeckung: grundlegende und notwendige Psychotherapie absichern, hochpreisige Angebote aus eigener Tasche.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag würde ich vielleicht anders antworten."
+  ]
+ },
+ {
+  "id": 97,
+  "scene": "Ein lebensrettendes Medikament ist so teuer, dass es sich Patienten nicht leisten können; die Wege zur Preissenkung sind unterschiedlich – Verhandlungen durch die Regierung, Öffnung des Wettbewerbs, Zwangslizenzen für Generika, Patentschutz, zentrale Beschaffung durch die Krankenversicherung oder persönliche Selbstzahlung. Dies ist die dauerhafte Spannung zwischen Arzneimittelpreisen und Innovation.",
+  "opts": [
+   "Die Regierung verhandelt den Preis herunter und tauscht Abnahmemengen gegen niedrigere Preise, damit sich Patienten das Medikament leisten können.",
+   "Wettbewerb öffnen und Preise senken: Wenn mehr Hersteller auf den Markt kommen, sinken die Preise von selbst.",
+   "Zwangslizenz erteilen und Generika-Produktion erlauben, um den Preis für die akute Not zu drücken.",
+   "Patente schützen und Innovation fördern: Hohe Arzneimittelpreise sind die Belohnung für Forschung und Entwicklung; nur so entstehen langfristig neue Medikamente.",
+   "Zentrale Beschaffung durch die Krankenversicherung mit Mengengarantie: Volumen gegen Preis, einheitliche Preissenkung.",
+   "Persönliche Selbstzahlung: die eigenen Krankheitskosten selbst tragen.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 98,
+  "scene": "Forschung zum Einsatz von Gen-Editing an menschlichen Embryonen hat Aufsehen erregt; die Frage, ob klinische Anwendungen erlaubt werden sollten, lautet – strenge Regulierung und Verbot klinischer Anwendung oder vorsichtige Öffnung der Forschung. Dies ist ein Ringen um die Ethik der Technik.",
+  "opts": [
+   "Strenge Kontrolle und Verbot klinischer Anwendung: Die Editierung menschlicher Keimzellen ist zu riskant, und die ethische Grenze darf nicht überschritten werden.",
+   "Vorsichtige Öffnung der Forschung: unter strenger Aufsicht erforschen, darf die Tür zur Wissenschaft nicht völlig geschlossen werden.",
+   "Bei dieser Sache fühle ich mich nicht persönlich betroffen; jedes Ergebnis wäre für mich akzeptabel."
+  ]
+ },
+ {
+  "id": 99,
+  "scene": "Ob öffentliche Mittel zur Förderung der Gesundheit der Bevölkerung eingesetzt werden sollten, ist umstritten – Subventionen zur Gesundheitsförderung, persönliche Eigenverantwortung, Steuervergünstigungen für Unternehmen oder kostenlose Einrichtungen im Stadtteil. Hier geht es um die Zuständigkeit für Gesundheitsförderung.",
+  "opts": [
+   "Sport und Bewegung sollten subventioniert werden: Das Gesundheitsniveau der Menschen heben und langfristig Gesundheitskosten sparen – eine lohnende öffentliche Investition.",
+   "Eigenverantwortung: Ob man Sport treibt, ist die eigene Sache; öffentliches Geld sollte nicht verschwendet werden.",
+   "Steuervergünstigungen für Unternehmen, damit sie Betriebssport für Mitarbeitende anbieten – ein marktwirtschaftlicher Anreiz.",
+   "Kostenlose Sportanlagen im Stadtteil bauen und für gute Ausstattung sorgen, damit alle sie nutzen können.",
+   "Ich kann dazu keine Position einnehmen; ich weiß nicht genug, um zu urteilen."
+  ]
+ },
+ {
+  "id": 100,
+  "scene": "Es wird vorgeschlagen, Ihre medizinischen Unterlagen für die medizinische Forschung zur Entwicklung neuer Medikamente und Therapien zu verwenden; über die Verwendung – anonymisierte Weitergabe, Zustimmung der betroffenen Person oder Ablehnung kommerzieller Nutzung – gibt es unterschiedliche Standpunkte. Dies ist die Spannung zwischen dem Wert von Daten und der persönlichen Kontrolle.",
+  "opts": [
+   "Anonymisiert weitergeben: Werden persönliche Daten entfernt, kann man zugleich die Forschung unterstützen und die Privatsphäre schützen – beides auf einmal.",
+   "Ausdrückliche Zustimmung der betroffenen Person ist erforderlich: Meine Gesundheitsdaten gehören mir, und ich entscheide, ob sie verwendet werden.",
+   "Gegen kommerzielle Nutzung: Forschung und öffentlicher Nutzen sind in Ordnung, aber damit Geld zu verdienen ist nicht akzeptabel.",
+   "Für mich ist das eine Scheinfrage; wenn es wirklich soweit käme, würde ich es auf ganz andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 335,
+  "scene": "Der Arbeitgeber organisiert eine reguläre Impfung gegen ein vermeidbares Risiko; die Personalabteilung sagt, sie sei ermutigt, aber nicht verpflichtend. Mehrere Kolleginnen und Kollegen haben aus persönlichen Gründen abgelehnt, und in der Gruppe wird nun diskutiert.",
+  "opts": [
+   "Ich unterstütze die Empfehlung des Arbeitgebers; die Gesundheit der Gemeinschaft hängt von der Beteiligung ab.",
+   "Ich bin gegen Zwang; Entscheidungen über den eigenen Körper sollten bei einem selbst liegen.",
+   "Ich gehe freiwillig, dränge aber niemanden dazu.",
+   "Das hängt von Details ab, die in dem Szenario nicht genannt sind; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 336,
+  "scene": "In einem Stadtteilkrankenhaus sind die Betten knapp, und zwei Patientinnen und Patienten brauchen dringend eines: einer hat einen hochpreisigen Sondervertrag bezahlt, der andere steht schon lange auf der normalen Warteliste. Der Chefarzt fragt Sie, wem Sie den Vorrang geben.",
+  "opts": [
+   "Ich plädiere dafür, nach Dringlichkeit zu entscheiden: Wer am gefährdetsten ist, wird zuerst versorgt.",
+   "Ich meine, wer bezahlt hat, sollte Vorrang haben; auch Ressourcen haben ihren Preis.",
+   "Ich schlage ein Losverfahren plus eine Dringlichkeitsspur vor, um Gefälligkeiten zu vermeiden.",
+   "Ich befürworte die Ausweitung öffentlicher Betten, um das Problem an der Wurzel zu lindern.",
+   "Das geht mich eigentlich nichts an; ich würde die Beteiligten das selbst entscheiden lassen."
+  ]
+ },
+ {
+  "id": 337,
+  "scene": "Bei der Anpassung des Leistungskatalogs der Krankenversicherung wird diskutiert, ob einige in der Bevölkerung verbreitete traditionelle Therapien aufgenommen werden sollten. Befürworter sagen, die Menschen hätten Vertrauen darein, Gegner sagen, es fehle an Evidenz und man fürchte Geldverschwendung.",
+  "opts": [
+   "Ich bin für die Aufnahme; was die Bevölkerung für wirksam hält, sollte erstattet werden.",
+   "Ich bin dagegen; das Geld der Krankenversicherung sollte in Maßnahmen mit Evidenz fließen.",
+   "Wenn ich mich enthalten könnte, würde ich es tun; die Art, wie diese Frage gestellt ist, drängt mir eine Haltung auf, die ich eigentlich nicht habe."
+  ]
+ },
+ {
+  "id": 435,
+  "scene": "Eine neue Therapie ist bei einer seltenen Erkrankung sehr wirksam, aber eine einzelne Behandlung ist extrem teuer. Da das Budget des öffentlichen Krankenversicherungsfonds feststeht, bedeutet ihre Aufnahme, dass mehrere andere Programme mit mehr Begünstigten gekürzt werden müssen.",
+  "opts": [
+   "Ich bin für die volle Übernahme: Das Leben eines Menschen sollte nicht deshalb als zu teuer abgetan werden, weil seine Erkrankung zu selten ist.",
+   "Ich bin gegen die Aufnahme: Öffentliche Mittel sind begrenzt und sollten zuerst in Programme fließen, die den meisten zugutekommen.",
+   "Ich bin für die Aufnahme, aber mit Zuzahlungen nach Haushaltseinkommen: Je wohlhabender die Familie, desto höher der Eigenanteil.",
+   "Ich befürworte, dies über Patientenhilfsfonds und Privatversicherungen abzudecken; die öffentliche Krankenversicherung sollte nur die Grundversorgung sicherstellen.",
+   "Bei dieser Frage schwank ich immer wieder; keine Richtung erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 436,
+  "scene": "Eine fiktive Stadt ist in die Hochsaison für Atemwegserkrankungen eingetreten, die Krankenhausflure sind überfüllt. Die Verantwortlichen erörtern, ob in geschlossenen öffentlichen Räumen eine Maskenpflicht mit Bußgeld bei Verstoß eingeführt werden soll.",
+  "opts": [
+   "Ich bin für die Pflicht mit entsprechenden Strafen: In überfüllten Räumen wirkt sich eine persönliche Entscheidung unmittelbar auf andere aus.",
+   "Ich bin gegen die Pflicht: Wenn Risiken und Informationen klar dargelegt sind, sollten Erwachsene selbst entscheiden, ob sie eine Maske tragen.",
+   "Ich bin dafür, die Pflicht nur in Krankenhäusern und Pflegeeinrichtungen zu verlangen und sie überall sonst freizustellen.",
+   "Das hängt von Details ab, die in dem Szenario nicht genannt sind; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 437,
+  "scene": "Eine Forschungseinrichtung möchte eine große Zahl anonymisierter Behandlungsdaten zusammenfügen, um ein Modell zur Krankheitsvorhersage zu trainieren. Die Teilnehmenden erhalten eine kleine Aufwandsentschädigung, doch sobald die Daten zusammengeführt sind, lassen sie sich kaum einzeln zurückziehen.",
+  "opts": [
+   "Ich würde meine Daten gerne anonym zur Verfügung stellen; die Forschungsergebnisse kommen am Ende allen zugute.",
+   "Ich würde nicht; Gesundheitsdaten sind das Privateste überhaupt, und Anonymisierung macht sie womöglich nicht wirklich anonym.",
+   "Ich würde zustimmen, aber verlangen, dass für jede Nutzung einzeln meine Genehmigung eingeholt wird und ich jederzeit beenden kann.",
+   "Ich meine, solche Daten sollten von einer öffentlichen Stelle zentral verwahrt und der Weiterverkauf an kommerzielle Unternehmen vollständig untersagt werden.",
+   "Das geht mich eigentlich nichts an; ich würde die Beteiligten das selbst entscheiden lassen."
+  ]
+ },
+ {
+  "id": 438,
+  "scene": "Die Stadt erörtert eine Steuer auf zuckerhaltige Getränke nach Zuckergehalt, deren Erlöse zweckgebunden für gesunde Mahlzeiten in Schulen und Stadtteilküchen verwendet werden sollen. Getränkehändler finden, damit werde den Verbrauchern die Entscheidung abgenommen.",
+  "opts": [
+   "Ich bin für die Steuer und dafür, das Geld wieder in gesunde Mahlzeiten zu investieren; Preissignale wirken viel besser als bloßes Zureden.",
+   "Ich bin dagegen: Was ein Erwachsener trinkt, ist seine eigene Angelegenheit und sollte nicht über den Preis bestraft werden.",
+   "Ich befürworte stattdessen eine verpflichtende Angabe des Zuckergehalts auf der Vorderseite der Verpackung, damit die Menschen sehen und dann selbst wählen können.",
+   "Wenn ich mich enthalten könnte, würde ich es tun; die Art, wie diese Frage gestellt ist, drängt mir eine Haltung auf, die ich eigentlich nicht habe."
+  ]
+ },
+ {
+  "id": 520,
+  "scene": "In Ihrem Land wird darüber diskutiert, ob „direkt an Verbraucher gerichtete Gentests“ frei verkauft werden dürfen, sodass Menschen ihr Krankheitsrisiko, ihre Medikamentenreaktion und ihre Konstitutionsmerkmale selbst testen können. Befürworter sehen darin Ausdruck persönlicher Gesundheitsautonomie und Informationsfreiheit; Gegner befürchten Preisgabe der Privatsphäre, Ängste durch Fehlinterpretation der Ergebnisse und diskriminierende Tarife oder Ablehnung durch Versicherer. Sie sind zu einer öffentlichen Anhörung eingeladen und sollen Ihre Position darlegen.",
+  "opts": [
+   "Ich würde den freien Verkauf unterstützen: Die eigenen genetischen Informationen gehören einem selbst, Erwachsene haben das Recht, sie zu kennen und selbst zu entscheiden; sie zu beschränken wäre ein Eingriff in die persönliche Gesundheitsautonomie.",
+   "Ich würde den freien Verkauf ablehnen: Gendaten sind höchst sensible und unveränderliche Privatsphäre; einmal preisgegeben oder von Versicherern genutzt, ist der Schaden nicht wiedergutzumachen. Sie sollten streng reguliert oder sogar verboten werden.",
+   "Ich würde eine bedingte Öffnung vorschlagen: genetische Beratung verpflichtend machen, Versicherern die Nutzung der Ergebnisse für Tarife oder Ablehnung untersagen und den Schutz genetischer Privatsphäre gesetzlich regeln – eine klare Grenze zwischen Autonomie und Sicherheit ziehen.",
+   "Ich würde mich dafür einsetzen, dass öffentliche medizinische Einrichtungen erschwingliche Tests mit fachlicher Auswertung anbieten, statt den Verkauf gewinnorientierten Unternehmen zu überlassen – damit der technische Fortschritt der Gesundheit und nicht der Angst dient.",
+   "Das geht mich eigentlich nichts an; ich würde die Beteiligten das selbst entscheiden lassen."
+  ]
+ },
+ {
+  "id": 550,
+  "scene": "Sie sind der Elternteil eines Kindes mit einer seltenen Erkrankung. Es gibt nur ein wirksames Medikament, das von einem multinationalen Pharmaunternehmen monopolistisch hergestellt wird; die jährlichen Behandlungskosten betragen zwei Millionen und werden nicht von der Krankenversicherung erstattet. Ihre Familie hat bereits eine Wohnung verkauft und Kredite aufgenommen, um die Behandlung zwei Jahre lang fortzusetzen, und ist nun hoch verschuldet. Kürzlich haben Sie in den Nachrichten gelesen, dass ein Land über eine Zwangslizenz einheimischen Unternehmen die Herstellung eines Generikums erlaubt und den Preis auf ein Zehntel gesenkt hat, während das Originalunternehmen gedroht hat, sich aus diesem Markt zurückzuziehen und die Forschung an neuen Medikamenten einzustellen. Sie überlegen, ob Sie sich einer Petition von Patientinnen und Patienten anschließen sollten, die Druck auf die Regierung ausübt.",
+  "opts": [
+   "Ich würde der Petition entschieden beitreten und die Regierung auffordern, eine Zwangslizenz zu erteilen. Menschenleben sind entscheidend; die Gewinne der Pharmafirma dürfen nicht über dem Recht der Patienten auf Leben stehen, und der Schutz des geistigen Eigentums sollte den Grundrechten weichen.",
+   "Ich verstehe die Notlage der Patienten, aber eine Zwangslizenz würde die Forschungsbereitschaft der Pharmaunternehmen dämpfen; langfristig würden weniger Menschen in Medikamente gegen seltene Erkrankungen investieren, und am Ende litten künftige Patienten. Die Lösung sollte über Wohltätigkeit und Verhandlungen mit der Krankenversicherung erfolgen.",
+   "Ich würde die Petition unterstützen, aber die Forderung wäre nicht die Zwangslizenz, sondern die Aufnahme des Medikaments in die Krankenversicherung mit einer höheren Erstattungsquote; der öffentliche Versicherungsfonds sollte mit dem Unternehmen über den Preis verhandeln und zwischen Innovationsschutz und Zugänglichkeit einen Ausgleich finden.",
+   "Ich meine, es sollte erlaubt sein, Generika auf ordnungsgemäßem Weg legal aus Ländern zu importieren, die eine Zwangslizenz erteilt haben; die Regierung könnte ein Auge zudrücken, sodass die Patienten einen bezahlbaren Weg haben und die Pharmafirma zumindest ein formales Patent behält.",
+   "Ich würde eine Crowdfunding-Kampagne starten und zu Spenden aufrufen, zugleich die Einrichtung eines Sonderfonds für seltene Erkrankungen vorantreiben und gesellschaftliche Ressourcen nutzen, um Lücken in der Versorgung zu füllen, statt das System des geistigen Eigentums direkt infrage zu stellen.",
+   "Das hängt von Details ab, die in dem Szenario nicht genannt sind; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 589,
+  "scene": "Während einer Epidemie einer neuen Atemwegserkrankung veröffentlicht die Gesundheitsbehörde täglich die Orte, die neu bestätigte Fälle in den achtundvierzig Stunden vor Erkrankungsbeginn besucht haben: „Gastronomiebereich im dritten Stockwerk eines Einkaufszentrums“, „ein Wagen einer bestimmten U-Bahn-Linie“. Befürworter sagen, präzise Bewegungsprofile erlaubten Bürgern, das eigene Risiko zu prüfen und sich freiwillig testen zu lassen – ein kostengünstiges und effizientes Mittel der Eindämmung. Gegner weisen darauf hin, dass bestätigte Fälle bereits im Internet identifiziert, ihre Adressen preisgegeben und sie telefonisch belästigt wurden – zwischen einem anonymisierten Bewegungsprofil und der wahren Identität liegt oft nur ein Gebäude, eine Schicht. In der turnusmäßigen Sitzung zur Seuchenpolitik soll die nächste Regel festgelegt werden.",
+  "opts": [
+   "Ich würde befürworten, die vollständigen Bewegungsprofile weiter zu veröffentlichen: Angesichts der Ausbreitungsgeschwindigkeit ist die Eigenverantwortung der Bürger die letzte Verteidigungslinie; je transparenter die Informationen, desto präziser kann sich jeder schützen. Die Belästigung bestätigter Fälle ist eine Frage der öffentlichen Ordnung und sollte mit entsprechenden Mitteln geahndet werden; man darf nicht aus übertriebener Vorsicht das wirksamste Instrument der öffentlichen Information abschaffen.",
+   "Ich würde plädieren, auf gezielte Benachrichtigungen umzustellen: Die Bewegungsprofile werden nicht mehr öffentlich verbreitet; stattdessen informieren Ermittler präzise die engen Kontaktpersonen am selben Ort und zur selben Zeit, ergänzt um Desinfektionshinweise auf Ebene des Veranstaltungsorts. Die Öffentlichkeit braucht zu wissen: „Besteht für mich ein Risiko?“, nicht „Wer ist erkrankt?“ – eine zielgerichtete Information kann die Übertragung ebenso unterbrechen, ohne Patienten bloßzustellen.",
+   "Ich würde die Veröffentlichung unterstützen, aber die Granularität neu gestalten: nur Ort und Zeitfenster angeben, alle Details entfernen, die sich zusammenfügen ließen, Stockwerke und Wagennummern unkenntlich machen, „Doxxing“ und Belästigung gesetzlich bestrafen und die Identitätsdaten bestätigter Fälle separat gesetzlich schützen. Transparenz und Privatsphäre haben beide ihre Grenzen; beide Linien sollten klar durch das Gesetz gezogen werden.",
+   "Ich würde das Prinzip der Datenminimierung und eine Verfallsklausel befürworten: Epidemiologische Daten werden nur zur Seuchenbekämpfung verwendet, verschlüsselt gespeichert und innerhalb von dreißig Tagen nach Ende der Epidemie gelöscht; ein unabhängiger Datenschutzbeauftragter prüft monatlich und veröffentlicht seine Ergebnisse. Jedes Zugeständnis im Ausnahmezustand muss mit einer automatischen Rückgabefrist versehen sein, sonst wird aus dem Temporären das Dauerhafte.",
+   "Bei dieser Frage schwank ich immer wieder; keine Richtung erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 590,
+  "scene": "Die Legislative hält die letzte Anhörung über ein Gesetz zur „ärztlich unterstützten Sterbehilfe“. Das Gesetz sieht vor: nur für unheilbar Kranke mit einer erwarteten Lebensspanne von weniger als sechs Monaten, erforderlich sind die Beurteilung durch zwei Ärzte und eine vierzehntägige Bedenkzeit, und die Person muss voll entscheidungsfähig sein. Eine ALS-Patientin erschien im Rollstuhl und sagte, ihre Zukunft sei es, „mit anzusehen, wie der eigene Körper Stück für Stück unbrauchbar wird“; eine Vertreterin einer Behindertenorganisation wiederum äußerte die Sorge, bei unzureichender gesellschaftlicher Unterstützung werde aus der „Möglichkeit zu sterben“ für vulnerable Menschen die „Erwartung zu sterben“. Sie sind eines der Mitglieder des Anhörungsausschusses.",
+  "opts": [
+   "Ich würde für das Gesetz stimmen: Wenn die Medizin keine Heilung mehr bieten kann, ist es die grundlegendste Achtung vor der Würde des Menschen, ihm die letzte Entscheidung zurückzugeben. Das strenge Verfahren, die doppelte Begutachtung und die Bedenkzeit haben das Risiko bereits auf ein Minimum gedrückt – wir geben den Tod in die Hände des Menschen, nicht den Menschen in die Hände des Todes.",
+   "Ich würde dagegen stimmen: Die Unterstützung dieser Gesellschaft für vulnerable Menschen entspricht bei weitem nicht dem Wort „freie Wahl“. Wenn häusliche Pflege, Schmerzbehandlung und finanzielle Absicherung unzureichend sind – wie viele, die den Tod wählen, tun es freiwillig, und wie viele, weil sie „keine Last sein wollen“? Zuerst sollten die Wege zum Leben geebnet werden, dann über das Recht zu sterben sprechen.",
+   "Ich würde das Gesetz unterstützen, aber den Schwerpunkt außerhalb des Verfahrens setzen: Jede antragstellende Person muss zunächst eine palliative Begutachtung und psychologische Unterstützung erhalten, und das Inkrafttreten des Gesetzes sollte an die „vollständige Abdeckung der häuslichen Hospizpflege“ gekoppelt werden. Die unterstützte Sterbehilfe sollte die letzte Option sein, nachdem alle anderen Wege versucht wurden, und kein bequemer Ausweg bei Versäumnissen des Systems.",
+   "Ich würde eine zurückhaltendere Fassung unterstützen: keine „Beihilfe zum Suizid“, aber das volle Recht, lebensverlängernde Behandlung abzulehnen – Vorausverfügungen sind möglich, die Beatmung kann beendet werden, und es kann nur noch Linderung erfolgen. Den Tod natürlich eintreten zu lassen, statt ihn gewaltsam hinauszuzögern, ist bereits die größte Autonomie, die das Gesetz sicher gewähren kann.",
+   "Das hängt von Details ab, die in dem Szenario nicht genannt sind; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 640,
+  "scene": "Ihr Transplantationsethikausschuss muss heute Abend eine Antwort geben. Eine passende Leber ist gerade eingetroffen. Erster auf der Warteliste ist ein neunundvierzigjähriger Mann – er hat die höchste medizinische Bewertung, aber vor drei Monaten hat er wieder zu trinken begonnen, der zweite Rückfall nach dem Entzug; an dritter Stelle steht eine vierundzwanzigjährige Frau mit einem ersten akuten Schub, nie alkoholabhängig gewesen, mit einem vierjährigen Kind. Die Zuteilungsregeln richten sich nach der medizinischen Bewertung; darin steht nichts von „selbst verschuldet“, und auch nichts von „sie ist noch jung“.",
+  "opts": [
+   "Ich würde mich an die Regeln halten und dem Ersten geben. Das Bewertungssystem existiert gerade dazu, das Urteil, das ich im Moment am liebsten umstoßen würde, einer Berechnung ohne Rachsucht zu überlassen. Sobald wir beginnen zu erörtern, wer es verdient, sind die Nächsten, die beurteilt werden, Raucher, Menschen, die keinen Sport treiben, und die ihr Leben lang arm waren.",
+   "Ich würde dafür eintreten, der jüngeren Frau die Leber zu geben. Die medizinische Bewertung misst die Dringlichkeit; sie zählt nicht die sechzig Jahre, die ihr noch bleiben, und nicht ein vierjähriges Kind. Regeln sind von Menschen geschrieben, die an diese Szene nicht gedacht haben; in einem Fall, den sie nicht bedacht haben, sollte eine schweigende Regel nicht für uns sprechen.",
+   "Ich würde ein Verfahren verlangen: Beide medizinischen Teams reichen ihre Begründungen anonym ein, der Ausschuss entscheidet nichtöffentlich per Abstimmung, und die Begründung wird archiviert, damit künftige ähnliche Fälle sich darauf berufen können. Solche Entscheidungen kommen ohne menschliches Urteil nicht aus; dann sollte es wenigstens nicht das Urteil einer einzelnen Person sein.",
+   "Ich würde den Rückfall als medizinische Tatsache behandeln: Den Ersten verpflichten, sich nach der Transplantation an Abstinenz und Nachsorge zu halten, und vor der Transplantation eine erneute Begutachtung durch die Suchtmedizin verlangen. Einen Rückfall zu bestrafen rettet niemanden; ihn in die Behandlungsbedingungen zu schreiben ist, was wirklich hilft.",
+   "Das hängt von Details ab, die in dem Szenario nicht genannt sind; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 696,
+  "scene": "Bei Ihrer Mutter wurde frühzeitiger Lungenkrebs festgestellt; der Arzt empfiehlt einen Gentest, um ein zielgerichtetes Medikament zu finden. Die Kosten betragen etwa dreißigtausend, und ein Teil wird nicht erstattet. Unter den Geschwistern sind manche der Ansicht, man solle für das umfassendste Testing alles einsetzen, andere halten die herkömmliche Chemotherapie für verlässlicher und günstiger. Als Kind, das die Hauptpflege übernimmt, wie wägen Sie dieses Geld gegen dieses Leben ab? Zwischen dem Bezahlen von Hoffnung und vernünftigem Sparen – wie entscheiden Sie als Angehöriger?",
+  "opts": [
+   "Ich folge dem Arzt und nutze die neueste Gentesttechnik, um das präziseste Behandlungsschema zu wählen; Geld kann man wieder verdienen, aber die Chance auf eine zielgerichtete Behandlung verpufft, wenn man sie verpasst. Bei der Krankheit der Mutter darf man nicht genau dort sparen, wo es darauf ankommt.",
+   "Ich vertraue eher der bewährten, verlässlichen Standardtherapie und laufe nicht blind der Neuheit nach; das gesparte Geld für die spätere Genesung und die Lebensqualität aufzuwenden ist vernünftiger. Ein neuer Test ist die dreißigtausend vielleicht nicht wert, auf die man es ankommen lässt.",
+   "Die Entscheidung über die Behandlung darf nicht allein von den Angehörigen getroffen werden; behandelnder Arzt, Krankenversicherung und soziale Hilfe sollten gemeinsam verhandeln, damit die individuelle Last im öffentlichen Sicherheitsnetz geteilt wird und die Familie nicht an den Kosten zerbricht.",
+   "Wer bezahlt, bestimmt; da den Großteil meine Geschwister tragen, respektiere ich die Meinung der Zahlenden und nehme mir nicht das Entscheidungsrecht, damit die Familie sich später nicht wegen des Geldes verfeindet.",
+   "Bei dieser Frage schwank ich immer wieder; keine Richtung erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 697,
+  "scene": "In der Stadt ist die Warteschlange im einzigen Krankenhaus der höchsten Versorgungsstufe mindestens ein halbes Jahr lang. Die Gesundheitskommission schlägt vor, einen Teil der häufigen Erkrankungen an Stadtteilkliniken zu verlagern und die erste Untersuchung zwingend dort vorzunehmen. Junge Angestellte finden die Ausstattung in den Stadtteilkliniken schlecht, während ältere Menschen die Nähe zum Zuhause praktischer finden. Als Mensch in der „Sandwich-Generation“, der gleichzeitig arbeitet und die Eltern betreut: Befürworten Sie die verpflichtende Erstversorgung zur Umverteilung? Zwischen einem halben Jahr Warteschlange und dem Zwang, zur Stadtteilklinik zu gehen – wohin bewegen Sie sich?",
+  "opts": [
+   "Ich bin dafür: Eine staatlich koordinierte gestufte Versorgung belebt die Ressourcen und erlaubt es den großen Krankenhäusern, sich auf schwere Fälle zu konzentrieren. Das ist die gesamtheitliche Steuerung, die öffentliche Gesundheitsversorgung leisten sollte – besser, als monatelang in einer Warteschlange zu stehen.",
+   "Ich bin dagegen: Die Arztwahl ist eine persönliche Freiheit, und eine verpflichtende Erstuntersuchung entscheidet für die Patienten mit. Wer trägt die Verantwortung, wenn eine schlecht ausgestattete Stadtteilklinik die Diagnose verzögert? Ich würde die Gesundheit meiner Eltern nicht zum Versuchsobjekt machen.",
+   "Eine Umverteilung ist in Ordnung, aber zuerst muss Geld in die Ausstattung der Stadtteilkliniken und die Qualifikation der Ärzte investiert werden. Andernfalls ist bloßes Anordnen ohne Kapazitätsaufbau eine Schuldzuweisung, und die Patienten strömen am Ende doch wieder in die Großkliniken – vergeblich.",
+   "Mir ist egal, wo wir hingehen; ich bringe meine Eltern dorthin, wo es am nächsten und schnellsten ist. Ich wäre dankbar, wenn man mich nicht ständig herumlaufen und Formulare ausfüllen ließe; wie die Politik es auch regelt, ich passe mich an.",
+   "Das hängt von Details ab, die in dem Szenario nicht genannt sind; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 698,
+  "scene": "Eine KI-Beratungs-App behauptet, eine höhere Trefferquote als junge Ärzte zu haben und rund um die Uhr kostenlos Auskunft zu geben. Ein Patient nutzte sie für die Erstberatung, und eine Blinddarmentzündung wurde übersehen. Die öffentliche Meinung spaltet sich in die Lager „KI ermutigen, um die Hürden der Gesundheitsversorgung zu senken“ und „Ersatz von Menschen strikt untersagen“. Auf welcher Seite stehen Sie, und würden Sie sie eigenen Angehörigen erlauben? Wenn Bequemlichkeit und Sicherheit aufeinanderprallen – würden Sie die Gesundheit Ihrer Familie einem Bildschirm anvertrauen?",
+  "opts": [
+   "Dafür ermutigen: KI kann die Grundversorgung in entlegene, unterversorgte Regionen bringen; die Hürden zu senken hat mehr Nutzen als Schaden. Übersehene Diagnosen sind Einzelfälle, die man verbessern statt die Technik zu verbieten sollte – besser als dort gar keinen Arzt zu haben.",
+   "Strikt verbieten: Medizin betrifft Menschenleben, und eine undurchsichtige Algorithmus-Box kann die ärztliche Verantwortung nicht ersetzen; nur wenn ein Mensch mit seiner Unterschrift die Verantwortung übernimmt, zählt es. Ich wage es nicht, die Gesundheit meiner Familie auf die Wahrscheinlichkeit einer Maschine zu wetten.",
+   "Als Unterstützung zulassen, aber mit dem Vermerk „nur zur Orientierung“ versehen; die Nutzenden müssen über die Grenzen aufgeklärt werden und zustimmen. Die Entscheidung bleibt bei ihnen, nicht bei der Plattform; bei akuten Beschwerden ist der direkte Weg zur Notaufnahme am sichersten.",
+   "Ich würde es erst ausprobieren und sehen, ob es funktioniert; wenn es kleinere Beschwerden löst, spare ich mir die Anmeldung und Warteschlange, und wenn etwas wirklich nicht stimmt, gehe ich ins Krankenhaus. Ich urteile selbst – ich verkläre es nicht, verwerfe es aber auch nicht pauschal.",
+   "Das geht mich eigentlich nichts an; ich würde die Beteiligten das selbst entscheiden lassen."
+  ]
+ },
+ {
+  "id": 699,
+  "scene": "Ihrer schwangeren Ehefrau wird von der Schwangerenberatung ein „umfassendes High-End-Screening“ für achttausend Yuan nachdrücklich angeboten, das angeblich über hundert seltene Erkrankungen erkennen kann. Sie haben in der Literatur nachgelesen und festgestellt, dass die meisten Positionen für Schwangere mit geringem Risiko nur begrenzt aussagekräftig sind. Angesichts des Verkaufsgesprächs der Einrichtung und der Sorge Ihrer Frau – was tun Sie? Zwischen den Argumenten der Einrichtung und der Unruhe Ihrer Ehefrau: Wie treffen Sie als Ehemann die Entscheidung?",
+  "opts": [
+   "Wenn wir es uns leisten können, machen wir das umfassendste Screening; eine Untersuchung mehr bedeutet mehr Ruhe. Ich bin bereit, für die von der Einrichtung angebotenen Optionen für meine Familie zu zahlen – lieber einmal zu viel ausgegeben, als etwas zu übersehen und danach ein ungutes Gefühl zu behalten.",
+   "Überflüssige Untersuchungen ablehnen und nur das Notwendige nach klinischen Leitlinien machen lassen; sich nicht von kommerziellen Paketen gefangen nehmen zu lassen ist vernünftiger Konsum. Die achttausend Yuan für eine Wochenbetthilfe auszugeben ist sinnvoller als die Suche nach seltenen Erkrankungen.",
+   "Gesetze sollten informierte Einwilligung und Preistransparenz bei Schwangerschafts-Screening-Paketen regeln, damit die Aufsicht Einrichtungen daran hindert, aus Ängsten Profit zu schlagen, und nicht jede Familie sich allein mit Verkäufern auseinandersetzen muss.",
+   "Ich höre auf meine Frau: Wenn sie beunruhigt ist, macht sie es. Die innere Ruhe meiner Familie ist wichtiger als das gesparte Geld; ich entscheide nicht für sie, damit sie mir im Zweifel nicht vorwirft, mir sei nur das Geld wichtig.",
+   "Wenn ich mich enthalten könnte, würde ich es tun; die Art, wie diese Frage gestellt ist, drängt mir eine Haltung auf, die ich eigentlich nicht habe."
+  ]
+ },
+ {
+  "id": 700,
+  "scene": "Nach einem Schlaganfall benötigt Ihr Vater eine langfristige Rehabilitation; in öffentlichen Einrichtungen gibt es keine Plätze, private Rehabilitationszentren kosten über zehntausend im Monat. Ihre Geschwister streiten heftig darüber, ob die Wohnung verkauft werden sollte, um die Pflegekosten aufzubringen, und auch Sie stecken in einer Zwickmühle: Woher das Geld, wer begleitet ihn, wie bleibt seine Würde gewahrt? Wie regeln Sie diese Haushaltsrechnung? Geld, kindliche Pietät und langfristige Pflege – wie wollen Sie diese drei Konten führen, ohne es später zu bereuen?",
+  "opts": [
+   "Selbst wenn wir die Wohnung verkaufen, werden wir unseren Vater gut versorgen; kindliche Pflicht und Verantwortung stehen über der Immobilie. Geld kann man wieder ansparen, aber ein Angehöriger kann nicht warten; keine Wohnung ist so beruhigend wie der Vater, der noch da ist.",
+   "Die Familie sollte dies nicht allein tragen; wir sollten uns mit anderen Familien zusammenschließen und Druck auf die Regierung ausüben, um Langzeitpflege in die öffentliche Sozialversicherung aufzunehmen, statt sie auf die Kinder abzuwälzen. Eine einzelne Familie kann dieses bodenlose Loch nicht stopfen.",
+   "Vernünftig kalkulieren, die kostengünstigste Lösung mit dem besten Nutzen wählen, nicht blind glauben, dass teuer gleich gut ist; das Geld dort auszugeben, wo es am meisten wirkt, ist der ganzen Familie gegenüber fair. Blindes Geldausgeben dagegen ruiniert die eigenen Haushalte der Geschwister.",
+   "Die Verantwortung nach dem Finanzierungsanteil teilen: Wer mehr kann, zahlt mehr, wer weniger kann, zahlt weniger; mit einer marktüblichen Kostenaufteilung den Streit der Geschwister schlichten. Klare Abrechnungen untereinander führen sogar zu weniger Groll.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag würde ich vielleicht anders antworten."
+  ]
+ },
+ {
+  "id": 831,
+  "scene": "In einem regionalen Krankenhaus ist nur noch ein Intensivpflege-Bett frei, und zwei Patientinnen und Patienten benötigen es heute Abend: eine 34-jährige Person mit guter Aussicht auf Genesung und eine 78-jährige Person mit mehreren chronischen Erkrankungen. Die Krankenhausleitung arbeitet an einer dauerhaft geltenden Triage-Regel, damit nicht um drei Uhr nachts eine Pflegekraft spontan entscheidet. Manche Fachkräfte befürworten einen klinischen Score, manche eine Sortierung nach verbleibenden Lebensjahren, manche ein Losverfahren, und andere möchten die außerhalb des Krankenhauses vorhandenen Ressourcen der Patienten mitgewichten. Am Ende wird nur eine Regel übernommen.",
+  "opts": [
+   "Ich würde nach dem erwarteten Behandlungsergebnis sortieren: Dasselbe Bett demjenigen zu geben, der am wahrscheinlichsten die Station wieder verlässt, bringt mehr Leben, als es anderswo zu tun.",
+   "Ich würde unter den Patientinnen und Patienten, die die klinischen Kriterien erfüllen, losen: Ich möchte nicht, dass ein Ausschuss darüber entscheidet, wessen Lebenszeit mehr wert ist.",
+   "Ich würde von der Verwaltung eine verbindliche, feste Bewertungstabelle herausgeben lassen: Die Entscheidung der jeweils diensthabenden Person zu überlassen bedeutet, dass an verschiedenen Abenden unterschiedliche Antworten herauskommen.",
+   "Ich würde die Person mit weniger Ressourcen außerhalb des Krankenhauses stärker gewichten: Bei derselben Erkrankung muss ein unversicherter Patient viel mehr von dem, was er hat, hergeben als jemand mit Ersparnissen.",
+   "Ich würde das öffentliche Bett vollständig aus der Rangierung nehmen und die Angehörigen selbst die Verlegung in eine Privatklinik organisieren lassen: Eine öffentliche Station sollte nicht im Geschäft des Vergleichens von Menschen sein.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 855,
+  "scene": "Eine regionale Gesundheitsbehörde hat ein festes Budget und steht vor einer neuen Entscheidung: Ein kürzlich zugelassenes Krebsmedikament kann die mediane Überlebenszeit um fünf Monate verlängern, kostet aber pro Patient so viel wie das jährliche Präventionsbudget von 400 Einwohnern. Die Onkologische Gesellschaft dringt aus humanitären Gründen auf Erstattung, während die Hochschule für öffentliche Gesundheit argumentiert, dass dasselbe Geld in Screening und Impfungen investiert mehr Lebensjahre retten würde. Sie haben die entscheidende Stimme.",
+  "opts": [
+   "Ich würde das Medikament finanzieren: Ein konkreter Patient, der fünf Monate länger lebt, ist keine abstrakte Zahl, und ein System, das sichtbar Kranke im Stich lässt, verliert seine Legitimation.",
+   "Ich würde Screening- und Impfprogramme finanzieren: Die Rechnung der pro Geldeinheit geretteten Leben muss den Ausschlag geben, auch wenn dieser Austausch schmerzhaft ist.",
+   "Ich würde den Medikamentenpreis durch gemeinsame Beschaffung in der Region senken und das verbleibende Budget zwischen beiden aufteilen, und dabei akzeptieren, dass beide langsamer vorankommen.",
+   "Ich würde das Medikament erstatten, aber den onkologischen Gremien der einzelnen Krankenhäuser die fallweise Abwägung unter Berücksichtigung der örtlichen Ressourcen überlassen und die Entscheidung bei denjenigen belassen, die den Patienten am nächsten sind.",
+   "Mir ist das tatsächlich gleichgültig; es hat wenig Auswirkungen auf mein Leben."
+  ]
+ },
+ {
+  "id": 875,
+  "scene": "Ein Ministerium erörtert die Einführung eines zentralen Impfregisters, das die Impfaufzeichnungen aller Einwohner zusammenführt und über Apothekensysteme Personen markiert, die Routineimpfungen versäumt haben. Modelle zur Impfquote zeigen, dass die Rate versäumter Dosen um ein Drittel sinken könnte. Gegner finden, ein dauerhaftes Gesundheitsmerkmal des Staates für jeden Bürger mache Gesundheitsüberwachung zur Normalität; die Ärztekammer unterstützt das Vorhaben und weist darauf hin, dass Ausbrüche bereits mehr Todesfälle verursachen als das Register kosten könnte. Sie verfassen eine Kabinettsnotiz.",
+  "opts": [
+   "Ich würde das Register empfehlen: Vermeidbare Todesfälle sind konkret, während der Dammbruch der Überwachung eine Vermutung ist; die geretteten Leben sind dagegen jedes Jahr zählbar.",
+   "Ich würde dagegen raten: Ein dauerhaftes staatliches Merkmal am Körper jeder Bürgerin und jedes Bürgers überschreitet die Grenze, die nur Notstandsbefugnissen vorbehalten sein sollte; die Impfquote ließe sich auch durch Erinnerungssysteme verbessern.",
+   "Ich würde das Register empfehlen, aber die Einträge nach 24 Monaten in anonymisierte Aggregatdaten überführen, sodass die Markierung von Anfang an zeitlich begrenzt ist.",
+   "Ich würde eine Opt-out-Version empfehlen: Wer kein Formular einreicht, ist automatisch erfasst – ein Ausgleich zwischen Abdeckung und dem Recht auf Ablehnung.",
+   "Mir ist das tatsächlich gleichgültig; es hat wenig Auswirkungen auf mein Leben."
+  ]
+ },
+ {
+  "id": 909,
+  "scene": "Bei Ihrem Vater wurde eine beginnende chronische Erkrankung festgestellt; der Arzt schlägt zwei Wege vor: eine langfristige medikamentöse Kontrolle oder zunächst eine weniger belastende Lebensstil-Intervention mit dreimonatiger Beobachtung.",
+  "opts": [
+   "Ich würde zuerst Ernährung und Bewegung umstellen und beobachten; wenn man auf Medikamente verzichten kann, sollte man es tun – Nebenwirkungen sind immer eine Last.",
+   "Ich folge dem Arzt: Frühzeitig Medikamente zu nehmen und die Werte zu senken ist am sichersten; wenn man zu lange abwartet und sich der Zustand verschlechtert, wird es schwieriger.",
+   "Ich würde meinen Vater zur erneuten Beurteilung in ein zweites Krankenhaus bringen und erst nach einer zweiten Meinung entscheiden, statt mich auf die erste zu verlassen.",
+   "Ich würde die Familie zusammenbringen, gemeinsam Leitlinien nachschlagen und Vor- und Nachteile auflisten; die ganze Familie entscheidet gemeinsam, nicht eine Person allein.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 910,
+  "scene": "Die Stadtteilklinik hat ein „Hausarzt-Vertragsmodell“ eingeführt: Nach Vertragsschluss gibt es Hausbesuche zur Nachsorge und bevorzugte Überweisungen, doch die Plätze sind begrenzt und es gibt eine Warteschlange. In Ihrer Familie gibt es eine ältere Person mit eingeschränkter Mobilität.",
+  "opts": [
+   "Ich würde sofort in die Warteschlange gehen und den Vertrag abschließen; für die ältere Person ist das Hinausgehen schwer, und ein Arzt, der nach Hause kommt, bringt deutlich mehr Sicherheit.",
+   "Ich befürworte, dass die Stadtteilklinik die Plätze zuerst an pflegebedürftige und sehr alte Haushalte vergibt; nach Bedarf zu verteilen ist gerechter als nach dem Windhundverfahren.",
+   "Ich meine, man sollte mehr Hausärzte einstellen und die Platzzahl erhöhen, statt alle um einen begrenzten Kuchen konkurrieren zu lassen; die Wurzel des Problems liegt im Angebot.",
+   "Ich würde vorerst nicht unterschreiben; der Zustand der älteren Person ist noch stabil, also sollten die öffentlichen Ressourcen erst einmal den Dringenderen zugutekommen, und wir sehen später weiter.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 963,
+  "scene": "Dem Kreiskrankenhaus wurden in diesem Monat nur sechs Dosen eines knappen zielgerichteten Medikaments zugeteilt, und der Leistungskatalog der Krankenversicherung deckt nur eine Indikation ab. Die Apotheke erhält gleichzeitig zwei Anträge: eine lokale Ruhestandslehrkraft mit dreißig Dienstjahren, deren Angehörige sie zu jedem Termin begleiten, und einen jungen Arbeiter, der aus einer anderen Provinz hierher verlegt wurde und allein hier arbeitet. Bei beiden ist das Krankheitsstadium ähnlich, doch der Gentest des jungen Arbeiters deutet auf eine größere Wahrscheinlichkeit hin, von diesem Medikament zu profitieren; der Befund stammt aus einer anderen Einrichtung und muss überprüft werden.",
+  "opts": [
+   "Ich befürworte die Zuteilung nach der erwarteten Ansprechwahrscheinlichkeit: Das Medikament geht an die Person, bei der ein Wirkungseintritt wahrscheinlicher ist, und die Begründung wird in der Krankengeschichte vermerkt und einer Überprüfung unterzogen. Der Befund muss zwar geprüft werden, aber das dauert nur drei Tage, und das Behandlungsfenster der Patientin oder des Patienten kann nicht länger warten.",
+   "Ich plädiere für die Reihenfolge der Anträge: eine einfache und transparente Regel, die nicht nach Status, Wohnsitzregistrierung oder Testergebnis unterscheidet. Beide haben die Unterlagen gleichzeitig eingereicht; wer das frühere Datum hat, bekommt es zuerst, und das wird offen auf dem Wartezimmer-Bildschirm angezeigt.",
+   "Ich möchte durchsetzen, dass das Krankenhaus beide Fälle einem regionalen Ethikausschuss zur gemeinsamen Begutachtung vorlegt, statt dass die Apotheke allein entscheidet. Die Apotheke kann die Echtheit des Gentests nicht beurteilen; es ist angemessener, diese Verantwortung einer gemeinsamen Begutachtung zu übertragen.",
+   "Ich neige dazu, langjährig hier versicherte Einwohner zu bevorzugen; wer aus einer anderen Provinz zugezogen ist, sollte dort beantragen, wo er versichert ist, damit die Beiträge der Einheimischen etwas wert sind. Der lokale Versicherungsfonds wird von allen Beitragszahlern der Stadt gespeist, und es ist vertretbar, zuerst diejenigen zu sichern, die hier einzahlen.",
+   "Ich würde zuerst bei den beiden Pharmaunternehmen nachfragen, ob sie die Lücke durch kostenlose Medikamentenspenden schließen können, damit beide Behandlungen gesichert sind. Solche Hilfsprogramme haben in der Regel Antragsfristen, und wenn man die Unterlagen noch vor Monatsende einreicht, ist es machbar.",
+   "Ich kann dazu keine Position einnehmen; ich weiß nicht genug, um zu urteilen."
+  ]
+ },
+ {
+  "id": 994,
+  "scene": "Das Gesundheitszentrum Ihres Stadtteils plant die Einführung eines Hausarzt-Vertragsmodells, wobei jede Ärztin oder jeder Arzt für etwa zweitausend Einwohner zuständig wäre. Vertraglich gebundene Einwohner erhalten bevorzugte Termine und Hausbesuche zur Nachsorge chronischer Erkrankungen. Mehrere Allgemeinärzte sagen allerdings, ihre Sprechstunden seien bereits ausgelastet, die Vertragsgebühr betrage nur gut zehn Yuan im Monat, und zusätzlich müssten Nachsorgeformulare ausgefüllt werden, was die Motivation dämpfe; manche erwägen bereits, sich versetzen zu lassen.",
+  "opts": [
+   "Ich befürworte die Einführung: Bei chronischen Erkrankungen gibt es regelmäßige Nachsorge, und man muss für Rezepte nicht jedes Mal in die Großklinik – für ältere Menschen ist das eine große Erleichterung. Mein Vater hat Diabetes und steht jeden Monat einen halben Tag an, um seine Medikamente abzuholen; mit Vertrag ließe sich viel ersparen.",
+   "Ich plädiere dafür, zuerst die Vertragsgebühr zu erhöhen und die Zahl der Patienten pro Arzt zu begrenzen; wenn Ärzte nicht gehalten werden können, bringt der Vertrag keine Betreuung. Zweitausend Patienten auf einen Arzt: Selbst fünfzig Untersuchungen am Tag reichen nicht, und die Nachsorge findet nur nach Feierabend statt.",
+   "Ich neige dazu, die Verträge freiwillig zu lassen; wer nicht möchte, kann wie bisher die Sprechstunde aufsuchen, ohne die Gesundheitsgewohnheiten zwanghaft zu ändern. Ich bin es gewohnt, mein Krankenhaus selbst zu wählen; mit Vertrag müsste ich zusätzlich eine Überweisungsschleife durchlaufen.",
+   "Ich möchte private Anbieter in die Vertragsversorgung einbeziehen, damit Einwohner selbst vergleichen können, wo die Nachsorge schneller und näher ist. Die Klinik am Tor unserer Siedlung ist dreihundert Meter entfernt und für Nachsorgen praktischer als das Gesundheitszentrum.",
+   "Für mich ist das eine Scheinfrage; wenn es wirklich soweit käme, würde ich es auf ganz andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 1030,
+  "scene": "Die Intensivstation Ihres Regionalkrankenhauses ist das ganze Jahr über überbelegt; in der Grippesaison kamen auf drei freie Betten fünf infrage kommende Patienten. Der medizinische Ausschuss soll eine Regel im Voraus festlegen, damit nicht in jeder Nachtschicht die diensthabende Ärztin oder der diensthabende Arzt spontan entscheidet, wer ein Beatmungsgerät bekommt.",
+  "opts": [
+   "Ich würde „wer zuerst kommt, wird zuerst bedient“ festlegen. Keine im Voraus erstellte Regel ist gerechter als die Reihenfolge des Eintreffens; jedes Bewertungssystem schiebt jemanden ans Ende der Schlange, während der Zufall wenigstens keine Partei ergreift.",
+   "Ich würde nach Prognose-Score zuteilen, damit die begrenzten Betten möglichst vielen das Leben retten. Bei drei Betten und fünf Patienten bedeutet romantische Gerechtigkeit einen zusätzlichen Todesfall; die Zahlen sind hier die Moral.",
+   "Ich würde Pflegekräften und medizinischem Personal, die in Hochphasen der Ansteckung die Versorgung übernehmen, sowie ihren engen Angehörigen Vorrang geben. Wer das höchste Expositionsrisiko trägt, ans Ende der Warteschlange zu stellen, bedeutet, dass sich im nächsten Grippejahr niemand mehr in die erste Reihe stellt.",
+   "Ich würde eine gewichtete Verlosung anwenden: Ältere mit schlechter Prognose erhalten ein zusätzliches Los, Frontpersonal ebenfalls ein zusätzliches Los, und den Rest entscheidet die Wahrscheinlichkeit. Die Regel erkennt Unterschiede an, schließt aber keine Gruppe vollständig aus.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag würde ich vielleicht anders antworten."
+  ]
+ },
+ {
+  "id": 1060,
+  "scene": "In Ihrem Land suchen nur 9,5 Prozent der Menschen mit depressiven Störungen Hilfe; der Durchschnittspreis für psychologische Beratung liegt bei 400 Yuan pro Sitzung, und sie ist nicht im Leistungskatalog der Krankenversicherung enthalten. Die Gesundheitskommission schätzt, dass eine vollständige Aufnahme die jährlichen Ausgaben um etwa sechs Milliarden erhöhen würde, und befürchtet zugleich, dass das Angebot nicht mithält und die Qualität leidet.",
+  "opts": [
+   "Ich würde die volle Aufnahme in die Krankenversicherung befürworten. 400 Yuan pro Sitzung sind ein Sieb, das genau die Herausfiltert, die am wenigsten Geld und am größten Bedarf haben; eine Behandlungsrate von 9,5 Prozent heißt nicht, dass man nicht gehen will, sondern dass man es sich nicht leisten kann.",
+   "Ich würde die Selbstzahlung im Markt beibehalten. Die therapeutische Beziehung hängt stark von der Qualität der Fachkräfte ab; ein Zustrom von Erstattungen würde die Anbieterseite in eine Diplomfabrik verwandeln. Man sollte den vom Preis sortierten Markt zuerst reifen lassen.",
+   "Ich würde eine begrenzte Aufnahme befürworten: Erstattung bei schweren Depressionen und bipolarer Störung, begrenzt auf zwanzig Sitzungen pro Jahr. Die schwerstkranken Patienten zuerst in das Sicherheitsnetz aufnehmen und den Kreis erweitern, wenn das Angebot gewachsen ist.",
+   "Ich würde in großem Umfang nicht-klinische Berater ausbilden, deren Kosten ein Zehntel derer klinischer Psychologen betragen, und nur deren Leistungen erstatten. Die meisten Hilfesuchenden brauchen, dass man ihnen zuhört, keine Diagnose.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag würde ich vielleicht anders antworten."
+  ]
+ },
+ {
+  "id": 1083,
+  "scene": "Eine regionale Gesundheitsbehörde muss die Wartelisten für Kniegelenkersatzoperationen verkürzen; die Patienten warten derzeit durchschnittlich vierzehn Monate. Die Verwaltung schlägt drei Optionen vor: die Überkapazität zu einem Festpreis pro Operation an Privatkliniken auszulagern; in öffentlichen Krankenhäusern Abend- und Wochenendschichten mit Überstundenvergütung einzurichten; oder einen einheitlichen Überweisungspool zu schaffen, der strikt nach klinischer Dringlichkeit sortiert – wodurch manche Routinefälle hinter neue Krebs-Screenings rücken. Die Chirurgen sind gespalten, und Patientenverbände haben für jede Option Petitionen gesammelt.",
+  "opts": [
+   "Ich würde die Operationen an Privatkliniken vergeben. Vierzehn Monate Schmerz und Verlust der Beweglichkeit sind Kosten, die in keinem Budgetblatt auftauchen; eine Bezahlung pro Eingriff kauft sie sofort zurück. Das öffentliche System bleibt der Kern, der private Bereich ist nur ein Druckventil, kein Ersatz.",
+   "Ich würde die Abend- und Wochenendschichten finanzieren. Auslagerung bildet die Chirurgen von morgen anderswo aus und entzieht ohnehin unterbesetzten Stationen Personal; Überstundenvergütung hält Kapazität, Können und die Einrichtung selbst innerhalb des öffentlichen Systems, wo die Bevölkerung sie sehen und zur Verantwortung ziehen kann.",
+   "Ich würde den einheitlichen, nach Dringlichkeit geordneten Pool einrichten, auch wenn manche Routinefälle länger warten müssen. Gleiche Wartezeiten bei ungleichem Bedarf sind an sich schon ungerecht; eine strenge klinische Rangierung macht die Abwägung sichtbar und anfechtbar, statt sie im Geschrei am Empfangsschalter zu verstecken, wo zuerst kommt, wer am lautesten ist.",
+   "Ich würde Auslagerung und Überstunden ein Jahr lang parallel erproben und die Wartezeiten beider Wege monatlich veröffentlichen. Solange Patienten warten, sind zwei kleine Wetten besser als eine große; transparente Zahlen lassen alle erkennen, welches Druckventil die Liste wirklich geleert hat, bevor das Budget festgelegt wird.",
+   "Wenn ich mich enthalten könnte, würde ich es tun; die Art, wie diese Frage gestellt ist, drängt mir eine Haltung auf, die ich eigentlich nicht habe."
+  ]
+ },
+ {
+  "id": 1123,
+  "scene": "Der nationale Dienst für Organtransplantation berichtet, dass vier von zehn Familien im schwersten Moment ihres Lebens die Spende ablehnen, wenn sie gefragt werden, und dass die Wartelisten seit sechs Jahren ununterbrochen wachsen. Dem Parlament liegt ein Gesetzentwurf vor, der auf „mutmaßliche Einwilligung“ umstellen soll: Jede erwachsene Person gilt als Spenderin oder Spender, es sei denn, sie hat einen Widerspruch registriert; Angehörige werden weiterhin konsultiert, können aber einen registrierten Willen nicht mehr überstimmen. Transplantationschirurgen und Patientenorganisationen unterstützen den Entwurf und verweisen auf Länder, in denen die Spendenrate nach der Reform um ein Drittel stieg. Palliativmediziner und mehrere religiöse Gemeinschaften lehnen ihn ab: Zustimmung durch Schweigen sei keine Zustimmung, und trauernde Angehörige im denkbar schlechtesten Moment um die Genehmigung zur Organentnahme zu bitten, mache sie zu Türhütern.",
+  "opts": [
+   "Ich würde dafür stimmen. Die Voreinstellung ist das einzige Element dieses Systems, das noch nicht ausprobiert wurde; ein Register, das jederzeit den Austritt ermöglicht, hält den selbst geäußerten Willen fest und ist verlässlicher als das Raten der Angehörigen in der ersten Stunde der Trauer.",
+   "Ich würde dagegen stimmen. In einem Land, in dem die meisten Menschen das Formular nie gesehen haben, ist Schweigen keine Entscheidung; ein System, das „nicht eingetragen“ als „Zustimmung“ liest, wird Organe von Menschen entnehmen, die einfach noch nicht dazu gekommen sind, ihren Widerspruch einzutragen.",
+   "Ich würde die mutmaßliche Einwilligung nur unterstützen, wenn das Vetorecht der Angehörigen erhalten bleibt: Das Register trägt den Willen der betroffenen Person, und das letzte Wort behalten die Angehörigen – genau das hält dieses Gespräch zu einem Gespräch zwischen Menschen.",
+   "Ich würde die mutmaßliche Einwilligung durch eine „verpflichtende Wahl“ ersetzen: Jede erwachsene Person muss bei einer alltäglichen Gelegenheit, etwa bei der Verlängerung des Führerscheins oder der Steuererklärung, die Frage beantworten, und vor der Antwort wird kein Standardwert eingetragen.",
+   "Ich kann dazu keine Position einnehmen; ich weiß nicht genug, um zu urteilen."
+  ]
+ },
+ {
+  "id": 1150,
+  "scene": "Das Organspendensystem steht vor einer Wahl. Derzeit gilt die ausdrückliche Einwilligung: Der Anteil registrierter Spenderinnen und Spender beträgt 24 Prozent der erwachsenen Bevölkerung, und etwa acht Prozent der Menschen auf der Warteliste scheiden jedes Jahr aus, weil kein passendes Organ verfügbar ist. Der Vorschlag sieht mutmaßliche Einwilligung vor: Spende gilt, solange die betroffene Person oder die Angehörigen nicht ausdrücklich widersprechen; die Angehörigen behalten ein endgültiges Vetorecht. Regionen mit ähnlichen Systemen berichten, dass die Zustimmungsquote nach den Registern auf über neunzig Prozent gestiegen ist, während die tatsächliche Entnahmequote deutlich geringer zugelegt hat – zwischen zehn und zwanzig Prozent –, einer der Gründe sind Ablehnungen durch Angehörige. Die Einwände kommen aus zwei Richtungen: Zum einen sei Schweigen keine Zustimmung, und die Auslegung von Nicht-Äußerung als Erlaubnis untergrabe das Prinzip der informierten Einwilligung; zum anderen bestehe die Sorge, dass in der Intensivbehandlung die Einstufung als „potenzielle Spenderin oder potenzieller Spender“ die Intensität der Wiederbelebungsbemühungen beeinflussen könnte.",
+  "opts": [
+   "Ich würde auf mutmaßliche Einwilligung umstellen. Acht Prozent, die jedes Jahr von der Warteliste verschwinden, sind Leben, die gerettet werden könnten; dass die Angehörigen das Vetorecht behalten, sichert bereits die wichtigste Hürde, und Schweigen sollte nicht als Ablehnung gelten.",
+   "Ich würde die ausdrückliche Einwilligung beibehalten. Schweigen ist Schweigen; es als Erlaubnis zu deuten nagt nach und nach an den Grundlagen der informierten Einwilligung. Was wirklich nottut, ist das Registrierungsverfahren einfacher und selbstverständlicher zu machen, nicht die Voreinstellung zu ändern.",
+   "Ich würde die Annahme durch eine verpflichtende Wahl ersetzen: Bei der Ausstellung von Ausweisdokumenten, Führerscheinen und der jährlichen Vorsorgeuntersuchung muss einmal geantwortet werden „spenden oder nicht“; ohne Antwort wird das Verfahren nicht abgeschlossen, sodass die Einwilligung stets ausdrücklich geäußert wird.",
+   "Ich würde zuerst das Angebot vergrößern, bevor ich die Voreinstellung ändere: Lebendspenden und Spenden nach Kreislaufstillstand fördern, den Durchsatz der Transplantationszentren steigern, die Wartezeiten senken und dann erst bewerten, ob die Voreinstellungsregel überhaupt angetastet werden muss.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag würde ich vielleicht anders antworten."
+  ]
+ },
+ {
+  "id": 1190,
+  "scene": "Ein zweckgebundener Topf des öffentlichen Krankenversicherungsfonds hat in diesem Jahr noch eine Zuteilung übrig: Entweder wird eine einmalige Gentherapie für vierzig Kinder mit einer seltenen Erbkrankheit bezahlt – etwa zwei Millionen je Kind, wonach die meisten von lebenslanger Medikation befreit wären –, oder die Dialyse-Versorgung wird von derzeit sechzig Prozent der Patientinnen und Patienten auf alle ausgeweitet, was etwa zweitausenddreihundert Menschen zusätzlich erreicht. Die gesundheitsökonomische Bewertung beziffert die Kosten pro gewonnenem qualitätsbereinigtem Lebensjahr bei der Gentherapie auf etwa das Elffache der Dialyse. Die Eltern der Kinder sagten in der Anhörung, sie hätten bereits vier Jahre gewartet.",
+  "opts": [
+   "Ich würde das Geld in die Gentherapie geben. Vierzig einmalig geheilte Kinder gegen zweitausenddreihundert Menschen an der Dialyse: Erstere kaufen ein ganzes Leben, Letztere kaufen den Erhalt; wenn der Fonds immer nur nach dem günstigsten qualitätsbereinigten Lebensjahr verteilt, wird niemals eine einmalige Therapie übernommen werden.",
+   "Ich würde das Geld in die Dialyse geben. Zweitausenddreihundert Menschen sind eine Größenordnung, die man wochenweise planen kann, während eine für vierzig begonnene Therapie nicht unterbrochen werden darf; wird das Geld im nächsten Jahr nicht verlängert, erleben diese vierzig Familien eine zweite Verzweiflung. Die Verteilung nach Kosten-Nutzen ist zwar kühl, erreicht aber die meisten Menschen.",
+   "Ich würde mit dem Hersteller eine erfolgsabhängige Bezahlung aushandeln: dreißig Prozent im Voraus, die Restzahlung nach zwei Jahren nach dem tatsächlichen Anteil derer, die ihre Medikation beenden konnten, und den Fonds über Jahre hinweg übertragbar machen. Nur wenn man die einmalige Großausgabe in ergebnisgekoppelte Raten umwandelt, können beide Patientengruppen abgedeckt werden.",
+   "Ich würde die Entscheidung nicht von diesem einen Betrag abhängig machen, sondern von einem veröffentlichten Prioritätenregelwerk: Ein unabhängiger Ausschuss sortiert nach Schwere der Erkrankung, verfügbaren Alternativbehandlungen und Alter der Patienten, veröffentlicht jährlich Liste und Begründung und erlaubt Widerspruch. Wenn die Regel vor dem Einzelfall existiert, wissen die Eltern wenigstens, in welcher Schlange sie stehen.",
+   "Ich kann dazu keine Position einnehmen; ich weiß nicht genug, um zu urteilen."
+  ]
+ },
+ {
+  "id": 1208,
+  "scene": "Die staatliche Krankenversicherung deckt derzeit keine In-vitro-Fertilisation; ein Zyklus kostet etwa ein Jahresdurchschnittseinkommen. Ein Gesetzentwurf sieht vor, drei Zyklen für Ehepaare mit diagnostizierter Unfruchtbarkeit zu übernehmen, geschätzt 0,2 Prozent des Versicherungsbudgets; das versicherungsmathematische Büro rechnet langfristig mit einem Anstieg der Geburtenrate um 1,5 Prozent bei den erfassten Gruppen. Gegner weisen darauf hin, dass dasselbe Budget 40.000 Schwangerschaftsvorsorge-Pakete finanzieren oder die Wartezeit für Kataraktoperationen halbieren könnte; Befürworter argumentieren, die Ausschlussregel treffe einkommensschwache Ehepaare am härtesten – sie beziehen derzeit auf eigenes Risiko günstige Medikamente aus dem Ausland.",
+  "opts": [
+   "Ich würde die Zyklen in die Versorgung aufnehmen. Im gesamten System gibt es keine Behandlung, bei der die Ergebnisse so nach Einkommen sortiert werden wie bei der Fruchtbarkeitsbehandlung: Wohlhabende Ehepaare kaufen sie direkt, knapp bei Kasse befindliche verschulden sich dafür. Genau diese Sortierung soll die Versicherung verhindern.",
+   "Ich würde das Budget in die Katarakt-Warteschlange umlenken. Drei Zyklen helfen manchen Ehepaaren, ein Kind zu bekommen; halbierte Wartezeiten schenken Zehntausenden noch in diesem Jahr das Sehvermögen zurück. Bei festem Budget geht die Maßnahme vor, die mehr Menschen erreicht.",
+   "Ich würde nur einen Zyklus übernehmen und den zweiten und dritten nach Einkommen prüfen. Ein Zyklus deckt bereits einen großen Teil der Erfolgskurve ab; die volle Übernahme von drei Zyklen konzentriert das Budget auf eine kleine Gruppe, und ein Mischdesign bewahrt sowohl den Gleichheitsgewinn als auch die Breitenwirkung.",
+   "Ich würde es aus der öffentlichen Versicherung ausschließen und stattdessen den Privatmarkt regulieren: Preisobergrenzen für importierte Medikamente und Pflicht zur Offenlegung der Finanzierungsbedingungen durch die Kliniken. Der Staat sollte die Fortpflanzung nicht rationieren, aber auch nicht mit den Beiträgen aller einen Blankoscheck für Kliniken ausstellen.",
+   "Das geht mich eigentlich nichts an; ich würde die Beteiligten das selbst entscheiden lassen."
+  ]
+ },
+ {
+  "id": 1238,
+  "scene": "Die durchschnittliche Wartezeit für eine Magnetresonanztomographie in öffentlichen Krankenhäusern beträgt vierzehn Wochen. Eine private Klinikkette schlägt vor, zwei Scanner in öffentlichen Krankenhäusern aufzustellen, eine Untersuchung für 300 Yuan innerhalb von sieben Tagen anzubieten und 15 Prozent der Einnahmen an das Krankenhaus abzuführen; Radiologen dürften diese Selbstzahler-Aufnahmen außerhalb ihrer Arbeitszeit befunden. Das beratende Gremium des Gesundheitsministeriums weist darauf hin, dass in zwei Regionen, die solche Regelungen erlaubten, die mediane öffentliche Wartezeit innerhalb von drei Jahren von elf auf neunzehn Wochen stieg.",
+  "opts": [
+   "Ich würde den Vorschlag ablehnen. Dieselben Ärzte, dieselben Geräte und dasselbe Gebäude können nicht zwei Warteschlangen bedienen, ohne dass eine langsamer wird; das Beratungsgremium hat bereits gemessen, welche es ist – die mediane öffentliche Wartezeit hat sich fast verdoppelt.",
+   "Ich würde es erlauben und die 15 Prozent zweckgebunden für zusätzliche öffentliche Scan-Termine am Wochenende verwenden, wobei der Vertrag festlegt, wie viele Stunden hinzukommen. Wer Schmerzen hat und 300 Yuan bezahlen kann, sollte es tun dürfen; und diese Einnahmen sind nur dann etwas wert, wenn sie Zeitfenster kaufen, die es sonst nicht gäbe.",
+   "Ich würde es nur unter einer Bedingung erlauben: Die gesamte Kapazität beider Geräte wird zusammengelegt und über eine einzige, nach medizinischer Notlage sortierte Warteliste gesteuert; die Zahlung darf nur Zeitfenster erkaufen, die die öffentliche Liste bereits abgelehnt hat. Zwei Listen nebeneinander sind genau das, was in jenen beiden Regionen zu diesen Zahlen geführt hat.",
+   "Ich würde den Weg über private Anbieter ganz vermeiden und zwei öffentliche Scanner direkt kaufen, finanziert durch eine Anleihe mit achtjähriger Laufzeit. Bei realistischer Auslastung amortisiert ein Scanner bei 300 Yuan pro Untersuchung in etwa vier Jahren; und der Staat kann zu einem niedrigeren Zinssatz borgen als den Kapitalkosten, die in dem Preis enthalten sind, den die Kette den Patienten berechnet.",
+   "Für mich ist das eine Scheinfrage; wenn es wirklich soweit käme, würde ich es auf ganz andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 1279,
+  "scene": "Ein Medikament zur Behandlung einer seltenen Stoffwechselerkrankung ist für vierhundert Patientinnen und Patienten geeignet und kostet 300.000 Yuan pro Person und Jahr. Der Versicherer hat die Erstattung zwei Jahre in Folge abgelehnt; drei Patienten sind deshalb ins Ausland gezogen. Der Hersteller sagt, dieser Preis finanziere die Entwicklungspipeline für zwei weitere Kandidaten. Ein benachbartes Land ähnlicher Größe hat gemeinsam mit zwei anderen Staaten eingekauft und einen Preis von vierzig Prozent ausgehandelt.",
+  "opts": [
+   "Ich würde die Kosten aus allgemeinen Steuern tragen und die klinischen Ergebnisse jährlich prüfen. Vierhundert Patienten sind eine Zahl, die ein Gesundheitssystem beim Namen nennen kann; eine Ablehnung, die drei Menschen ins Ausland gezwungen hat, hat bereits mehr Unheil angerichtet als das Medikament gekostet hätte.",
+   "Ich würde die Ablehnung aufrechterhalten und denselben Betrag in Forschungsförderung für diese ganze Krankheitsklasse stecken. Dreißig Millionen pro Jahr finanzieren zehn Jahre Medikamente für vierhundert Menschen oder ein Dutzend Labore, die den Mechanismus erforschen; von diesen beiden bleibt nur eines nach zehn Jahren noch übrig.",
+   "Ich würde die Aufnahme an den Behandlungserfolg knüpfen: Zahlung nur, solange die Werte im vorgegebenen Bereich bleiben, und Rückerstattung, wenn nicht. Wenn das Medikament wirklich wirkt, ist das ein Preis, den der Hersteller akzeptieren kann; es führt die Debatte zurück zum Medikament selbst, nicht zu einer Zeile im Budget.",
+   "Ich würde vor jeder Entscheidung zunächst eine gemeinsame Beschaffung mit den Nachbarländern anstreben. Ein Land dieser Größe kann gegenüber dem Hersteller allein keinen Preis setzen; drei gemeinsam schon, und vierzig Prozent sind genau die Zahl, die aus einer Ablehnung eine Übernahme macht.",
+   "Ich bin mir bei beiden Seiten unsicher und möchte mehr hören, bevor ich mich entscheide."
+  ]
+ },
+ {
+  "id": 1280,
+  "scene": "Die mediane Wartezeit für einen Hüftgelenkersatz beträgt bereits vierzehn Monate. Ein Vorschlag erlaubt Ärzten in öffentlichen Krankenhäusern, außerhalb ihrer bezahlten Arbeitszeit Selbstzahler in öffentlichen Operationssälen zu behandeln und 25 Prozent des Honorars an das Krankenhaus abzuführen. Die Gewerkschaft meint, dieselben Ärzte würden entsprechend weniger für die öffentliche Liste arbeiten; das Gesundheitsministerium weist darauf hin, dass im vergangenen Jahr 30 Prozent der Orthopäden in Privatkliniken gewechselt sind.",
+  "opts": [
+   "Ich würde es erlauben und die 25 Prozent zweckgebunden für öffentliche OP-Zeiten verwenden. Dreißig Prozent der Orthopäden sind bereits gegangen; eine Regel, die die verbleibenden siebzig Prozent im Gebäude hält, ist mehr wert als eine, die sich auf dem Papier besser ausnimmt.",
+   "Ich würde es verbieten und die Wartelisten zu einer einzigen, strikt nach klinischem Bedarf geordneten Liste zusammenführen, die wöchentlich veröffentlicht wird. Eine zweite Schlange im selben Flur ist genau die Art, wie aus „vierzehn Monate warten“ ein Warten wird, das davon abhängt, wie viel man bezahlen kann.",
+   "Ich würde private Praxis nur in getrennten Einrichtungen erlauben, nicht in öffentlichen Operationssälen. Das Knappe sind nicht die zusätzlichen Arbeitsstunden der Chirurgen, sondern Operationssaal und Recovery-Bett – und beides wurde aus öffentlichen Mitteln bezahlt.",
+   "Ich würde es mit einer Obergrenze von 10 Prozent für den Anteil der privat verkauften OP-Zeiten erlauben, mit monatlicher Meldung. Eine Grenze macht eine uferlose Regelung messbar; ohne sie sieht das erste Jahr unproblematisch aus, und im vierten Jahr ist der Flur in zwei Etagen geteilt.",
+   "Ich habe bei diesem Ergebnis kein persönliches Interesse; jede Variante wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1321,
+  "scene": "In einer Region hat der Krankenversicherungsfonds einen Jahresüberschuss von etwa 300 Millionen Yuan. Der Träger plant, ein genetisches Screening für eine seltene Erkrankung in die Erstattung aufzunehmen: ein Test kostet 4.000 Yuan, voraussichtlich werden 20.000 Menschen erfasst und rund 160 Frühfälle entdeckt, aber etwa 12 Prozent der Ergebnisse wären falsch-positiv, was zusätzliche Kontrolluntersuchungen und Ängste mit sich bringt. Das Screening erfordert drei Blutentnahmen und die Überprüfung durch zwei unabhängige Labore; wird das Ergebnis in die Akte aufgenommen, könnte es künftige Versicherungsabschlüsse beeinflussen. Bei Aufnahme müssten 8 Prozent des Budgets aus der bestehenden Bezuschussung chronischer Medikamente freigemacht werden; bei Ablehnung könnte der Überschuss in den Ausbau von Stadtteil-Pflegestationen fließen. Würden Sie die Aufnahme des Screenings in den Erstattungskatalog unterstützen?",
+  "opts": [
+   "Ich würde die Aufnahme in die Erstattung unterstützen, weil bei 20.000 Menschen rund 160 zusätzliche Frühfälle gefunden werden und auch einkommensschwache Familien davon profitieren können; die frei gemachten 8 Prozent bei den chronischen Medikamenten ließen sich über die gestufte Versorgung nach und nach ausgleichen.",
+   "Ich würde die Kosten von den Familien selbst tragen lassen und die Versicherung auf die Grundversorgung beschränken, denn ein Test für 4.000 Yuan, den der Fonds vollständig bezahlt, würde 8 Prozent der Ausgaben für chronische Medikamente verdrängen; Selbstzahler können nach Einkommen frei entscheiden.",
+   "Ich würde zunächst ein einjähriges Pilotprojekt einrichten und falsch-positive Befunde sowie Kontrollkosten auf einer einheitlichen Datenplattform verfolgen; erst bei Zielerreichung würde ich es in den Katalog aufnehmen. So wird der Überschuss von 300 Millionen nicht verschwendet, aber die Chance auf Früherkennung nicht aufgegeben.",
+   "Ich würde die Entscheidung den Versicherten selbst durch eine Abstimmung überlassen, statt eine einheitliche Aufnahme zu verfügen, weil genetische Informationen sensibel sind, die Angst vor 12 Prozent falsch-positiven Befunden von jeder Person selbst abgewogen werden sollte und auch die Frage des Ausbaus von Pflegestationen von den Einwohnern entschieden werden sollte.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 1351,
+  "scene": "Eine Region plant, die Behandlungs-, Labor- und Medikationsdaten öffentlicher und privater Krankenhäuser in einer einheitlichen Plattform zusammenzuführen, sodass Ärzte bei der Konsultation die Krankengeschichte der letzten fünf Jahre direkt abrufen können, ohne jedes Mal eine Einwilligung einzuholen. Die Aufsichtsbehörde schätzt, dass dadurch doppelte Untersuchungen um etwa zwölf Prozent reduziert und jedes Jahr mehrere hundert Millionen eingespart werden könnten; auch im Notfall ließen sich Allergien schneller feststellen. Doch ein einziger Systemfehler könnte die Gesundheitsdaten von Millionen Menschen preisgeben. Der Plan verlangt die Wahl zwischen „standardmäßiger Teilnahme mit Widerspruchsmöglichkeit“ und „separater Genehmigung für jeden einzelnen Abruf“. Welche Regelung würden Sie befürworten?",
+  "opts": [
+   "Ich würde die standardmäßige Teilnahme unterstützen, weil im Notfall die Allergiegeschichte in Sekunden verfügbar ist und weniger doppelte Untersuchungen auch die Selbstzahlungen der Patienten senken.",
+   "Ich würde auf einer separaten Genehmigung für jeden Abruf bestehen, weil einmal preisgegebene Gesundheitsdaten nicht zurückgeholt werden können und die Menschen erst ruhe finden, wenn sie selbst den Schalter in der Hand halten.",
+   "Ich würde die standardmäßige Teilnahme befürworten, aber fordern, dass jeder Abruf protokolliert wird und Verstöße tatsächlich Konsequenzen haben, damit die Einsparungen und ein beherrschbares Risiko gleichzeitig möglich sind.",
+   "Ich würde dies den Verträgen zwischen Krankenhäusern und Patienten überlassen, ohne dass der Staat eine einheitliche Plattform baut, weil die Sicherheitsstandards verschiedener Anbieter vom Markt geprüft werden sollten.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 1407,
+  "scene": "Ein öffentlich finanziertes Gesundheitssystem entscheidet darüber, ob es eine neue Gentherapie für eine seltene Erkrankung erstatten will. Die Behandlung kann einer kleinen Zahl von Patienten mehrere Jahre Leben schenken, aber ihr Preis würde ausreichen, um die Routineoperationen und die Langzeitpflege von Hunderten von Menschen auf der Warteschlange zu bezahlen. Manche Kliniker meinen, das System sollte vorrangig die Behandlungen mit dem größten Gesundheitsgewinn pro Geldeinheit finanzieren; Patientenverbände sagen, Menschen mit seltenen Erkrankungen dürften nicht durch den Preis von der Versorgung ausgeschlossen werden. Der Ausschuss muss seine Regel festlegen.",
+  "opts": [
+   "Ich würde die Erstattung befürworten, weil die zusätzlichen Jahre für Patientinnen und Patienten mit seltenen Erkrankungen sehr real sind und ein öffentliches Gesundheitssystem diese Menschen nicht allein deshalb von der Behandlung ausschließen sollte, weil ihre Erkrankung selten ist.",
+   "Ich würde zu diesem Preis nicht erstatten, denn mit demselben Budget könnten Hunderte von Patienten die übliche Versorgung erhalten, und ein Gesundheitssystem muss offenlegen, welche Behandlungen es an anderer Stelle aufgibt, wenn es das Geld hier ausgibt.",
+   "Ich würde die Aufnahme nur nach einer Preissenkung oder Kostenbeteiligung des Herstellers befürworten, denn die Therapie hat ihren Wert, aber die Erstattung zum aktuellen Preis würde zu viele andere Behandlungen verdrängen; nur eine ausgehandelte Kostenteilung kann beiden Seiten gerecht werden.",
+   "Ich würde die Entscheidung einem unabhängigen Bewertungsgremium übertragen, das sowohl den Nutzen für die Patientin oder den Patienten als auch die Kosten für andere Patienten abwägt, weil der Ausschuss nicht unter dem Druck des Einzelfalls ad hoc entscheiden sollte und feste Regeln für alle Krankheitsarten fair sind.",
+   "Das geht mich eigentlich nichts an; ich würde die Beteiligten das selbst entscheiden lassen."
+  ]
+ },
+ {
+  "id": 1420,
+  "scene": "Ein Krankenhaus hat nur noch einen Intensivpflegeplatz, und zwei Patientinnen und Patienten könnten davon profitieren: eine ältere Person mit mehreren chronischen Erkrankungen und eine jüngere Person mit guter kurzfristiger Prognose, deren Behandlung jedoch teuer ist. Die Ärzte müssen entscheiden, wen sie aufnehmen. Das Krankenhaus hat eine Regel, die nach der Überlebenswahrscheinlichkeit sortiert, aber die Angehörigen finden, Alter und Lebensqualität sollten ebenfalls zählen; der Fall hat öffentliche Aufmerksamkeit erregt.",
+  "opts": [
+   "Ich würde nach der Prognoseregel die jüngere Patientin oder den jüngeren Patienten aufnehmen, weil ein im Voraus festgelegtes klinisches Kriterium gerechter ist als eine spontane Beurteilung, die davon abhängt, wer überzeugender argumentiert; das stelle ich bei meiner Entscheidung an die erste Stelle.",
+   "Ich würde Lebensqualität und den eigenen Wunsch der älteren Patientin oder des älteren Patienten mit abwägen, weil eine rein zahlenmäßige Prognose übersieht, was ein langes Leben mit Krankheit für die betroffene Person bedeutet, und ihre Sicht Gewicht haben sollte.",
+   "Ich würde die jüngere Person aufnehmen und zugleich verlangen, dass das Krankenhaus seine Vorgehensweise bei solchen Entscheidungen offenlegt, weil die Regel zwar vernünftig sein mag, Vertrauen aber davon abhängt, dass die Angehörigen die Begründung sehen können, nicht nur das Ergebnis.",
+   "Ich würde die Wahl den behandelnden Ärzten statt einer Formel überlassen, weil sie beide Patienten und die Details kennen, die eine Checkliste nicht erfassen kann, und eine so schwerwiegende Entscheidung Verantwortung durch eine Person erfordert.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag würde ich vielleicht anders antworten."
+  ]
+ },
+ {
+  "id": 1421,
+  "scene": "Eine Gesundheitsbehörde entscheidet, ob die Impfung gegen eine häufige Infektionskrankheit für alle Schulpflichtigen verpflichtend gemacht werden soll, mit Ausnahmen nur aus medizinischen Gründen. Befürworter weisen darauf hin, dass eine hohe Impfquote nötig ist, um Säuglinge zu schützen, die nicht geimpft werden können. Einige Eltern sind dagegen und sagen, der Staat sollte von Kindern keinen medizinischen Eingriff verlangen; Überzeugung sei besser als Zwang. Die Behörde muss zwischen dem Schutz der vielen und der körperlichen Autonomie abwägen.",
+  "opts": [
+   "Ich würde die Impfpflicht mit ausschließlich medizinischen Ausnahmen befürworten, weil sich die Krankheit über Ungeimpfte ausbreitet und die Säuglinge, die nicht geimpft werden können, auf die Immunität anderer angewiesen sind, um sicher zu sein; wegen dieser Entscheidung würde ich mich niemandem gegenüber im Schuld fühlen.",
+   "Ich würde die Impfung freiwillig lassen und eine Informationskampagne durchführen, weil der Staat, der von Kindern einen medizinischen Eingriff verlangt, eine Grenze überschreitet; Vertrauen lässt sich besser durch Erklären als durch Anordnen aufbauen. Nach allem Abwägen neige ich der hier genannten Seite zu.",
+   "Ich würde die Impfung für den Schulbesuch verlangen, aber nach einer Beratung auch nicht-medizinische Ausnahmen zulassen, weil Schulen gemeinsame Räume sind, in denen die Entscheidungen der einen die anderen beeinflussen, während sich eine kleine Zahl gewissensbasierter Einwände durchaus berücksichtigen lässt.",
+   "Ich würde die Entscheidung jeder Familie überlassen und mich darauf konzentrieren, den Impfstoff leicht verfügbar zu machen, weil die Eltern die Verantwortung für die Gesundheit ihrer Kinder tragen und das Beseitigen praktischer Hürden wirksamer ist als ein Zwang, der Widerstand hervorruft.",
+   "Ehrlich gesagt vertreten keine dieser Aussagen meine Position; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 1483,
+  "scene": "Ein Transplantationssystem entscheidet, wie gespendete Organe unter Patientinnen und Patienten mit terminalen Erkrankungen verteilt werden sollen. Ein Vorschlag sortiert nach medizinischer Dringlichkeit, ein anderer gewichtet die Wartezeit. Wer die Dringlichkeit bevorzugt, sagt, das rette die meisten Leben; wer die Wartezeit betont, sagt, die am schwersten Erkrankten seien nicht die einzigen mit einem Anspruch. Der Ausschuss muss entscheiden. Beide Seiten wollen knappe Organe gerecht verwenden; strittig ist, was gerechter ist: die meisten Leben retten oder nach der Wartezeit sortieren.",
+  "opts": [
+   "Ich würde nach medizinischer Dringlichkeit sortieren, weil ein knappes Organ dann, wenn man es demjenigen gibt, der ohne es am wahrscheinlichsten stirbt, den größten Nutzen aus jeder Transplantation zieht. Dieser Punkt wiegt bei meiner Abwägung schwer.",
+   "Ich würde die Wartezeit mitgewichten, weil Menschen, die viele Jahre gewartet haben, ebenfalls einen schweren Preis zahlen und ein System, das nur auf Dringlichkeit schaut, sie über lange Zeit übersehen könnte. Was mir wichtiger ist, ist die Auswirkung auf den Alltag.",
+   "Ich würde Dringlichkeit und Erfolgswahrscheinlichkeit verbinden, weil ein Organ dorthin gehört, wo es eine dauerhafte Wirkung entfalten kann, nicht nur zu dem Menschen mit dem höchsten unmittelbaren Risiko. Es ist keine leichte Wahl, aber ich befürworte diese Richtung eher.",
+   "Ich würde die Zuteilungsregeln veröffentlichen und Widersprüche zulassen, weil die Entscheidung darüber, wer ein Organ erhält, so folgenreich ist, dass ihre Grundlagen überprüfbar sein sollten. Diese Einschätzung ist vielleicht nicht perfekt, aber sie entspricht dem, was mir wichtig ist.",
+   "Ich kann dazu keine Position einnehmen; ich weiß nicht genug, um zu urteilen."
+  ]
+ }
+]

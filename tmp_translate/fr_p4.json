@@ -1,0 +1,124 @@
+[
+ {
+  "id": 875,
+  "scene": "Un ministère de la Santé débat de la création d'un registre centralisé de vaccination, qui regrouperait les dossiers d'immunisation de tous les habitants et signalerait, via les pharmacies, les personnes en retard pour leurs vaccins courants. Les modèles de couverture montrent que le taux de doses manquantes pourrait baisser d'un tiers. Les opposants estiment qu'un État qui applique une marque de santé à chaque citoyen banalise la surveillance sanitaire ; l'association médicale soutient le projet, faisant valoir que les épidémies font déjà plus de morts que le registre n'en pourrait coûter. Vous rédigez une note pour le Conseil des ministres.",
+  "opts": [
+   "Je recommanderais le registre : les décès évitables sont concrets, tandis que la pente glissante de la surveillance n'est qu'une hypothèse, alors que les vies sauvées sont comptables chaque année.",
+   "Je recommanderais de s'y opposer : une marque permanente apposée par l'État sur le corps de chaque citoyen franchit la ligne qui ne devrait appartenir qu'aux pouvoirs d'urgence ; la couverture vaccinale peut être améliorée par des systèmes de rappel.",
+   "Je recommanderais le registre, mais avec expiration des dossiers en données agrégées anonymes au bout de vingt-quatre mois, afin que la marque soit temporaire par conception.",
+   "Je recommanderais une version à inscription par défaut avec possibilité de se désinscrire : chacun est inscrit s'il ne dépose pas de formulaire, ce qui équilibre la couverture et le droit de refuser.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 909,
+  "scene": "Une maladie chronique à un stade précoce est diagnostiquée chez votre père ; le médecin propose deux options : un traitement médicamenteux au long cours, ou d'abord une intervention sur le mode de vie, moins invasive, avec observation pendant trois mois.",
+  "opts": [
+   "Je choisirais d'abord d'ajuster l'alimentation et l'activité physique, puis d'observer : si l'on peut éviter les médicaments, tant mieux, car les effets secondaires sont toujours un fardeau.",
+   "Je suivrais le médecin : commencer tôt le traitement pour stabiliser les indicateurs est le plus sûr ; retarder l'observation risquerait une aggravation plus difficile à gérer.",
+   "J'emmènerais mon père dans un second hôpital pour une nouvelle évaluation et je ne trancherais qu'après un deuxième avis, sans miser sur le premier.",
+   "Je réunirais la famille pour consulter les recommandations et dresser la liste des avantages et inconvénients, et nous déciderions ensemble, sans porter seul la responsabilité.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 910,
+  "scene": "L'hôpital de quartier lance un dispositif de « contrat avec un médecin de famille » : après inscription, les patients bénéficient de visites de suivi à domicile et d'un accès prioritaire à l'orientation vers des spécialistes, mais les places sont limitées et il faut faire la queue. Une personne âgée de votre famille a des difficultés à se déplacer.",
+  "opts": [
+   "J'irais tout de suite faire la queue pour m'inscrire : la personne âgée a du mal à sortir, et savoir qu'un médecin peut venir à domicile est bien rassurant.",
+   "Je soutiens que le centre réserve d'abord les places aux foyers avec une personne en situation de handicap ou très âgée ; classer selon le besoin est plus juste que le premier arrivé.",
+   "J'estime qu'il faut recruter davantage de médecins de famille pour augmenter le nombre de places, plutôt que de laisser chacun se battre pour un gâteau limité ; la racine du problème est dans l'offre.",
+   "Je ne m'inscrirais pas pour l'instant : l'état de la personne âgée est stable, je laisserais donc les ressources publiques aux cas plus urgents et je verrais plus tard si besoin.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 963,
+  "scene": "L'hôpital du comté n'a reçu que six flacons d'un médicament ciblé rare ce mois-ci, et la liste de l'assurance maladie ne couvre qu'une des indications. La pharmacie reçoit en même temps deux demandes : l'une concerne un instituteur retraité de la région, trente ans d'enseignement, accompagné par sa famille à chaque consultation ; l'autre un jeune ouvrier transféré d'une autre province, qui travaille ici seul. Le stade de la maladie est similaire chez les deux, mais le test génétique de l'ouvrier, réalisé dans un autre établissement et encore à vérifier, indique une plus forte probabilité de bénéficier de ce médicament.",
+  "opts": [
+   "Je soutiens une attribution selon la probabilité de bénéfice : donner le médicament à la personne la plus susceptible d'y répondre, en consignant le motif dans le dossier pour vérification. Le rapport doit être vérifié, mais cela ne prend que trois jours, et la fenêtre thérapeutique du patient ne peut attendre davantage.",
+   "Je préconise de suivre l'ordre des demandes : une règle simple et transparente, qui n'établit aucune distinction selon le statut, le domicile administratif ou les résultats d'analyse. Les deux dossiers ont été déposés en même temps ; la date la plus ancienne passe d'abord, et l'information est affichée publiquement sur l'écran de la salle d'attente.",
+   "Je voudrais que l'hôpital soumette les deux dossiers à un comité d'éthique régional pour un examen collectif, plutôt que de laisser la pharmacie décider seule. La pharmacie n'est pas en mesure de vérifier l'authenticité du rapport génétique ; une évaluation collégiale est mieux placée pour assumer cette responsabilité.",
+   "Je pencherais pour donner la priorité aux habitants affiliés depuis de nombreuses années ; la personne transférée d'une autre province devrait faire sa demande là où elle est assurée, afin que les cotisations locales servent à quelque chose. Le fonds local est alimenté par l'ensemble des affiliés de la ville, et privilégier ceux qui y cotisent est défendable.",
+   "Je demanderais d'abord aux deux laboratoires si un programme de dons de médicaments peut combler le manque, afin de prendre en charge les deux patients. Ces programmes ont généralement des fenêtres de candidature, et il est encore temps de déposer les dossiers avant la fin du mois.",
+   "Je ne peux vraiment pas prendre position sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 994,
+  "scene": "Le centre de santé communautaire de votre ville prévoit de lancer un dispositif de médecin de famille, avec environ deux mille habitants par médecin. Les habitants inscrits bénéficieraient d'un accès prioritaire aux rendez-vous et de visites de suivi à domicile pour les maladies chroniques. Mais plusieurs médecins généralistes indiquent que leur consultation est déjà saturée, que la rétribution d'inscription ne représente qu'une dizaine de yuan par mois, et qu'ils doivent en plus remplir des formulaires de suivi ; leur motivation est faible et certains envisagent déjà de partir.",
+  "opts": [
+   "Je soutiens le projet : un suivi régulier des maladies chroniques et la possibilité d'obtenir ses ordonnances sans aller à chaque fois au grand hôpital simplifient énormément la vie des personnes âgées. Mon père est diabétique et passe une matinée par mois à faire la queue pour ses médicaments ; l'inscription lui ferait gagner beaucoup de temps.",
+   "Je préconise d'abord d'augmenter la rétribution d'inscription et de plafonner le nombre de patients par médecin : si les médecins partent, une signature ne garantit aucun suivi. Deux mille patients pour un seul médecin, même cinquante consultations par jour ne suffisent pas, et le suivi se fait après les heures de travail.",
+   "Je préfère que l'inscription soit volontaire, ceux qui ne le souhaitent pas continuant à prendre rendez-vous en consultation, sans modifier de force les habitudes. Je suis habitué à choisir mon hôpital ; m'inscrire m'ajouterait une étape d'orientation.",
+   "J'aimerais ouvrir le dispositif aux cliniques privées, afin que les habitants comparent lequel assure un suivi plus rapide et plus proche. La clinique à l'entrée de notre résidence est à trois cents mètres, plus pratique pour le suivi que le centre communautaire.",
+   "J'ai l'impression que cette question est un faux choix ; si cela arrivait vraiment, je procéderais tout autrement."
+  ]
+ },
+ {
+  "id": 1030,
+  "scene": "L'unité de soins intensifs de votre hôpital régional est en surcapacité permanente ; pendant la saison grippale, trois lits libres accueillent cinq patients éligibles. Le comité médical doit fixer à l'avance une règle, afin que le médecin de garde n'ait pas à décider à chaque nuit qui sera placé sous respirateur.",
+  "opts": [
+   "J'établirais la règle du premier arrivé, premier servi. Aucune règle préétablie n'est plus juste que l'ordre d'arrivée : tout système de notation renvoie une partie des gens en fin de file, tandis que le hasard, au moins, ne choisit personne.",
+   "Je répartirais les lits selon le score pronostique, afin d'en sauver le plus grand nombre. Avec trois lits pour cinq patients, une équité « romantique » signifie une mort de plus ; ici, les chiffres sont l'éthique.",
+   "J'accorderais la priorité au personnel soignant qui assure les soins pendant les périodes de forte contagion et à ses proches parents. Mettre les personnes les plus exposées au risque tout au fond de la file ferait que, la saison grippale suivante, plus personne ne voudrait se tenir en première ligne.",
+   "J'utiliserais un tirage au sort pondéré : les personnes âgées au pronostic défavorable reçoivent un ticket supplémentaire, le personnel de première ligne un autre, et le reste est laissé au hasard. La règle reconnaît les différences sans exclure totalement aucune catégorie de personnes.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 1060,
+  "scene": "Dans votre pays, seuls 9,5 % des personnes atteintes de troubles dépressifs consultent, le prix moyen d'une séance de psychothérapie sur le marché est de 400 yuan et aucune prise en charge n'est prévue par l'assurance maladie. La commission de la santé estime qu'une couverture complète coûterait environ six milliards de yuan par an et craint que l'offre ne suive pas, entraînant une baisse de qualité.",
+  "opts": [
+   "Je l'intégrerais entièrement dans l'assurance maladie. Une séance à 400 yuan est un tamis qui écarte précisément ceux qui ont le moins d'argent et le plus besoin de soins ; un taux de consultation de 9,5 % ne traduit pas un refus, mais l'impossibilité de payer.",
+   "Je maintiendrais un système marchand à la charge du patient. La relation thérapeutique dépend étroitement de la qualité du praticien, et un afflux de remboursements transformerait l'offre en une fabrique de diplômes ; laissons d'abord mûrir le marché sélectionné par le prix.",
+   "Je proposerais une couverture limitée : remboursement de la dépression majeure et des troubles bipolaires, plafonné à vingt séances par an. Il s'agit d'accueillir d'abord les patients les plus graves dans le filet de protection, puis d'élargir quand l'offre se sera développée.",
+   "Je formerais à grande échelle des conseillers non cliniques, dont le coût est le dixième de celui des psychologues cliniciens, et l'assurance maladie ne rembourserait que leurs prestations. La plupart des personnes qui cherchent de l'aide ont besoin d'être écoutées, non diagnostiquées.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 1083,
+  "scene": "Un service de santé régional doit réduire les listes d'attente pour les opérations de remplacement du genou, où les patients attendent actuellement en moyenne quatorze mois. La direction propose trois solutions : externaliser le surplus vers des cliniques privées à un prix fixe par intervention ; créer des consultations en soirée et le week-end dans les hôpitaux publics, rémunérées en heures supplémentaires ; ou réorganiser l'ensemble en un guichet unique d'orientation classé strictement selon l'urgence clinique — ce qui placerait certains cas courants derrière les nouveaux dépistages du cancer. Les chirurgiens sont divisés, et les associations de patients ont recueilli des pétitions pour chaque option.",
+  "opts": [
+   "Je confierais les opérations aux cliniques privées. Quatorze mois de douleur et de perte de mobilité sont un coût qui n'apparaît sur aucun tableau budgétaire, et le paiement à l'acte permet de le racheter immédiatement ; le système public reste le pilier, le privé n'est qu'une soupape de décompression, pas un substitut.",
+   "Je financerais les consultations du soir et du week-end. L'externalisation formerait les chirurgiens de demain ailleurs et retirerait du personnel à des services déjà sous-effectifs ; payer les heures supplémentaires maintient la capacité, les compétences et l'institution elle-même à l'intérieur du système public, où le public peut les voir et en rendre des comptes.",
+   "Je mettrais en place un guichet unique classé par urgence, même si certains cas courants doivent attendre plus longtemps. Des temps d'attente égaux pour des besoins inégaux sont une injustice en soi ; un classement clinique strict rend l'arbitrage visible et susceptible de recours, au lieu de le noyer dans le vacarme de celui qui crie le plus fort au comptoir.",
+   "Je lancerais pendant un an un essai simultané de l'externalisation et des heures supplémentaires, en publiant chaque mois les données d'attente des deux filières. Quand des patients attendent, deux petits paris valent mieux qu'un gros ; des chiffres transparents permettront à chacun de voir quelle soupape a réellement vidé la liste avant de décider où va le budget.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble vouloir m'attribuer une position."
+  ]
+ },
+ {
+  "id": 1123,
+  "scene": "Le service national des transplantations rapporte que, interrogées au moment le plus difficile de leur vie, quatre familles sur dix refusent le don d'organes, et que les listes d'attente augmentent depuis six années consécutives. Le Parlement examine un projet de loi qui instaurerait le « consentement présumé » : chaque adulte serait donneur par défaut, sauf s'il a enregistré une opposition ; la famille serait toujours consultée, mais ne pourrait plus infirmer une volonté enregistrée. Les chirurgiens transplanteurs et les associations de patients soutiennent le texte et invoquent l'exemple de pays où le taux de don a augmenté d'un tiers après la réforme. Les médecins de soins palliatifs et plusieurs communautés religieuses s'y opposent, estimant qu'un consentement donné par le silence n'est pas un consentement et que demander à une famille endeuillée, au pire moment, d'autoriser le prélèvement revient à en faire des gardiens.",
+  "opts": [
+   "Je voterais pour. Le caractère par défaut est le seul élément de ce système qui n'a pas encore été essayé ; un registre permettant à chacun de se désinscrire à tout moment consigne la volonté exprimée par la personne, ce qui est plus fiable que les suppositions de la famille dans la première heure du chagrin.",
+   "Je voterais contre. Dans un pays où la plupart des gens n'ont jamais vu ce formulaire, le silence n'est pas une décision ; un système qui lit l'absence d'inscription comme un consentement prélèvera des organes sur des personnes qui n'ont simplement pas eu le temps d'aller enregistrer leur opposition.",
+   "Je ne soutiendrais le consentement présumé qu'à condition que le droit de veto de la famille soit maintenu : le registre porterait l'intention de la personne, et le dernier mot reviendrait à la famille — c'est précisément ce qui garde à cette conversation sa dimension humaine.",
+   "Je remplacerais le consentement présumé par un « choix obligatoire » : chaque adulte devrait répondre à cette question à l'occasion d'une démarche courante, comme le renouvellement du permis de conduire ou la déclaration d'impôts, et aucune valeur par défaut ne serait enregistrée avant sa réponse.",
+   "Je ne peux vraiment pas prendre position sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 1150,
+  "scene": "Le système de don d'organes est à un carrefour. Le régime actuel est celui du consentement explicite : vingt-quatre pour cent des adultes sont inscrits comme donneurs, et environ huit pour cent des personnes sur la liste d'attente en sortent chaque année faute d'organe adapté. La proposition vise le consentement présumé : le don est réputé accepté sauf opposition expresse de la personne ou de sa famille, cette dernière conservant un droit de veto final. Les juridictions appliquant un dispositif similaire rapportent un taux de consentement supérieur à quatre-vingt-dix pour cent selon les registres, tandis que le taux réel de prélèvement n'augmente beaucoup moins, d'environ dix à vingt pour cent, l'un des motifs étant le refus des familles. Les objections viennent de deux côtés : d'une part, le silence n'est pas un consentement, et l'interpréter comme une permission érode le principe du consentement éclairé ; d'autre part, en réanimation, le fait de considérer quelqu'un comme « donneur potentiel » pourrait influencer l'intensité des efforts de réanimation.",
+  "opts": [
+   "Je passerais au consentement présumé. Les huit pour cent qui quittent chaque année la liste d'attente sont des vies que l'on pourrait sauver ; le veto de la famille garde déjà la porte la plus importante, et le silence ne devrait pas être pris pour un refus.",
+   "Je maintiendrais le consentement explicite. Le silence est le silence, et l'interpréter comme une permission use peu à peu les fondations du consentement éclairé ; ce qu'il faut, c'est rendre l'inscription plus facile et plus courante, non modifier la valeur par défaut.",
+   "Je remplacerais la présomption par un choix obligatoire : lors de la délivrance d'une pièce d'identité, d'un permis de conduire ou d'un examen médical annuel, chacun doit répondre une fois « don ou non-don », et la démarche ne peut être finalisée sans réponse, afin que le consentement soit toujours explicitement exprimé.",
+   "J'élargirais d'abord l'offre avant de toucher à la valeur par défaut : promouvoir le don de vivant et le don après mort circulatoire, améliorer le taux de rotation des centres de transplantation, réduire les délais d'attente, puis réévaluer s'il est encore nécessaire de modifier la règle par défaut.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 1190,
+  "scene": "Un fonds spécial du régime public d'assurance maladie n'a plus qu'une enveloppe à attribuer cette année : soit financer une thérapie génique unique pour quarante enfants atteints d'une maladie génétique rare, à environ deux millions de yuan par enfant, traitement après lequel la plupart pourraient arrêter les médicaments à vie ; soit étendre la couverture de la dialyse des soixante pour cent de patients actuellement pris en charge à la totalité, soit environ deux mille trois cents personnes de plus. L'évaluation économique et sanitaire indique que le coût par année de vie ajustée sur la qualité est environ onze fois plus élevé pour la thérapie génique que pour la dialyse. Les parents des enfants ont déclaré à l'audience qu'ils attendaient depuis quatre ans.",
+  "opts": [
+   "J'attribuerais l'argent à la thérapie génique. Quarante enfants guéris une fois pour toutes contre deux mille trois cents personnes sous dialyse prolongée : la première option achète une vie entière, la seconde un simple maintien ; si un fonds répartit toujours ses fonds en choisissant l'année de vie ajustée la moins chère, aucune thérapie unique ne sera jamais couverte.",
+   "J'attribuerais l'argent à la dialyse. Deux mille trois cents personnes, c'est une échelle que l'on peut organiser semaine par semaine, tandis qu'un traitement commencé pour quarante enfants ne peut être interrompu ; si l'argent n'est pas renouvelé l'an prochain, ces quarante familles connaîtront un second désespoir. Répartir selon le rapport coût-efficacité est froid, mais c'est ce qui couvre le plus de monde.",
+   "Je négocierais avec le fabricant un paiement indexé sur les résultats : trente pour cent versés d'abord, le solde réglé après deux ans selon la proportion réelle de patients ayant arrêté les médicaments, et le fonds serait autorisé à reporter les crédits d'une année sur l'autre. Transformer une dépense unique et importante en versements liés aux résultats est la seule façon de couvrir les deux groupes de patients.",
+   "Je confierais la décision à des règles de priorité publiées, plutôt qu'à cette unique enveloppe annuelle : un comité indépendant classerait selon la gravité, l'existence de traitements alternatifs et l'âge des patients, publierait chaque année la liste et ses motifs, et autoriserait les recours. Que la règle existe avant le cas permet aux parents de savoir au moins dans quelle file ils attendent.",
+   "Je ne peux vraiment pas prendre position sur cette question : je n'en sais pas assez pour juger."
+  ]
+ }
+]

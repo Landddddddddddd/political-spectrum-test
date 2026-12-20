@@ -1243,5 +1243,86 @@
     "t_en": "If abstaining is allowed I will abstain; the wording seems to push me toward a stance."
    }
   ]
+ },
+ {
+  "id": 1422,
+  "scene": "一家公司发现女性担任高级职位的比例远低于男性，尽管入门级招聘大致均衡。一个提案是设定目标，未来三年一定比例的晋升给女性。批评者说基于性别的目标对个人男性不公平，可能晋升资历较弱的候选人。支持者说非正式网络多年来悄悄偏向男性，需要目标来纠正。",
+  "scene_en": "A company has noticed that women hold far fewer senior positions than men, though entry-level hiring is roughly balanced. One proposal is to set a target that a certain share of promotions go to women over the next three years. Critics say a target based on sex is unfair to individual men and may promote less qualified candidates. Supporters say informal networks have quietly favoured men for years and a target is needed to correct it.",
+  "options": [
+   {
+    "t": "我会设晋升目标，因为非正式网络多年来塑造了结果，而可衡量的目标是看清这种格局是否真有改变的唯一办法，这是我反复比较之后仍然会作出的判断。",
+    "t_en": "I would set a promotion target, because informal networks have shaped outcomes for years and a measurable goal is a clear way to see whether the pattern actually changes."
+   },
+   {
+    "t": "我不会设按性别的目标，因为晋升应给最胜任的人，而配额会因一种并非个人男性造成的格局而不公地对待他们，所以这一次我会按这个方向去处理。",
+    "t_en": "I would not set a target by sex, because promotion should go to the person best qualified and a quota can treat individual men unfairly for a pattern they did not create."
+   },
+   {
+    "t": "我会公开晋升数据、要求每个高级岗位有多元候选人名单，因为让过程可见能应对非正式偏见，又不必事先按性别决定结果。",
+    "t_en": "I would publish promotion data and require a diverse shortlist for each senior post, because making the process visible addresses the informal bias without deciding outcomes by sex in advance."
+   },
+   {
+    "t": "我会把晋升交给经理、就整体格局追究其责任，因为经理了解工作，按结果考核让他们能公平衡量个人，同时仍要面对失衡。",
+    "t_en": "I would leave promotions to managers and hold them accountable for the overall pattern, because managers know the work, and judging them on results lets them weigh individuals fairly while still facing the imbalance."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1464,
+  "scene": "一个国家正在考虑规定上市公司董事会中女性至少占三分之一。支持者说自愿努力已经停滞，构成更多元的董事会会作出不同决定；批评者说配额可能带来象征性任命，席位应给最胜任的人而不分性别。两方都希望董事会更有能力，争点在于配额是纠正偏差还是制造新的偏差。",
+  "scene_en": "A country is considering a rule that listed companies must have at least a third of board seats held by women. Supporters say voluntary efforts have stalled and diverse boards make different decisions. Critics say a quota can be filled by token appointments and that seats should go to the most qualified candidates regardless of gender.",
+  "options": [
+   {
+    "t": "我会支持这项配额，因为没有具体目标时，董事会往往不断复制自己，进展就会一年一年地慢下去。如果只能选一个，我会守住这一边。",
+    "t_en": "I would support the quota, because without a concrete target, boards tend to reproduce themselves and progress stays slow year after year. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会反对它，因为董事席位应当给最能胜任的人，而配额会让人误以为被任命者是凑够了数字而非达到了标准。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose it, because a board seat should go to the person best able to do the job, and a quota can be read as saying the appointees met a number rather than a standard. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会要求披露董事会构成并说明理由，因为公众监督能改变用人习惯，而不必由国家来固定一个数字。我把这个后果放在自己判断的前面。",
+    "t_en": "I would require disclosure of board composition and explain the reasoning, because public scrutiny can change hiring habits without the state fixing a number. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会把目标与资格要求结合起来，因为这会促使公司扩大搜寻范围，同时不降低用人标准。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would set the target combined with a rule that appointees meet the same qualifications, because that pushes companies to widen their search without lowering the bar. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1465,
+  "scene": "一家公司正在决定是否公布内部薪酬审计的结果，该结果显示了相近岗位上男女之间的平均差距。管理层担心数字被误读、损害士气；员工说没有这些数字，同工不同酬的抱怨就无法核实。董事会必须决定。双方都希望薪酬公平，争点在于公开数据是促进公平还是制造对立。",
+  "scene_en": "A company is deciding whether to publish the results of an internal pay audit showing the Average gap between men and women in similar roles. Managers fear the figures will be misread and damage morale. Employees say that without the numbers, complaints of unequal pay cannot be checked. The board must decide.",
+  "options": [
+   {
+    "t": "我会公布审计结果，因为有据可查的差距让公司有一个明确的问题要解决，也让员工看到自己的关切被认真对待。这一点在我做取舍时分量很重。",
+    "t_en": "I would publish the audit, because a documented gap gives the company a clear problem to fix and lets employees see that concerns are taken seriously. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会把审计留在内部，因为简单平均会掩盖岗位和资历的差别，还可能被当成数字本身并不支持的偏见证据。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would keep the audit internal, because raw averages can hide differences in role and experience and may be read as proof of bias that the numbers do not support. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会公布方法和总体结果，但不公布个人薪资，因为这样既能问责，又尊重个人隐私。这不是轻松的选择，但我更认可这个方向。",
+    "t_en": "I would publish the method and the overall result but not individual salaries, because that gives accountability while respecting personal privacy. It is not an easy choice, but I favour this direction."
+   },
+   {
+    "t": "我会在公布的同时给出弥补差距的计划，因为只有数字而没有后续行动，它只会长期成为不满的理由，而不是行动的起点。",
+    "t_en": "I would publish it along with a plan to close any gap, because numbers without a response can linger as a grievance rather than becoming a reason to act."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
  }
 ]

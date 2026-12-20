@@ -1243,5 +1243,86 @@
     "t_en": "This is not really my concern; let the people involved decide."
    }
   ]
+ },
+ {
+  "id": 1420,
+  "scene": "一家医院只剩一张重症监护床位，有两位患者可能受益：一位有多种慢性病的年长患者，一位近期预后较好但治疗费用高昂的年轻患者。医生必须决定收治谁。医院有一项按生存可能性排序的政策，但家属认为年龄和生活质量也应计入，此案已引发公众关注。",
+  "scene_en": "A hospital has one intensive-care bed left and two patients who might benefit: an older patient with several long-term conditions, and a younger patient with a better short-term prognosis but a costly treatment. Doctors must decide whom to admit. The hospital has a policy that ranks by likelihood of survival, but families argue that age and quality of life should also count, and the case has drawn public attention.",
+  "options": [
+   {
+    "t": "我会按预后规则收治年轻患者，因为事先设定的临床标准，比受谁说得更有说服力影响的临场判断更公平，我把这一点放在自己决定的最前面考虑。",
+    "t_en": "I would follow the survival-prognosis rule and admit the younger patient, because a fixed clinical criterion applied in advance is fairer than a bedside judgment shaped by who argues most persuasively."
+   },
+   {
+    "t": "我会权衡生活质量和年长患者本人的意愿，因为纯数字预后忽视了带病长寿对当事人意味着什么，而当事人的看法应当有分量。",
+    "t_en": "I would weigh quality of life and the older patient's own wishes, because a purely numerical prognosis ignores what a long life with illness means to the person living it, and that person's view should carry weight."
+   },
+   {
+    "t": "我会收治年轻患者，同时要求医院公开此类决策的做法，因为规则也许合理，但信任取决于家属能看到推理过程，而不只是结果。",
+    "t_en": "I would admit the younger patient and require the hospital to publish how it makes such decisions, because the rule may be reasonable but trust depends on families being able to see the reasoning, not just its outcome."
+   },
+   {
+    "t": "我会把选择交给主治医生而非公式，因为他们了解两位患者以及清单无法涵盖的细节，而如此重大的决定必须有人承担责任。",
+    "t_en": "I would leave the choice to the treating doctors rather than a formula, because they know both patients and the specifics that a checklist cannot capture, and someone must take responsibility for a decision this serious."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1421,
+  "scene": "一家卫生当局正在决定是否强制所有学童接种一种常见传染病的疫苗，仅因医疗原因豁免。支持者指出要保护无法接种的婴儿就需要高接种率。一些家长反对，说国家不应要求孩子接受医疗程序，说服优于强制。当局必须在保护多数与身体自主之间权衡。",
+  "scene_en": "A health authority is deciding whether to make vaccination against a common infectious disease mandatory for all schoolchildren, with exemptions only for medical reasons. Supporters point to high coverage needed to protect infants who cannot be vaccinated. Some parents object, saying the state should not require a medical procedure for a child and that persuasion is preferable to compulsion. The authority must weigh protection of the many against bodily autonomy.",
+  "options": [
+   {
+    "t": "我会强制接种、仅保留医疗豁免，因为疾病通过未接种者传播，无法接种的婴儿要靠其他人的免疫才能安全，我不会因为这个选择而觉得自己亏欠谁。",
+    "t_en": "I would make vaccination mandatory with only medical exemptions, because a disease spreads through the unvaccinated and the infants who cannot be protected depend on everyone else's immunity to stay safe."
+   },
+   {
+    "t": "我会保持自愿接种并开展宣传，因为国家强制孩子接受医疗程序越过了界线，靠解释建立信任胜过靠要求，算来算去我还是倾向这里说的一边。",
+    "t_en": "I would keep vaccination voluntary and run an information campaign, because the state compelling a medical procedure for a child crosses a line, and trust is better built by explaining than by requiring."
+   },
+   {
+    "t": "我会要求入学接种，但允许在咨询后作非医疗豁免，因为学校是彼此选择会相互影响的共享空间，不过少数出于良知的反对可以容纳。",
+    "t_en": "I would require vaccination for school attendance but allow non-medical exemptions after a counselling session, because schools are shared spaces where families' choices affect one another, yet a few conscientious objections can be accommodated."
+   },
+   {
+    "t": "我会把决定留给每个家庭，专注于让疫苗易于获得，因为父母才是对孩子健康负责的人，清除实际障碍比招致抵触的强制更有效。",
+    "t_en": "I would leave the decision to each family and focus on making vaccines easy to obtain, because parents are the ones responsible for their children's health, and removing practical barriers does more than a mandate that breeds resentment."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1483,
+  "scene": "一个移植系统正在决定如何在终末期疾病患者中分配捐献的器官。一种方案按医学紧迫程度排序，另一种把等待时间计入权重。支持紧迫优先的人说这能救最多人；支持等待时间的人说病得最重的人并不是唯一有资格的人。委员会必须决定。两方都希望公平用稀缺器官，争点在于救最多人和按等待排序哪个更公正。",
+  "scene_en": "A transplant system is deciding how to prioritize donated organs among patients with end-stage disease. One proposal ranks patients by medical urgency; another gives weight to how long a patient has waited. Advocates of urgency say it saves the most lives; advocates of waiting time say the sickest are not the only ones with a claim.",
+  "options": [
+   {
+    "t": "我会按医学紧迫程度排序，因为器官稀缺时，把它给最可能失去生命的人，能让每一次移植产生最大的收益。这一点在我做取舍时分量很重。",
+    "t_en": "I would rank by medical urgency, because when organs are scarce, giving them to those most likely to die without one produces the greatest benefit from each transplant. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会把等待时间计入权重，因为等了很多年的病人也承受着沉重代价，一个只看紧迫程度的系统可能长期忽略他们。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would weight waiting time, because patients who have waited for years also bear a heavy cost, and a system based only on urgency can overlook them indefinitely. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会把紧迫程度和成功可能性结合起来，因为器官应当用到能产生持久效果的地方，而不只是给当下风险最高的人。这不是轻松的选择，但我更认可这个方向。",
+    "t_en": "I would combine urgency with the likelihood of a successful outcome, because an organ should go where it can do lasting good, not only to the person at greatest immediate risk. It is not an easy choice, but I favour this direction."
+   },
+   {
+    "t": "我会公开分配规则并允许申诉，因为决定谁能得到器官是这样重大的事，其依据应当能接受审视。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would publish the allocation rules and allow appeals, because decisions about who receives an organ are weighty enough that their basis should be open to scrutiny. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
  }
 ]

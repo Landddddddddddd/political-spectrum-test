@@ -1,0 +1,119 @@
+[
+ {
+  "id": 335,
+  "scene": "L'employeur organise une vaccination courante contre un risque évitable ; le service des ressources humaines précise qu'elle est encouragée mais non obligatoire. Plusieurs collègues ont refusé pour des raisons personnelles, et le groupe de discussion s'est mis à commenter la situation.",
+  "opts": [
+   "Je soutiens l'initiative de l'employeur : la santé collective repose sur la participation de tous.",
+   "Je m'oppose à toute contrainte : les décisions concernant mon corps doivent rester entre mes mains.",
+   "J'y vais de mon plein gré, sans forcer les autres.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 336,
+  "scene": "Dans un hôpital de quartier, les lits sont rares et deux patients en ont urgent besoin : l'un a payé pour une prestation « besoins particuliers » à prix élevé, l'autre attend depuis longtemps dans la file ordinaire. Le directeur vous demande à qui donner la priorité.",
+  "opts": [
+   "Je préconise d'attribuer le lit selon le degré d'urgence : on sauve d'abord la personne la plus gravement menacée.",
+   "J'estime qu'il faut donner la priorité selon le paiement : les ressources ont aussi un coût.",
+   "Je suggère un double dispositif — tirage au sort et urgence — afin d'éviter les faveurs personnelles.",
+   "Je soutiens l'augmentation du nombre de lits publics, pour remédier au problème à la source.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 337,
+  "scene": "La révision de la liste des médicaments remboursés débat de l'inclusion de certaines thérapies traditionnelles couramment utilisées par la population. Les partisans invoquent l'adhésion du public, les opposants le manque de preuves et la crainte de gaspiller l'argent.",
+  "opts": [
+   "Je soutiens leur inclusion : ce en quoi la population a confiance devrait être remboursé.",
+   "Je m'y oppose : l'argent de l'assurance maladie doit être dépensé pour des prestations appuyées sur des preuves.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble vouloir m'attribuer une position."
+  ]
+ },
+ {
+  "id": 435,
+  "scene": "Un nouveau traitement est très efficace pour une forme de maladie rare, mais le coût d'une seule cure est extrêmement élevé. Le budget global du fonds public d'assurance maladie est fixe : l'inclure signifierait réduire les montants alloués à plusieurs autres programmes qui bénéficient à davantage de personnes.",
+  "opts": [
+   "Je soutiens une prise en charge intégrale : la vie d'une personne ne devrait pas être jugée « non rentable » sous prétexte que sa maladie est trop rare.",
+   "Je m'oppose à son inclusion : les fonds publics sont limités et devraient d'abord couvrir les programmes bénéficiant au plus grand nombre.",
+   "Je soutiens son inclusion, mais avec une participation financière modulée selon le revenu du foyer : plus le foyer est aisé, plus sa part à la charge est élevée.",
+   "Je préfère que ce volet soit pris en charge par des fonds d'entraide entre patients et une assurance complémentaire privée, l'assurance maladie publique couvrant seulement les soins de base.",
+   "Je n'arrête pas d'hésiter sur cette question ; aucune des deux directions ne me semble tout à fait juste."
+  ]
+ },
+ {
+  "id": 436,
+  "scene": "Une ville fictive entre dans la saison de forte incidence des maladies respiratoires, et les couloirs des hôpitaux sont bondés. Les autorités débattent de l'imposition du port du masque dans les lieux publics clos, avec amende pour les contrevenants.",
+  "opts": [
+   "Je soutiens l'obligation assortie de sanctions : dans un espace bondé, un choix personnel a des répercussions directes sur les autres.",
+   "Je m'oppose à l'obligation : en expliquant clairement les risques et les informations, chaque adulte peut juger lui-même s'il porte un masque.",
+   "Je soutiens l'obligation uniquement dans les hôpitaux et les établissements de soins aux personnes âgées, le port du masque étant volontaire partout ailleurs.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 437,
+  "scene": "Un institut de recherche souhaite regrouper un grand nombre de dossiers médicaux anonymisés afin d'entraîner un modèle de prédiction des maladies. Les participants recevraient une modeste indemnisation, mais une fois les données versées, il serait difficile de retirer un dossier individuellement.",
+  "opts": [
+   "Je serais prêt à faire don de mes dossiers de façon anonyme : les résultats de la recherche profitent finalement à chacun.",
+   "Je ne le serais pas : les dossiers de santé sont ce qu'il y a de plus intime, et l'anonymisation ne suffit pas forcément à rendre les données vraiment anonymes.",
+   "Je serais d'accord, mais à condition que mon autorisation soit demandée séparément à chaque utilisation des données et que je puisse y mettre fin à tout moment.",
+   "J'estime que ce type de données devrait être géré de manière centralisée par un organisme public, avec interdiction totale de revente aux entreprises commerciales.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 438,
+  "scene": "La ville débat d'une taxe sur les boissons très sucrées, calculée selon leur teneur en sucre, dont le produit serait affecté au financement de repas sains dans les écoles et les cuisines de quartier. Les vendeurs de boissons estiment que l'on décide ainsi à la place des consommateurs.",
+  "opts": [
+   "Je soutiens la taxe et l'affectation de l'argent à des repas sains : le signal du prix est bien plus efficace que les conseils.",
+   "Je m'y oppose : ce qu'un adulte boit est son affaire, et il ne doit pas être pénalisé par le prix.",
+   "Je préfère imposer plutôt l'indication de la teneur en sucre sur la face avant de l'emballage, afin que chacun puisse la voir et choisir ensuite.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble vouloir m'attribuer une position."
+  ]
+ },
+ {
+  "id": 520,
+  "scene": "Votre pays débat de l'autorisation de la vente libre des « tests génétiques directement destinés aux consommateurs », qui permettent à chacun de vérifier ses risques de maladie, ses réactions aux médicaments et ses caractéristiques physiques. Les partisans y voient une manifestation de l'autonomie en matière de santé et de la liberté de l'information ; les opposants craignent les fuites de données privées, l'anxiété liée à une mauvaise interprétation des résultats et le risque que les assureurs s'en servent pour fixer des tarifs discriminatoires ou refuser la couverture. Vous êtes invité à une audition publique et devez exprimer votre position.",
+  "opts": [
+   "Je soutiendrais la vente libre : les informations génétiques appartiennent à la personne, les adultes ont le droit d'en prendre connaissance et de décider par eux-mêmes, et les restreindre reviendrait à priver chacun de son autonomie en matière de santé.",
+   "Je m'opposerais à la vente libre : les données génétiques sont des renseignements personnels hautement sensibles et immuables ; une fois divulguées ou utilisées par des assureurs, le dommage est irréversible. Il faudrait les encadrer strictement, voire les interdire.",
+   "Je suggérerais une ouverture conditionnelle : exiger un conseil génétique, interdire aux assureurs d'utiliser les résultats pour fixer des tarifs ou refuser la couverture, et légiférer pour protéger la vie privée génétique, en posant clairement la frontière entre autonomie et sécurité.",
+   "Je préconiserais que des établissements publics de santé proposent des tests abordables avec une interprétation professionnelle, plutôt que de laisser des entreprises commerciales les vendre à des fins de profit, afin que le progrès technique serve la santé et non l'anxiété.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 550,
+  "scene": "Vous êtes le parent d'un enfant atteint d'une maladie rare. Il n'existe qu'un seul médicament efficace, produit en monopole par une multinationale pharmaceutique ; le traitement coûte deux millions de yuan par an et n'est pas remboursé. Votre famille a déjà vendu son logement et s'est endettée pour poursuivre le traitement pendant deux ans, et les dettes se sont accumulées. Vous venez de voir aux informations qu'un pays a délivré une licence obligatoire permettant à des fabricants locaux de produire un générique, ramenant le prix au dixième du prix initial, mais que le laboratoire d'origine menace de quitter ce marché et d'arrêter ses investissements dans la recherche de nouveaux médicaments. Vous envisagez de rejoindre la pétition des patients qui demandent au gouvernement d'agir.",
+  "opts": [
+   "Je rejoindrais fermement la pétition et demanderais au gouvernement de délivrer une licence obligatoire : la vie est en jeu, les profits des laboratoires ne peuvent primer sur le droit des patients à survivre, et la protection de la propriété intellectuelle doit céder la place aux droits humains fondamentaux.",
+   "Je comprends la détresse des patients, mais une licence obligatoire découragerait la recherche pharmaceutique ; à long terme, moins d'acteurs investiraient dans les médicaments pour maladies rares, et ce seraient les patients de demain qui en pâtiraient. Il faudrait plutôt passer par la solidarité caritative et la négociation avec l'assurance maladie.",
+   "Je soutiendrais la pétition, mais la revendication ne serait pas une licence obligatoire : il s'agirait d'inclure le médicament dans l'assurance maladie et d'augmenter le taux de remboursement, le fonds public négociant le prix avec le laboratoire, afin de trouver un équilibre entre la protection de l'innovation et l'accessibilité.",
+   "J'estime qu'il faudrait autoriser les particuliers à importer légalement le générique par les circuits officiels depuis les pays ayant délivré une licence obligatoire, le gouvernement fermant les yeux : les patients garderaient une issue financièrement supportable et les laboratoires conserveraient une protection théorique de leur brevet.",
+   "Je lancerais une collecte de fonds et appellerais aux dons du public, tout en œuvrant à la création d'un fonds spécial pour les maladies rares, afin que la solidarité sociale complète les insuffisances de l'assurance maladie, sans remettre directement en cause le système de propriété intellectuelle.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 589,
+  "scene": "Pendant une épidémie de maladie respiratoire nouvelle, les autorités sanitaires publient chaque jour les lieux visités par les nouveaux cas confirmés au cours des quarante-huit heures précédant l'apparition des symptômes : « la zone de restauration au troisième étage d'un centre commercial », « une voiture d'une certaine ligne de métro ». Les partisans affirment que des trajectoires précises permettent aux citoyens d'évaluer eux-mêmes leur risque et de se faire tester volontairement, une méthode de lutte contre la propagation peu coûteuse et efficace ; les opposants font remarquer que des patients confirmés ont déjà été identifiés en ligne, leur adresse révélée et leur téléphone harcelé — entre une trajectoire désidentifiée et une identité réelle, il ne suffit souvent que d'un immeuble et d'un horaire de train. La réunion de politique sanitaire doit fixer la règle à suivre.",
+  "opts": [
+   "Je soutiendrais la publication des trajectoires complètes : face à la vitesse de propagation, la conscience citoyenne est le dernier rempart, et plus l'information est transparente, plus chacun peut se protéger précisément. Harceler les patients confirmés est un trouble à l'ordre public qu'il faut traiter par des moyens policiers ; on ne doit pas renoncer à l'outil d'information publique le plus efficace sous prétexte d'éviter les abus.",
+   "Je préconiserais plutôt une notification ciblée : les trajectoires ne seraient plus publiées, mais les enquêteurs sanitaires informeraient précisément les contacts proches présents au même endroit et au même moment, avec des avis de désinfection par site. Le public a besoin de savoir « suis-je à risque ? », non « qui est malade ? ». Une information délivrée avec précision peut tout aussi bien interrompre la transmission, sans exposer les patients.",
+   "Je soutiendrais la publication, mais en repensant le niveau de détail : ne publier que le lieu et la plage horaire, supprimer tout élément permettant de recouper les informations, masquer les numéros d'étage et de voiture, légiférer pour punir le « doxxing » et le harcèlement, et protéger l'identité des patients confirmés par une loi spécifique. La transparence et la vie privée ont chacune leurs limites, et les deux doivent être fixées par la loi.",
+   "Je défendrais le principe de minimisation assorti d'une clause de caducité : les données de traçage serviraient uniquement à la lutte contre l'épidémie, seraient stockées de façon chiffrée, détruites dans les trente jours suivant la fin de l'épidémie, et auditées chaque mois par un commissaire indépendant à la protection des données, avec publication des résultats. Toute concession faite en situation d'urgence doit comporter une échéance de retour automatique, sinon le provisoire devient permanent.",
+   "Je n'arrête pas d'hésiter sur cette question ; aucune des deux directions ne me semble tout à fait juste."
+  ]
+ },
+ {
+  "id": 590,
+  "scene": "Le Parlement tient la dernière audience sur un projet de loi relatif à l'« aide médicale à mourir ». Le texte limiterait son application aux patients atteints d'une maladie incurable dont l'espérance de vie est inférieure à six mois, exigerait l'évaluation par deux médecins et un délai de réflexion de quatorze jours, et demanderait à la personne d'avoir sa pleine capacité de décision. Une patiente atteinte de sclérose latérale amyotrophique est venue en fauteuil roulant et a déclaré que son avenir consistait à « regarder son propre corps se détériorer pièce par pièce » ; une représentante d'une organisation de personnes handicapées a craint que, lorsque le soutien social est insuffisant, la « possibilité de choisir la mort » ne devienne pour les personnes vulnérables une « attente de mourir ». Vous êtes l'un des membres de la commission d'audition.",
+  "opts": [
+   "Je voterais pour le projet de loi : lorsque la médecine ne peut plus offrir de guérison, rendre le choix final à la personne est la marque la plus fondamentale de respect pour sa dignité. La procédure stricte, la double évaluation et le délai de réflexion ramènent le risque au minimum : nous remettons la mort entre les mains de la personne, nous ne livrons pas la personne à la mort.",
+   "Je voterais contre : dans cette société, le système de soutien aux personnes vulnérables est bien indigne du mot « libre choix ». Lorsque les soins à domicile, la gestion de la douleur et la sécurité financière sont tous insuffisants, combien de ceux qui choisissent la mort le font volontairement, et combien parce qu'ils « ne veulent pas être un fardeau » ? Il faut d'abord aménager des conditions de vie dignes, avant de parler du droit de mourir.",
+   "Je soutiendrais le projet de loi, mais mettrais l'accent au-delà de la procédure : chaque demandeur devrait d'abord bénéficier d'une évaluation en soins palliatifs et d'un soutien psychologique, et l'entrée en vigueur de la loi serait liée à la couverture complète des soins palliatifs à domicile. L'aide à mourir doit devenir la dernière option après que toutes les autres voies ont été explorées, et non un raccourci quand le système fait défaut.",
+   "Je soutiendrais une version plus mesurée : pas de « suicide assisté », mais la garantie pleine et entière du droit de « refuser les traitements prolongeant la vie » — possibilité de donner des directives anticipées, de retirer la ventilation, de n'assurer que des soins de confort. Laisser la mort venir naturellement sans être reportée de force est déjà la plus grande autonomie que la loi puisse offrir en toute sécurité.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ }
+]

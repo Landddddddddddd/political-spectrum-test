@@ -1,0 +1,108 @@
+[
+ {
+  "id": 91,
+  "scene": "Faut-il rendre les soins médicaux entièrement gratuits et financés par les fonds publics ? Les options diffèrent : gratuité pour tous, modèle fondé sur le marché avec complément d'assurance, gratuité des soins de base avec paiement à la carte pour les besoins particuliers, ou responsabilité individuelle prédominante. C'est l'orientation fondamentale du financement des soins de santé.",
+  "opts": [
+   "Gratuité pour tous : consulter un médecin ne devrait pas être impossible à cause de la pauvreté, et les soins publics doivent servir de filet de sécurité.",
+   "Marché dominant, complété par l'assurance : davantage d'efficacité et de choix.",
+   "Soins de base gratuits, besoins particuliers à la charge du patient : un minimum garanti tout en préservant le choix.",
+   "Responsabilité individuelle prédominante : chacun paie pour sa propre santé, sans tout attendre du secteur public.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 92,
+  "scene": "Un vaccin est promu et la question de savoir s'il doit être obligatoire suscite un débat : obligation pour protéger la collectivité, choix individuel volontaire, ou obligation limitée aux personnes à haut risque. C'est un bras de fer entre l'immunité publique et l'autonomie individuelle.",
+  "opts": [
+   "La vaccination devrait être obligatoire : pour l'immunité collective, la liberté individuelle doit céder la priorité à la santé publique.",
+   "Volontaire : se faire vacciner ou non est mon choix et engage mon propre corps, je ne devrais pas être forcé.",
+   "Obligatoire uniquement pour les groupes à haut risque, volontaire pour la population générale : une approche plus ciblée.",
+   "Je n'arrête pas d'hésiter sur cette question ; aucune des deux directions ne me semble tout à fait juste."
+  ]
+ },
+ {
+  "id": 93,
+  "scene": "L'inclusion des diagnostics et traitements de la médecine traditionnelle chinoise dans le remboursement par l'assurance maladie fait l'objet d'un désaccord : l'inclure pour préserver la tradition, ou ne couvrir que la médecine occidentale fondée sur les preuves. C'est la tension entre l'inclusivité des soins et la tradition scientifique.",
+  "opts": [
+   "Elle devrait être incluse dans l'assurance maladie : la médecine traditionnelle chinoise est une médecine locale, et elle devrait rester abordable pour les gens ordinaires.",
+   "Ne couvrir que la médecine occidentale disposant de preuves scientifiques : l'argent de l'assurance maladie devrait être dépensé pour des traitements dont l'efficacité est clairement démontrée.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 94,
+  "scene": "Un seul organe de transplantation rare est disponible, tandis que plusieurs patients attendent : comment le répartir est une question épineuse — par ordre d'arrivée, selon l'urgence, selon la contribution sociale, par tirage au sort ou selon la capacité de paiement. C'est l'éthique fondamentale de la répartition des ressources vitales.",
+  "opts": [
+   "Selon la durée d'attente : le premier arrivé est le premier servi, ce qui soulève le moins de contestations.",
+   "Selon l'urgence vitale : on sauve d'abord la personne la plus gravement menacée, ce qui permet de sauver le plus de vies.",
+   "Selon l'importance de la contribution sociale : priorité à ceux qui contribuent le plus, ce qui reflète une certaine orientation des valeurs.",
+   "Tirage au sort : tout dépend de la chance, c'est le plus égalitaire et personne ne peut parler d'injustice.",
+   "Selon la capacité de paiement : celui qui peut payer reçoit l'organe en premier — une logique de marché.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 95,
+  "scene": "Un patient en fin de vie a exprimé le souhait de refuser toute réanimation supplémentaire et de partir paisiblement ; la famille et les médecins ne sont pas du même avis — autonomie, réanimation acharnée, validité des directives anticipées ou décision de la famille. C'est un conflit entre autonomie et accompagnement au terme de la vie.",
+  "opts": [
+   "La décision revient au patient lui-même : son corps lui appartient, et son droit de refuser un traitement doit être respecté.",
+   "Il faut tenter tout pour le réanimer : tant qu'il reste un espoir, on ne doit pas abandonner, la vie est primordiale.",
+   "Les directives anticipées rédigées de son vivant doivent être valables, et les volontés exprimées à l'avance doivent être respectées.",
+   "La décision revient à la famille, qui connaît le mieux le patient et est aussi la plus à même d'assumer cette responsabilité.",
+   "Je m'abstiendrais si c'était possible : la façon dont cette question est formulée semble vouloir m'attribuer une position."
+  ]
+ },
+ {
+  "id": 96,
+  "scene": "Les problèmes de santé mentale se multiplient, et l'inclusion des consultations et traitements psychologiques dans l'assurance maladie devient un sujet de débat : couverture équivalente, paiement à la charge du patient, ou couverture partielle. C'est un arbitrage entre santé mentale et répartition des ressources.",
+  "opts": [
+   "Ils devraient être couverts de la même manière : la santé mentale est aussi importante que la santé physique et ne devrait pas être traitée différemment.",
+   "Le paiement à la charge du patient suffit : chacun est responsable de ses problèmes psychologiques, qu'il ne faut pas laisser peser sur le budget global de l'assurance maladie.",
+   "Couverture partielle : garantir les traitements psychologiques de base et nécessaires, et laisser les prestations haut de gamme à la charge du patient.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 97,
+  "scene": "Le prix d'un médicament vital est très élevé et les patients ne peuvent pas se le payer ; les pistes de baisse des prix diffèrent — négociation par les pouvoirs publics, ouverture à la concurrence, licence obligatoire de fabrication de génériques, protection des brevets, achats groupés par l'assurance maladie ou paiement individuel. C'est la tension éternelle entre le prix des médicaments et l'innovation.",
+  "opts": [
+   "Les pouvoirs publics interviennent pour négocier une baisse de prix, échangeant le volume d'achat contre un prix réduit, afin que les patients puissent se payer le médicament.",
+   "Ouvrir la concurrence pour faire baisser les prix : davantage de fabricants entrent sur le marché et les prix baissent naturellement.",
+   "Licence obligatoire de fabrication : autoriser la production de génériques pour faire chuter le prix et répondre à l'urgence.",
+   "Protéger les brevets et encourager l'innovation : un prix élevé récompense la recherche et le développement, et ce n'est qu'à long terme que de nouveaux médicaments apparaissent.",
+   "Achats groupés avec engagement de volume par l'assurance maladie : échanger le volume contre le prix et négocier une baisse uniforme.",
+   "Paiement individuel : chacun assume lui-même les frais de sa maladie.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 98,
+  "scene": "L'utilisation de l'édition génétique dans la recherche sur les embryons humains a provoqué une vive émotion ; le débat porte sur l'ouverture ou non d'applications cliniques — encadrement strict et interdiction de la clinique, ou ouverture prudente de la recherche. C'est un bras de fer aux frontières de l'éthique scientifique et technologique.",
+  "opts": [
+   "Encadrement strict et interdiction des applications cliniques : l'édition des cellules germinales humaines est trop risquée et la ligne rouge éthique ne doit pas être franchie.",
+   "Ouvrir prudemment la recherche et l'explorer sous une surveillance stricte, sans fermer complètement la porte à la science.",
+   "Je ne me sens pas concerné par cette question ; je pourrais accepter n'importe laquelle de ces issues."
+  ]
+ },
+ {
+  "id": 99,
+  "scene": "L'idée d'utiliser des fonds publics pour soutenir la pratique sportive des habitants fait l'objet d'un désaccord — subventions pour améliorer la santé, responsabilité individuelle, avantages fiscaux pour les entreprises ou installations gratuites dans les quartiers. C'est la question de la responsabilité dans la promotion de la santé.",
+  "opts": [
+   "Il faut subventionner l'activité physique : améliorer la santé de la population permet d'économiser les dépenses médicales à long terme, c'est un investissement public rentable.",
+   "Responsabilité individuelle : faire ou non de l'exercice est une affaire personnelle, l'argent public ne doit pas être gaspillé.",
+   "Accorder des avantages fiscaux aux entreprises pour les inciter à organiser des activités sportives pour leurs employés — une incitation de type marchand.",
+   "Construire des installations sportives gratuites dans les quartiers et bien fournir les lieux et le matériel, afin que chacun puisse en profiter.",
+   "Je ne peux vraiment pas prendre position sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 100,
+  "scene": "Il est proposé d'utiliser vos dossiers médicaux pour la recherche médicale afin de développer de nouveaux médicaments et traitements ; sur la manière de les utiliser — partage après anonymisation, consentement de la personne concernée, ou opposition à tout usage commercial — chacun a sa position. C'est la tension entre la valeur des données et le contrôle individuel.",
+  "opts": [
+   "Partager après anonymisation : retirer les informations personnelles permet à la fois d'aider la recherche et de protéger la vie privée, les deux sont conciliés.",
+   "Consentement explicite de la personne requise : mes données de santé m'appartiennent, et c'est moi qui décide de leur utilisation.",
+   "Opposition à un usage commercial : la recherche à but non lucratif est acceptable, mais en tirer un profit ne l'est pas.",
+   "J'ai l'impression que cette question est un faux choix ; si cela arrivait vraiment, je procéderais tout autrement."
+  ]
+ }
+]
