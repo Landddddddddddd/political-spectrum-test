@@ -1,0 +1,532 @@
+[
+ {
+  "id": 81,
+  "scene": "La comunidad quiere instalar un control de acceso con reconocimiento facial; quienes lo apoyan buscan seguridad y comodidad, quienes se oponen consideran excesiva la recopilación de datos, y hay quienes piden consentimiento explícito o almacenamiento local de los datos. Se trata de una tensión entre comodidad y privacidad.",
+  "opts": [
+   "Apoyo: entrar y salir con el rostro es rápido y seguro, y evita tener que llevar tarjeta.",
+   "Me opongo: usar el rostro solo para abrir una puerta es excesivo; con una tarjeta basta, y no quiero que me capten la cara.",
+   "Puede instalarse, pero debo dar mi consentimiento explícito y explicarse claramente cómo se usarán los datos; no puede haber recopilación por defecto.",
+   "Que los datos se guarden localmente y no se suban a la red: así es cómodo y la información queda en manos de la propia comunidad.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me parece del todo acertada."
+  ]
+ },
+ {
+  "id": 82,
+  "scene": "La empresa quiere instalar software de monitoreo en los ordenadores de los empleados, aduciendo que es para evitar filtraciones, mientras los empleados sienten que se les espía. Es un conflicto entre las necesidades de gestión y los límites personales.",
+  "opts": [
+   "Es necesario: el monitoreo evita la filtración de secretos comerciales y hay que proteger los activos de la empresa.",
+   "Me opongo, es una invasión de la privacidad: lo que hay en el ordenador personal no debería ser totalmente visible para la empresa.",
+   "Basta con monitorear la red de trabajo; no hay que meterse en la navegación privada, hay que separar claramente lo laboral de lo personal.",
+   "Depende de detalles que el escenario no aporta, así que no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 83,
+  "scene": "Un sistema similar al seguimiento del estado de salud se activa en periodos especiales; hay quienes aceptan su uso de emergencia y quienes se oponen a que se vuelva permanente. Se trata del límite entre la salud pública y la libertad en materia de seguimiento.",
+  "opts": [
+   "Puede activarse en caso de emergencia, pero con un límite de tiempo; proteger la seguridad pública en periodos especiales es comprensible.",
+   "Me opongo a su normalización: este tipo de seguimiento no debe convertirse en vigilancia permanente y cotidiana.",
+   "No es asunto mío; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 84,
+  "scene": "La policía revisa al azar los teléfonos de los transeúntes en la calle, lo que genera controversia: unos piden una orden judicial, otros aceptan la revisión en controles de seguridad, otros la limitan a casos relacionados con un delito, y hay quienes se niegan o cooperan. Es una pugna entre la potestad policial y el derecho a la privacidad.",
+  "opts": [
+   "Para revisar un teléfono hace falta una orden de registro; no se puede husmear a la ligera en los dispositivos personales de alguien.",
+   "En controles de seguridad sí puede revisarse; ceder un paso por la seguridad pública es razonable.",
+   "Solo debe revisarse cuando hay implicación o sospecha en un caso; las revisiones al azar se pasan de la raya.",
+   "Me niego a que me revisen salvo que muestren la documentación legal; mi teléfono no se lo enseño a cualquiera.",
+   "Coopero y desbloqueo el teléfono por iniciativa propia para agilizar el paso y no hacer perder tiempo a los demás.",
+   "Si pudiera abstenerme, me abstendría: la forma de plantear esta pregunta parece expresar una postura por mí."
+  ]
+ },
+ {
+  "id": 85,
+  "scene": "Le preocupa que el altavoz inteligente de casa esté siempre «escuchando»; hay distintas actitudes sobre si usarlo y cómo usarlo en relación con la privacidad. Es una ponderación entre la comodidad y el temor a ser escuchado.",
+  "opts": [
+   "Sencillamente no lo compro ni lo uso: prefiero renunciar a algo de comodidad antes que permitir que me grabe potencialmente.",
+   "Lo acepto por su comodidad: permite controlar los electrodomésticos por voz y reproducir música; compensa.",
+   "Apago el micrófono para proteger mi privacidad y evito que capte sonido cuando no estoy hablando.",
+   "Confío en que el fabricante se autorregule y gestione bien las grabaciones, y en que la empresa no las use indebidamente.",
+   "No tengo una postura fija sobre esto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 86,
+  "scene": "El gobierno planea crear una base de datos centralizada de la población para facilitar la gestión; sus partidarios alegan eficiencia, mientras los opositores temen un poder excesivo y los riesgos de concentrar datos. Es una tensión entre la comodidad de la gestión y la limitación del poder.",
+  "opts": [
+   "Debe crearse: con los datos centralizados la gestión es más precisa y eficiente, y resulta cómodo y práctico para la gente.",
+   "Puede crearse, pero los permisos deben estar estrictamente limitados y ha de quedar claro quién puede acceder a los datos.",
+   "Me opongo al almacenamiento centralizado: si está demasiado concentrado, una filtración o un uso indebido tendría consecuencias inimaginables; distribuirlo es más seguro.",
+   "La verdad es que ninguna de estas opciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 87,
+  "scene": "Se debate cuántas cámaras deben instalarse en las calles de la ciudad: cobertura total, solo zonas prioritarias, prohibición de la vigilancia pública, almacenamiento limitado y transparente, o gestión comunitaria. Es una pugna entre la seguridad pública y la privacidad en la vía pública.",
+  "opts": [
+   "Cobertura total: instalarlas en todas las esquinas para que el delito no tenga dónde esconderse y maximizar la seguridad.",
+   "Instalarlas solo en zonas clave: basta con cruces y estaciones, que son lugares importantes, sin barrerlo todo sin excepción.",
+   "Prohibir la vigilancia pública: en la calle también debe existir la libertad de no ser observado.",
+   "Pueden instalarse, pero de forma transparente y con un tiempo de conservación limitado, para que la vigilancia pueda ser supervisada.",
+   "Que cada comunidad gestione sus propias cámaras: que decida localmente y no lo entregue todo a instancias superiores.",
+   "Me da igual; tanto si se instalan como si no, me vale.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me parece del todo acertada."
+  ]
+ },
+ {
+  "id": 88,
+  "scene": "Descubre que una aplicación que usa habitualmente pide en exceso permisos como el acceso a la agenda y a la ubicación; si los da, mal, y si no, no puede usarla. Es un dilema entre la comodidad y la autorización de permisos.",
+  "opts": [
+   "Me niego a instalarla y busco una alternativa similar; no voy a consentir su costumbre de pedir permisos en exceso.",
+   "Autorizo a regañadientes y la uso como sea: no puedo prescindir de la función y, resignándome, concedo los permisos.",
+   "No me siento identificado con este asunto; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 89,
+  "scene": "Una empresa sufre una filtración masiva de datos de usuarios y se debate quién asume la responsabilidad: sancionar severamente a la empresa, que los usuarios la asuman, notificación obligatoria o demanda colectiva. Se trata del alcance de la rendición de cuentas en materia de seguridad de los datos.",
+  "opts": [
+   "Sancionar duramente a la empresa: si no ha protegido bien los datos de los usuarios, debe pagar las consecuencias, para que sirva de escarmiento.",
+   "Que los usuarios sean más cautelosos: dejar menos datos y aumentar la conciencia de prevención, asumiendo una parte del riesgo.",
+   "Notificación obligatoria: cuando ocurre un incidente hay que informar públicamente a los usuarios y no ocultarlo.",
+   "Establecer un mecanismo de demanda colectiva para que los usuarios afectados se agrupen y reclamen a la empresa.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 90,
+  "scene": "Hay discrepancias sobre si debe garantizarse el anonimato en internet: garantizarlo, que los nombres reales lo hacen más limpio, o distinguir según el contexto. Es una tensión entre la libertad de expresión y una gestión ordenada del espacio en línea.",
+  "opts": [
+   "Debe garantizarse el anonimato: las personas necesitan un espacio para decir la verdad sin ser rastreadas.",
+   "Los nombres reales lo vuelven más limpio: cuando se muestra la identidad se habla con más responsabilidad y hay menos rumores y desorden.",
+   "Distinguir según el contexto: navegación ordinaria puede ser anónima y las operaciones clave con nombre real; una solución intermedia.",
+   "Me parece una falsa disyuntiva; si llegara el caso, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 331,
+  "scene": "La comunidad va a sustituir el control de acceso por uno con reconocimiento facial, que según se dice impide que desconocidos entren al edificio. Te resulta mucho más cómodo, y por primera vez te das cuenta de que se registra cada una de tus entradas y salidas.",
+  "opts": [
+   "Lo apoyo: la seguridad importa más que ese registro.",
+   "Me opongo: los datos faciales no deberían recopilarse a la ligera.",
+   "Lo apoyo, pero exijo que los datos se almacenen localmente y no se conecten a la red.",
+   "Apoyo usar la tarjeta como alternativa; no hace falta emplear el rostro.",
+   "Exijo que la administración se comprometa a no entregar los datos a terceros.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 332,
+  "scene": "La empresa quiere instalar monitoreo de comportamiento en los ordenadores de oficina, contabilizando las páginas visitadas y la frecuencia de pulsaciones, aduciendo que es para evitar filtraciones y mejorar la eficiencia. A ti te resulta muy incómodo estar vigilado.",
+  "opts": [
+   "Apoyo su instalación: los activos de la empresa deben poder supervisarse.",
+   "Me opongo: es una muestra de desconfianza hacia las personas.",
+   "Apoyo monitorear únicamente las cuentas de trabajo en los dispositivos de la empresa.",
+   "Me parece una falsa disyuntiva; si llegara el caso, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 333,
+  "scene": "Los abuelos quieren regalar un reloj localizador a un niño de primaria, diciendo que es para evitar que se pierda. Te preocupa que el niño se acostumbre desde pequeño a ser rastreado, pero también entiendes que los mayores lo hacen por preocupación.",
+  "opts": [
+   "Se lo pongo al niño: la seguridad es lo primero.",
+   "No se lo pongo: enseñarle a pedir ayuda es más importante que rastrearlo.",
+   "Uso un localizador que solo se activa a la salida de clases.",
+   "Lo hablo con el niño y dejo que decida él mismo.",
+   "La verdad es que me da igual; apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 334,
+  "scene": "Para reducir la tasa de delincuencia, el barrio planea instalar más cámaras en las entradas de los callejones, casi sin ángulos muertos. Los residentes tienen opiniones muy divididas sobre su sensación de seguridad y tranquilidad.",
+  "opts": [
+   "Apoyo instalar más: si se ven, menos personas harán el mal.",
+   "Me opongo a una cobertura excesiva: la vida normal no debería ser grabada en todas partes.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me parece del todo acertada."
+  ]
+ },
+ {
+  "id": 431,
+  "scene": "La ciudad planea instalar en todas las vías principales cámaras con comparación facial en tiempo real, afirmando que mejorarán notablemente la eficiencia para encontrar a personas desaparecidas y resolver robos. El sistema es operado y mantenido por una empresa externa.",
+  "opts": [
+   "Apoyo instalarlas: permiten encontrar antes a personas desaparecidas y atrapar a ladrones reincidentes; estoy dispuesto a hacer ese intercambio.",
+   "Me opongo: saber que puedes ser reconocido en cualquier momento cambia la forma en que la gente se comporta en la calle.",
+   "Apoyo instalarlas, pero cada consulta debe requerir aprobación de un tercero, dejar constancia en todo momento y publicarse periódicamente su número.",
+   "Apoyo conservar solo las grabaciones para revisarlas después de un incidente, y me opongo rotundamente a activar la comparación en tiempo real.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 432,
+  "scene": "Una cadena de supermercados usa cámaras para analizar el recorrido de los clientes ante los estantes y, combinándolo con la tarjeta de fidelización, envía cupones personalizados; se dice que ello permite a los clientes habituales ahorrar bastante cada mes.",
+  "opts": [
+   "Daría de baja la tarjeta de fidelización y pagaría en efectivo; no quiero que mi recorrido por la tienda se convierta en un modelo.",
+   "Seguiría usándola: los descuentos son dinero real y no me importa que se analicen mis hábitos de compra.",
+   "Considero que debe obligarse a los comercios a informar de forma visible a la entrada y a ofrecer una opción de exclusión con un solo clic que no afecte al precio.",
+   "Me parece una falsa disyuntiva; si llegara el caso, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 433,
+  "scene": "Un padre duda sobre si instalar en el teléfono de su hijo, que cursa la secundaria, un software de control que permita localizarlo en tiempo real, leer sus conversaciones y bloquear aplicaciones. El niño se ha opuesto claramente.",
+  "opts": [
+   "Lo instalaría: mientras es menor, la seguridad va antes que la privacidad; cuando cumpla la mayoría de edad, lo dejaré libre.",
+   "No lo instalaría: quien crece bajo vigilancia no aprende a juzgar los riesgos por sí mismo.",
+   "Llegaría a un acuerdo con mi hijo: activar solo la localización y no leer sus mensajes, con reglas decididas entre los dos.",
+   "No instalaría nada: confiar en él en el día a día y actuar solo si aparece un problema real.",
+   "Preferiría que la escuela ofreciera un plan de seguridad común; que cada padre haga lo suyo solo genera confusión.",
+   "La verdad es que me da igual; apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 434,
+  "scene": "Los nuevos casilleros de paquetes de la comunidad exigen por defecto escanear el rostro para recoger el paquete; introducir el código de recogida requiere tres pasos adicionales. La administración dice que el escaneo facial reduce las entregas a personas equivocadas.",
+  "opts": [
+   "Seguiría usando el código de recogida: me da igual pulsar unas cuantas veces más; no quiero dejar mis datos biométricos a la ligera.",
+   "Usaría directamente el escaneo facial: es rápido, preciso y difícil de que otro lo recoja; no vale la pena pelearse por esto.",
+   "Si pudiera abstenerme, me abstendría: la forma de plantear esta pregunta parece expresar una postura por mí."
+  ]
+ },
+ {
+  "id": 549,
+  "scene": "Tu ciudad ha anunciado recientemente que instalará cámaras con reconocimiento facial con IA en todo el transporte público, con el argumento de combatir el delito y mejorar la eficiencia antiterrorista. Las autoridades prometen que solo se usarán para capturar a fugitivos buscados y que los datos se mantendrán estrictamente confidenciales. Pero los defensores de la privacidad temen que se convierta en vigilancia masiva, con el registro y análisis de los desplazamientos de la gente corriente; también hay ciudadanos que dicen que, si no han hecho nada malo, no tienen nada que temer. Eres abogado y viajas en metro todos los días para ir al trabajo, y mantienes reservas sobre la promesa de estricta confidencialidad.",
+  "opts": [
+   "Me opongo rotundamente al reconocimiento facial en el transporte público: la privacidad es un derecho fundamental, la promesa de estricta confidencialidad no es creíble y, una vez desplegada la tecnología, se abusará de ella: hoy captura fugitivos, mañana puede rastrear a disidentes.",
+   "Apoyo su instalación: la seguridad pública prevalece sobre la privacidad individual; el metro, con su gran afluencia de gente, es un lugar de alto riesgo de atentados terroristas y delitos, y la vigilancia con IA puede mejorar mucho la eficacia en la resolución de casos, protegiendo la seguridad de todos.",
+   "Apoyo su instalación, pero exijo que un organismo independiente supervise el uso de los datos, que se establezcan procedimientos estrictos de autorización para acceder a ellos y que se publiquen informes periódicos de uso, para que el poder actúe a la luz pública.",
+   "Creo que, en lugar de una vigilancia total, conviene reforzar los controles de seguridad y las patrullas humanas en el metro; la tecnología debe ser un apoyo y no un sustituto del personal, para reducir la invasión sistemática de la privacidad.",
+   "Considero que debería decidirse mediante referéndum ciudadano: una medida tan importante, que afecta a la privacidad de todos, no debería ser impuesta unilateralmente por el gobierno; el público tiene derecho a ser informado y a decidir.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me parece del todo acertada."
+  ]
+ },
+ {
+  "id": 587,
+  "scene": "El departamento de policía ha presentado a la asamblea legislativa un proyecto de «ordenanza de seguridad inteligente»: desplegar sistemas de cámaras inteligentes con reconocimiento facial en las terminales de transporte público, las zonas comerciales y los cruces principales de toda la ciudad. Los cálculos oficiales afirman que, como en ciudades similares, la tasa de delitos callejeros podría bajar alrededor de un veinte por ciento y que el tiempo para encontrar a personas desaparecidas se acortaría considerablemente. El proyecto también fija la conservación de datos en noventa días y exige autorización para acceder a ellos. En la audiencia, un abogado planteó una pregunta que hizo silenciarse a todos: «¿Qué se borra a los noventa días, los datos o el recuerdo de haber sido observados?»",
+  "opts": [
+   "Votaría a favor de la ordenanza: una bajada del veinte por ciento en la delincuencia significa cientos de robos menos al año y varias vidas salvadas, y que un niño desaparecido vuelva a casa un día antes ya es mucho. Mi concepción de la privacidad es sencilla: una persona corriente que cumple la ley no tiene tanto que ocultar a una cámara en la esquina.",
+   "Votaría en contra: la cara es un dato biométrico cuya «contraseña» no se puede cambiar y, si se filtra, queda inutilizable de por vida. Recogida hoy para el orden público, mañana puede usarse en otras listas: la tecnología nunca se pregunta para qué servirá después. Prefiero tolerar algo de delincuencia antes que perder espacios públicos donde nadie sea escaneado a la ligera.",
+   "Presentaría una enmienda: autorizar el despliegue, pero con el reconocimiento facial desactivado por defecto y activado solo temporalmente por orden de un juez tras un delito grave; usar en zonas públicas cámaras de análisis de comportamiento que no identifiquen a las personas; y crear un panel de supervisión de datos integrado por ciudadanos corrientes elegidos por sorteo, que publique trimestralmente los registros de acceso.",
+   "Apoyaría la construcción del sistema pero me opondría a una base de datos biométricos: usar vídeo inteligente para gestionar el tráfico, anticipar aglomeraciones o detectar caídas está bien, pero sin comparación facial de ningún tipo. Una ciudad necesita ojos más agudos, no una memoria más larga: separar «ver» de «reconocer» permite que seguridad y privacidad no sean una disyuntiva excluyente.",
+   "Me parece una falsa disyuntiva; si llegara el caso, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 588,
+  "scene": "Tras medio año de trabajo remoto para toda la plantilla, una empresa de software implantó un «paquete de análisis de productividad»: capturas de pantalla aleatorias, registro de la actividad de teclado y ratón e informes del tiempo de uso de cada aplicación, con una «curva de concentración» que los directivos pueden consultar persona por persona. El anuncio lo describe como «datos neutros, no vigilancia». En la reunión general, la ingeniera sénior Shen Wei tomó la palabra: el punto más bajo de su «curva de concentración» coincide justamente con el periodo en que escribió la arquitectura más importante, cuando dibujaba esquemas en papel. El director técnico respondió: si no se mide, ¿cómo se gestiona? Tú también estás en la sala.",
+  "opts": [
+   "Apoyaría a la empresa: el equipo y las horas de trabajo los paga la empresa, y medir el esfuerzo es natural. El trabajo remoto difuminó los límites y los datos devuelven objetividad a la evaluación; al menos no son parciales, a diferencia del estilo antiguo, que dependía de quién se dejaba ver cerca del jefe. Quien se sienta desconfiado puede volver a la oficina o cambiar de empleador.",
+   "Abogaría por una ley que prohíba la vigilancia intrusiva: el problema de las capturas y el registro de pulsaciones no es «si los datos se hacen públicos», sino la dignidad humana: un trabajador no debería ser fiscalizado por un algoritmo en su propio estudio. La regulación debería establecer una lista clara de prohibiciones: se pueden ver los resultados, no filmar el proceso.",
+   "Propondría a la empresa sustituir el sistema por un enfoque basado en resultados: fijar objetivos de entrega claros cada trimestre, que cada empleado elija su ritmo de trabajo y evaluar solo la calidad de lo entregado y la retroalimentación de los colaboradores. El caso de Shen Wei demuestra justamente que medir indicadores de proceso penaliza sistemáticamente el trabajo profundo: la dirección debe mirar los resultados, no las pantallas.",
+   "Defendería que el derecho a monitorear lo negocien los propios trabajadores: si usarlo, dónde y quién puede ver los datos, escrito en un acuerdo colectivo y no en un comunicado de dirección. El mismo sistema, si lo gestionan conjuntamente representantes de los empleados y los datos se muestran solo de forma agregada, puede ser una herramienta de mejora; si se impone unilateralmente, no es más que una exhibición de poder.",
+   "La verdad es que me da igual; apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 639,
+  "scene": "En los últimos seis meses, cuatro personas mayores desaparecieron en vuestra ciudad, y dos de ellas fueron encontradas de madrugada. La policía ha solicitado formalmente que las plataformas de vehículos de alquiler con conductor y de bicicletas compartidas abran una interfaz de consulta de datos de trayectos en tiempo real, para localizar con urgencia a personas desaparecidas, comprometiéndose a activarla solo tras una denuncia y a dejar constancia caso por caso. Ambas plataformas dicen que colaborarán conforme a la ley, pero piden una norma clara de autorización y un plazo de vigencia; un grupo local de derechos digitales señala, por su parte, que una vez creada la interfaz, sus usos no los decidirán quienes hoy los prometen. Tú participas en la redacción de esta norma local.",
+  "opts": [
+   "Apoyaría crear la interfaz, pero con las restricciones fijadas por escrito: activación solo tras denuncia, aprobación de al menos un agente, notificación posterior a la persona consultada y destrucción de los datos a los noventa días. La eficacia para localizar a una persona mayor es real; precisamente por eso necesita una forma que pueda auditarse.",
+   "Me opondría a establecer cualquier interfaz permanente. Todas las promesas de usarla solo en emergencias acaban convirtiéndose en consultas rutinarias. Cuatro desapariciones son desde luego dolorosas, pero un sistema capaz de localizar en tiempo real los movimientos de toda la ciudad, si se usa con otros fines, no tendrá nadie que se oponga en tu nombre.",
+   "Defendería que no sean las plataformas quienes creen una interfaz permanente: el centro de mando policial sería la única ventanilla, y las plataformas responderían una sola vez a cada solicitud ya registrada como caso. La diferencia no es técnica, sino quién posee la infraestructura: poder consultar en cualquier momento y solicitar caso por caso son cosas completamente distintas.",
+   "Pediría primero una audiencia pública que reconstruya por completo la cronología de respuesta de los cuatro casos, para ver si el verdadero cuello de botella fue la falta de datos o que nadie salió durante las dos primeras horas tras la denuncia. Si el problema no está en los datos, crear la interfaz solo sirve para aparentar que se hace algo.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me parece del todo acertada."
+  ]
+ },
+ {
+  "id": 691,
+  "scene": "La empresa de internet en la que trabajas ha anunciado que instalará cámaras inteligentes con captación de audio en la zona de oficina abierta, aduciendo que es para «análisis de seguridad y eficiencia». Los compañeros temen que las conversaciones privadas, las quejas e incluso los temas relacionados con citas médicas sean transcritos y registrados por el sistema. La dirección insiste en que la medida está dentro del ámbito de una autorización conforme a la ley y muestra la cláusula de consentimiento del manual del empleado. ¿Qué opinas?",
+  "opts": [
+   "Instalar cámaras en las instalaciones de la empresa es una prerrogativa legítima de la dirección; si se informa por adelantado y no se filtra nada al exterior, usar la tecnología para mejorar la eficiencia y la seguridad es razonable, y los empleados deben cooperar y confiar en el sistema.",
+   "Me opongo rotundamente: la zona de oficina también es un espacio de expresión privada, y transcribir conversaciones a escondidas vulnera la privacidad básica. Debería legislarse para limitar estrictamente los límites de la vigilancia de los empleadores, sin permitir que una cláusula de consentimiento se convierta en un cheque en blanco.",
+   "En lugar de prohibirlo de golpe, mejor que el sindicato y los representantes de los empleados negocien con la empresa qué datos pueden recopilarse, quién puede verlos y cuánto tiempo se conservan; enmarcarlo en un acuerdo colectivo es más sólido que resistir individualmente.",
+   "Me da igual: con evitar hablar de asuntos personales en mi puesto me basta. Confiar en la propia cautela para esquivar riesgos es más realista que esperar protección del sistema, y no me apetece enfrentarme con la empresa por esto.",
+   "La verdad es que ninguna de estas opciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 692,
+  "scene": "La comisión municipal de educación planea poner a prueba un «sistema de reconocimiento de emociones» en escuelas primarias y secundarias de toda la ciudad, usando cámaras en las aulas para analizar si los alumnos están atentos y si muestran ansiedad. En el chat de padres hay quienes lo apoyan porque permite detectar pronto problemas psicológicos, y quienes temen que los niños crezcan desde pequeños en un entorno donde un algoritmo los puntúa y pierdan espacio para desarrollarse con libertad. Como padre o madre de un alumno, ¿cuál es tu postura?",
+  "opts": [
+   "A favor: las autoridades educativas tienen derecho a usar nuevas tecnologías para proteger la salud mental de los alumnos, y poder intervenir pronto siempre es mejor que descubrir el problema cuando ya es grave, máxime si los datos se usan solo dentro del recinto escolar y no salen de él.",
+   "En contra: etiquetar las emociones de los niños con algoritmos sofoca su naturaleza; la escuela debería preservar un espacio de crecimiento libre sin vigilancia, porque una infancia entera vivida con la ansiedad de ser puntuado es demasiado cruel.",
+   "Puede usarse, pero el comité de padres debe decidir conjuntamente el ámbito de uso, y la propiedad y el derecho de eliminación de los datos deben permanecer firmemente en manos de las familias; la escuela solo los procesa como encargada, no los consulta libremente.",
+   "Me da igual: la tecnología es neutra y lo importante es cómo se usa. Prefiero confiar en el diseño de privacidad del fabricante y en el procesamiento local; mientras las notas no bajen y el ánimo no se resienta, no le doy demasiada importancia.",
+   "No me siento identificado con este asunto; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 693,
+  "scene": "La administración de la comunidad ha introducido un sistema de «control de acceso con reconocimiento facial + análisis de trayectorias de comportamiento», que puede señalar automáticamente qué residentes entran y salen con frecuencia de noche y si van acompañados de personas sospechosas. La policía dice que ayuda a prevenir fraudes y robos, pero algunos residentes mayores se sienten incómodos por estar «vigilados» a diario, hasta el punto de que bajar a pasear parece un interrogatorio. Como residente, ¿qué eliges?",
+  "opts": [
+   "A favor: que la policía y la administración combinen esfuerzos y usen tecnología contra robos y fraudes es por la seguridad de todos los residentes; esa pequeña incomodidad personal se puede superar, al fin y al cabo nadie quiere que le roben en casa o le estafen sus ahorros para la vejez.",
+   "En contra: elaborar perfiles a partir de las trayectorias de residentes normales es tratar a ciudadanos respetuosos de la ley como sospechosos; una seguridad excesiva erosiona la libertad cotidiana, y que el paseo de una persona mayor tenga que ser evaluado por un sistema es absurdo.",
+   "La seguridad importa, pero los datos de trayectoria deben almacenarse localmente y destruirse periódicamente, con la asamblea de propietarios supervisando su uso; no pueden entregarse a terceros para consultas arbitrarias, y mucho menos utilizarse para publicidad dirigida.",
+   "Busco comodidad: entrar con la cara es práctico y evita llevar tarjeta; no me molesta profundizar en el tema de la privacidad, con tal de que no haya problemas graves y mis desplazamientos no se vendan a otros.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 694,
+  "scene": "Una aplicación de fitness muy popular solicita acceso permanente a tu ubicación GPS, a tu agenda de contactos y a tus datos de salud, aduciendo que es para «recomendaciones personalizadas y emparejamiento social». Tras desinstalarla y volver a instalarla, descubres que sigue accediendo a tu ubicación en segundo plano. Como usuario, ¿cómo piensas abordar este abuso encubierto de permisos? Entre la comodidad al desplazarte y la exposición de tus movimientos, ¿de qué lado estás realmente?",
+  "opts": [
+   "Quien debería intervenir es el regulador, exigiendo a las plataformas permisos mínimos por defecto y fuertes sanciones por infringirlos, pero yo seguiría autorizando el acceso por la comodidad de la función; al fin y al cabo lo práctico es lo más importante y estar vigilando los permisos cada día es agotador.",
+   "La desinstalaría y la denunciaría de inmediato: una empresa no tiene derecho a rastrear la ubicación en segundo plano a escondidas, y la soberanía del usuario debe defenderse negándose a usar productos abusivos; si hoy cedemos un paso, mañana estaremos totalmente expuestos.",
+   "Podría autorizarlo, pero impulsaría en la comunidad la creación de una alianza de usuarios para exigir colectivamente al fabricante un inventario de datos y un derecho de revocación con un solo clic, sumando fuerzas para ganar poder de negociación y dar voz también a los usuarios pequeños.",
+   "Me da igual: no tengo nada que ocultar, y si los macrodatos me perfilan, pues para que las recomendaciones sean más acertadas; no tengo tiempo de pelearme con eso, con silenciar las notificaciones y no verlo me basta.",
+   "Me parece una falsa disyuntiva; si llegara el caso, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 695,
+  "scene": "El metro planea lanzar un sistema de «predicción de densidad de pasajeros» que usa señales de telefonía móvil y datos de tornos para calcular en tiempo real lo abarrotado de cada vagón y enviarlo a los viajeros. Sus partidarios dicen que distribuye el flujo y reduce el riesgo de avalanchas; quienes lo cuestionan temen que equivalga a un seguimiento continuo de toda la población, que revela incluso en casa de quién se suele ir. ¿Lo apoyas? Ante esta disyuntiva de querer comodidad y temer estar constantemente vigilado, ¿cómo te pronunciarías?",
+  "opts": [
+   "A favor: el transporte público es, por definición, un espacio público, y usar datos agregados para canalizar el flujo y garantizar la seguridad es una función legítima del servicio público, muy superior a apretujarse en hora punta.",
+   "En contra: el seguimiento a nivel de señales puede reconstruir el recorrido de una persona durante todo el día; una vigilancia con ese nivel de detalle debe limitarse a emergencias graves y no volverse rutinaria, o la libertad de desplazarse se convierte en un registro contable.",
+   "Puede hacerse, pero los datos deben ser anónimos y agregados, sin bajar del nivel de estación, y la asamblea municipal debe escuchar un informe específico, para que el público participe en la elaboración de las reglas y no lo decida solo la empresa de metro.",
+   "Espero que me diga con precisión qué vagón está vacío; de cómo se calcule por detrás no me importa, con que funcione me basta, para no quedarme apretado en la puerta, que me pellizque y llegar tarde con descuento de sueldo.",
+   "La verdad es que me da igual; apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 821,
+  "scene": "La autoridad de transporte de una ciudad está votando una solicitud: permitir o no que la policía consulte los registros de viaje de la tarjeta de transporte de los pasajeros al investigar posibles casos de evasión de tarifa. La operadora sostiene que un historial de desplazamientos verificable permite a los agentes confirmar identidades rápidamente y reducir los enfrentamientos directos en andenes abarrotados. Los representantes de los viajeros replican que un mes de datos de entradas y salidas permite reconstruir los desplazamientos de alguien a una clínica, su asistencia a una reunión sindical y en qué barrio suele pasar la noche; si se abre este tipo de datos sin exigir una orden judicial caso por caso, los desplazamientos cotidianos se convierten en un archivo consultable. Eres miembro del consejo de transporte y debes votar si se aprueba la solicitud y con qué limitaciones.",
+  "opts": [
+   "Apoyaría abrir el acceso solo tras la aprobación de una orden judicial caso por caso; así los registros de tarifa entran en una cadena de prueba conocida y los viajeros no quedan a merced de que un agente decida por corazonada qué historial consultar.",
+   "Rechazaría el acceso rutinario y limitaría las consultas a excepciones de emergencia grave; los historiales masivos de desplazamientos permiten reconstruir la vida de alguien con gran detalle, y ese nivel de precisión no debería ser una herramienta policial corriente.",
+   "Permitiría en cambio una «comparación ciega»: la policía presenta una línea y una franja horaria, el sistema responde solo si hay coincidencia, y el registro original del itinerario no sale nunca de la operadora.",
+   "Excluiría por completo los datos de desplazamiento de la actividad policial y destinaría el presupuesto al mantenimiento de tornos y a dotar de personal los andenes; la mayor parte de la evasión que he visto procede de fallos de los equipos, no de fraude deliberado.",
+   "La verdad es que ninguna de estas opciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 854,
+  "scene": "Tras una serie de agresiones cerca del centro de transporte, el gobierno municipal propone instalar cámaras de reconocimiento facial que comparen cada rostro que pase con una lista de órdenes de arresto pendientes («warrants»). El proveedor afirma que en las ciudades piloto la delincuencia callejera bajó un 30 %. Los grupos de defensa de las libertades civiles responden que los desplazamientos de todos se convertirán en datos consultables y que los errores en la lista perseguirán a las personas afectadas durante años. El alcalde te pide una recomendación.",
+  "opts": [
+   "Instalaría las cámaras: una bajada del 30 % en las agresiones es un beneficio compartido por todos los viajeros, y la lista puede auditarse después.",
+   "Apoyaría instalarlas solo en las entradas de los andenes durante horarios limitados, con borrado de los datos de la lista en 48 horas y las claves en manos de una comisión de supervisión independiente.",
+   "Rechazaría el sistema y destinaría el dinero a tres veces más patrullas uniformadas y a mejorar la iluminación de los andenes: un agente visible no puede convertirse en una herramienta para rastrear a todos.",
+   "Sometería la decisión a referéndum de los residentes que realmente usan el centro de transporte, y acataría el resultado sea cual sea.",
+   "Me parece una falsa disyuntiva; si llegara el caso, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 874,
+  "scene": "El gobierno propone emitir una identidad digital obligatoria para cada residente, necesaria para abrir cuentas bancarias, comprar alcohol, votar en línea y consultar historiales de salud. En las regiones piloto el fraude cayó drásticamente y trámites que antes tomaban semanas se resolvieron en minutos. Los grupos de privacidad señalan que esa identidad concentraría cada transacción en un único archivo consultable en poder del Estado. El proyecto pasa a comisión y debes dar tu recomendación.",
+  "opts": [
+   "Apoyaría el proyecto: una identidad verificada pondría fin a la mayor parte del fraude de identidad, y el riesgo de vinculación de datos puede contenerse con normas de minimización de datos.",
+   "Me opondría al proyecto: una única clave capaz de abrir toda la vida de un ciudadano es precisamente el tipo de arquitectura que no debería existir, por muy buenos que sean los datos sobre el fraude.",
+   "Solo apoyaría la versión en la que las credenciales se guardan en los dispositivos de los propios ciudadanos y no se crea una base de datos central, de modo que la verificación tenga lugar sin que el Estado vea quién hace qué.",
+   "La haría voluntaria, acompañada de incentivos legales: los servicios seguirían siendo rápidos y abiertos a todos, pero a nadie se le obligaría a registrarse.",
+   "Me parece una falsa disyuntiva; si llegara el caso, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 907,
+  "scene": "La administración de la comunidad quiere instalar control de acceso con reconocimiento facial en cada ascensor y en los pasillos, aduciendo que impide que entren desconocidos. Te preocupa que el sistema registre tus entradas y salidas.",
+  "opts": [
+   "Apoyo la instalación: la seguridad es lo primero, y quien ha perdido un paquete sabe lo importante que es impedir la entrada de personas ajenas.",
+   "Me opongo: los registros de entradas y salidas son trayectorias sensibles y la administración quizá no sepa protegerlos; una tarjeta de acceso es más controlable.",
+   "Acepto la instalación, pero exijo almacenamiento local, borrado periódico y que yo pueda consultar y eliminar mis datos: se trata de someter la tecnología a normas.",
+   "Me da igual: entro y salgo con normalidad y no tengo nada que ocultar, así que si el sistema lo registra, que lo registre.",
+   "La verdad es que ninguna de estas opciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 908,
+  "scene": "La aplicación de trayectos que usas comparte por defecto tu ubicación en tiempo real y los lugares que frecuentas con socios comerciales para hacer «recomendaciones precisas», y el botón para desactivarlo está muy escondido.",
+  "opts": [
+   "Me tomo el tiempo de buscar en los ajustes y desactivar el uso compartido: mi ubicación es mía y no debería entregarse a otros por defecto.",
+   "Me da igual si las recomendaciones son precisas o no, pero activarlo por defecto sin informar es jugar sucio; exijo que la plataforma pida autorización explícita.",
+   "Apoyo las recomendaciones personalizadas: a cambio obtengo indicaciones de ruta más prácticas y estoy dispuesto a dar algo de datos a cambio de comodidad.",
+   "Cambiaría directamente por una aplicación de código abierto que no recopile la ubicación; votar con los pies es más fácil que pelearse con los ajustes.",
+   "La verdad es que ninguna de estas opciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 962,
+  "scene": "En tu comunidad, la administración ha instalado control de acceso con reconocimiento facial en el vestíbulo de cada planta de los ascensores: hay que mostrar la cara para que los botones funcionen y poder subir, y se dice que así se impide el acceso a repartidores de comida y vendedores. Alguien en el chat de propietarios ha publicado el acuerdo entre la administración y una empresa de datos, cuyas cláusulas permiten a esta llevarse los registros de acceso una vez anonimizados para analizar el flujo de personas, además de cobrar una cuota trimestral. La administración explica que se trata solo de «mejorar la eficiencia operativa», pero no dice dónde se guardan los datos ni cuánto tiempo se conservan.",
+  "opts": [
+   "Exigiría a la administración que presente una descripción completa del flujo de datos y sostendría que los datos faciales deben almacenarse solo localmente y no salir de la comunidad; de lo contrario, no autorizo su activación. Propondría que, a partir de esta noche, se publique en el chat qué campos guarda el dispositivo y en qué máquina.",
+   "Apoyaría mantener el control facial: la seguridad importa más que los registros de acceso, pero habría que sustituir a cualquier proveedor autorizado a exportar datos y hacer público el lugar de almacenamiento. Cuando ocurre algo, poder averiguar quién entró en el edificio es más urgente que quién vea un registro de accesos.",
+   "Propondría cambiarlo por tarjeta más códigos temporales de visitante: bloquea a los desconocidos con la misma eficacia y sin recopilar datos biométricos. El coste del lector de tarjetas es de unas decenas de yuanes por vivienda, algo que la administración puede asumir sin necesidad de contratar personal de mantenimiento.",
+   "Me importa más que la comida a domicilio llegue a tiempo a la puerta; mientras no capten el rostro de mi hijo, me vale cualquier método que elija la administración. Con menos vendedores en los pasillos, mi madre se atreverá a recorrer sola ese tramo al volver a casa por la noche.",
+   "No me siento identificado con este asunto; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 1004,
+  "scene": "Debido al aumento de robos de bolsillo y de bicicletas, el operador de transporte público propone instalar cámaras con inteligencia artificial en sus 200 estaciones. El sistema señalaría en tiempo real patrones de comportamiento sospechosos y conservaría las grabaciones durante 30 días. Una organización de libertades civiles exige que no se despliegue o que el plazo se reduzca a 72 horas con borrado automático; el operador responde que 72 horas es demasiado poco porque las víctimas suelen denunciar muy tarde. Hay una consulta pública abierta y tu opinión quedará registrada.",
+  "opts": [
+   "Apoyaría el despliegue según lo previsto. Treinta días de grabaciones han permitido resolver casos en los que los testigos no recordaban nada, y para quien viaja con normalidad las cámaras en espacios de transporte público no son algo terrorífico.",
+   "Me opondría a este despliegue. Los sistemas de predicción de comportamiento señalan como sospechosos los gestos corrientes de la gente y registran muchos más controles a ciertos grupos que a otros; prefiero invertir el dinero en más personal en los andenes antes que normalizar la grabación masiva por delitos contra la propiedad.",
+   "Solo aceptaría las cámaras si incluyen borrado automático a las 72 horas y cualquier ampliación del plazo exige estrictamente una orden judicial. Si se demuestra que 72 horas no bastan, el operador debería volver con pruebas y solicitarlo, en lugar de obtener 30 días por defecto.",
+   "Propondría primero una prueba de un año en las 20 estaciones con más robos, con auditorías públicas trimestrales de cada señalamiento y comparación del sistema, para que la ciudad decida con datos reales de precisión y quejas y no con las afirmaciones de ninguna de las partes.",
+   "Me parece una falsa disyuntiva; si llegara el caso, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 1029,
+  "scene": "El sistema de metro de tu ciudad ensayó la detención mediante reconocimiento facial: en seis meses, la comparación en los tornos confirmó a doce fugitivos buscados, pero también detuvo por error a tres ciudadanos inocentes de aspecto similar, uno de los cuales permaneció seis horas en una comisaría. La policía solicita ampliarlo a las cuatrocientas estaciones.",
+  "opts": [
+   "Ampliaría la prueba. Detrás de esos doce fugitivos pueden estar delitos que nunca llegaron a cometerse; tres detenciones erróneas se pueden reparar con una indemnización y una disculpa, pero un sospechoso que escapa ya no se repara.",
+   "La suspendería. Un ciudadano inocente pasando seis horas en una comisaría es pagar con su inocencia el aprendizaje del sistema, y esa factura no debería pagarla un transeúnte.",
+   "Continuaría, pero añadiendo dos restricciones firmes: borrado de los datos de comparación en 24 horas, un límite rojo a la tasa de detenciones erróneas que interrumpa el sistema automáticamente si se supera, y auditorías trimestrales por un organismo independiente. Se pueden aceptar los beneficios, pero los límites deben quedar fijados por escrito.",
+   "Destinaría el mismo presupuesto a personal policial: 200 agentes más patrullando las estaciones. Una persona ve quién está nervioso y quién pide ayuda; una máquina solo ve píxeles, y el criterio que requiere la seguridad no está en la cámara.",
+   "Si pudiera abstenerme, me abstendría: la forma de plantear esta pregunta parece expresar una postura por mí."
+  ]
+ },
+ {
+  "id": 1059,
+  "scene": "Una plataforma de reparto a domicilio planea instalar obligatoriamente cámaras de grabación de conducción con IA en 200 000 repartidores: avisos en tiempo real de fatiga y distracción, con una bajada del 17 % en la tasa de accidentes en las ciudades piloto. La reacción de la comunidad de repartidores: la cámara apunta a su cara y no se apaga durante los descansos.",
+  "opts": [
+   "Apoyaría la instalación general. Una bajada del 17 % en los accidentes son repartidores que volvieron a casa; el aviso de fatiga es como un despertador: el momento en que más te molesta es el que más lo necesitas.",
+   "Promovería una ley que prohíba la captación continua del rostro del conductor. Reducir los accidentes puede hacerse con sensores en el manubrio y datos de velocidad, sin necesidad de un archivo de vídeo de caras que pueda reproducirse.",
+   "Lo aprobaría, pero limitándolo a registrar datos de conducción, sin captar el rostro, con los datos custodiados por un tercero independiente al que la plataforma no pueda consultar directamente. Seguridad sí, pero la seguridad no debería venir con una vida privada consultable en cualquier momento.",
+   "Dejaría que el sindicato y la plataforma decidan por negociación colectiva si se instala y cómo. Las condiciones de trabajo de 200 000 repartidores deberían firmarlas sus representantes, y no decidirse generosamente desde la autoridad en su lugar.",
+   "Si pudiera abstenerme, me abstendría: la forma de plantear esta pregunta parece expresar una postura por mí."
+  ]
+ },
+ {
+  "id": 1097,
+  "scene": "Tu empresa ha anunciado que instalará software de monitoreo en todos los ordenadores de oficina: registra los minutos de actividad, el uso de aplicaciones y toma capturas periódicas de pantalla, que alimentan un panel que los directivos pueden consultar. Recursos Humanos dice que su finalidad es detectar sobrecargas y equilibrar la carga de trabajo, no sancionar. El despliegue está previsto en dos semanas y la empresa solo ha organizado una sesión de preguntas y respuestas, sin pedir el consentimiento de los empleados. Tú y un compañero estáis decidiendo qué postura tomar en la asamblea de personal.",
+  "opts": [
+   "Aceptaría, pero exigiendo que se publiquen antes tres cosas: qué campos se registran, quién puede verlos y cuánto tiempo se conservan. Si los datos muestran la carga del equipo en conjunto y no puntúan a cada persona, pueden defender realmente a los departamentos con desequilibrios de trabajo; unos límites escritos son más fiables que una garantía verbal.",
+   "Me opondría claramente. Las capturas y el registro minuto a minuto miden la postura, no el resultado; a quien está más sobrecargado no lo detectará, solo aprenderá a aparentar ocupación ante la cámara. Mi forma de trabajar no debería convertirse en una curva en el panel de un directivo.",
+   "Propondría una solución intermedia: solo estadísticas agregadas y anónimas, sin que pueda consultarse el detalle de ninguna persona. Los datos de carga sirven para organizar turnos, pero no debería existir un archivo de capturas que permita identificar a alguien; es totalmente posible lograr ambas cosas desde el punto de vista técnico.",
+   "Depende de detalles que el escenario no aporta, así que no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 1117,
+  "scene": "El consejo municipal está estudiando un proyecto piloto de una red de sensores acústicos y análisis de cámaras en dos barrios con tasas elevadas de incidentes, destinada a detectar disparos y avisar automáticamente a la policía. Las grabaciones de audio y vídeo se conservarían treinta días y se integrarían en una base de datos regional de delincuencia. Las asociaciones de vecinos de ambos barrios, entre cuyos miembros hay muchos trabajadores por turnos y padres con hijos, apoyan el proyecto. Las organizaciones de libertades civiles se oponen, argumentando que los sensores también graban la vida cotidiana —discusiones, reuniones, personas que vuelven solas de noche— y que, una vez creada la base de datos, sus usos necesariamente se ampliarán. El consejo decidirá después de dos audiencias públicas.",
+  "opts": [
+   "Apoyaría el proyecto piloto. Quienes lo piden son precisamente quienes viven cada día con las sirenas, y la detección de disparos puede acortar los tiempos de respuesta como ninguna aplicación de móvil logra. Solo dos barrios, treinta días de conservación y dejarse juzgar por los resultados: es un punto de partida proporcionado.",
+   "Me opondría. Un sistema construido para captar disparos no se detiene en los disparos: graba cada conversación en la calle y, cuando el piloto termine, quienes pagarán esa grabación prolongada serán los jóvenes del barrio. No acepto comprar seguridad sometiendo a toda la comunidad a escucha permanente.",
+   "Apoyaría un piloto condicionado: crear una comisión de supervisión independiente con representantes vecinales, procesar el audio en el propio dispositivo de modo que solo las alertas detectadas salgan del sensor, conservar como máximo setenta y dos horas las grabaciones no señaladas y publicar un informe de evaluación antes de cualquier ampliación.",
+   "No es asunto mío; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 1149,
+  "scene": "El sistema de metro está evaluando tornos con reconocimiento facial. El plan sustituye las tarjetas por rasgos faciales, lo que elevaría la velocidad de paso en un treinta por ciento, reduciría la evasión de tarifa del dos por ciento a menos del uno y permitiría recurrir al sistema para encontrar niños desaparecidos y rastrear fugitivos. La ficha técnica señala que las plantillas se almacenan como vectores de características cifrados en los tornos locales, sin subir las imágenes originales, y se conservan noventa días. Una evaluación independiente plantea tres puntos: primero, la tasa de errores aumenta notablemente con poca luz y con mascarilla, lo que puede provocar detenciones erróneas; segundo, los datos históricos de tres estaciones muestran que esas detenciones se concentran en pasajeros de unos pocos aspectos étnicos; tercero, una vez desplegado el sistema, los límites a la ampliación de funciones dependen solo del reglamento. Las encuestas muestran que los viajeros prefieren claramente mayor rapidez de paso, pero apenas tienen noción del plazo de conservación de los datos.",
+  "opts": [
+   "Lo implantaría. La fluidez de paso y la recuperación de niños desaparecidos son beneficios reales, y unas plantillas cifradas, almacenadas localmente y conservadas noventa días ya son más moderadas que muchos sistemas actuales; los errores de reconocimiento deben corregirse ajustando umbrales y con revisión humana, no descartando el sistema entero.",
+   "Me detendría aquí. Que las detenciones erróneas se concentren en ciertos aspectos étnicos no es un problema técnico que se resuelva ajustando umbrales: es la sospecha insertada en la infraestructura; pasar un treinta por ciento más rápido no compensa ese coste.",
+   "Haría primero una prueba condicionada: solo en dos estaciones de correspondencia, con publicación trimestral de la tasa de errores y de la distribución étnica de las detenciones erróneas, un canal independiente de apelación e indemnización, y suspensión automática si cualquier indicador supera su límite.",
+   "Cambiaría el planteamiento: usar carriles rápidos sin capturar datos biométricos (tarjeta sin contacto, acceso con el móvil) para resolver el problema de la velocidad sin introducir una base de datos facial permanente.",
+   "Si pudiera abstenerme, me abstendría: la forma de plantear esta pregunta parece expresar una postura por mí."
+  ]
+ },
+ {
+  "id": 1189,
+  "scene": "El sistema de metro de una ciudad instaló cámaras de reconocimiento facial en sus ciento cuarenta estaciones para comparar rostros con listas de personas buscadas; tras seis meses de prueba, ayudó a detener a diecisiete fugitivos. El mismo informe indica que el noventa y tres por ciento de las alertas generadas fueron falsas, que los pasajeros detenidos para verificación esperaron una media de once minutos y que una de esas alertas falsas afectó a un estudiante de dieciséis años similar a la foto de una persona buscada. El proveedor del sistema propone ampliar la lista de fugitivos a «personas de interés preferente».",
+  "opts": [
+   "Conservaría el sistema y ampliaría la lista. Encontrar a diecisiete fugitivos, varios de ellos implicados en casos violentos, pesa por sí mismo; las alertas falsas pueden reducirse subiendo el umbral y con revisión por dos personas, y once minutos detenido es desde luego desagradable, pero no es comparable al tiempo que espera una víctima a que se resuelva su caso.",
+   "Retiraría el reconocimiento facial y dejaría solo el vídeo corriente. Un noventa y tres por ciento de alertas falsas significa que, de cada quince personas detenidas, catorce son viajeros ajenos al asunto, entre ellos un estudiante de dieciséis años; someter a decenas de miles de personas a una comprobación de identidad inmediata por diecisiete resultados no cuadra.",
+   "Lo limitaría estrictamente a las listas de buscados por delitos violentos, exigiendo que cada comparación deje un registro auditable, que la tasa de alertas falsas se publique trimestralmente y que quien haya sido detenido por error pueda solicitar una explicación por escrito. El sistema puede quedarse, pero sus límites deben figurar en la norma, no en la propuesta del proveedor.",
+   "Exigiría autorización de un juez para cada consulta de los resultados de comparación y prohibir la comparación en tiempo real de multitudes salvo emergencias. La tecnología puede existir, pero cada una de sus consultas debería llevar la firma de una persona, de modo que si se sobrepasa un límite haya alguien concreto que responda.",
+   "No me siento identificado con este asunto; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 1207,
+  "scene": "Las 8 000 cámaras en cruces de la autoridad de transporte guardan datos de matrículas durante 30 días para optimizar la sincronización de semáforos. La policía solicita acceso en tiempo real y ampliar la conservación a dos años para investigar bandas de robo de vehículos, en relación con 1 900 casos sin resolver. Una auditoría en una ciudad vecina tras conceder un acceso similar reveló que el 14 % de las consultas no tenían que ver con asuntos de tráfico ni con delitos de vehículos, incluyendo disputas de custodia y cobro de deudas; la misma auditoría registró 200 vehículos robados recuperados en el primer año.",
+  "opts": [
+   "Concedería el acceso, pero escribiendo la limitación de uso en el código y no en un documento: solo se permitirían consultas contra denuncias de vehículos robados, cada consulta dejaría constancia y sería revisada trimestralmente por un auditor independiente con facultad de publicar. Los 200 vehículos recuperados son reales, y el 14 % también; solo los controles técnicos pueden reducir esa segunda cifra.",
+   "Rechazaría la ampliación y mantendría los 30 días de conservación. Una red de cámaras construida para sincronizar semáforos es una red construida para sincronizar semáforos; una vez que cualquier organismo pueda consultarla para cualquier delito grave, la siguiente solicitud nunca será la última.",
+   "Ofrecería a la policía consultas masivas dentro de la ventana de 30 días, con orden judicial por caso, y no acceso en tiempo real. La monitorización en directo convierte un sistema de registro en un sistema de seguimiento; el robo de coches es un asunto que se investiga después, y el acceso retrospectivo basta para resolverlo.",
+   "Concedería acceso en tiempo real por dos años con votación anual de renovación: lo que determina el abuso es el mecanismo de auditoría, no el acceso en sí; el problema de la ciudad vecina fue una auditoría débil, y nuestro sistema puede ser más estricto desde el primer día.",
+   "Depende de detalles que el escenario no aporta, así que no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 1237,
+  "scene": "Una empresa de software de 400 personas instaló un programa de capturas de pantalla en los portátiles de 120 empleados remotos: una captura cada diez minutos, recuento de pulsaciones y un «porcentaje de actividad» enviado cada semana al supervisor directo. Desde su puesta en marcha, la producción media no ha cambiado, mientras que el número de personas que se desconectan puntualmente a las 17:00 ha aumentado en un tercio. Dos empleados fueron despedidos por sus puntuaciones de actividad, y uno de ellos impugna la decisión porque el sistema contabilizó como inactividad el tiempo en que trabajaba conectado a la base de datos del cliente.",
+  "opts": [
+   "Retiraría las capturas de pantalla y conservaría solo indicadores de resultado: incidencias cerradas, tiempo de respuesta en revisiones y horas facturadas al cliente. Una captura cada diez minutos no distingue entre consultar una base de datos y ausentarse a tomar café, y dos despidos basados en una cifra que no sabe distinguir eso son un coste que la empresa eligió pagar.",
+   "Lo conservaría, pero haciendo públicas las reglas: qué se capta, quién puede verlo, cuánto tiempo se guarda y el derecho a impugnar la puntuación antes de un despido. El trabajo remoto eliminó el pasillo donde el supervisor antes veía quién se esforzaba; una empresa que no mide nada solo puede controlar la asistencia a base de conjeturas.",
+   "Sustituiría las capturas por horas autodeclaradas cotejadas con los registros del cliente y eliminaría por completo el porcentaje de actividad. Lo que falla es esa puntuación, no la medición en sí; la misma información puede obtenerse de las facturas que la empresa ya emite.",
+   "Conservaría las capturas, pero convertirlas en una cláusula negociada: el sindicato o el comité de empleados acuerda los parámetros, los informes se revisan trimestralmente y todo despido debe pasar por una revisión humana en la que el empleado pueda estar presente. La vigilancia aceptada por los trabajadores y la impuesta a ellos son dos instrumentos distintos.",
+   "La verdad es que ninguna de estas opciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 1277,
+  "scene": "Una ciudad propone desplegar 2 000 cámaras con reconocimiento facial en estaciones y calles comerciales. La policía afirma que catorce de los diecinueve casos de personas desaparecidas del año pasado se resolvieron en cuarenta y ocho horas, y que en esos casos había imágenes disponibles. Una auditoría independiente de un sistema similar en otro lugar halló una tasa de falsas coincidencias del cinco por ciento en un grupo de población, mientras que no se han publicado los datos de falsas coincidencias de los demás grupos.",
+  "opts": [
+   "Desplegaría las cámaras en los 2 000 puntos. Catorce familias obtuvieron una respuesta en dos días porque había una cámara allí; el 5 % de la auditoría es un argumento para ajustar el umbral y publicar las tasas de error, no para seguir sin cobertura en las estaciones.",
+   "Rechazaría la parte biométrica y conservaría solo las cámaras corrientes. Una tasa del 5 % de falsas coincidencias en un grupo que la auditoría no nombra recae con más dureza precisamente sobre quienes pertenecen a ese grupo, y nadie en los documentos de contratación ha dicho de qué grupo se trata.",
+   "Desplegaría el sistema, pero exigiendo una orden judicial para cada búsqueda y conservando registros que el afectado pueda solicitar. La capacidad puede existir siempre que cada uso se justifique con un caso y una persona concretos; un sistema que debe rendir cuentas a un juez no es el mismo que uno que solo rinde cuentas a un operador.",
+   "Lo desplegaría solo en los centros de transporte, con una revisión de caducidad a los 12 meses y publicación de los datos de falsas coincidencias por grupo. Los casos de personas desaparecidas se resuelven de verdad en las estaciones; la calle comercial es donde el 5 % se aplica a personas que no buscan nada.",
+   "No tengo una opinión fija sobre esto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 1278,
+  "scene": "Los contadores inteligentes registran el consumo de electricidad cada quince minutos. La compañía eléctrica quiere compartir esos datos con una agencia de crédito para evaluar el riesgo de impago, y también con el operador de la red para aplicar precios según franjas horarias. Una encuesta del regulador reveló que el sesenta y ocho por ciento de los usuarios no sabía que los datos se registraban con ese intervalo. Acogerse a la exclusión implica una lectura manual del contador y el pago de una cuota mensual fija.",
+  "opts": [
+   "Permitiría ambas comparticiones, manteniendo la opción de exclusión con la cuota mensual a cargo de quien la elija. Sin una serie con granularidad de 15 minutos, no se podría diseñar una tarifa por franjas horarias; el hogar que decida cerrar sus datos puede asumir el coste de la lectura manual en lugar de que lo pague la red.",
+   "Exigiría que cualquier uso ajeno a la facturación requiera consentimiento explícito y que solo salgan del contador datos agregados. Una curva que revela cuándo una vivienda está vacía es información sobre la seguridad de ese hogar; la calificación crediticia no necesita una resolución de 15 minutos para funcionar.",
+   "Permitiría la compartición solo para detectar robos de electricidad y fraude, dejando una pista de auditoría que el cliente pueda consultar. Ese uso responde a un daño concreto y a un remedio concreto; la calificación crediticia es otro fin que simplemente reutiliza el mismo conjunto de datos.",
+   "Rechazaría esas comparticiones y haría voluntaria la tarifa por franjas. Una tarifa que solo funciona si se observa al hogar paga sus ahorros con información; ese intercambio debería ofrecerse para que se elija, no incorporarse directamente al contador.",
+   "Me parece una falsa disyuntiva; si llegara el caso, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 1333,
+  "scene": "Para reducir la delincuencia callejera, una ciudad planea desplegar 20 000 cámaras con reconocimiento facial en dos años; cálculos internos afirman que reducirían robos y hurtos en la vía pública en torno al 25 %. La policía quiere conservar los datos 90 días y poder comparar en tiempo real; los grupos de privacidad exigen que el reconocimiento esté desactivado por defecto y que cada acceso sea aprobado por un tribunal caso por caso; y hay además una opción intermedia: conservar solo vídeo corriente, sin reconocimiento, aumentando un 15 % las patrullas policiales, con un coste adicional de unos 600 millones de yuanes. El presupuesto alcanza solo para una de estas vías.",
+  "opts": [
+   "Apoyaría el despliegue total de las 20 000 cámaras de reconocimiento: si los incidentes callejeros bajan en una cuarta parte, conservar los datos 90 días y comparar en tiempo real es un precio que vale la pena, pidiendo al mismo tiempo que se limiten estrictamente los delitos a los que se aplica.",
+   "Aceptaría la instalación, pero insistiendo en que el reconocimiento esté desactivado por defecto y que cada acceso requiera aprobación judicial caso por caso: el objetivo de seguridad es legítimo, pero el interruptor debe estar en manos de la justicia y no de la policía.",
+   "Renunciaría al reconocimiento facial y elegiría vídeo corriente más un 15 % de patrullas: gastar 600 millones más en personal tranquiliza más que construir una red de reconocimiento que, si se descontrola, ya no se puede revertir.",
+   "Dejaría el despliegue a la competencia de mercado: las empresas construyen sus propios sistemas de seguridad y el gobierno paga según los resultados. Así el Estado no dispone directamente de los datos de desplazamiento de todos y, si hay problemas, hay un responsable claro al que reclamar.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 1363,
+  "scene": "Una ciudad ha desplegado cámaras de reconocimiento facial en la plaza central y en las estaciones de metro, afirmando que el sistema ayuda a detener fugitivos y a encontrar niños desaparecidos; la policía ha informado de varios casos resueltos con su ayuda. Una organización de libertades civiles señala que la tasa de falsas coincidencias es de aproximadamente un cero punto tres por ciento y que estas recaen de forma desproporcionada en un grupo étnico; las imágenes coincidentes se conservan noventa días. El consejo municipal sopesa ampliar la red, mantenerla con más restricciones o retirarla, en un debate centrado entre la seguridad pública y la recopilación masiva de datos biométricos.",
+  "opts": [
+   "Conservaría e incluso ampliaría la red, porque un sistema centralizado de reconocimiento puede localizar a un fugitivo o a un niño desaparecido en poco tiempo, y cada coincidencia se comprueba de nuevo por una persona, sin actuar solo con base en la máquina.",
+   "Retiraría el sistema, porque la cara es un identificador que no se puede cambiar y las personas, al ser escaneadas en lugares públicos, nunca tienen la oportunidad de consentir que su información biométrica sea almacenada y utilizada.",
+   "Conservaría el sistema, pero acortando la conservación de imágenes de noventa días a siete y prohibiendo todo uso ajeno a la investigación criminal; así se mantiene la posibilidad de seguir pistas y se reduce claramente el margen de abuso de los datos.",
+   "Exigiría que el consejo municipal aprobara uno por uno los lugares de instalación de las cámaras, en lugar de dejar que la policía decida por sí sola dónde colocarlas y a qué apuntar, para que los límites del poder no se vuelvan difusos.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 1383,
+  "scene": "Una empresa planea instalar software de monitoreo en los ordenadores de oficina que registra las pulsaciones de teclado y toma capturas periódicas, aduciendo que es necesario para evitar filtraciones de datos. Los empleados consideran que el registro constante vulnera la privacidad y crea un clima de desconfianza. El departamento legal señala que algunos puestos manejan realmente datos sensibles, mientras que la mayoría no. Una prueba en un equipo mostró que el software no detectó ninguna filtración real, pero almacenó cientos de capturas de trabajo cotidiano.",
+  "opts": [
+   "Lo instalaría en toda la empresa, porque la compañía tiene derecho a proteger sus activos de datos y un sistema centralizado hace que cualquier filtración sea rastreable; que la prueba no detectara filtraciones no demuestra que el riesgo no exista.",
+   "Rechazaría su instalación, porque registrar cada pulsación vulnera la privacidad personal y debería tener un límite claro en lugar de abarcar a toda la plantilla, máxime cuando la prueba solo dejó un montón de capturas inútiles.",
+   "Monitorearía solo los puestos que manejan datos sensibles y avisaría antes a los empleados afectados, dejando sin monitorear los puestos ordinarios, para ajustar la medida al riesgo real y no tratar a todos por igual sin distinción.",
+   "No lo adoptaría, porque una gestión basada en la confianza y orientada a resultados es más eficaz que una vigilancia que lo registra todo, y la prueba demostró que no detecta filtraciones pero aumenta la desconfianza de los empleados.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 1447,
+  "scene": "Una ciudad está considerando instalar cámaras con reconocimiento automático de matrículas en los principales cruces para localizar vehículos implicados en delitos. Sus partidarios afirman que ayudan a resolver casos y disuaden la conducción peligrosa. Los defensores de la privacidad dicen que registran los desplazamientos de cada conductor respetuoso de la ley y generan una base de datos que podría utilizarse indebidamente. El consejo municipal debe decidir si las instala y cuánto tiempo conservar los datos, un asunto que también despierta gran interés público.",
+  "opts": [
+   "Instalaría las cámaras, porque ayudan a identificar vehículos implicados en delitos y a resolver casos que de otro modo quedarían sin esclarecer, y unas calles más seguras benefician a todos los que las usan; prefiero basar mi decisión en esta consideración.",
+   "No las instalaría, porque registrar a dónde va cada conductor trata a quienes respetan la ley como sospechosos y acumula registros de desplazamientos cotidianos que nadie pidió crear; es un aspecto al que doy bastante peso en este escenario.",
+   "Las instalaría, pero borrando los datos de matrícula en pocos días salvo que estén vinculados a una investigación, porque las cámaras pueden cumplir una finalidad limitada sin convertirse en un mapa permanente de los desplazamientos de todos; este es el primer factor que considero en mi decisión.",
+   "Sometería el asunto a referéndum, con las normas de conservación de datos escritas de antemano, porque un sistema que vigila los desplazamientos de todos no debería aprobarse solo con una mayoría estrecha del consejo; este motivo me basta.",
+   "Depende de detalles que el escenario no aporta, así que no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 1448,
+  "scene": "Un empleador quiere instalar un software que registre qué sitios web visitan los empleados durante la jornada, aduciendo que reduce el tiempo perdido y protege contra filtraciones de datos. Los empleados dicen que este monitoreo va más allá de lo laboral, toca rastros de sus intereses personales y erosiona la confianza. La empresa debe decidir si monitorea toda la actividad, solo determinadas categorías o nada en absoluto, y las reacciones de los empleados son diversas.",
+  "opts": [
+   "Registraría toda la navegación en los dispositivos de trabajo, porque tanto el equipo como las horas pertenecen a la empresa y saber cómo se usan previene abusos y protege la información de la que la compañía es responsable; en definitiva, me importa más el resultado mencionado aquí.",
+   "No monitorearía la navegación, porque seguir cada sitio que visitan los empleados expone sus intereses personales y envía la señal de que la empresa no confía en ellos, lo que puede dañar la moral más que el tiempo ahorrado.",
+   "Monitorearía solo el acceso a categorías relacionadas con riesgos de seguridad y avisaría antes a los empleados, porque una norma limitada y conocida protege la información de la empresa sin convertir el trabajo en vigilancia.",
+   "Evaluaría los resultados en lugar de la actividad y descartaría el software, porque cuando se mide por resultados se puede confiar en que la gente trabaje, mientras que vigilar la presencia recompensa las apariencias y no las contribuciones.",
+   "No es asunto mío; que lo decidan las partes implicadas."
+  ]
+ }
+]

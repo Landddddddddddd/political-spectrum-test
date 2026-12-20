@@ -1231,5 +1231,59 @@
     "t_en": "I can't really take a side here — I don't know enough about this to judge."
    }
   ]
+ },
+ {
+  "id": 1447,
+  "scene": "一座城市正在考虑在主要路口安装带自动车牌识别的摄像头，以查获涉案车辆。支持者说它有助于破案、震慑危险驾驶。隐私倡导者说它记录了每个守法司机的行踪，生成可能被滥用的数据库。市议会必须决定是否安装以及数据保存多久，公众对此也高度关注。",
+  "scene_en": "A city is considering installing cameras with automatic number-plate recognition at major intersections to catch vehicles involved in crime. Supporters say it helps solve cases and deters reckless driving. Privacy advocates say it records the movement of every law-abiding driver and creates a database that could be misused. The city council must decide whether to install them and how long to keep the data.",
+  "options": [
+   {
+    "t": "我会安装摄像头，因为它们帮助识别涉案车辆、破获原本无果的案件，更安全的街道对每位使用者都有好处，我更愿意把决定建立在这个考虑之上。",
+    "t_en": "I would install the cameras, because they help identify vehicles used in crimes and solve cases that would otherwise go nowhere, and safer streets benefit everyone who uses them."
+   },
+   {
+    "t": "我不会安装，因为记录每位司机的去向把守法者当作嫌疑人，还积累了没人要求建立的日常行踪记录，这也是我在这个情景里比较看重的一点。",
+    "t_en": "I would not install them, because recording where every driver goes treats law-abiding people as suspects and builds a record of ordinary movements that no one asked to create."
+   },
+   {
+    "t": "我会安装，但除非与调查相关否则几天内删除车牌数据，因为摄像头能服务有限目的，而不必成为人人行踪的长期地图，我把这一点放在自己决定的最前面考虑。",
+    "t_en": "I would install them but delete plate data within days unless tied to an investigation, because the cameras can serve a limited purpose without becoming a lasting map of where everyone drives."
+   },
+   {
+    "t": "我会把此事交由公投、并写明数据保存规则，因为一个监视所有人行踪的系统，不应只依赖议会微弱多数通过，这个理由对我来说已经足够充分了。",
+    "t_en": "I would put it to a public vote with the retention rules spelled out, because a system that watches everyone's movements should rest on more than a council's narrow majority."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1448,
+  "scene": "一家雇主想安装软件记录员工工作时间访问了哪些网站，称这能减少浪费的时间、防范数据泄露。员工说这种监控越过了工作界限，触及个人兴趣的痕迹并侵蚀信任。公司必须决定是监控全部活动、只监控特定类别，还是完全不监控，员工对此反应不一。",
+  "scene_en": "An employer wants to install software that logs which websites staff visit during work hours, saying it prevents time wasted and protects against data leaks. Employees say the monitoring extends beyond work into traces of their personal interests and erodes trust. The company must decide whether to monitor all activity, only flagged categories, or not at all.",
+  "options": [
+   {
+    "t": "我会记录工作设备上的全部浏览，因为设备和工时属于公司，了解其使用方式能防止滥用、保护公司负责的信息，说到底我更在意这里提到的那个后果。",
+    "t_en": "I would log all browsing on work devices, because the equipment and hours belong to the company, and knowing how they are used prevents misuse and protects information the firm is responsible for."
+   },
+   {
+    "t": "我不会监控浏览，因为追踪员工访问的每个网站会暴露个人兴趣、传递公司不信任的信号，这对士气的伤害可能超过省下的时间。",
+    "t_en": "I would not monitor browsing, because tracking every site staff visit exposes personal interests and signals that the company does not trust them, which can do more harm to morale than the time it saves."
+   },
+   {
+    "t": "我只监控与安全风险相关类别的访问并提前告知员工，因为范围有限且公开的规则能保护公司信息，而不把工作变成监控。",
+    "t_en": "I would monitor only accesses to categories linked to security risks and tell staff in advance, because a narrow, disclosed rule can protect company information without turning work into surveillance."
+   },
+   {
+    "t": "我会按成果而非活动评价、放弃该软件，因为按结果衡量时人们可以被信任去工作，而监控在岗情况奖励的是表象而非贡献。",
+    "t_en": "I would judge output instead of activity and drop the software, because people can be trusted to work when they are measured by results, and monitoring presence rewards appearances rather than contribution."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
  }
 ]

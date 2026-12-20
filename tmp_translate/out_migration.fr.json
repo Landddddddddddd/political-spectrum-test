@@ -1,0 +1,522 @@
+[
+  {
+    "id": 71,
+    "scene": "De nombreuses familles de travailleurs migrants se sont installées progressivement dans le quartier, et les anciens résidents locaux ont des avis divergents : certains les accueillent, d'autres craignent une pression sur les ressources, d'autres encore préconisent de limiter les arrivées. C'est la tension entre l'accueil et la capacité d'accueil.",
+    "opts": [
+      "Je les accueille : eux aussi participent à la construction du quartier, qui devrait offrir des services adaptés et faire preuve d'inclusivité.",
+      "Je crains une tension sur les ressources : avec plus de monde, les places scolaires et les ressources médicales seront encore plus insuffisantes.",
+      "Les traiter équitablement conformément à la loi : une fois arrivés, ils sont membres de la communauté et jouissent des mêmes droits selon les règles.",
+      "Il faut limiter l'ampleur des arrivées : la capacité d'accueil est limitée, on ne peut pas accueillir un flux illimité.",
+      "Je n'arrête pas d'hésiter sur cette question ; aucune option ne me semble vraiment juste."
+    ]
+  },
+  {
+    "id": 72,
+    "scene": "Faut-il que les nouveaux arrivants apprennent la langue locale ? Le débat oppose l'obligation d'apprendre, la coexistence bilingue et l'absence d'exigence. C'est l'orientation linguistique entre assimilation et pluralisme.",
+    "opts": [
+      "Il faut apprendre la langue locale : cela facilite l'intégration sociale et les démarches quotidiennes, et un seuil linguistique de base est raisonnable.",
+      "La coexistence bilingue suffit : on conserve la langue maternelle et la langue locale, et le pluralisme est une bonne chose.",
+      "Pas d'obligation : chacun est libre d'apprendre ou non, il ne faut pas lier les gens par la langue.",
+      "Cela dépend de détails que le scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+    ]
+  },
+  {
+    "id": 73,
+    "scene": "Des résidents de cultures différentes se sont disputés dans le quartier à cause de leurs coutumes — par exemple les rituels, l'alimentation ou les façons de célébrer les fêtes, qui choquent les uns les autres. Le débat porte sur l'adoption des coutumes locales ou la coexistence pluraliste. C'est la mesure de l'intégration culturelle.",
+    "opts": [
+      "On s'adapte aux coutumes locales : lorsqu'on est chez autrui, on suit ses règles pour éviter les frictions.",
+      "Coexistence pluraliste et respect mutuel : chacun suit ses propres coutumes et on se tolère les uns les autres.",
+      "Cela ne me concerne pas vraiment ; je laisse les parties concernées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 74,
+    "scene": "Les avis divergent sur l'étendue des prestations sociales dont doivent bénéficier les immigrés : à travail égal, droits égaux, priorité aux locaux, accès dès le paiement des impôts, délai d'attente ou aide d'urgence uniquement. C'est un désaccord fondamental sur l'éligibilité aux prestations.",
+    "opts": [
+      "À travail égal, salaire égal et prestations égales : si l'on travaille et paie les mêmes impôts, on doit bénéficier des mêmes avantages.",
+      "D'abord les habitants locaux : les ressources sont limitées, priorité à ceux qui vivent et paient déjà leurs impôts ici.",
+      "Dès qu'on paie des impôts, on y a droit : échanger sa contribution contre l'éligibilité, c'est juste.",
+      "Prévoir un délai d'attente : on n'en bénéficie qu'après plusieurs années de résidence, à titre transitoire.",
+      "Accorder uniquement une aide d'urgence, sans ouvrir les prestations ordinaires : le minimum humanitaire suffit.",
+      "Je m'abstiendrais si je le pouvais : la formulation de cette question semble vouloir m'imposer une position."
+    ]
+  },
+  {
+    "id": 75,
+    "scene": "Concernant l'entrepreneuriat des immigrés, les orientations politiques divergent : encourager l'essor économique, limiter certains secteurs pour protéger les locaux, soutenir également tous les entrepreneurs, ou contrôler strictement pour prévenir l'abus des règles. C'est un arbitrage entre ouverture et précaution.",
+    "opts": [
+      "Encourager les immigrés à créer leur entreprise : ils dynamisent l'économie et l'emploi, c'est une bonne chose.",
+      "Limiter les secteurs et préserver l'emploi des locaux : les domaines sensibles ne doivent pas être occupés par des étrangers.",
+      "Un soutien égal : accorder les mêmes politiques aux entrepreneurs immigrés et locaux.",
+      "Un contrôle strict pour prévenir les abus, afin d'éviter que le statut d'immigré serve à exploiter les failles des règles.",
+      "Je n'ai pas de position arrêtée sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 76,
+    "scene": "Les habitants ne sont pas d'accord sur la question de savoir si le quartier doit organiser davantage de fêtes multiculturelles, mettre l'accent sur les traditions locales, ou laisser chacun célébrer de son côté. C'est une orientation pour la mise en valeur culturelle.",
+    "opts": [
+      "Il faut organiser davantage de fêtes multiculturelles pour favoriser l'intégration et la compréhension mutuelle entre les différents groupes.",
+      "Il faut privilégier les traditions locales : les fêtes doivent mettre en valeur nos propres racines culturelles.",
+      "Chacun de son côté : que chaque groupe célèbre sa propre fête, sans rien imposer aux autres.",
+      "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 77,
+    "scene": "Un groupe de personnes en situation irrégulière a été découvert, et les avis divergent sur la marche à suivre : expulsion, régularisation, traitement humanitaire différé, encadrement avec paiement d'impôts, répression sévère des employeurs ou évaluation au cas par cas. C'est un bras de fer entre l'application de la loi et l'humanité.",
+    "opts": [
+      "Expulsion conformément à la loi : l'irrégularité reste l'irrégularité, on applique les règles.",
+      "Régulariser leur situation, leur offrir une voie conforme à la loi et éviter une situation moralement difficile.",
+      "Un traitement humain et différé : pourvoir d'abord à leurs besoins essentiels, sans appliquer une solution unique et radicale.",
+      "Les encadrer sur place, en les faisant payer des impôts et travailler légalement : c'est à la fois contrôlé et pragmatique.",
+      "Réprimer sévèrement les employeurs qui les embauchent, en s'attaquant à la demande de main-d'œuvre à la source.",
+      "Une évaluation au cas par cas, en traitant chaque situation selon la personne concernée, sans règle uniforme.",
+      "Cette question ne me concerne pas vraiment ; je pourrais accepter n'importe quelle issue."
+    ]
+  },
+  {
+    "id": 78,
+    "scene": "Un groupe de réfugiés doit être réinstallé, et les avis divergent sur le nombre à accueillir localement : répartir l'accueil ou en recevoir moins selon ses capacités. C'est la tension entre l'humanitarisme international et la capacité locale d'accueil.",
+    "opts": [
+      "Il faut répartir l'accueil : la responsabilité humanitaire est partagée par tous, on ne peut pas la rejeter entièrement sur les autres.",
+      "Agir selon ses moyens et accueillir moins : nos ressources sont limitées, il faut d'abord prendre soin de la population locale.",
+      "Je ne peux réellement prendre parti ici : je n'en sais pas assez pour juger."
+    ]
+  },
+  {
+    "id": 79,
+    "scene": "Les modalités de scolarisation des enfants immigrés varient : intégration totale dans les écoles publiques, création d'écoles de transition, cours de langue préalables, ou écoles internationales privées. C'est un arbitrage entre inclusion et séparation dans l'éducation.",
+    "opts": [
+      "Intégrer tous les enfants dans les écoles publiques, pour qu'ils étudient dans les mêmes classes que les enfants locaux : c'est la solution la plus égalitaire.",
+      "Créer des écoles de transition : on s'adapte d'abord dans un cadre regroupé, puis on s'intègre, ce qui est plus simple à gérer.",
+      "Commencer par des cours de langue : une fois le niveau de langue atteint, l'enfant rejoint une classe ordinaire et peut suivre.",
+      "Fréquenter une école internationale à ses frais : les familles qui en ont les moyens choisissent librement, sans occuper une place publique.",
+      "Je trouve que c'est un faux choix ; le moment venu, je procéderais tout autrement."
+    ]
+  },
+  {
+    "id": 80,
+    "scene": "La question de savoir si la naturalisation doit comporter un examen, et ce qu'il doit tester, fait l'objet de désaccords : épreuve de connaissances générales et de langue, ajout d'un test de valeurs, ou simplification de la procédure. C'est la mesure du seuil d'assimilation.",
+    "opts": [
+      "Il suffit de tester les connaissances de base et la langue locale, pour vérifier que la personne peut vivre normalement.",
+      "Ajouter un test de valeurs : n'accorder la nationalité qu'à ceux qui adhèrent aux valeurs fondamentales, pour un filtrage plus strict.",
+      "Simplifier la procédure et abaisser le seuil pour faciliter la naturalisation, en privilégiant l'inclusivité.",
+      "Cela m'est vraiment indifférent : cela a peu d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 328,
+    "scene": "Quelques locataires venus d'ailleurs se sont récemment installés dans le quartier, avec un accent et des habitudes différents, ce qui crée parfois des situations gênantes dans l'ascenseur. Certains disent dans le groupe qu'il faut faire preuve de plus de tolérance, d'autres craignent des conflits d'habitudes.",
+    "opts": [
+      "Je les salue spontanément et leur présente les environs pour les aider à s'installer.",
+      "Je garde une distance polie ; que chacun vive sa vie.",
+      "J'organise un salon de thé de quartier pour favoriser la connaissance mutuelle.",
+      "Je n'ai pas de position arrêtée là-dessus ; ma réponse pourrait changer d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 329,
+    "scene": "Le centre de services communautaire prévoit d'ajouter plusieurs langues sur les panneaux de signalisation pour faciliter la vie des nouveaux locataires. Certains anciens résidents estiment que c'est inutile et une dépense gaspillée.",
+    "opts": [
+      "Je soutiens la signalisation multilingue : un environnement accueillant se construit par les détails.",
+      "Je m'y oppose : la signalisation en langue locale suffit.",
+      "Je suggère de commencer par les langues les plus courantes, puis d'étendre selon les besoins.",
+      "Je préconise d'utiliser des pictogrammes plutôt que du texte : tout le monde peut les comprendre.",
+      "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 330,
+    "scene": "Le quartier organise sa fête annuelle des voisins ; certains proposent d'y inclure des éléments des fêtes du pays d'origine des nouveaux habitants, tandis que d'autres souhaitent ne conserver que les traditions locales.",
+    "opts": [
+      "Je soutiens une célébration inclusive : c'est la diversité qui rend la fête animée.",
+      "Je préfère préserver les traditions locales, sans trop mélanger les choses.",
+      "Cette question ne me concerne pas vraiment ; je pourrais accepter n'importe quelle issue."
+    ]
+  },
+  {
+    "id": 428,
+    "scene": "Ces dernières années, une ville fictive a vu arriver un grand nombre de familles de travailleurs migrants, et les besoins scolaires de leurs enfants ont rendu les places dans les écoles publiques extrêmement rares. Les familles locales craignent que leurs propres enfants soient évincés ; les familles migrantes craignent que leurs enfants ne puissent pas aller à l'école.",
+    "opts": [
+      "Je soutiens l'admission classée selon la durée de résidence locale : le principe du premier arrivé, premier servi est la règle la plus difficile à manipuler.",
+      "Je soutiens une loterie publique avec un traitement égal pour tous : les enfants ne devraient pas payer le prix de la décision de leurs parents de migrer.",
+      "Je soutiens la construction immédiate de nouvelles écoles financées par le budget de toute la ville : le problème vient d'une offre insuffisante, non de la question de savoir qui doit céder sa place.",
+      "Je n'ai pas de position arrêtée sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 429,
+    "scene": "Un groupe de nouveaux arrivants conserve dans le quartier ses habitudes alimentaires et ses façons de célébrer, organisant parfois des activités dans la cour commune. Parmi les anciens résidents, certains trouvent cela animé et intéressant, d'autres se sentent importunés.",
+    "opts": [
+      "Je participerais à leur fête : avoir plusieurs façons de vivre dans un quartier est une bonne chose.",
+      "Je pense qu'il faut suivre les coutumes locales : dans les espaces publics, s'en tenir aux habitudes établies est plus simple.",
+      "Je pense que chacun devrait vivre à sa manière ; tant que cela ne me touche pas, la vie des autres ne me regarde pas.",
+      "J'organiserais un repas de quartier où les deux groupes cuisinent ensemble : on fait connaissance d'abord, on parle des règles ensuite.",
+      "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 430,
+    "scene": "Le réseau de transports de la ville débat de l'ajout d'une deuxième langue courante sur la signalisation publique. Cela faciliterait la vie d'une part importante des habitants, mais entraînerait des coûts supplémentaires, et certains craignent que cela n'affaiblisse la position de la langue commune.",
+    "opts": [
+      "Je soutiens cet ajout : l'intérêt d'un panneau est d'être compréhensible par toutes les personnes qui vivent réellement ici.",
+      "Je m'y oppose : une langue publique commune est le ciment le plus fondamental de la communauté.",
+      "Je soutiens un ajout limité aux quartiers où une forte proportion d'habitants utilise réellement cette langue : décider selon les besoins, et non par une règle uniforme.",
+      "Cette question ne me concerne pas vraiment ; je pourrais accepter n'importe quelle issue."
+    ]
+  },
+  {
+    "id": 502,
+    "scene": "Ces cinq dernières années, votre ville a accueilli un grand nombre d'immigrés de cultures très différentes. La municipalité prévoit de construire au centre-ville un musée de la diversité culturelle, présentant l'histoire et la contribution de chaque communauté, mais une partie des habitants de longue date estiment que les ressources publiques devraient d'abord servir la culture locale et craignent que cela ne dilue l'identité traditionnelle de la ville. Lors d'un forum communautaire animé, les deux camps s'affrontent vivement et le modérateur vous invite à prendre la parole.",
+    "opts": [
+      "Je soutiendrais pleinement le projet de musée : la diversité culturelle est une richesse pour la ville, et la connaissance de parcours différents favorise la tolérance et l'harmonie sociale.",
+      "Je m'opposerais à ce projet : la ville devrait d'abord restaurer son musée d'histoire locale, et les immigrés devraient s'intégrer de leur propre initiative plutôt que d'être mis particulièrement en vitrine.",
+      "Je suggérerais que le musée adopte un récit comparatif, montrant l'histoire de l'interaction entre la culture locale et les cultures immigrées, en soulignant ce qui est commun plutôt que ce qui diffère.",
+      "Je défendrais l'idée d'affecter les fonds à des cours d'intégration linguistique et à une formation professionnelle, pour que les immigrés s'intègrent réellement, plutôt que de construire un bâtiment symbolique.",
+      "Je pense que cela devrait être financé par des dons privés plutôt que par l'État : l'expression culturelle ne devrait pas être payée par l'argent des contribuables.",
+      "Je n'ai pas de position arrêtée sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 522,
+    "scene": "Ces cinq dernières années, un grand nombre de travailleurs migrants sont arrivés dans votre ville et se sont regroupés dans une vieille zone industrielle de la périphérie, où s'est progressivement développée une rue pleine de saveurs d'ailleurs — restaurants, épiceries et lieux de culte s'y côtoient. Certains habitants locaux se plaignent d'une dégradation de la sécurité et d'une pression accrue sur les services publics, et demandent de limiter l'arrivée des migrants ; d'autres estiment que cette rue apporte de la vitalité et du commerce à la ville, et qu'il faut être ouvert à la diversité. La municipalité recueille des avis pour décider s'il faut intégrer ce secteur dans le plan officiel d'aménagement du quartier.",
+    "opts": [
+      "Je soutiendrais l'intégration de ce secteur dans le plan officiel et l'octroi d'un statut communautaire légal : la diversité culturelle est une richesse pour la ville, et le rejet des étrangers ne rendrait que plus fermés.",
+      "Je pense qu'il faut d'abord évaluer la capacité des services publics, puis fixer des critères d'admission : les ressources de la ville ne peuvent être diluées sans limite, et un accueil ordonné est plus responsable qu'une ouverture totale.",
+      "Je pencherais pour respecter l'autogestion communautaire qu'ils ont mise en place spontanément, en laissant les groupes immigrés élire leurs propres représentants pour négocier avec la municipalité, afin de réduire la planification imposée d'en haut et de préserver un espace de coexistence pluraliste.",
+      "Je considère que la présence même de cette rue constitue une érosion de la culture locale ; je préconiserais de restaurer le caractère originel du quartier et de limiter la prolifération des enseignes commerciales et des symboles religieux étrangers.",
+      "Je n'ai pas de position arrêtée sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 548,
+    "scene": "Ces dernières années, votre ville a accueilli un groupe de réfugiés fuyant une zone de guerre, à qui le gouvernement a fourni un logement temporaire et des prestations de base. Deux ans plus tard, certains ont trouvé un emploi et se sont intégrés au quartier, tandis que d'autres, freinés par la barrière de la langue et les différences culturelles, peinent à travailler et vivent des prestations. Quelques habitants locaux ont commencé à se plaindre sur les réseaux sociaux que nos impôts entretiennent des étrangers, et demandent au gouvernement de cesser d'accueillir de nouveaux réfugiés et de réduire les prestations existantes. Or, quelques familles de réfugiés vivent précisément dans votre quartier, et leurs enfants fréquentent la même école que les vôtres.",
+    "opts": [
+      "Je soutiens la poursuite de l'accueil des réfugiés et le renforcement du soutien à leur intégration : ces personnes ont fui la guerre, nous avons un devoir moral de les aider, et à long terme la diversité culturelle enrichit la société ; il ne faut pas fermer la porte à cause d'un coût économique à court terme.",
+      "Je m'oppose à la poursuite de l'accueil : le devoir du gouvernement est d'abord d'assurer le bien-être de ses propres citoyens ; face à des ressources limitées, il faut aider en priorité les habitants locaux, plutôt que de transférer le fardeau aux contribuables.",
+      "Je pense qu'on peut les accueillir, mais à condition que les réfugiés suivent une formation linguistique et un accompagnement à l'emploi, que les prestations soient limitées dans le temps et que l'aide évolue progressivement vers l'autonomie : apprendre à pêcher vaut mieux que distribuer de l'argent.",
+      "Je pense que les organisations caritatives et les groupes religieux devraient assurer l'essentiel de l'aide, le gouvernement se limitant à la coordination minimale, plutôt que de financer cela par un impôt obligatoire : que ceux qui souhaitent aider le fassent volontairement.",
+      "Je préconise un mécanisme de sélection plus strict : n'accueillir que les réfugiés possédant des compétences et capables de trouver rapidement un emploi, tout en liant les quotas de regroupement familial et d'immigration qualifiée aux besoins du marché du travail local.",
+      "Cela m'est vraiment indifférent : cela a peu d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 585,
+    "scene": "Dans un grand comté exportateur de fruits, la pénurie de main-d'œuvre sévit depuis trois ans à la saison des récoltes, et presque aucun jeune local ne postule. L'association des producteurs propose un programme de travailleurs saisonniers étrangers : visas de travail de six mois, aucune voie d'installation, gestion centralisée par des agences d'intérim. Des organisations de défense des droits humains font aussitôt remarquer qu'un tel dispositif risque de créer des travailleurs de seconde catégorie « liés à leur employeur » — n'osant ni se plaindre ni signaler un accident, et tenus de partir à l'échéance. Les producteurs rétorquent qu'une ouverture complète à l'installation dépasserait les capacités d'accueil des écoles et des hôpitaux du comté. À la réunion de consultation du comté, c'est à votre tour de parler.",
+    "opts": [
+      "Je soutiendrais le programme saisonnier, mais à condition d'y inscrire trois principes irréductibles : la liberté de changer d'employeur, un salaire minimum égal à celui des travailleurs locaux pour un même travail, et un canal de plainte indépendant de l'agence d'intérim. Un travail de courte durée sans promesse d'installation peut rester digne ; l'essentiel est de ne pas laisser le « provisoire » devenir un permis de retenue de salaire.",
+      "Je soutiendrais l'accueil avec une voie directe vers l'installation : après deux saisons de récolte sans infraction, le travailleur peut demander un titre de séjour de longue durée. Exiger le travail de gens sans jamais leur permettre d'appartenir ici est la vraie racine du problème ; si une communauté ne peut tout absorber, on peut recourir à des quotas annuels, mais sans institutionnaliser la production de personnes de passage.",
+      "Je m'opposerais à l'arrivée de travailleurs étrangers : la vraie cause de la pénurie est que les salaires sont trop bas pour attirer les jeunes locaux ; augmenter les rémunérations et investir dans les machines de récolte est la bonne voie. Masquer un problème structurel avec une main-d'œuvre temporaire bon marché empêchera les producteurs d'améliorer quoi que ce soit et le piège des bas salaires enfermera davantage de gens.",
+      "Je préconiserais de mobiliser d'abord la main-d'œuvre locale inutilisée : les régions montagneuses du comté voisin comptent de nombreuses personnes au chômage saisonnier ; avant de recruter au-delà de la frontière, il faut mettre en place une coordination inter-comtés, des navettes de transport et un fonds de garantie des salaires. Les chômeurs locaux travaillent d'abord, et l'on ne parle d'apport extérieur qu'ensuite ; l'ordre ne peut être inversé.",
+      "Cette question ne me concerne pas vraiment ; je pourrais accepter n'importe quelle issue."
+    ]
+  },
+  {
+    "id": 586,
+    "scene": "Depuis trente ans, le district de Hedong est devenu un quartier d'immigrés parlant le korva : il y a ses propres écoles, son dispensaire, son supermarché et deux journaux dans cette langue, et la génération âgée peut vivre sans presque avoir besoin de la langue majoritaire. Un rapport d'inspection de la direction de l'éducation du district indique qu'environ quarante pour cent des enfants immigrés n'atteignent pas le niveau attendu en langue générale pour leur âge et que leurs perspectives après le collège sont étroites ; or, les anciens de la communauté linguistique ont déclaré lors d'une table ronde que cette langue est « la dernière planche qui les empêche de couler dans cette ville ». La municipalité a chargé le groupe de recherche dont vous faites partie de proposer un plan.",
+    "opts": [
+      "Je recommanderais un programme intensif de langue générale au niveau préscolaire et primaire, accompagné de visites à domicile et de cours de passerelle en langue maternelle : le devoir essentiel de l'éducation publique est de donner à chaque enfant, une fois adulte, un vrai choix dans toute la ville. La langue maternelle peut perdurer à la maison, dans le quartier et dans les écoles du week-end, mais l'école doit enseigner la langue générale.",
+      "Je m'opposerais à toute contrainte : la communauté a mis trente ans à bâtir ses propres écoles, ses journaux et ses réseaux de vie — c'est une réussite d'auto-organisation, pas un problème. Il faudrait au contraire soutenir la montée en niveau des écoles bilingues et intégrer le korva dans le catalogue des matières optionnelles de la ville : que chacun puisse suivre des cours s'il le souhaite, au lieu d'imposer l'assimilation à tous.",
+      "Je préconiserais une intégration à double sens : d'un côté des cours gratuits de langue générale pour les enfants immigrés, de l'autre l'ouverture du korva et de l'histoire culturelle comme options dans les écoles locales. Le problème ne réside pas dans la langue parlée par chacun, mais dans le fait que cette ville a toujours compris l'« intégration » comme une soumission à sens unique.",
+      "Je suggérerais de s'attaquer d'abord au problème structurel : le chiffre de quarante pour cent du rapport recoupe fortement le taux de pauvreté du district et la durée de travail des parents. La langue n'est qu'un symptôme : offrir d'abord une prise en charge après l'école et des cours gratuits aux enfants des parents travaillant de nuit changerait davantage les perspectives de la prochaine génération que n'importe quelle politique linguistique.",
+      "Je ne peux réellement prendre parti ici : je n'en sais pas assez pour juger."
+    ]
+  },
+  {
+    "id": 638,
+    "scene": "Votre petite ville frontalière a perdu trente pour cent de sa population en dix ans ; l'école primaire centrale ne compte plus que quarante et un élèves cette année, et la lettre de fermeture du bureau départemental de l'éducation est sur le bureau du maire : une fusion avec un internat situé à soixante kilomètres, avec un retour à la maison seulement le vendredi. Survient alors une proposition : accueillir un groupe de familles venues de l'extérieur disposées à cultiver la terre durablement, les loger dans des logements publics vacants, leurs enfants comblant justement les effectifs scolaires. La plupart des commerçants du marché y sont favorables, mais quelques personnes âgées reposent sans cesse la même question : une fois ces gens arrivés, la fête de la ville, le vieux temple sur la colline et la chanson en dialecte de la chorale seront-ils encore chantés ? Vous êtes membre du conseil municipal.",
+    "opts": [
+      "Je soutiendrais l'accueil. Une école de quarante et un enfants ne peut survivre, et ces gens attendent notre réponse : ce n'est pas un exercice à choix multiples sur la culture, mais deux dilemmes bien réels posés en même temps sur la table. Il faut d'abord que l'école survive, car la culture repose sur une ville vivante.",
+      "Je soutiendrais, à condition de fixer d'abord les termes : les enfants des familles accueillies doivent fréquenter l'école locale, les adultes doivent rejoindre la coopérative de production, et la ville doit financer un cours de patrimoine local — dialecte et fêtes traditionnelles — obligatoire pour toute l'école. La culture ne se protège pas en tenant les gens à l'extérieur, mais en l'enseignant à tous les enfants.",
+      "Je m'opposerais à ce plan. Réécrire la perte de population en programme d'accueil élude les vraies questions : pourquoi les jeunes partent et pourquoi les activités ne restent pas. Une fois ces gens installés, eux aussi partiront dans dix ans — sauf si nous acceptons de réparer cette route et cette chambre froide.",
+      "Je préconiserais d'abord un essai à petite échelle : quinze familles au maximum, un agent de liaison école-famille, puis une évaluation après deux ans avant de décider d'élargir. Les grands projets gagnent toujours sur le papier ; savoir qui salue qui à la porte de l'école lundi matin ne peut se vérifier qu'à petite échelle.",
+      "Cela m'est vraiment indifférent : cela a peu d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 686,
+    "scene": "Dans une ville côtière, les travailleurs migrants sont de plus en plus nombreux, et la question de savoir s'il faut ouvrir pleinement les prestations liées au statut de résident — santé, scolarité des enfants — suscite un débat animé entre les habitants locaux et les nouveaux venus. Les uns réclament l'égalité, les autres craignent que les ressources publiques ne soient saturées. C'est un bras de fer entre « ouverture et inclusion » et « priorité aux locaux » ; chaque revendication a ses partisans, ce qui rend la conciliation particulièrement difficile.",
+    "opts": [
+      "Je soutiens une ouverture totale : les migrants construisent eux aussi la ville, ils doivent jouir de prestations égales et ne pas être répartis en catégories. Tout bien pesé, c'est le seul choix possible.",
+      "Je préconise une ouverture progressive : les ressources sont limitées, une mise en œuvre brute évincerait les habitants locaux, il faut procéder de façon ordonnée. En définitive, cela correspond mieux à mon tempérament.",
+      "Je penche pour un système de points attribués selon la durée de résidence et la contribution : c'est transparent, prévisible, et personne n'est lésé. C'est la voie la plus simple à suivre.",
+      "Je soutiens que chaque localité fixe ses propres critères : les situations diffèrent d'une ville à l'autre, une règle nationale unique ne convient à personne. Pour des raisons aussi bien humaines que rationnelles, c'est mon camp ; cela correspond le mieux à ma façon de penser.",
+      "Je n'arrête pas d'hésiter sur cette question ; aucune option ne me semble vraiment juste."
+    ]
+  },
+  {
+    "id": 687,
+    "scene": "Dans le quartier, les restaurants halal et les commerces de cuisines étrangères se multiplient, et les voisins ont des avis divergents sur les odeurs, les règles d'abattage et les horaires d'ouverture. Certains appellent à une gestion uniforme pour garantir l'hygiène ; d'autres prônent la tolérance et le pluralisme sans trop d'ingérence. C'est un arbitrage entre « encadrement réglementaire » et « inclusion culturelle » ; chaque habitant a ses propres difficultés, et il n'existe toujours pas de réponse standard pour parvenir à un équilibre.",
+    "opts": [
+      "Je soutiens un encadrement réglementaire : des normes uniformes d'hygiène et de bruit sont équitables pour tous et préservent l'environnement. C'est ce qui correspond le mieux à ma façon de penser.",
+      "Je m'oppose à un surplus de contraintes : la diversité des saveurs fait la vitalité de la ville ; du moment que c'est légal, il n'y a pas lieu d'assimiler par la réglementation. C'est ce qui me paraît le plus cohérent.",
+      "Je préconise que le secteur de la restauration définisse lui-même ses normes et se contrôle mutuellement, ce qui est plus proche du terrain qu'un encadrement gouvernemental rigide. Après tout, dans la réalité, on ne peut que choisir le moindre mal.",
+      "Je penche pour que les voisins s'assoient afin de négocier les horaires et la gestion des odeurs : une discussion courtoise vaut mieux qu'un procès-verbal et une amende. C'est la voie que je privilégie.",
+      "Cela dépend de détails que le scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+    ]
+  },
+  {
+    "id": 688,
+    "scene": "La scolarisation des enfants d'immigrés fait l'objet d'un débat : faut-il les obliger à suivre des cours de langue maternelle et de culture d'origine pour préserver leurs racines culturelles, ou les laisser s'intégrer librement à la société majoritaire avec moins de contraintes ? Les aînés souhaitent la transmission, les enfants trouvent ces cours supplémentaires contraignants. C'est la tension entre « racines culturelles » et « intégration naturelle » ; les voix pour et contre sont nombreuses, et la communauté peine encore à dégager un consensus.",
+    "opts": [
+      "Je soutiens l'obligation des cours de langue et de culture maternelles : on ne peut perdre ses racines, et seuls les enfants qui connaissent leur origine ont une identité solide. Tout bien pesé, c'est le seul choix possible.",
+      "Je m'oppose à l'obligation : un enfant né ici devrait s'intégrer naturellement à la société majoritaire ; les cours supplémentaires sont une charge et risquent de créer des cloisons. En définitive, cela correspond mieux à mon tempérament.",
+      "Je préconise que l'école propose ces cours en option : ceux qui le souhaitent les suivent, personne n'y est contraint, et le rythme de chaque famille est respecté. C'est la voie la plus simple à suivre.",
+      "Je pense qu'il revient à la famille de décider : les parents savent mieux que personne de quelle transmission culturelle leur enfant a besoin. Pour des raisons aussi bien humaines que rationnelles, c'est mon camp ; cela correspond le mieux à ma façon de penser.",
+      "Cela ne me concerne pas vraiment ; je laisse les parties concernées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 689,
+    "scene": "Un afflux de personnes franchissant la frontière sans papiers met les ressources policières sous tension. Les partisans de la fermeté réclament des expulsions systématiques pour protéger la souveraineté ; les humanitaires préconisent une évaluation au cas par cas et l'octroi de l'asile à ceux qui sont réellement persécutés. C'est le conflit entre « souveraineté des frontières » et « asile humanitaire » ; chaque camp a ses arguments, mais au moment de trancher, personne ne parvient à convaincre les autres. Les pour et les contre sont clairement posés, et le choix à opérer est devenu un problème pratique incontournable.",
+    "opts": [
+      "Je soutiens l'expulsion systématique : la ligne de frontière est une limite souveraine, on ne peut laisser entrer qui veut sans désordre. C'est ce qui correspond le mieux à ma façon de penser.",
+      "Je m'oppose à une règle uniforme : les persécutés doivent recevoir l'asile ; seul l'examen cas par cas est humain, on ne peut les traiter tous comme des délinquants. C'est ce qui me paraît le plus cohérent.",
+      "Je préconise d'élargir les quotas et les voies d'entrée légales pour que les gens viennent de façon ordonnée, au lieu de colmater puis de s'empresser d'expulser. Après tout, dans la réalité, on ne peut que choisir le moindre mal.",
+      "Je penche pour que les villes frontalières mettent en place des centres d'hébergement sur place et gèrent l'installation au niveau local, avec un partage des charges entre l'État et les collectivités. C'est la voie que je privilégie.",
+      "Je m'abstiendrais si je le pouvais : la formulation de cette question semble vouloir m'imposer une position."
+    ]
+  },
+  {
+    "id": 690,
+    "scene": "On débat de savoir si les films et séries étrangers importés doivent être obligatoirement doublés en dialecte local lors de leur diffusion. Les partisans invoquent la protection du dialecte et le côté proche des gens ; les opposants répondent que la langue standard est plus universelle et qu'il n'est pas nécessaire de produire une version supplémentaire. C'est un arbitrage entre « culture dialectale » et « norme commune » ; les pour et les contre sont clairement posés, et le choix à opérer est devenu un problème pratique incontournable.",
+    "opts": [
+      "Je soutiens le doublage en dialecte : l'accent local est une racine culturelle, il est agréable aux oreilles des habitants et aide le dialecte à survivre. Tout bien pesé, c'est le seul choix possible.",
+      "Je m'oppose au dialecte obligatoire : la langue standard est comprise dans tout le pays et minimise les coûts de communication, il n'y a pas lieu de tout refaire pour chaque série. En définitive, cela correspond mieux à mon tempérament.",
+      "Je penche pour laisser les plateformes choisir : le marché décide du doublage en dialecte et les spectateurs votent par le nombre de vues. C'est la voie la plus simple à suivre ; pour des raisons aussi bien humaines que rationnelles, c'est mon camp.",
+      "Je préconise que l'État subventionne les contenus en dialecte pour préserver ce patrimoine linguistique immatériel, sans imposer le doublage à toutes les séries. Pour des raisons aussi bien humaines que rationnelles, c'est mon camp.",
+      "Je n'ai pas de position arrêtée sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 828,
+    "scene": "Dans une ville de taille moyenne, l'association des employeurs demande au conseil municipal de soutenir l'extension des visas de travail saisonniers, au motif que les cultures ne sont pas récoltées, les gardes de soin restent vacantes et les restaurants ferment déjà à midi. La fédération syndicale s'y oppose, faisant valoir que ce sont précisément ces secteurs dont les salaires stagnent depuis des années, et que sur le marché locatif les nouveaux venus se disputent les mêmes logements. Les groupes de défense des droits des migrants avertissent qu'un travailleur lié à un seul employeur ne peut dénoncer des abus sans renoncer à son statut. Quatre propositions mutuellement exclusives sont sur la table, et le conseil attend votre recommandation.",
+    "opts": [
+      "Je soutiens une extension assortie d'un salaire minimal contraignant et de permis transférables ; si un travailleur peut quitter un employeur abusif sans quitter le pays, le rapport de force sur ces lieux de travail changera comme aucune inspection n'a jamais réussi à le faire.",
+      "Je m'opposerais à l'extension : ajouter de la main-d'œuvre dans des secteurs dont la rémunération n'a pas bougé depuis des années affecte le pouvoir de négociation de ceux qui occupent déjà ces postes, y compris les migrants arrivés plus tôt.",
+      "Je ne soutiendrais l'extension qu'à condition d'y joindre une voie vers la résidence permanente ; le dispositif actuel fait venir les gens pour une saison, les renvoie ensuite, et éloigne ceux qui viennent d'apprendre la langue et le métier.",
+      "Je soutiens une extension avec une contribution spéciale des employeurs affectée au logement et aux cours de langue ; si le modèle de dotation en personnel d'une entreprise repose sur des travailleurs qui ne peuvent payer le loyer local, ce coût doit figurer dans ses comptes.",
+      "Cela ne me concerne pas vraiment ; je laisse les parties concernées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 845,
+    "scene": "Une ville propose depuis huit ans des cours de langue et d'instruction civique aux nouveaux arrivants. Une évaluation montre que l'assiduité est élevée, mais que les résultats professionnels des participants deux ans plus tard ne diffèrent pas de ceux des non-participants. Trois réformes sont envisagées : conditionner le renouvellement du titre de séjour à l'obtention du certificat ; remplacer les cours par des stages en entreprise accompagnés d'un enseignement linguistique à temps partiel ; ou fermer le programme et réaffecter les fonds à des services d'interprétation dans les cliniques et les écoles. Les responsables du programme avertissent que la première option exclurait complètement du système les apprenants les moins assurés.",
+    "opts": [
+      "Je conditionnerais le renouvellement à l'obtention du certificat : une assiduité élevée sans changement après deux ans signifie que les cours n'atteignent pas ceux qui en ont vraiment besoin.",
+      "Je remplacerais les cours par des stages en entreprise avec un enseignement linguistique à temps partiel : la compétence qui améliore les résultats professionnels s'utilise au travail et s'y apprend.",
+      "Je fermerais le programme et affecterais les fonds à l'interprétation dans les cliniques et les écoles : l'endroit où la langue bloque réellement les gens, c'est une consultation ou une réunion de parents, pas une salle de classe.",
+      "Je maintiendrais le caractère volontaire des cours et laisserais les participants choisir leur parcours : ceux qui viennent spontanément, sans y être obligés, sont aussi ceux qui vont jusqu'au bout.",
+      "Cela m'est vraiment indifférent : cela a peu d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 905,
+    "scene": "Ces dernières années, votre ville a accueilli de nouveaux habitants parlant d'autres langues, et leurs enfants fréquentent la même école primaire. Certains parents proposent d'utiliser uniquement la langue locale en classe et d'interdire de parler la langue maternelle pendant la récréation.",
+    "opts": [
+      "Je m'oppose à l'interdiction de la langue maternelle : ce que l'on dit pendant la récréation est une affaire personnelle, et une interdiction stricte ne ferait que rendre les enfants honteux et les couper de leurs parents.",
+      "Je soutiens l'usage de la langue locale en classe pour garantir l'enseignement, mais la récréation leur appartient : les règles ne s'appliquent qu'au temps de cours.",
+      "Je préconise d'ajouter des assistants bilingues et des groupes d'échange linguistique, où les enfants locaux apprennent aussi un peu la langue des autres, pour se rapprocher mutuellement.",
+      "Peu m'importe la règle que l'école fixera : de toute façon, mon enfant parle bien la langue locale, rien d'autre ne me touche.",
+      "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 906,
+    "scene": "La ville organise son festival culturel annuel ; le groupe nouvellement arrivé souhaite ajouter un stand présentant sa propre tradition, tandis que certains craignent que cela n'atténue le « caractère local ».",
+    "opts": [
+      "J'accueille favorablement ce stand : la ville est née du rassemblement des gens, et une présentation de plus la rend plus animée.",
+      "Je préfère préserver le caractère local : regrouper les stands traditionnels d'un côté et réserver une zone séparée aux nouveaux, chacun mettant en valeur sa beauté propre.",
+      "Je suggère que les anciens et les nouveaux habitants organisent ensemble un atelier « les voisins cuisinent un plat ensemble », afin de se connaître autour d'un repas.",
+      "Je ne participe généralement pas à ce type de festival ; que j'y aille ou non, et que le stand soit ajouté ou pas, cela ne me concerne guère.",
+      "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 961,
+    "scene": "Ces deux dernières années, une douzaine de familles immigrées ont emménagé dans votre vieux quartier, et leurs enfants fréquentent la même école primaire. Le centre communautaire n'était ouvert, à l'origine, que les soirs de la semaine ; ces familles ont récemment demandé au bureau du quartier de pouvoir organiser un cercle de lecture en langue maternelle le samedi matin, afin que les enfants ne perdent pas leur langue. Le centre ne dispose que d'un gestionnaire à temps partiel, et le samedi matin est déjà occupé par le cours de calligraphie des anciens résidents, qui utilise la seule salle polyvalente ; ni l'un ni l'autre ne peut changer d'horaire.",
+    "opts": [
+      "Je soutiendrais l'ouverture du samedi matin pour le cercle de lecture, en déplaçant le cours de calligraphie au même après-midi : ainsi les deux groupes peuvent utiliser la salle. Le cercle ne dure que deux heures et l'après-midi est de toute façon libre pour la calligraphie ; faire un déplacement supplémentaire n'est pas grand-chose.",
+      "Je préférerais d'abord préserver le créneau habituel dont les anciens résidents disposent depuis dix ans ; les nouvelles familles pourraient prendre un soir de semaine libre. Le cours de calligraphie ne s'est jamais interrompu en dix ans ; si l'on bouleverse le planning, les personnes âgées risquent de ne plus venir.",
+      "Je proposerais que les deux groupes contribuent financièrement pour employer ensemble un second gestionnaire, et que l'ouverture soit prolongée le week-end, sans que personne n'ait à céder son créneau. J'ai fait le calcul : le salaire mensuel d'un gestionnaire, réparti entre les deux groupes, ne revient qu'à quelques dizaines de yuan par foyer.",
+      "Je voudrais d'abord savoir si ces familles comptent organiser le cercle sur le long terme ou seulement pendant quelques séances, avant de décider de modifier le planning existant. Apprendre une langue maternelle prend des années ; s'arrêter après deux séances autant ne pas occuper le planning dès le départ.",
+      "Je pense que le centre devrait prioriser ses anciens membres qui cotisent depuis des années ; les nouvelles demandes pourront attendre le prochain budget. L'équipement et les locaux du centre ont été constitués petit à petit par les anciens membres au fil de ces années.",
+      "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 1001,
+    "scene": "Le conseil de notre ville refait actuellement les panneaux de signalisation des rues du centre historique. Au cours des dix dernières années, environ un tiers des habitants sont arrivés de l'étranger, et le conseil a reçu deux pétitions : l'une demande d'ajouter une seconde langue sous les noms de rues en langue locale, l'autre demande de conserver les panneaux tels quels. Une solution de compromis consisterait à n'ajouter un texte plus petit en seconde langue que dans un petit nombre de rues, à condition qu'un quart des commerçants de la rue signent ensemble la demande. Le budget ne permet de réaliser qu'une seule de ces options, et le vote aura lieu à la réunion du mois prochain. En tant qu'habitant qui emprunte ces rues chaque jour, laquelle soutiendriez-vous ?",
+    "opts": [
+      "Je voterais pour l'ajout de la seconde langue dans tout le centre historique. Les nouveaux arrivants se repèrent beaucoup plus facilement lorsque les panneaux parlent leur langue, et une signalisation bilingue donne le sentiment que la ville les accueille pour rester et s'enraciner.",
+      "Je voterais pour garder les panneaux uniquement en langue locale. Les noms de rues font partie de l'histoire commune de la ville ; les remplacer rue après rue effacerait peu à peu les repères que tout le monde a appris ensemble, et les nouveaux arrivants peuvent apprendre la langue locale, comme l'ont fait les migrants avant eux.",
+      "Je soutiendrais le compromis du seuil d'un quart des commerçants signataires. Le budget est dépensé là où le besoin est réel, aucune modification n'est imposée aux rues qui n'ont jamais rien demandé, et les quartiers où la population est concentrée bénéficient d'une reconnaissance visible.",
+      "Je proposerais d'utiliser le même budget pour remplacer les panneaux fixes par des affichages électroniques où le piéton peut choisir la langue. Ainsi, le panneau physique ne favorise aucune langue et le choix reste entre les mains de chaque lecteur.",
+      "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 1020,
+    "scene": "Une ville de 200 000 habitants a accueilli 9 000 nouveaux arrivants en deux ans, pour la plupart en âge de travailler ; son système scolaire compte désormais 1 400 élèves qui parlent très peu ou pas du tout la langue locale à la maison. Le conseil municipal doit choisir entre trois options : deux années de classes d'accueil intensives en langue avant l'intégration en classe ordinaire ; une intégration immédiate avec un assistant pédagogique dans chaque classe concernée ; ou l'obligation pour les nouveaux arrivants de réussir un examen de langue pour obtenir un titre de séjour de longue durée. Les employeurs disent avoir besoin de ces travailleurs ; les parents d'enfants nouvellement arrivés sont nettement divisés sur la question de savoir si l'enseignement séparé est utile ou s'il crée de la ségrégation.",
+    "opts": [
+      "Je mettrais en place les deux années de classes d'accueil. Un élève qui ne suit pas le cours dès la première année prendra du retard à chaque trimestre ; deux ans de langue d'abord, et lorsque ces élèves arriveront en classe ordinaire, celle-ci leur sera réellement utile.",
+      "Je placerais les nouveaux arrivants immédiatement en classe ordinaire, avec un assistant dans chaque classe concernée. Les enfants apprennent une langue de leurs camarades plus vite que d'un cahier d'exercices ; séparer les cours signifie que les voisins de leur âge qui auraient été leurs amis les rencontreront un an plus tard, ou jamais.",
+      "Je ferais de l'examen de langue une condition de la résidence de longue durée. Un titre qui dure des décennies devrait s'accompagner de la capacité de parler avec un médecin, un propriétaire ou l'école sans interprète, et ce seuil doit être placé avant le titre, non après.",
+      "Je financerais des classes d'accueil pour les adultes et des assistants pédagogiques pour les enfants, sans modifier les règles de séjour. Les adultes apprennent la langue pour travailler et peuvent suivre des cours le soir ; les enfants l'apprennent pour se lier d'amitié et l'acquièrent dans la cour de récréation — les deux groupes n'ont pas besoin des mêmes réponses.",
+      "Je n'ai pas de position arrêtée sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+    ]
+  },
+  {
+    "id": 1028,
+    "scene": "Votre hôpital régional manque de quatre cents infirmiers ; après un recrutement à l'étranger, les plaintes des patients portent sur les difficultés de communication : consignes de médication incomprises, description de la douleur mal interprétée. La direction des soins propose trois pistes, mais le budget n'en permet qu'une seule.",
+    "opts": [
+      "J'instituerais un examen de langue avant la prise de service : sans réussite, pas d'autorisation d'exercer. Les patients confient leur corps à un infirmier parce qu'une phrase peut être comprise, et ce seuil doit précéder l'entrée dans le service.",
+      "Je financerais une formation linguistique en cours d'emploi et un soutien d'interprétation dans chaque service. Les quatre cents infirmiers sont déjà recrutés ; les empêcher de travailler ne comble pas le manque de personnel, cela ne fait que transformer la pénurie en liste d'attente.",
+      "Je n'ajouterais aucune condition supplémentaire. Le vocabulaire de soins utilisé dans un service s'acquiert en quelques mois ; or, chaque mois d'attente de ces quatre cents infirmiers est un mois de plus où le service est sous-effectif — la qualité des soins dépend de la formation et de l'encadrement, non de l'accent à l'embauche.",
+      "Je réaffecterais ce budget à des bourses d'études et à la rémunération des postes pour la formation locale en soins infirmiers. Le recrutement à l'étranger comble les plannings des prochains mois, la formation locale prépare l'offre dans dix ans ; ainsi, le coût de la période d'adaptation linguistique ne retomberait pas sur les patients.",
+      "Cela ne me concerne pas vraiment ; je laisse les parties concernées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 1058,
+    "scene": "Dans votre ville, 9 % des élèves du primaire ont pour langue familiale une langue autre que la langue officielle locale. Le bureau de l'éducation débat de l'ouverture de cours optionnels de langue maternelle pour les immigrés : les chercheurs en éducation établissent un lien positif entre la maîtrise de la langue maternelle et l'apprentissage d'une seconde langue, tandis que les services financiers estiment une dépense supplémentaire de huit millions par an.",
+    "opts": [
+      "J'ouvrirais ces cours en option. La langue maternelle n'est pas un obstacle mais un échafaudage : l'enfant bien ancré dans sa première langue acquiert plus vite la seconde, et huit millions sont le levier le moins coûteux dont dispose la linguistique.",
+      "Je concentrerais les ressources sur l'intensification de la langue officielle et laisserais la langue maternelle à la famille. Ce que l'école doit garantir, c'est que chaque enfant puisse gagner sa vie dans cette ville à sa sortie ; huit millions dépensés à bon escient, ce sont des cours intensifs de langue.",
+      "Je remplacerais les cours par une signalisation publique bilingue et des services de traduction administrative. Le lieu où les langues survivent, ce sont les rues et les marchés, et non deux heures optionnelles par semaine ; reconnaître ces langues dans l'espace public ne coûte qu'un dixième des cours.",
+      "Je n'engagerais aucun financement public et laisserais les communautés organiser leurs propres cours le week-end, le bureau de l'éducation fournissant les locaux gratuitement. Une communauté enseigne sa langue avec plus de dévouement qu'une administration ; ce que l'État doit faire, c'est renoncer au loyer.",
+      "Cela ne me concerne pas vraiment ; je laisse les parties concernées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 1096,
+    "scene": "L'unique école d'une petite ville risque de fermer, les effectifs étant tombés sous trente élèves, et la moitié des commerces de la rue principale sont vacants. Un organisme d'installation propose d'accueillir deux cents familles nouvelles sur cinq ans : l'école serait ainsi maintenue et les boutiques reprises, à condition que la ville assure des services d'accueil et des cours de langue. Lors de la réunion des habitants, les anciens résidents se sont divisés en deux camps — les uns regrettent l'époque où la cour d'école retentissait à nouveau d'enfants, les autres craignent que les services publics de la ville ne changent plus vite qu'elle ne puisse l'absorber.",
+    "opts": [
+      "Je soutiens l'accueil. Si l'école ferme, il ne restera que des personnes âgées, et dans dix ans le supermarché lui-même partira ; deux cents familles apportent non seulement des élèves, mais aussi une boulangerie, des chantiers et de la vie de rue, et les cours de langue sont un investissement que la ville devait depuis longtemps.",
+      "Je soutiens l'accueil, mais à effectif réduit de moitié et à un rythme plus lent. L'école est sauvée sans que la capacité d'accueil de la ville soit percée du jour au lendemain ; installer d'abord les cent premières familles, faire fonctionner l'emploi et les cours, puis parler de la vague suivante : c'est plus sûr pour tout le monde.",
+      "Je consulterais d'abord les habitants eux-mêmes. Garder ou non l'école, et ce que la ville doit devenir, concerne la vie de ceux qui y vivent depuis longtemps ; la signature ou non de la convention d'installation devrait être décidée par un vote des résidents, et non imposée par un organisme extérieur et le département.",
+      "Je n'arrête pas d'hésiter sur cette question ; aucune option ne me semble vraiment juste."
+    ]
+  },
+  {
+    "id": 1116,
+    "scene": "Un programme national de réinstallation propose de transférer trois cents familles de réfugiés vers votre petite ville de 40 000 habitants en trois ans. Les effectifs scolaires y ont déjà baissé d'un quart et plusieurs immeubles d'appartements sont vides. Le conseil doit voter un dispositif d'accueil : cours de langue, places scolaires et attribution de logements. Les partisans affirment que ces familles rempliraient les classes vides et atténueraient la pénurie de personnel dans les soins locaux ; les opposants, parmi lesquels quelques anciens résidents, font valoir que les rendez-vous à la clinique de la ville dépassent déjà dix-huit mois et que le gouvernement fédéral place ces familles là où les loyers sont bas, et non là où les services d'accompagnement sont réellement en place.",
+    "opts": [
+      "Je voterais pour, et je préconiserais de demander une part plus importante. Ces dernières années, le changement le plus visible dans la petite ville est la diminution de la population, tandis que les fonds versés pour chaque famille — pour les enseignants, les interprètes, la clinique — sont le premier argent neuf que les services locaux voient depuis dix ans. Le problème des listes d'attente peut parfaitement être réglé dans la planification de l'accueil.",
+      "À ce stade, je voterais contre. Demander que les services soient dimensionnés avant l'arrivée des familles n'est pas excessif : la liste d'attente de la clinique est déjà de dix-huit mois pour les habitants actuels. Je proposerais d'accepter l'installation seulement après que le gouvernement fédéral aura financé un second médecin et que les appartements vides seront réellement habitables.",
+      "Je proposerais un avis favorable par étapes : la moitié des familles la première année, le reste étant subordonné à des indicateurs publics — délais d'attente à la clinique, capacité scolaire, disponibilité du logement — réexaminés tous les six mois avec les habitants.",
+      "Cela dépend de détails que le scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+    ]
+  },
+  {
+    "id": 1148,
+    "scene": "Les exigences linguistiques pour la naturalisation sont réexaminées. La réglementation actuelle impose un test oral et auditif de niveau intermédiaire, à la charge du candidat, avec possibilité de repasser l'épreuve moyennant des frais supplémentaires. Les statistiques montrent un taux de réussite de soixante-dix-huit pour cent ; parmi les recalés, soixante pour cent ont plus de cinquante ans et ont déposé une demande au titre du regroupement familial — la plupart vivent ici depuis plus de dix ans, utilisent au quotidien la langue familiale avec leurs compatriotes, mais ont besoin d'un enfant pour les accompagner dans leurs démarches auprès des services publics. La proposition ramènerait le test au niveau débutant, ferait supporter les frais par les finances publiques, et prévoit en même temps de nouveaux cours communautaires gratuits, avec priorité d'inscription pour les candidats recalés. Les opposants soulignent que la maîtrise de la langue influe directement sur l'emploi et la participation à la vie publique, et qu'abaisser le seuil reviendrait à renoncer à l'intégration ; les partisans estiment qu'appliquer la même règle à des personnes d'âges et de conditions d'apprentissage différents élimine la volonté, non la capacité.",
+    "opts": [
+      "Je maintiendrais le niveau intermédiaire. La langue est la condition de la vie publique ; baisser le standard, et ce sont encore ces familles qui en paieront le prix : chercher un emploi, consulter un médecin, accomplir des démarches, toujours par l'intermédiaire d'autrui.",
+      "Je soutiendrais le niveau débutant et la gratuité. Appliquer la même règle à des personnes d'âges et de conditions d'apprentissage très différents élimine la volonté, non la capacité ; des cours gratuits avec priorité d'inscription sont ce qui aide réellement à franchir le seuil.",
+      "Je conserverais le niveau intermédiaire mais modifierais le financement et la préparation : frais d'examen pris en charge par les finances publiques, nombre de repasses illimité, et cours liés à l'épreuve, une assiduité suffisante dispensant d'une partie du test.",
+      "Je séparerais selon l'usage : niveau débutant pour la naturalisation, avec des exigences linguistiques professionnelles spécifiques pour l'exercice de certaines professions, la fonction publique et la conduite — pour placer le seuil là où la langue compte vraiment.",
+      "Cela ne me concerne pas vraiment ; je laisse les parties concernées décider elles-mêmes."
+    ]
+  },
+  {
+    "id": 1188,
+    "scene": "Dans un pays, la demande de résidence permanente exige actuellement de réussir un examen de langue (équivalent à un niveau de conversation élémentaire). Le ministère de l'Intérieur propose d'élever le seuil au niveau intermédiaire et d'exiger une « preuve d'intégration sociale », comprenant des attestations de participation à des activités communautaires, à du bénévolat ou à une formation professionnelle. Les données montrent un taux de réussite de quatre-vingt-sept pour cent sous le seuil actuel ; parmi les recalés, six sur dix sont des demandeurs de regroupement familial âgés de plus de cinquante ans, pour la plupart des parents venus rejoindre leurs enfants. Le niveau intermédiaire correspond à peu près à la capacité de lire un journal et de traiter un courrier administratif.",
+    "opts": [
+      "Je relèverais le seuil. La langue détermine si un nouvel habitant peut consulter un médecin, signer un contrat ou comprendre le bulletin scolaire de son enfant par lui-même ; celui qui ne saisit pas ce que lui dit le guichet doit faire faire à sa place toutes ses démarches quotidiennes, et cette dépendance retombe en définitive sur les jeunes de la famille.",
+      "Je maintiendrais le seuil actuel et convertirais l'argent économisé sur les examens en cours de langue gratuits, en sessions du soir et en interprètes dans les centres communautaires. Relever le seuil d'un cran bloque souvent ceux qui s'occupent déjà de leurs petits-enfants et n'ont pas le temps de suivre un cours ; amener les cours jusqu'à leur immeuble apprend mieux la langue que de rendre l'examen plus difficile.",
+      "Je supprimerais le seuil linguistique et proposerais des cours après l'arrivée, selon les besoins. L'accès à la résidence durable devrait dépendre d'un logement stable, d'une absence de condamnations et du paiement des cotisations, non de la grammaire ; utiliser la langue comme condition d'entrée revient en réalité à filtrer selon l'âge et le niveau d'instruction.",
+      "Je relèverais le seuil, mais avec trois exemptions : les personnes de plus de soixante ans, celles ayant un diagnostic médical et celles qui s'occupent d'enfants mineurs, et je permettrais de remplacer l'examen par des heures de cours. L'exigence peut être élevée, mais son application doit laisser plusieurs voies praticables.",
+      "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+    ]
+  },
+  {
+    "id": 1206,
+    "scene": "Le système d'éducation pour adultes d'une ville propose des cours de langue gratuits aux nouveaux arrivants, mais quarante pour cent des places dans les cours du soir prisés des zones industrielles restent vacantes, tandis qu'il faut attendre deux ans dans les banlieues. Une proposition municipale envisage de verser aux employeurs 300 yuan par employé et par semestre pour libérer les travailleurs pendant les cours de jour. Dans les zones industrielles, les travailleurs immigrés travaillent le plus souvent par équipes tournantes et disent que les cours du soir entrent en conflit avec les heures supplémentaires nécessaires ; les employeurs objectent qu'une ligne de production privée de personnel quatre heures par semaine coûte de l'argent réel. Quelques conseillers proposent plutôt de relever le seuil linguistique pour la résidence permanente, estimant que l'obligation crée la demande.",
+    "opts": [
+      "J'adopterais le dispositif de subvention aux employeurs. Ici, le problème vient du calendrier, non de la motivation : les places du soir restent vides et celles de jour sont prises d'assaut ; verser l'argent à la partie qui détient le pouvoir de planifier est la correction adaptée.",
+      "Je privilégierais plutôt un relèvement de l'exigence linguistique pour la résidence permanente. La subvention traite le symptôme ; une exigence uniforme donne à chaque nouvel arrivant le même objectif et la même raison d'organiser lui-même son temps, sans que la ville paie les employeurs pour faire ce que leur contrat leur permet déjà.",
+      "J'ouvrirais des cours le week-end et adaptés aux changements d'équipe, organisés par les syndicats à l'intérieur des usines, pour un coût équivalent à celui du dispositif patronal. Seuls des cours donnés à la porte de l'usine, juste après le travail, atteignent les travailleurs que les horaires fixes manquent systématiquement.",
+      "Je ferais un peu des deux : une subvention de libération sur deux ans, et une hausse annoncée à l'avance du seuil linguistique entrant en vigueur dans cinq ans — ainsi le coût immédiat pèse sur le budget et l'attente à long terme repose également sur chacun.",
+      "Je n'arrête pas d'hésiter sur cette question ; aucune direction ne me semble vraiment juste."
+    ]
+  },
+  {
+    "id": 1236,
+    "scene": "Actuellement, la naturalisation exige un niveau A2 à l'oral et à la compréhension. Une proposition vise à le porter à B1 pour les candidats de moins de soixante-cinq ans, au motif que le B1 est nécessaire pour lire un bail, comprendre les instructions d'un médecin et réussir l'examen théorique du permis de conduire. Or, les commissions d'installation rapportent que dans quatre des six plus grandes villes, les cours de B1 ont deux ans d'attente, et que les candidats arrivés par regroupement familial et âgés de plus de cinquante-cinq ans ont un taux de réussite environ trois fois inférieur à la moyenne.",
+    "opts": [
+      "Je relèverais au B1, en prévoyant les cours correspondants : formation gratuite jusqu'au B1, sessions le soir et le week-end, et dispense des frais d'examen. Une exigence linguistique est une porte ; une porte sans salle de classe derrière elle revient à en remettre la clé à ceux qui peuvent payer un professeur particulier.",
+      "Je maintiendrais l'A2. Le B1 mesure davantage le nombre d'années de scolarité que la capacité de vivre ici ; une femme arrivée à cinquante-huit ans, qui a élevé trois enfants ici et lit plus lentement, n'est pas moins citoyenne qu'un diplômé ayant passé l'examen à vingt-quatre ans.",
+      "Je conserverais l'A2 comme seuil légal et ajouterais un entretien de citoyenneté en lieu et place de l'examen supérieur : vingt minutes avec un évaluateur formé, dans la langue que le candidat trouve confortable, sur les droits, les devoirs et les institutions locales. Ce qu'un citoyen doit savoir, c'est comment fonctionne le pays, et un test de grammaire ne le mesure pas.",
+      "Je relèverais au B1, mais en exemptant les personnes âgées de plus de cinquante-cinq ans à leur arrivée et celles titulaires d'une résidence permanente depuis quinze ans. La rigueur d'une exigence devrait être modulée selon ce qu'elle vise à mesurer ; une personne qui a vécu ici la moitié de sa vie professionnelle a déjà été éprouvée par ces années.",
+      "Cela m'est vraiment indifférent : cela a peu d'effet sur ma vie."
+    ]
+  },
+  {
+    "id": 1275,
+    "scene": "La résidence permanente exigera un certificat de niveau linguistique et un test de connaissances civiques. Environ quarante pour cent des candidats actuels échouent à un test blanc sans préparation ; un cours gratuit de 120 heures existe bien, mais il faut attendre six mois dans trois des cinq régions. Les employeurs du secteur de la prise en charge des personnes âgées font valoir que les salariés ne peuvent attendre six mois pour obtenir un certificat avant de changer d'emploi.",
+    "opts": [
+      "J'exigerais les deux, en traitant le problème des listes d'attente en priorité. Un niveau de langue permettant de lire un bail et un avis de sécurité sur le lieu de travail est une condition de la vie ici, et non une simple formalité ; or, quarante pour cent d'échecs au test blanc indiquent une offre de cours insuffisante.",
+      "Je supprimerais ces deux exigences et investirais dans les cours jusqu'à épuiser les listes d'attente. Un certificat mesure la longueur de la file, non la langue ; l'argent consacré à l'organisation des examens pourrait financer environ quatre mille places de cours.",
+      "Je maintiendrais les deux exigences, avec une exemption au-delà de soixante-cinq ans et une préparation gratuite incluse dans les frais de dossier. Une personne arrivée à soixante-huit ans pour rejoindre ses petits-enfants n'atteindra pas le B1 ; une règle qui les bloque produit surtout une catégorie de gens vivant ici sans statut.",
+      "J'attacherais ces deux exigences à la naturalisation, le séjour restant régi par le travail ou les liens familiaux. Le niveau linguistique n'a une fonction réelle qu'au stade de la citoyenneté ; faire dépendre un titre de séjour d'un examen revient à laisser une pénurie de main-d'œuvre dicter la politique d'immigration par inadvertance.",
+      "Je m'abstiendrais si je le pouvais : la formulation de cette question m'oblige à adopter une position que je n'ai pas réellement."
+    ]
+  },
+  {
+    "id": 1276,
+    "scene": "Dans un district où trente-huit pour cent des habitants sont nés à l'étranger, un règlement local imposerait que toutes les enseignes de magasin comportent la langue nationale, avec des caractères dont la taille ne soit pas inférieure à 60 % de celle des autres écritures. Les inspecteurs infligeraient une amende de 400 yuan après un préavis de quatre-vingt-dix jours. Les chambres de commerce estiment le coût moyen du remplacement d'une enseigne à mille deux cents yuan ; les promoteurs du texte citent une enquête selon laquelle soixante et un pour cent des habitants de plus de cinquante ans ne comprennent pas trois des quatre enseignes de leur propre rue.",
+    "opts": [
+      "Je l'adopterais, en conservant le préavis de quatre-vingt-dix jours. Dans une rue où un tiers des habitants âgés ne comprennent pas les devantures, il existe une « carte illisible » ; fixer une taille proportionnelle est la solution la moins intrusive qui permette d'y remédier.",
+      "Je retirerais entièrement ce règlement. Les enseignes suivent la clientèle ; un magasin qui affiche une écriture que ses voisins ne comprennent pas répond à une demande que le règlement ne voit pas, tandis que l'amende frappe les plus petites commerces de la rue.",
+      "Je limiterais l'exigence aux établissements de restauration et de santé. Ce sont les deux lieux où une enseigne mal lue devient une question de sécurité plutôt qu'un désagrément ; une pharmacie n'est pas dans le même cas qu'un salon de coiffure.",
+      "Je remplacerais l'obligation par un service de traduction financé : un pool mutualisé de fabricants d'enseignes et de traducteurs, la première enseigne gratuite et un label volontaire pour les magasins qui y recourent. La persuasion place une seconde écriture sur davantage de devantures qu'une amende.",
+      "Cela ne me concerne pas vraiment ; je laisse les parties concernées régler cela elles-mêmes."
+    ]
+  },
+  {
+    "id": 1332,
+    "scene": "Dans une ville, les habitants venus de l'extérieur représentent dix-huit pour cent de la population résidente, et environ un tiers d'entre eux ont une langue maternelle différente de la langue locale dominante. Le conseil municipal débat d'un ensemble de politiques d'intégration : ajouter des services bilingues dans le secteur public et consacrer cinquante millions de yuan par an aux activités culturelles des communautés immigrées ; en parallèle, des conseillers proposent d'exiger cinq ans de résidence, la réussite à un examen de langue et trente-six mois de cotisations sociales avant de pouvoir demander un séjour de longue durée et l'éligibilité aux prestations ; un autre projet prône une voie accélérée fondée sur les compétences et les impôts payés. Les estimations financières montrent que les coûts annuels des différents projets peuvent varier d'un facteur trois, tandis que les résidents venus de l'extérieur occupent quarante pour cent des emplois du secteur des services local.",
+    "opts": [
+      "Je soutiendrais le seuil de cinq ans de résidence, de l'examen de langue et de trente-six mois de cotisations sociales : les prestations de longue durée doivent être ouvertes à ceux qui contribuent depuis longtemps, et rejoindre une communauté devrait commencer par la preuve de la volonté d'en assumer les obligations communes.",
+      "Je consacrerais cinquante millions de yuan par an aux services bilingues et aux activités culturelles communautaires : permettre aux nouveaux arrivants de conserver leur langue ne signifie pas refuser l'intégration ; ceux qui se sentent acceptés s'enracinent au contraire plus vite.",
+      "J'établirais une voie accélérée à points selon les compétences et les impôts payés : puisque quarante pour cent des emplois de services reposent déjà sur la main-d'œuvre venue de l'extérieur, classer selon la contribution comble le déficit tout en offrant une règle d'ascension claire.",
+      "Je resserrerais les effectifs globaux et orienterais d'abord le logement, l'école et la santé vers les habitants locaux à faible revenu : les nouveaux arrivants peuvent venir de façon ordonnée, mais les personnes défavorisées d'ici ne doivent pas rester éternellement en fin de file.",
+      "Cette question ne me concerne pas vraiment ; je pourrais accepter n'importe quelle issue."
+    ]
+  },
+  {
+    "id": 1362,
+    "scene": "Dans une ville, les enfants de migrants récents représentent dix-huit pour cent des élèves. L'autorité éducative propose de réduire le programme de transition bilingue de trois ans à un an, après quoi toutes les matières seraient enseignées dans la langue majoritaire. Une étude de suivi montre qu'au bout d'un an, les résultats en matières principales ont rattrapé ceux des autres, mais que la maîtrise de la langue maternelle a nettement baissé, de nombreuses familles signalant un affaiblissement du lien quotidien de leurs enfants avec leurs grands-parents. Certains responsables estiment qu'une langue d'enseignement unique réduit la ségrégation ; les associations de parents disent que la perte de la langue maternelle est un coût à long terme. La commission doit choisir entre raccourcir la transition, maintenir trois ans, et une solution intermédiaire.",
+    "opts": [
+      "Je soutiendrais la réduction de la transition, car une langue d'enseignement unique permet aux enfants de migrants d'entrer plus vite dans la classe ordinaire et limite le risque qu'ils restent longtemps dans un groupe séparé, difficile à intégrer avec les autres élèves.",
+      "Je maintiendrais les trois ans de transition, car préserver la langue maternelle témoigne du respect dû à la culture familiale de l'enfant, et le bilinguisme est un atout que l'on emporte au travail et dans la vie, non un obstacle à l'intégration.",
+      "Je préconiserais l'application d'une norme unique, car le maintien prolongé de filières linguistiques distinctes au sein d'une même école risque de fractionner le corps étudiant et d'affaiblir le sentiment d'appartenance commune à un même établissement.",
+      "J'investirais dans la formation de davantage d'enseignants bilingues plutôt que dans la réduction de la durée de transition, afin que chaque enfant puisse effectuer sa transition à son rythme, sans avoir à choisir entre ses résultats et sa langue maternelle.",
+      "Cette question ne me concerne pas vraiment ; je pourrais accepter n'importe quelle issue."
+    ]
+  },
+  {
+    "id": 1382,
+    "scene": "Un pays réforme son système d'immigration à points, en augmentant le poids de la maîtrise de la langue et des qualifications tout en réduisant les points accordés à la jeunesse. Le gouvernement affirme que cela attirera des immigrés hautement qualifiés capables de combler des besoins réels ; les syndicats avertissent que les secteurs peu qualifiés, déjà en manque de main-d'œuvre, recevront moins de monde. Les défenseurs du regroupement familial disent que ces changements réduisent discrètement une voie qui n'a rien à voir avec les compétences. Un examen montre que l'an dernier, la plus forte croissance des visas a concerné la technologie et la santé, alors que les postes vacants augmentaient dans les soins et la construction.",
+    "opts": [
+      "J'augmenterais le poids des compétences, car attirer des immigrés très qualifiés apporte l'expertise nécessaire et renforce l'économie à long terme ; la croissance des visas l'an dernier dans la technologie et la santé montre aussi que le besoin est réel.",
+      "Je m'opposerais à la réforme, car les travailleurs peu qualifiés sont tout aussi indispensables et un système qui ne récompense que les diplômes ignore ceux qui accomplissent des tâches nécessaires, tandis que les postes vacants se multiplient dans les soins et la construction.",
+      "Je resterais prudent quant à une ouverture supplémentaire, car l'ampleur de l'immigration doit rester en phase avec la capacité du pays à offrir des emplois et des logements ; si les infrastructures ne suivent pas, ni les nouveaux arrivants ni les habitants établis n'y gagnent.",
+      "Je soutiendrais la réforme tout en conservant une voie de regroupement familial : le système à points peut servir les besoins économiques sans fermer la porte qui permet aux gens de maintenir leurs liens familiaux, ces deux objectifs ne s'excluent pas nécessairement.",
+      "Cette question ne me concerne pas vraiment ; je pourrais accepter n'importe quelle issue."
+    ]
+  },
+  {
+    "id": 1419,
+    "scene": "Une ville ayant reçu récemment de nombreux immigrants décide si, outre la langue nationale, les panneaux publics et les services de base doivent aussi être proposés dans les langues principalement utilisées par les nouveaux arrivants. Les partisans disent que cela aide les nouveaux habitants à accéder aux soins, à l'école et à la vie publique. Les critiques répondent que c'est la langue commune qui maintient l'espace public, et que la multiplicité des langues limite l'intégration. Le conseil municipal doit décider ce qu'il finance.",
+    "opts": [
+      "J'offrirais les panneaux et les services essentiels dans les langues principales des nouveaux arrivants, car on ne peut utiliser un service que l'on ne sait pas lire ; l'accessibilité linguistique est une condition concrète de la participation à la vie publique.",
+      "Je réserverais les services publics à la langue nationale seule, car la langue commune est ce qui permet aux nouveaux arrivants et aux anciens habitants d'avoir affaire les uns aux autres ; proposer plusieurs versions affaiblirait ce socle commun, et je ne souhaite pas voir le résultat inverse se produire sous mes yeux.",
+      "Je fournirais des informations traduites pour la santé et les écoles, tout en gardant la signalisation publique en langue nationale, car l'accès aux services essentiels prime, tandis qu'une langue publique commune conserve sa valeur : c'est le choix que je ferais encore après mûre comparaison.",
+      "Je laisserais chaque quartier décider des langues supplémentaires dont il a besoin, car la composition des habitants varie d'un secteur à l'autre et une règle uniforme à l'échelle de la ville manquerait là où se situe le besoin réel ; c'est donc dans ce sens que je me prononcerais cette fois.",
+      "Je m'abstiendrais si je le pouvais : la formulation de cette question semble vouloir m'imposer une position."
+    ]
+  }
+]
