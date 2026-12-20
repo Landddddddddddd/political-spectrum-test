@@ -74656,5 +74656,465 @@
    ],
    "domain_en": "Minority Groups",
    "id": 1490
- }
+ },
+  {
+    "id": 1491,
+    "domain": "住房城市",
+    "domain_en": "Housing & Urban",
+    "scene": "一座城市正在考虑对内城老区进行大规模改造。那里的许多房屋缺乏基本的卫生设施和保温层，改造方案承诺带来更安全、更节能的住所。但施工期间，数千名长期居民不得不搬离，几十年来形成的紧密邻里网络也会被打散。市议会必须决定是否推进。支持者强调居住条件的改善，反对者则强调改造会瓦解的社会关系。两方都想让居民过得更好，争点在于改善物质条件是否值得以社区网络为代价。",
+    "scene_en": "A city is considering a large-scale redevelopment of an old inner district. Many houses there lack basic sanitation and insulation, and the plan promises safer, more efficient homes. But thousands of long-term residents would have to move away during construction, and the tight-knit neighbourhood networks formed over decades would be scattered. The council must decide whether to proceed. Supporters point to living conditions; opponents point to the social fabric that redevelopment would undo.",
+    "options": [
+      {
+        "t": "我会支持整体改造，因为现有房屋连基本卫生和保温都达不到，重建能在长期显著改善居民的生活条件。这一点在我做取舍时分量很重。",
+        "t_en": "I would support the full redevelopment, because the current houses fail basic sanitation and insulation standards, and rebuilding would substantially improve residents' living conditions over the long term. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "ENV:G",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "我会反对搬迁式改造，因为几十年的邻里互助关系一旦打散就难以重建，原地逐栋修缮才保得住居民真正依赖的东西。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would oppose relocation-based redevelopment, because neighbourhood ties built over decades are hard to rebuild once scattered, and repairing buildings in place preserves what residents actually rely on. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "COL:M",
+          "CUL:T"
+        ]
+      },
+      {
+        "t": "我会选择渐进式原地修缮，并为临时搬离的住户提供回迁保障，这样既改善房屋，也尽量不让社区因此散开。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would choose gradual in-place repairs with guaranteed return for those temporarily displaced, improving the buildings without letting the community break apart. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "ECO:L",
+          "GOV:L"
+        ]
+      },
+      {
+        "t": "我会让业主和住户共同协商方案，因为最后是他们在那里生活，外部规划不该替他们决定怎样的改变可以接受。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would let owners and residents negotiate the plan together, because they are the ones who live there and an outside plan should not decide for them what changes are acceptable. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "COL:I",
+          "ECO:R"
+        ]
+      },
+      {
+        "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+        "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 1492,
+    "domain": "农业食品",
+    "domain_en": "Agriculture & Food",
+    "scene": "一个地区正在决定是否批准一种抗病、少用农药的基因编辑作物。支持者说它会提高产量，并减少本已承压的农场的化学品使用。反对者担心它对食品安全的长期影响，以及小农世代保存的地方种子多样性。农业委员会必须决定。两方都希望农业得以维持，争点在于增产的承诺是否值得承担多年后才显现的风险。",
+    "scene_en": "A region is deciding whether to approve a gene-edited crop that resists disease and needs fewer pesticides. Supporters say it will raise yields and cut chemical use on farms already under pressure. Opponents worry about long-term effects on food safety and on the diversity of local seed varieties that small farmers have kept for generations. The agriculture board must decide. Both sides want farming to stay viable, but the dispute is whether the promise of higher output justifies risks that would only be clear years later.",
+    "options": [
+      {
+        "t": "我会批准种植，因为抗病作物能减少农药使用、稳定产量，对靠天吃饭的农户是实实在在的帮助。这一点在我做取舍时分量很重。",
+        "t_en": "I would approve the crop, because a disease-resistant variety cuts pesticide use and stabilises yields, which is concrete help for farmers exposed to the weather. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "ENV:G",
+          "ECO:R"
+        ]
+      },
+      {
+        "t": "我会反对批准，因为地方种子的多样性一旦丧失就难以恢复，而食品安全的长期影响还没有足够的证据。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would oppose approval, because the diversity of local seeds is hard to recover once lost, and there is not enough evidence yet on long-term food safety. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "ENV:S",
+          "CUL:T"
+        ]
+      },
+      {
+        "t": "我会要求先行多年的田间评估和强制标识，让消费者自主选择，再决定是否大面积推广。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would require years of field evaluation and mandatory labelling first, letting consumers choose for themselves before any wide release. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "GOV:A",
+          "COL:I"
+        ]
+      },
+      {
+        "t": "我会让每位农民自行决定是否种植，因为最了解自家土地和风险承受力的是他们，而不是委员会。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would let each farmer decide whether to plant it, because they know their own land and tolerance for risk better than a committee does. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "ECO:R",
+          "COL:I"
+        ]
+      },
+      {
+        "t": "这说不上和我有关，让当事各方自己去定就好。",
+        "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 1493,
+    "domain": "媒体信息",
+    "domain_en": "Media & Information",
+    "scene": "一家非营利调查新闻机构资金紧张，正在考虑是否接受政府拨款。编辑们担心，即便有编辑独立的保证，拿公共资金也可能悄悄影响报道选题。另一些人认为，没有资金，针对权力机构的调查报道就会消失。理事会必须决定。两方都希望报道继续，争点在于公共资金是在保护新闻业，还是在损害它。",
+    "scene_en": "A non-profit investigative newsroom is running short of funds and is weighing whether to accept a government grant. Editors worry that taking public money could quietly shape which stories get pursued, even with guarantees of editorial independence. Others argue that without funding, investigative reporting on powerful institutions would simply disappear. The board must decide. Both sides want the reporting to continue, but the dispute is whether public funding protects journalism or compromises it.",
+    "options": [
+      {
+        "t": "我会接受拨款，因为调查报道本身是公共品，若没有稳定资金，监督权力的重要工作会直接停摆。这一点在我做取舍时分量很重。",
+        "t_en": "I would accept the grant, because investigative reporting is a public good and without steady funding the vital work of holding power to account would simply stop. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "ECO:L",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "我会拒绝拨款，完全靠读者订阅和捐赠维持，因为拿谁的钱就容易看谁的脸色，独立是新闻的根基。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would refuse the grant and rely entirely on subscriptions and donations, because taking money tends to bend coverage toward the payer, and independence is the foundation of journalism. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "ECO:R",
+          "COL:I"
+        ]
+      },
+      {
+        "t": "我会接受但设立资金防火墙和公开披露机制，把拨款与选题之间隔开，让外界能监督这笔钱。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would accept it but set up a funding firewall and public disclosure, separating the grant from editorial decisions so outsiders can scrutinise the money. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "GOV:L",
+          "COL:I"
+        ]
+      },
+      {
+        "t": "我会把是否接受交给读者众筹投票决定，因为这家机构本就靠公众支持，重大取舍应由他们来判断。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would put the decision to a reader-funded vote, because the outlet lives on public support and a choice this significant should be judged by them. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "COL:M",
+          "ECO:R"
+        ]
+      },
+      {
+        "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+        "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 1494,
+    "domain": "治安刑罚",
+    "domain_en": "Policing & Punishment",
+    "scene": "一座城市考虑在高犯罪率地区安装带实时面部识别的街头摄像头，以威慑犯罪、协助破案。民权团体警告，不间断的身份识别会让监控成为日常的一部分，并使守法行为受到抑制。警方说这项工具能节省侦查时间。市议会必须决定。两方都希望减少犯罪，争点在于集中监控带来的安全是否值得以日常隐私为代价。",
+    "scene_en": "A city is considering installing street cameras with real-time facial recognition in high-crime areas to deter offending and help solve cases. Civil liberties groups warn that constant identification would make surveillance a normal part of daily life and chill lawful behaviour. Police say the tool saves investigative time. The council must decide. Both sides want less crime, but the dispute is whether the safety gained from central monitoring justifies the loss of everyday privacy.",
+    "options": [
+      {
+        "t": "我会支持部署，因为在犯罪高发区识别嫌疑人能加快破案、威慑潜在犯罪，让当地居民生活得更安全。这一点在我做取舍时分量很重。",
+        "t_en": "I would support deployment, because identifying suspects in high-crime areas speeds up investigations and deters potential offenders, making residents safer. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "TECH:K",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "我会反对，因为走到哪里都被识别会彻底改变公共生活的性质，人们不该为正常的出行付出隐私代价。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would oppose it, because being identified wherever one goes changes the nature of public life, and people should not pay a privacy price for ordinary movement. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "TECH:U",
+          "GOV:L"
+        ]
+      },
+      {
+        "t": "我会限定只在特定高发点、特定时段启用，并让数据短期自动删除，在协助破案的同时降低滥用风险。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would limit it to specific hotspots and hours with short automatic data deletion, helping solve cases while reducing the risk of misuse. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "TECH:U",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "我会选择增加巡逻警力和改善照明，而不是技术监控，因为可见的警务同样有威慑力，且不留数据。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would add patrols and better lighting instead of technical monitoring, because visible policing deters as well and leaves no data behind. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "GOV:A",
+          "COL:M"
+        ]
+      },
+      {
+        "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+        "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 1495,
+    "domain": "家庭婚姻",
+    "domain_en": "Family & Marriage",
+    "scene": "一对夫妻在结婚二十年后离婚。一方当年放弃事业、专职抚养子女和操持家务，如今几乎没有收入；另一方的高薪正是在那些年里积累起来的。法院必须决定，居家一方是否有权分享收入，并获得对多年无偿照护的补偿。双方都承认婚姻成就了那份薪水，但对这份贡献值多少存在分歧。",
+    "scene_en": "A couple is divorcing after twenty years. One spouse gave up a career to raise children and manage the home and now has little income; the other has a high salary built during those years. The court must decide whether the stay-at-home spouse is entitled to a share of the income and a form of compensation for years of unpaid care. Both acknowledge the marriage contributed to the salary, but they dispute what that contribution is worth.",
+    "options": [
+      {
+        "t": "我会支持补偿，因为多年的无偿照护让另一方能专心赚钱，这份牺牲应当在离婚时得到实际的经济承认。这一点在我做取舍时分量很重。",
+        "t_en": "I would support compensation, because years of unpaid care let the other spouse focus on earning, and that sacrifice deserves real economic recognition at divorce. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "ECO:L",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "我会反对分割，因为婚前没有约定共同财产，收入是谁挣的就该归谁，用强制补偿替代约定并不妥当。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would oppose the split, because there was no prenuptial agreement on shared property, and income should belong to the earner rather than be reassigned by force. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "ECO:R",
+          "COL:I"
+        ]
+      },
+      {
+        "t": "我会鼓励双方按各自贡献协商一个方案，法院只在谈不成时介入，因为当事人最清楚这些年各自付出了什么。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would encourage the two to negotiate based on their contributions, with the court stepping in only if they cannot agree, because they know best what each gave over the years. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "COL:I",
+          "GOV:L"
+        ]
+      },
+      {
+        "t": "我会让法官按个案裁量，因为每段婚姻的付出安排都不同，用一个统一公式很难做到公平。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would leave it to the judge's discretion case by case, because every marriage has a different arrangement of effort and a single formula rarely achieves fairness. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "GOV:L",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "我一直觉得这题不好答，所以宁愿不选边。",
+        "t_en": "I've never found this question easy, so I'd rather not commit to a side.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 1496,
+    "domain": "动物伦理",
+    "domain_en": "Animal Ethics",
+    "scene": "一个国家正考虑禁止传统的蛋鸡笼养，改为散养。动物福利团体欢迎这一改变。农户警告改造成本高，小生产者可能负担不起新设施，从而推高蛋价、让生产集中到更少人手里。农业部必须决定。两方都希望鸡蛋保持可负担，争点在于动物福利标准是否应优先于小农场和消费者的成本。",
+    "scene_en": "A country is considering banning conventional cage systems for laying hens and requiring free-range housing. Animal welfare groups welcome the change. Farmers warn that the transition is costly, and that smaller producers may be unable to afford the new housing, pushing egg prices up and concentrating production in fewer hands. The ministry must decide. Both sides want eggs to remain affordable, but the dispute is whether animal welfare standards should outweigh the cost to small farms and consumers.",
+    "options": [
+      {
+        "t": "我会支持禁笼养，因为让蛋鸡终生困在狭小笼里本就不该被接受，改善福利是文明社会该守的底线。这一点在我做取舍时分量很重。",
+        "t_en": "I would support the ban, because confining hens in tiny cages for life should not be accepted, and improving welfare is a baseline a decent society should keep. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "CUL:P",
+          "COL:M"
+        ]
+      },
+      {
+        "t": "我会反对，因为改造成本最终会转嫁给消费者，小农户也可能被挤垮，福利改善不该由他们独自承担。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would oppose it, because the cost will be passed to consumers and small farmers may be squeezed out, and they should not bear the burden of welfare gains alone. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "ECO:R",
+          "COL:I"
+        ]
+      },
+      {
+        "t": "我会支持分阶段过渡并给小农户补贴，这样既朝着改善福利走，也不让最脆弱的生产者被一次性淘汰。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would support a phased transition with subsidies for small farmers, moving toward better welfare without knocking out the most vulnerable producers all at once. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "ECO:L",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "我会让消费者用购买选择来决定，通过标注散养或笼养，让市场自己给动物福利定价。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would let consumers decide through their purchases, labelling free-range or caged so the market itself puts a price on animal welfare. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "ECO:R",
+          "COL:I"
+        ]
+      },
+      {
+        "t": "我会让直接受影响的人来定，我自己没有明确的看法。",
+        "t_en": "I'd leave it to the people directly affected — I have no firm view myself.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 1497,
+    "domain": "艺术文化",
+    "domain_en": "Art & Culture",
+    "scene": "一座城市计划拆除历史街区的一部分，建造现代商业综合体。文化遗产团体希望保留老街风貌，认为它承载城市身份、吸引游客。开发商说老建筑效率低，项目会带来就业和投资。市议会必须决定。两方都希望该区域繁荣，争点在于保护过去还是为发展腾出空间，更有助于城市。",
+    "scene_en": "A city plans to demolish part of a historic district to build a modern commercial complex. Heritage groups want the old streetscapes preserved, arguing they carry the city's identity and draw visitors. Developers say the old buildings are inefficient and the project would bring jobs and investment. The council must decide. Both sides want the area to thrive, but the dispute is whether preserving the past or making room for development serves the city better.",
+    "options": [
+      {
+        "t": "我会支持保护，因为历史街区一旦拆除就无法复原，它承载的城市记忆和文化身份比短期投资更难得。这一点在我做取舍时分量很重。",
+        "t_en": "I would support preservation, because a historic district cannot be rebuilt once demolished, and the city memory and identity it carries are rarer than short-term investment. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "CUL:T",
+          "COL:M"
+        ]
+      },
+      {
+        "t": "我会支持开发，因为老建筑能耗高、功能落后，新项目带来的就业和投资能让这片区域真正活起来。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would support development, because the old buildings are inefficient and outdated, and the jobs and investment of a new project would genuinely revive the area. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "ENV:G",
+          "ECO:R"
+        ]
+      },
+      {
+        "t": "我会选择保留外立面、内部现代化改造，这样既留住街区的历史面貌，也让建筑能适应今天的用途。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would keep the facades and modernise the interiors, preserving the historic look while letting the buildings serve today's uses. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "CUL:T",
+          "ENV:G"
+        ]
+      },
+      {
+        "t": "我会让居民和专家共同评议方案，因为这片街区属于整座城市，决定不该只由开发商或单一部门做出。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would have residents and experts review the plan together, because the district belongs to the whole city and the decision should not rest with developers or one department alone. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "GOV:L",
+          "COL:M"
+        ]
+      },
+      {
+        "t": "这超出我了解的范围，没法选，我会跳过。",
+        "t_en": "This is outside what I know enough about to choose, so I'd pass.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 1498,
+    "domain": "体育竞技",
+    "domain_en": "Sports & Competition",
+    "scene": "一个国际体育机构正在考虑对运动员进行全面的基因检测以防范兴奋剂，这将建立一份基因档案数据库。支持者说这是维护公平竞赛唯一可靠的办法。批评者警告，储存如此敏感的数据会威胁隐私，并可能在体育之外被滥用。联合会必须决定。两方都希望竞赛公平，争点在于集中检测带来的公正是否值得掌握运动员最私人的数据。",
+    "scene_en": "An international sporting body is considering comprehensive genetic testing of athletes to deter doping, which would create a database of genetic profiles. Supporters say it is the only reliable way to keep competition fair. Critics warn that storing such sensitive data threatens privacy and could be misused beyond sport. The federation must decide. Both sides want fair competition, but the dispute is whether the integrity gained from central testing justifies holding athletes' most personal data.",
+    "options": [
+      {
+        "t": "我会支持全面检测，因为只有统一而可靠的检查才能遏制兴奋剂，让守规矩的运动员不吃亏。这一点在我做取舍时分量很重。",
+        "t_en": "I would support comprehensive testing, because only a uniform and reliable check can deter doping and keep honest athletes from being disadvantaged. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "GOV:A",
+          "TECH:K"
+        ]
+      },
+      {
+        "t": "我会反对，因为基因档案是最私密的数据，一旦集中保存就难以保证不被泄露或挪作他用。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would oppose it, because genetic profiles are the most private of data and once centralised it is hard to guarantee they will not leak or be repurposed. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "TECH:U",
+          "COL:I"
+        ]
+      },
+      {
+        "t": "我会只对被怀疑的运动员检测，并让数据短期保存后删除，把公平和隐私之间的损害降到最小。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would test only suspected athletes and delete data after a short period, minimising the harm to both fairness and privacy. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "GOV:L",
+          "TECH:U"
+        ]
+      },
+      {
+        "t": "我会让各单项赛事自行制定规则，因为不同项目的风险不同，统一的基因数据库未必适合每一项运动。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would let each sport set its own rules, because risks differ across disciplines and a single genetic database may not suit every sport. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "GOV:L",
+          "ECO:R"
+        ]
+      },
+      {
+        "t": "每一边我都能看到道理，所以我不会选其中任何一项。",
+        "t_en": "I can see reasons on every side, so I wouldn't pick one.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 1499,
+    "domain": "老龄化养老",
+    "domain_en": "Aging & Elderly Care",
+    "scene": "一个国家人口迅速老龄化，养老金基金承压。政府正在考虑提高退休年龄。官员说人们活得更久，否则体系无法兑现承诺的待遇。工会回应说，从事高强度体力劳动的人无法一直工作到六十多岁，而负担最重地落在他们身上。两方都希望养老金保持可靠，争点在于这份可靠应当如何筹资。",
+    "scene_en": "A country's population is aging rapidly and its pension fund is under strain. The government is considering raising the retirement age. Officials say people live longer and the system cannot pay promised benefits otherwise. Unions reply that workers in physically demanding jobs cannot simply work into their late sixties, and that the burden falls hardest on them. Both sides want pensions to remain secure, but the dispute is how that security should be financed.",
+    "options": [
+      {
+        "t": "我会支持延迟退休，因为寿命延长后，让更多人在更长时间里缴费、更短时间领取，是维持体系运转的现实做法。这一点在我做取舍时分量很重。",
+        "t_en": "I would support raising the retirement age, because with longer lives, having people contribute longer and draw benefits for less time is a realistic way to keep the system running. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "ECO:R",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "我会反对，因为体力劳动者到了六十岁身体已难以支撑，把调整成本压在他们身上并不公平。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would oppose it, because manual workers' bodies can hardly sustain work into their sixties, and loading the adjustment cost onto them is unfair. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "ECO:L",
+          "COL:M"
+        ]
+      },
+      {
+        "t": "我会按职业设定弹性退休年龄，让体力劳动者可以早退、其他岗位逐步延后，而不是一刀切。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would set flexible retirement ages by occupation, letting manual workers retire earlier and other roles move later, rather than applying one blanket rule. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "GOV:L",
+          "ECO:L"
+        ]
+      },
+      {
+        "t": "我会选择提高缴费比例而不是延迟退休，让仍在工作的人共同承担，避免把代价集中到临近退休者身上。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would raise contribution rates rather than the retirement age, spreading the cost across those still working instead of concentrating it on people near retirement. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "ECO:L",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "这个问法省略了太多东西，我无法在此表态。",
+        "t_en": "The framing leaves out too much for me to take a position here.",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "id": 1500,
+    "domain": "消费债务",
+    "domain_en": "Consumption & Debt",
+    "scene": "在年轻人小额贷款违约大幅上升后，一位监管者正考虑限制消费信贷额度和利率。消费者团体说易得的信贷把人拖入看不清全成本的债务。放贷方则认为限额会切断许多负责任使用、按时还款的人的信贷。两方都希望保护借款人，争点在于限制产品，还是让成年人自行管理借贷，才是更好的保护。",
+    "scene_en": "A regulator is considering caps on consumer credit limits and interest rates, after a sharp rise in young people defaulting on small loans. Consumer groups say easy credit pulls people into debt they cannot see the full cost of. Lenders argue that caps would cut off credit for many who use it responsibly and manage repayments well. Both sides want borrowers protected, but the dispute is whether restricting the product or leaving adults to manage their own borrowing is the better protection.",
+    "options": [
+      {
+        "t": "我会支持设上限，因为许多人低估了分期和小额贷款累积的成本，规则能防止他们被营销牵着走。这一点在我做取舍时分量很重。",
+        "t_en": "I would support caps, because many people underestimate the accumulated cost of instalments and small loans, and rules can keep them from being led by marketing. This weighs heavily on me when I make the choice.",
+        "tags": [
+          "ECO:L",
+          "GOV:A"
+        ]
+      },
+      {
+        "t": "我会反对，因为成年人应当为自己的借贷负责，一刀切的额度限制会剥夺许多能按时还款的人的便利。我不追求面面俱到，先抓住最要紧的这一条。",
+        "t_en": "I would oppose it, because adults should be responsible for their own borrowing, and blanket limits would strip convenience from many who repay on time. I do not aim to cover everything; I seize the most urgent point first.",
+        "tags": [
+          "ECO:R",
+          "COL:I"
+        ]
+      },
+      {
+        "t": "我会要求放贷方充分披露总成本并提供免费债务咨询，让人在知情的前提下自己做决定。这个判断也许不完美，但它贴合我在意的东西。",
+        "t_en": "I would require lenders to disclose the full cost and offer free debt counselling, so people decide with clear information. This judgment may not be perfect, but it fits what I care about.",
+        "tags": [
+          "COL:I",
+          "GOV:L"
+        ]
+      },
+      {
+        "t": "我会让市场自行调节，通过竞争压低利率，而不是由监管者替借款人决定什么额度合适。我更在意的是它会怎样影响日常的生活。",
+        "t_en": "I would let the market adjust, with competition pushing rates down, rather than have a regulator decide what limit suits each borrower. What matters more to me is how it affects everyday life.",
+        "tags": [
+          "GOV:L",
+          "ECO:R"
+        ]
+      },
+      {
+        "t": "我宁愿不回答，对这一题我没有成型的看法。",
+        "t_en": "I'd rather not answer — I don't have a settled view on this one.",
+        "tags": []
+      }
+    ]
+  }
 ]
