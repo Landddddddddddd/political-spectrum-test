@@ -1,0 +1,546 @@
+[
+ {
+  "id": 91,
+  "scene": "Faut-il rendre les soins médicaux entièrement gratuits et financés par les fonds publics ? Les options diffèrent : gratuité pour tous, modèle fondé sur le marché avec complément d'assurance, gratuité des soins de base avec paiement à la carte pour les besoins particuliers, ou responsabilité individuelle prédominante. C'est l'orientation fondamentale du financement des soins de santé.",
+  "opts": [
+   "Gratuité pour tous : consulter un médecin ne devrait pas être impossible à cause de la pauvreté, et les soins publics doivent servir de filet de sécurité.",
+   "Marché dominant, complété par l'assurance : davantage d'efficacité et de choix.",
+   "Soins de base gratuits, besoins particuliers à la charge du patient : un minimum garanti tout en préservant le choix.",
+   "Responsabilité individuelle prédominante : chacun paie pour sa propre santé, sans tout attendre du secteur public.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 92,
+  "scene": "Un vaccin est promu et la question de savoir s'il doit être obligatoire suscite un débat : obligation pour protéger la collectivité, choix individuel volontaire, ou obligation limitée aux personnes à haut risque. C'est un bras de fer entre l'immunité publique et l'autonomie individuelle.",
+  "opts": [
+   "La vaccination devrait être obligatoire : pour l'immunité collective, la liberté individuelle doit céder la priorité à la santé publique.",
+   "Volontaire : se faire vacciner ou non est mon choix et engage mon propre corps, je ne devrais pas être forcé.",
+   "Obligatoire uniquement pour les groupes à haut risque, volontaire pour la population générale : une approche plus ciblée.",
+   "Je n'arrête pas d'hésiter sur cette question ; aucune des deux directions ne me semble tout à fait juste."
+  ]
+ },
+ {
+  "id": 93,
+  "scene": "L'inclusion des diagnostics et traitements de la médecine traditionnelle chinoise dans le remboursement par l'assurance maladie fait l'objet d'un désaccord : l'inclure pour préserver la tradition, ou ne couvrir que la médecine occidentale fondée sur les preuves. C'est la tension entre l'inclusivité des soins et la tradition scientifique.",
+  "opts": [
+   "Elle devrait être incluse dans l'assurance maladie : la médecine traditionnelle chinoise est une médecine locale, et elle devrait rester abordable pour les gens ordinaires.",
+   "Ne couvrir que la médecine occidentale disposant de preuves scientifiques : l'argent de l'assurance maladie devrait être dépensé pour des traitements dont l'efficacité est clairement démontrée.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 94,
+  "scene": "Un seul organe de transplantation rare est disponible, tandis que plusieurs patients attendent : comment le répartir est une question épineuse — par ordre d'arrivée, selon l'urgence, selon la contribution sociale, par tirage au sort ou selon la capacité de paiement. C'est l'éthique fondamentale de la répartition des ressources vitales.",
+  "opts": [
+   "Selon la durée d'attente : le premier arrivé est le premier servi, ce qui soulève le moins de contestations.",
+   "Selon l'urgence vitale : on sauve d'abord la personne la plus gravement menacée, ce qui permet de sauver le plus de vies.",
+   "Selon l'importance de la contribution sociale : priorité à ceux qui contribuent le plus, ce qui reflète une certaine orientation des valeurs.",
+   "Tirage au sort : tout dépend de la chance, c'est le plus égalitaire et personne ne peut parler d'injustice.",
+   "Selon la capacité de paiement : celui qui peut payer reçoit l'organe en premier — une logique de marché.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 95,
+  "scene": "Un patient en fin de vie a exprimé le souhait de refuser toute réanimation supplémentaire et de partir paisiblement ; la famille et les médecins ne sont pas du même avis — autonomie, réanimation acharnée, validité des directives anticipées ou décision de la famille. C'est un conflit entre autonomie et accompagnement au terme de la vie.",
+  "opts": [
+   "La décision revient au patient lui-même : son corps lui appartient, et son droit de refuser un traitement doit être respecté.",
+   "Il faut tenter tout pour le réanimer : tant qu'il reste un espoir, on ne doit pas abandonner, la vie est primordiale.",
+   "Les directives anticipées rédigées de son vivant doivent être valables, et les volontés exprimées à l'avance doivent être respectées.",
+   "La décision revient à la famille, qui connaît le mieux le patient et est aussi la plus à même d'assumer cette responsabilité.",
+   "Je m'abstiendrais si c'était possible : la façon dont cette question est formulée semble vouloir m'attribuer une position."
+  ]
+ },
+ {
+  "id": 96,
+  "scene": "Les problèmes de santé mentale se multiplient, et l'inclusion des consultations et traitements psychologiques dans l'assurance maladie devient un sujet de débat : couverture équivalente, paiement à la charge du patient, ou couverture partielle. C'est un arbitrage entre santé mentale et répartition des ressources.",
+  "opts": [
+   "Ils devraient être couverts de la même manière : la santé mentale est aussi importante que la santé physique et ne devrait pas être traitée différemment.",
+   "Le paiement à la charge du patient suffit : chacun est responsable de ses problèmes psychologiques, qu'il ne faut pas laisser peser sur le budget global de l'assurance maladie.",
+   "Couverture partielle : garantir les traitements psychologiques de base et nécessaires, et laisser les prestations haut de gamme à la charge du patient.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 97,
+  "scene": "Le prix d'un médicament vital est très élevé et les patients ne peuvent pas se le payer ; les pistes de baisse des prix diffèrent — négociation par les pouvoirs publics, ouverture à la concurrence, licence obligatoire de fabrication de génériques, protection des brevets, achats groupés par l'assurance maladie ou paiement individuel. C'est la tension éternelle entre le prix des médicaments et l'innovation.",
+  "opts": [
+   "Les pouvoirs publics interviennent pour négocier une baisse de prix, échangeant le volume d'achat contre un prix réduit, afin que les patients puissent se payer le médicament.",
+   "Ouvrir la concurrence pour faire baisser les prix : davantage de fabricants entrent sur le marché et les prix baissent naturellement.",
+   "Licence obligatoire de fabrication : autoriser la production de génériques pour faire chuter le prix et répondre à l'urgence.",
+   "Protéger les brevets et encourager l'innovation : un prix élevé récompense la recherche et le développement, et ce n'est qu'à long terme que de nouveaux médicaments apparaissent.",
+   "Achats groupés avec engagement de volume par l'assurance maladie : échanger le volume contre le prix et négocier une baisse uniforme.",
+   "Paiement individuel : chacun assume lui-même les frais de sa maladie.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 98,
+  "scene": "L'utilisation de l'édition génétique dans la recherche sur les embryons humains a provoqué une vive émotion ; le débat porte sur l'ouverture ou non d'applications cliniques — encadrement strict et interdiction de la clinique, ou ouverture prudente de la recherche. C'est un bras de fer aux frontières de l'éthique scientifique et technologique.",
+  "opts": [
+   "Encadrement strict et interdiction des applications cliniques : l'édition des cellules germinales humaines est trop risquée et la ligne rouge éthique ne doit pas être franchie.",
+   "Ouvrir prudemment la recherche et l'explorer sous une surveillance stricte, sans fermer complètement la porte à la science.",
+   "Je ne me sens pas concerné par cette question ; je pourrais accepter n'importe laquelle de ces issues."
+  ]
+ },
+ {
+  "id": 99,
+  "scene": "L'idée d'utiliser des fonds publics pour soutenir la pratique sportive des habitants fait l'objet d'un désaccord — subventions pour améliorer la santé, responsabilité individuelle, avantages fiscaux pour les entreprises ou installations gratuites dans les quartiers. C'est la question de la responsabilité dans la promotion de la santé.",
+  "opts": [
+   "Il faut subventionner l'activité physique : améliorer la santé de la population permet d'économiser les dépenses médicales à long terme, c'est un investissement public rentable.",
+   "Responsabilité individuelle : faire ou non de l'exercice est une affaire personnelle, l'argent public ne doit pas être gaspillé.",
+   "Accorder des avantages fiscaux aux entreprises pour les inciter à organiser des activités sportives pour leurs employés — une incitation de type marchand.",
+   "Construire des installations sportives gratuites dans les quartiers et bien fournir les lieux et le matériel, afin que chacun puisse en profiter.",
+   "Je ne peux vraiment pas prendre position sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 100,
+  "scene": "Il est proposé d'utiliser vos dossiers médicaux pour la recherche médicale afin de développer de nouveaux médicaments et traitements ; sur la manière de les utiliser — partage après anonymisation, consentement de la personne concernée, ou opposition à tout usage commercial — chacun a sa position. C'est la tension entre la valeur des données et le contrôle individuel.",
+  "opts": [
+   "Partager après anonymisation : retirer les informations personnelles permet à la fois d'aider la recherche et de protéger la vie privée, les deux sont conciliés.",
+   "Consentement explicite de la personne requise : mes données de santé m'appartiennent, et c'est moi qui décide de leur utilisation.",
+   "Opposition à un usage commercial : la recherche à but non lucratif est acceptable, mais en tirer un profit ne l'est pas.",
+   "J'ai l'impression que cette question est un faux choix ; si cela arrivait vraiment, je procéderais tout autrement."
+  ]
+ },
+ {
+  "id": 335,
+  "scene": "L'employeur organise une vaccination courante contre un risque évitable ; le service des ressources humaines précise qu'elle est encouragée mais non obligatoire. Plusieurs collègues ont refusé pour des raisons personnelles, et le groupe de discussion s'est mis à commenter la situation.",
+  "opts": [
+   "Je soutiens l'initiative de l'employeur : la santé collective repose sur la participation de tous.",
+   "Je m'oppose à toute contrainte : les décisions concernant mon corps doivent rester entre mes mains.",
+   "J'y vais de mon plein gré, sans forcer les autres.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 336,
+  "scene": "Dans un hôpital de quartier, les lits sont rares et deux patients en ont urgent besoin : l'un a payé pour une prestation « besoins particuliers » à prix élevé, l'autre attend depuis longtemps dans la file ordinaire. Le directeur vous demande à qui donner la priorité.",
+  "opts": [
+   "Je préconise d'attribuer le lit selon le degré d'urgence : on sauve d'abord la personne la plus gravement menacée.",
+   "J'estime qu'il faut donner la priorité selon le paiement : les ressources ont aussi un coût.",
+   "Je suggère un double dispositif — tirage au sort et urgence — afin d'éviter les faveurs personnelles.",
+   "Je soutiens l'augmentation du nombre de lits publics, pour remédier au problème à la source.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 337,
+  "scene": "La révision de la liste des médicaments remboursés débat de l'inclusion de certaines thérapies traditionnelles couramment utilisées par la population. Les partisans invoquent l'adhésion du public, les opposants le manque de preuves et la crainte de gaspiller l'argent.",
+  "opts": [
+   "Je soutiens leur inclusion : ce en quoi la population a confiance devrait être remboursé.",
+   "Je m'y oppose : l'argent de l'assurance maladie doit être dépensé pour des prestations appuyées sur des preuves.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble vouloir m'attribuer une position."
+  ]
+ },
+ {
+  "id": 435,
+  "scene": "Un nouveau traitement est très efficace pour une forme de maladie rare, mais le coût d'une seule cure est extrêmement élevé. Le budget global du fonds public d'assurance maladie est fixe : l'inclure signifierait réduire les montants alloués à plusieurs autres programmes qui bénéficient à davantage de personnes.",
+  "opts": [
+   "Je soutiens une prise en charge intégrale : la vie d'une personne ne devrait pas être jugée « non rentable » sous prétexte que sa maladie est trop rare.",
+   "Je m'oppose à son inclusion : les fonds publics sont limités et devraient d'abord couvrir les programmes bénéficiant au plus grand nombre.",
+   "Je soutiens son inclusion, mais avec une participation financière modulée selon le revenu du foyer : plus le foyer est aisé, plus sa part à la charge est élevée.",
+   "Je préfère que ce volet soit pris en charge par des fonds d'entraide entre patients et une assurance complémentaire privée, l'assurance maladie publique couvrant seulement les soins de base.",
+   "Je n'arrête pas d'hésiter sur cette question ; aucune des deux directions ne me semble tout à fait juste."
+  ]
+ },
+ {
+  "id": 436,
+  "scene": "Une ville fictive entre dans la saison de forte incidence des maladies respiratoires, et les couloirs des hôpitaux sont bondés. Les autorités débattent de l'imposition du port du masque dans les lieux publics clos, avec amende pour les contrevenants.",
+  "opts": [
+   "Je soutiens l'obligation assortie de sanctions : dans un espace bondé, un choix personnel a des répercussions directes sur les autres.",
+   "Je m'oppose à l'obligation : en expliquant clairement les risques et les informations, chaque adulte peut juger lui-même s'il porte un masque.",
+   "Je soutiens l'obligation uniquement dans les hôpitaux et les établissements de soins aux personnes âgées, le port du masque étant volontaire partout ailleurs.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 437,
+  "scene": "Un institut de recherche souhaite regrouper un grand nombre de dossiers médicaux anonymisés afin d'entraîner un modèle de prédiction des maladies. Les participants recevraient une modeste indemnisation, mais une fois les données versées, il serait difficile de retirer un dossier individuellement.",
+  "opts": [
+   "Je serais prêt à faire don de mes dossiers de façon anonyme : les résultats de la recherche profitent finalement à chacun.",
+   "Je ne le serais pas : les dossiers de santé sont ce qu'il y a de plus intime, et l'anonymisation ne suffit pas forcément à rendre les données vraiment anonymes.",
+   "Je serais d'accord, mais à condition que mon autorisation soit demandée séparément à chaque utilisation des données et que je puisse y mettre fin à tout moment.",
+   "J'estime que ce type de données devrait être géré de manière centralisée par un organisme public, avec interdiction totale de revente aux entreprises commerciales.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 438,
+  "scene": "La ville débat d'une taxe sur les boissons très sucrées, calculée selon leur teneur en sucre, dont le produit serait affecté au financement de repas sains dans les écoles et les cuisines de quartier. Les vendeurs de boissons estiment que l'on décide ainsi à la place des consommateurs.",
+  "opts": [
+   "Je soutiens la taxe et l'affectation de l'argent à des repas sains : le signal du prix est bien plus efficace que les conseils.",
+   "Je m'y oppose : ce qu'un adulte boit est son affaire, et il ne doit pas être pénalisé par le prix.",
+   "Je préfère imposer plutôt l'indication de la teneur en sucre sur la face avant de l'emballage, afin que chacun puisse la voir et choisir ensuite.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble vouloir m'attribuer une position."
+  ]
+ },
+ {
+  "id": 520,
+  "scene": "Votre pays débat de l'autorisation de la vente libre des « tests génétiques directement destinés aux consommateurs », qui permettent à chacun de vérifier ses risques de maladie, ses réactions aux médicaments et ses caractéristiques physiques. Les partisans y voient une manifestation de l'autonomie en matière de santé et de la liberté de l'information ; les opposants craignent les fuites de données privées, l'anxiété liée à une mauvaise interprétation des résultats et le risque que les assureurs s'en servent pour fixer des tarifs discriminatoires ou refuser la couverture. Vous êtes invité à une audition publique et devez exprimer votre position.",
+  "opts": [
+   "Je soutiendrais la vente libre : les informations génétiques appartiennent à la personne, les adultes ont le droit d'en prendre connaissance et de décider par eux-mêmes, et les restreindre reviendrait à priver chacun de son autonomie en matière de santé.",
+   "Je m'opposerais à la vente libre : les données génétiques sont des renseignements personnels hautement sensibles et immuables ; une fois divulguées ou utilisées par des assureurs, le dommage est irréversible. Il faudrait les encadrer strictement, voire les interdire.",
+   "Je suggérerais une ouverture conditionnelle : exiger un conseil génétique, interdire aux assureurs d'utiliser les résultats pour fixer des tarifs ou refuser la couverture, et légiférer pour protéger la vie privée génétique, en posant clairement la frontière entre autonomie et sécurité.",
+   "Je préconiserais que des établissements publics de santé proposent des tests abordables avec une interprétation professionnelle, plutôt que de laisser des entreprises commerciales les vendre à des fins de profit, afin que le progrès technique serve la santé et non l'anxiété.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 550,
+  "scene": "Vous êtes le parent d'un enfant atteint d'une maladie rare. Il n'existe qu'un seul médicament efficace, produit en monopole par une multinationale pharmaceutique ; le traitement coûte deux millions de yuan par an et n'est pas remboursé. Votre famille a déjà vendu son logement et s'est endettée pour poursuivre le traitement pendant deux ans, et les dettes se sont accumulées. Vous venez de voir aux informations qu'un pays a délivré une licence obligatoire permettant à des fabricants locaux de produire un générique, ramenant le prix au dixième du prix initial, mais que le laboratoire d'origine menace de quitter ce marché et d'arrêter ses investissements dans la recherche de nouveaux médicaments. Vous envisagez de rejoindre la pétition des patients qui demandent au gouvernement d'agir.",
+  "opts": [
+   "Je rejoindrais fermement la pétition et demanderais au gouvernement de délivrer une licence obligatoire : la vie est en jeu, les profits des laboratoires ne peuvent primer sur le droit des patients à survivre, et la protection de la propriété intellectuelle doit céder la place aux droits humains fondamentaux.",
+   "Je comprends la détresse des patients, mais une licence obligatoire découragerait la recherche pharmaceutique ; à long terme, moins d'acteurs investiraient dans les médicaments pour maladies rares, et ce seraient les patients de demain qui en pâtiraient. Il faudrait plutôt passer par la solidarité caritative et la négociation avec l'assurance maladie.",
+   "Je soutiendrais la pétition, mais la revendication ne serait pas une licence obligatoire : il s'agirait d'inclure le médicament dans l'assurance maladie et d'augmenter le taux de remboursement, le fonds public négociant le prix avec le laboratoire, afin de trouver un équilibre entre la protection de l'innovation et l'accessibilité.",
+   "J'estime qu'il faudrait autoriser les particuliers à importer légalement le générique par les circuits officiels depuis les pays ayant délivré une licence obligatoire, le gouvernement fermant les yeux : les patients garderaient une issue financièrement supportable et les laboratoires conserveraient une protection théorique de leur brevet.",
+   "Je lancerais une collecte de fonds et appellerais aux dons du public, tout en œuvrant à la création d'un fonds spécial pour les maladies rares, afin que la solidarité sociale complète les insuffisances de l'assurance maladie, sans remettre directement en cause le système de propriété intellectuelle.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 589,
+  "scene": "Pendant une épidémie de maladie respiratoire nouvelle, les autorités sanitaires publient chaque jour les lieux visités par les nouveaux cas confirmés au cours des quarante-huit heures précédant l'apparition des symptômes : « la zone de restauration au troisième étage d'un centre commercial », « une voiture d'une certaine ligne de métro ». Les partisans affirment que des trajectoires précises permettent aux citoyens d'évaluer eux-mêmes leur risque et de se faire tester volontairement, une méthode de lutte contre la propagation peu coûteuse et efficace ; les opposants font remarquer que des patients confirmés ont déjà été identifiés en ligne, leur adresse révélée et leur téléphone harcelé — entre une trajectoire désidentifiée et une identité réelle, il ne suffit souvent que d'un immeuble et d'un horaire de train. La réunion de politique sanitaire doit fixer la règle à suivre.",
+  "opts": [
+   "Je soutiendrais la publication des trajectoires complètes : face à la vitesse de propagation, la conscience citoyenne est le dernier rempart, et plus l'information est transparente, plus chacun peut se protéger précisément. Harceler les patients confirmés est un trouble à l'ordre public qu'il faut traiter par des moyens policiers ; on ne doit pas renoncer à l'outil d'information publique le plus efficace sous prétexte d'éviter les abus.",
+   "Je préconiserais plutôt une notification ciblée : les trajectoires ne seraient plus publiées, mais les enquêteurs sanitaires informeraient précisément les contacts proches présents au même endroit et au même moment, avec des avis de désinfection par site. Le public a besoin de savoir « suis-je à risque ? », non « qui est malade ? ». Une information délivrée avec précision peut tout aussi bien interrompre la transmission, sans exposer les patients.",
+   "Je soutiendrais la publication, mais en repensant le niveau de détail : ne publier que le lieu et la plage horaire, supprimer tout élément permettant de recouper les informations, masquer les numéros d'étage et de voiture, légiférer pour punir le « doxxing » et le harcèlement, et protéger l'identité des patients confirmés par une loi spécifique. La transparence et la vie privée ont chacune leurs limites, et les deux doivent être fixées par la loi.",
+   "Je défendrais le principe de minimisation assorti d'une clause de caducité : les données de traçage serviraient uniquement à la lutte contre l'épidémie, seraient stockées de façon chiffrée, détruites dans les trente jours suivant la fin de l'épidémie, et auditées chaque mois par un commissaire indépendant à la protection des données, avec publication des résultats. Toute concession faite en situation d'urgence doit comporter une échéance de retour automatique, sinon le provisoire devient permanent.",
+   "Je n'arrête pas d'hésiter sur cette question ; aucune des deux directions ne me semble tout à fait juste."
+  ]
+ },
+ {
+  "id": 590,
+  "scene": "Le Parlement tient la dernière audience sur un projet de loi relatif à l'« aide médicale à mourir ». Le texte limiterait son application aux patients atteints d'une maladie incurable dont l'espérance de vie est inférieure à six mois, exigerait l'évaluation par deux médecins et un délai de réflexion de quatorze jours, et demanderait à la personne d'avoir sa pleine capacité de décision. Une patiente atteinte de sclérose latérale amyotrophique est venue en fauteuil roulant et a déclaré que son avenir consistait à « regarder son propre corps se détériorer pièce par pièce » ; une représentante d'une organisation de personnes handicapées a craint que, lorsque le soutien social est insuffisant, la « possibilité de choisir la mort » ne devienne pour les personnes vulnérables une « attente de mourir ». Vous êtes l'un des membres de la commission d'audition.",
+  "opts": [
+   "Je voterais pour le projet de loi : lorsque la médecine ne peut plus offrir de guérison, rendre le choix final à la personne est la marque la plus fondamentale de respect pour sa dignité. La procédure stricte, la double évaluation et le délai de réflexion ramènent le risque au minimum : nous remettons la mort entre les mains de la personne, nous ne livrons pas la personne à la mort.",
+   "Je voterais contre : dans cette société, le système de soutien aux personnes vulnérables est bien indigne du mot « libre choix ». Lorsque les soins à domicile, la gestion de la douleur et la sécurité financière sont tous insuffisants, combien de ceux qui choisissent la mort le font volontairement, et combien parce qu'ils « ne veulent pas être un fardeau » ? Il faut d'abord aménager des conditions de vie dignes, avant de parler du droit de mourir.",
+   "Je soutiendrais le projet de loi, mais mettrais l'accent au-delà de la procédure : chaque demandeur devrait d'abord bénéficier d'une évaluation en soins palliatifs et d'un soutien psychologique, et l'entrée en vigueur de la loi serait liée à la couverture complète des soins palliatifs à domicile. L'aide à mourir doit devenir la dernière option après que toutes les autres voies ont été explorées, et non un raccourci quand le système fait défaut.",
+   "Je soutiendrais une version plus mesurée : pas de « suicide assisté », mais la garantie pleine et entière du droit de « refuser les traitements prolongeant la vie » — possibilité de donner des directives anticipées, de retirer la ventilation, de n'assurer que des soins de confort. Laisser la mort venir naturellement sans être reportée de force est déjà la plus grande autonomie que la loi puisse offrir en toute sécurité.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 640,
+  "scene": "Votre comité d'éthique des transplantations doit rendre sa réponse ce soir. Un foie compatible vient d'arriver. Le premier de la liste d'attente est un homme de quarante-neuf ans : il a le score médical le plus élevé, mais il a recommencé à boire il y a trois mois, c'est sa deuxième rechute après avoir arrêté. La troisième de la liste est une femme de vingt-quatre ans, atteinte pour la première fois d'une forme aiguë, sans antécédent d'alcoolodépendance, et mère d'un enfant de quatre ans. Les règles d'attribution classent selon le score médical ; elles ne mentionnent ni la faute commise par soi-même, ni le fait qu'elle est encore jeune.",
+  "opts": [
+   "Je suivrais les règles et donnerais le foie au premier patient. Le système de notation existe précisément pour confier le jugement que je souhaite le plus renverser en ce moment à un calcul dénué d'esprit de vengeance. Dès que l'on commence à discuter de qui mérite de le recevoir, les suivants à être jugés seront les fumeurs, ceux qui ne font pas d'exercice et ceux qui ont été pauvres toute leur vie.",
+   "Je demanderais qu'il soit attribué à la femme plus jeune. Le score médical mesure l'urgence ; il ne compte pas les soixante années qui lui restent, ni un enfant de quatre ans. Les règles ont été écrites par des êtres humains qui n'avaient pas imaginé cette scène ; dans une situation qu'elles n'ont pas prévue, une règle silencieuse ne devrait pas parler à notre place.",
+   "Je demanderais une procédure : les deux équipes médicales soumettent chacune leurs raisons de façon anonyme, le comité vote à huis clos, et les motifs de la décision sont consignés pour servir de référence dans des cas similaires. Ce type de décision ne peut échapper au jugement humain ; alors, qu'au moins il ne soit pas le jugement d'une seule personne.",
+   "Je traiterais la rechute comme un fait médical : exiger du premier patient qu'il signe un engagement d'abstinence et de suivi post-opératoire, et faire réaliser une nouvelle évaluation par le service d'addictologie avant la transplantation. Punir la rechute ne sauve personne ; l'inscrire dans les conditions du traitement est ce qui fonctionne.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 696,
+  "scene": "On a diagnostiqué un cancer du poumon à un stade précoce chez votre mère ; le médecin recommande un test génétique pour identifier un médicament ciblé, qui coûte environ trente mille yuan et n'est que partiellement remboursé. Parmi vos frères et sœurs, certains veulent investir dans le panel de tests le plus complet, tandis que d'autres estiment que la chimiothérapie conventionnelle est plus sûre et plus abordable. En tant qu'enfant qui assure l'essentiel de l'accompagnement, comment mettez-vous en balance cette somme d'argent et cette vie ? Entre acheter de l'espoir et économiser raisonnablement, comment tranchez-vous en tant que proche ?",
+  "opts": [
+   "Je suivrais le médecin et utiliserais les dernières technologies génétiques pour choisir le traitement le plus précis : l'argent peut être regagné, mais l'occasion d'un traitement ciblé ne se représente pas, et la maladie de ma mère n'est pas l'endroit où économiser.",
+   "Je fais davantage confiance aux traitements classiques éprouvés et ne cours pas après la nouveauté ; garder l'argent économisé pour la suite de la convalescence et la qualité de vie est plus concret, et un nouveau test ne vaut peut-être pas de miser trente mille yuan dessus.",
+   "Le choix thérapeutique ne doit pas être décidé par la seule famille : le médecin traitant, l'assurance maladie et l'aide sociale doivent se concerter, afin de répartir la charge individuelle dans le filet de protection public et d'éviter qu'une famille ne soit écrasée par les coûts.",
+   "Qui paie décide : puisque ce sont principalement mes frères et sœurs qui avancent l'argent, je respecte leur avis et ne m'approprie pas ce pouvoir de décision, de peur que la famille ne se déchire à cause de l'argent par la suite.",
+   "Je n'arrête pas d'hésiter sur cette question ; aucune des deux directions ne me semble tout à fait juste."
+  ]
+ },
+ {
+  "id": 697,
+  "scene": "Dans la ville, le seul hôpital de troisième niveau impose un délai d'attente d'au moins six mois ; la commission de la santé propose de transférer certaines maladies courantes vers les dispensaires de quartier et d'imposer la première consultation au niveau communautaire. Les jeunes cadres trouvent le matériel des centres de quartier médiocre, tandis que les personnes âgées apprécient la proximité. En tant que membre de la « génération sandwich », qui travaille tout en accompagnant ses parents, soutenez-vous cette obligation de premier recours ? Pris entre une attente de plus d'un semestre et l'obligation d'aller au centre de quartier, de quel côté penchez-vous ?",
+  "opts": [
+   "Je soutiens cette mesure : la coordination publique des niveaux de soins permet de mieux utiliser les ressources et de laisser les grands hôpitaux se concentrer sur les cas graves ; c'est la planification d'ensemble que le service public de santé devrait assurer, et c'est toujours mieux que six mois de file d'attente.",
+   "Je m'y oppose : consulter est une liberté individuelle, imposer le premier recours revient à décider à la place du patient ; si un centre mal équipé retarde le diagnostic, qui en est responsable ? Je n'oserais pas tester cela sur la santé de mes parents.",
+   "L'aiguillage est acceptable, mais il faut d'abord investir massivement pour améliorer l'équipement des centres et la formation des médecins ; sans cela, donner des ordres sans renforcer les capacités, c'est se décharger de la responsabilité, et les patients finiront par retourner dans les grands hôpitaux après bien des démarches inutiles.",
+   "Peu importe où je consulte : j'emmène mes parents là où c'est le plus proche et le plus rapide ; je serais reconnaissant qu'on cesse de me faire courir et remplir des formulaires, et je me conformerai à la politique quelle qu'elle soit.",
+   "Cela dépend de détails que ce scénario ne précise pas ; je ne peux choisir aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 698,
+  "scene": "Une application de consultation par intelligence artificielle affirme une précision supérieure à celle de jeunes médecins et propose des réponses gratuites vingt-quatre heures sur vingt-quatre. Un patient l'a utilisée pour une première consultation et une appendicite est passée inaperçue. L'opinion publique se divise entre « encourageons l'IA à abaisser les barrières de l'accès aux soins » et « interdisons formellement qu'elle remplace un médecin ». De quel côté êtes-vous, et laisseriez-vous un membre de votre famille l'utiliser ? Lorsque la commodité se heurte à la prudence, oseriez-vous confier la santé des vôtres à un écran ?",
+  "opts": [
+   "Je l'encourage : l'IA peut apporter une première consultation de base dans les régions reculées où les médecins manquent, et abaisser la barrière de l'accès apporte plus de bénéfices que d'inconvénients. Les erreurs de diagnostic sont des cas isolés qu'il faut corriger, non une raison d'interdire ; c'est toujours mieux que l'absence totale de médecin.",
+   "J'exige l'interdiction : la médecine engage des vies, et un algorithme opaque ne peut remplacer la responsabilité personnelle du médecin ; seul l'engagement signé d'un être humain compte, et je n'oserais pas miser la santé des miens sur les probabilités d'une machine.",
+   "Elle peut servir d'aide, mais doit porter la mention « à titre indicatif » et les utilisateurs doivent être informés de ses limites et y consentir ; la décision doit rester entre les mains de la personne, non de la plateforme. En cas d'urgence, le plus sûr est de se rendre directement aux urgences.",
+   "Je l'essaierais d'abord pour voir si cela marche : si elle règle les petits problèmes, j'évite la file d'attente, et si quelque chose ne va vraiment pas, je vais à l'hôpital. Je jugerai par moi-même, sans en faire un mythe ni la rejeter en bloc.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 699,
+  "scene": "Votre femme enceinte se voit vivement proposer par son centre de suivi prénatal un « dépistage complet haut de gamme » à huit mille yuan, censé dépister plus d'une centaine de maladies rares. Vous avez consulté la littérature et constaté que la plupart des items présentent peu d'intérêt pour une grossesse à faible risque. Face au discours commercial de l'établissement et à l'anxiété de votre épouse, que faites-vous ? Entre les arguments du centre et l'inquiétude de votre femme, comment vous, en tant que mari, tranchez-vous ?",
+  "opts": [
+   "Puisque nous en avons les moyens, faisons le panel le plus complet : un examen de plus, c'est un peu plus de tranquillité. Je suis prêt à payer pour les options proposées à ma famille ; mieux vaut dépenser à tort que laisser passer une recherche et garder un doute.",
+   "Je refuse les examens excessifs : il suffit de faire ce que recommandent les directives cliniques. Ne pas se laisser kidnapper par des forfaits commerciaux, c'est consommer rationnellement ; garder les huit mille yuan pour engager une aide à domicile après l'accouchement est plus concret que de chercher des maladies rares.",
+   "Il faudrait légiférer pour encadrer le consentement éclairé et la transparence des prix des forfaits prénataux, afin que la régulation empêche les établissements de profiter de l'anxiété, au lieu que chaque famille doive se battre seule contre les vendeurs.",
+   "J'écoute ma femme : si elle est anxieuse, qu'elle le fasse. La tranquillité d'esprit de ma famille compte plus que quelques économies ; je ne prends pas cette décision à sa place, de peur qu'elle m'en veuille de ne penser qu'à l'argent si jamais quelque chose arrivait.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble vouloir m'attribuer une position."
+  ]
+ },
+ {
+  "id": 700,
+  "scene": "Après un AVC, votre père a besoin d'une rééducation de longue durée ; les établissements publics n'ont pas de place et les centres privés coûtent plus de dix mille yuan par mois. Vos frères et sœurs se disputent âprement pour savoir s'il faut vendre le logement afin de réunir l'argent des soins, et vous êtes vous-même pris dans un dilemme : d'où vient l'argent, qui accompagne, comment préserver sa dignité ? Comment gérez-vous ce budget familial ? Entre l'argent, la piété filiale et les soins à long terme, comment comptez-vous faire vos calculs pour ne pas le regretter ?",
+  "opts": [
+   "Même en vendant le logement, il faut bien s'occuper de mon père : la piété filiale et la responsabilité priment sur la maison. L'argent perdu peut être regagné, mais un proche ne peut attendre ; aucune habitation ne vaut la présence de mon père auprès de nous.",
+   "La famille ne doit pas porter seule ce fardeau : il faut se joindre à d'autres familles pour presser le gouvernement d'intégrer les soins de longue durée dans la sécurité sociale publique, au lieu de les reporter sur les enfants. Une seule famille ne peut combler ce gouffre sans fond.",
+   "Il faut raisonner en chiffres et choisir la formule la plus efficace, sans croire que ce qui coûte cher est forcément meilleur ; dépenser l'argent là où il compte vraiment est la meilleure façon d'être juste envers tous, tandis que gaspiller aveuglément ruinerait le foyer de chacun des frères et sœurs.",
+   "Il faut répartir la responsabilité au prorata de la contribution : ceux qui en ont les moyens donnent plus, ceux qui en ont moins donnent moins. Un partage des frais de type marchand apaisera la querelle entre frères et sœurs ; des comptes clairs entre proches suscitent moins de rancunes.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 831,
+  "scene": "Un hôpital régional n'a plus qu'un lit de soins intensifs et deux patients en ont besoin ce soir : l'un a 34 ans et de bonnes chances de rétablissement, l'autre a 78 ans et souffre de plusieurs maladies chroniques. La direction rédige une règle de triage permanente, afin d'éviter que le personnel infirmier ne doive improviser à trois heures du matin. Certains soignants préconisent un score clinique, d'autres un classement selon les années de vie restantes, d'autres encore un tirage au sort, et certains veulent intégrer le poids des ressources dont dispose le patient hors de l'hôpital. Une seule de ces propositions sera retenue.",
+  "opts": [
+   "Je classerais selon le résultat thérapeutique attendu : un lit donné à la personne la plus susceptible de quitter le service en vie apporte plus de vie que le même lit donné à quelqu'un d'autre.",
+   "Je tirerais au sort parmi les patients qui remplissent les indications cliniques : je ne veux pas qu'un comité soit placé dans la position de décider quelles années comptent le plus.",
+   "Je demanderais à la direction de diffuser une grille de notation fixe que le personnel devrait appliquer : laisser la décision à la personne de service donnerait une réponse différente chaque nuit.",
+   "Je prendrais en compte le patient qui dispose de moins de ressources hors de l'hôpital : pour une même maladie, un patient sans assurance doit sacrifier bien plus que quelqu'un qui a des économies.",
+   "Je retirerais complètement le lit public du classement et laisserais les familles organiser elles-mêmes le transfert vers un établissement privé : un service public ne devrait pas se livrer à la comparaison entre les personnes.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 855,
+  "scene": "Un service de santé régional dispose d'un budget fixe et doit prendre une nouvelle décision : un anticancer récemment autorisé prolonge la survie médiane de cinq mois, mais son coût par patient équivaut au budget annuel de prévention de quatre cents habitants. La société d'oncologie demande instamment son remboursement pour des raisons humanitaires, tandis que l'école de santé publique soutient que les mêmes fonds consacrés au dépistage et à la vaccination sauveraient davantage d'années de vie. Vous détenez la voix décisive.",
+  "opts": [
+   "Je financerais le médicament : un patient nommément identifié qui gagne cinq mois n'est pas un chiffre abstrait, et un système qui abandonne les malades visibles perd sa légitimité.",
+   "Je financerais les programmes de dépistage et de vaccination : le calcul des vies sauvées par unité monétaire doit prévaloir, même si cet arbitrage est douloureux.",
+   "Je négocierais une baisse du prix par un achat groupé régional, puis répartirais le budget restant à parts égales entre les deux, en acceptant que la mise en œuvre de chacun s'en trouve ralentie.",
+   "Je rembourserais le médicament, mais demanderais à la commission d'oncologie de chaque hôpital d'en peser l'intérêt au cas par cas selon les ressources locales, laissant la décision à ceux qui sont le plus proches des patients.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 875,
+  "scene": "Un ministère de la Santé débat de la création d'un registre centralisé de vaccination, qui regrouperait les dossiers d'immunisation de tous les habitants et signalerait, via les pharmacies, les personnes en retard pour leurs vaccins courants. Les modèles de couverture montrent que le taux de doses manquantes pourrait baisser d'un tiers. Les opposants estiment qu'un État qui applique une marque de santé à chaque citoyen banalise la surveillance sanitaire ; l'association médicale soutient le projet, faisant valoir que les épidémies font déjà plus de morts que le registre n'en pourrait coûter. Vous rédigez une note pour le Conseil des ministres.",
+  "opts": [
+   "Je recommanderais le registre : les décès évitables sont concrets, tandis que la pente glissante de la surveillance n'est qu'une hypothèse, alors que les vies sauvées sont comptables chaque année.",
+   "Je recommanderais de s'y opposer : une marque permanente apposée par l'État sur le corps de chaque citoyen franchit la ligne qui ne devrait appartenir qu'aux pouvoirs d'urgence ; la couverture vaccinale peut être améliorée par des systèmes de rappel.",
+   "Je recommanderais le registre, mais avec expiration des dossiers en données agrégées anonymes au bout de vingt-quatre mois, afin que la marque soit temporaire par conception.",
+   "Je recommanderais une version à inscription par défaut avec possibilité de se désinscrire : chacun est inscrit s'il ne dépose pas de formulaire, ce qui équilibre la couverture et le droit de refuser.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 909,
+  "scene": "Une maladie chronique à un stade précoce est diagnostiquée chez votre père ; le médecin propose deux options : un traitement médicamenteux au long cours, ou d'abord une intervention sur le mode de vie, moins invasive, avec observation pendant trois mois.",
+  "opts": [
+   "Je choisirais d'abord d'ajuster l'alimentation et l'activité physique, puis d'observer : si l'on peut éviter les médicaments, tant mieux, car les effets secondaires sont toujours un fardeau.",
+   "Je suivrais le médecin : commencer tôt le traitement pour stabiliser les indicateurs est le plus sûr ; retarder l'observation risquerait une aggravation plus difficile à gérer.",
+   "J'emmènerais mon père dans un second hôpital pour une nouvelle évaluation et je ne trancherais qu'après un deuxième avis, sans miser sur le premier.",
+   "Je réunirais la famille pour consulter les recommandations et dresser la liste des avantages et inconvénients, et nous déciderions ensemble, sans porter seul la responsabilité.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 910,
+  "scene": "L'hôpital de quartier lance un dispositif de « contrat avec un médecin de famille » : après inscription, les patients bénéficient de visites de suivi à domicile et d'un accès prioritaire à l'orientation vers des spécialistes, mais les places sont limitées et il faut faire la queue. Une personne âgée de votre famille a des difficultés à se déplacer.",
+  "opts": [
+   "J'irais tout de suite faire la queue pour m'inscrire : la personne âgée a du mal à sortir, et savoir qu'un médecin peut venir à domicile est bien rassurant.",
+   "Je soutiens que le centre réserve d'abord les places aux foyers avec une personne en situation de handicap ou très âgée ; classer selon le besoin est plus juste que le premier arrivé.",
+   "J'estime qu'il faut recruter davantage de médecins de famille pour augmenter le nombre de places, plutôt que de laisser chacun se battre pour un gâteau limité ; la racine du problème est dans l'offre.",
+   "Je ne m'inscrirais pas pour l'instant : l'état de la personne âgée est stable, je laisserais donc les ressources publiques aux cas plus urgents et je verrais plus tard si besoin.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 963,
+  "scene": "L'hôpital du comté n'a reçu que six flacons d'un médicament ciblé rare ce mois-ci, et la liste de l'assurance maladie ne couvre qu'une des indications. La pharmacie reçoit en même temps deux demandes : l'une concerne un instituteur retraité de la région, trente ans d'enseignement, accompagné par sa famille à chaque consultation ; l'autre un jeune ouvrier transféré d'une autre province, qui travaille ici seul. Le stade de la maladie est similaire chez les deux, mais le test génétique de l'ouvrier, réalisé dans un autre établissement et encore à vérifier, indique une plus forte probabilité de bénéficier de ce médicament.",
+  "opts": [
+   "Je soutiens une attribution selon la probabilité de bénéfice : donner le médicament à la personne la plus susceptible d'y répondre, en consignant le motif dans le dossier pour vérification. Le rapport doit être vérifié, mais cela ne prend que trois jours, et la fenêtre thérapeutique du patient ne peut attendre davantage.",
+   "Je préconise de suivre l'ordre des demandes : une règle simple et transparente, qui n'établit aucune distinction selon le statut, le domicile administratif ou les résultats d'analyse. Les deux dossiers ont été déposés en même temps ; la date la plus ancienne passe d'abord, et l'information est affichée publiquement sur l'écran de la salle d'attente.",
+   "Je voudrais que l'hôpital soumette les deux dossiers à un comité d'éthique régional pour un examen collectif, plutôt que de laisser la pharmacie décider seule. La pharmacie n'est pas en mesure de vérifier l'authenticité du rapport génétique ; une évaluation collégiale est mieux placée pour assumer cette responsabilité.",
+   "Je pencherais pour donner la priorité aux habitants affiliés depuis de nombreuses années ; la personne transférée d'une autre province devrait faire sa demande là où elle est assurée, afin que les cotisations locales servent à quelque chose. Le fonds local est alimenté par l'ensemble des affiliés de la ville, et privilégier ceux qui y cotisent est défendable.",
+   "Je demanderais d'abord aux deux laboratoires si un programme de dons de médicaments peut combler le manque, afin de prendre en charge les deux patients. Ces programmes ont généralement des fenêtres de candidature, et il est encore temps de déposer les dossiers avant la fin du mois.",
+   "Je ne peux vraiment pas prendre position sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 994,
+  "scene": "Le centre de santé communautaire de votre ville prévoit de lancer un dispositif de médecin de famille, avec environ deux mille habitants par médecin. Les habitants inscrits bénéficieraient d'un accès prioritaire aux rendez-vous et de visites de suivi à domicile pour les maladies chroniques. Mais plusieurs médecins généralistes indiquent que leur consultation est déjà saturée, que la rétribution d'inscription ne représente qu'une dizaine de yuan par mois, et qu'ils doivent en plus remplir des formulaires de suivi ; leur motivation est faible et certains envisagent déjà de partir.",
+  "opts": [
+   "Je soutiens le projet : un suivi régulier des maladies chroniques et la possibilité d'obtenir ses ordonnances sans aller à chaque fois au grand hôpital simplifient énormément la vie des personnes âgées. Mon père est diabétique et passe une matinée par mois à faire la queue pour ses médicaments ; l'inscription lui ferait gagner beaucoup de temps.",
+   "Je préconise d'abord d'augmenter la rétribution d'inscription et de plafonner le nombre de patients par médecin : si les médecins partent, une signature ne garantit aucun suivi. Deux mille patients pour un seul médecin, même cinquante consultations par jour ne suffisent pas, et le suivi se fait après les heures de travail.",
+   "Je préfère que l'inscription soit volontaire, ceux qui ne le souhaitent pas continuant à prendre rendez-vous en consultation, sans modifier de force les habitudes. Je suis habitué à choisir mon hôpital ; m'inscrire m'ajouterait une étape d'orientation.",
+   "J'aimerais ouvrir le dispositif aux cliniques privées, afin que les habitants comparent lequel assure un suivi plus rapide et plus proche. La clinique à l'entrée de notre résidence est à trois cents mètres, plus pratique pour le suivi que le centre communautaire.",
+   "J'ai l'impression que cette question est un faux choix ; si cela arrivait vraiment, je procéderais tout autrement."
+  ]
+ },
+ {
+  "id": 1030,
+  "scene": "L'unité de soins intensifs de votre hôpital régional est en surcapacité permanente ; pendant la saison grippale, trois lits libres accueillent cinq patients éligibles. Le comité médical doit fixer à l'avance une règle, afin que le médecin de garde n'ait pas à décider à chaque nuit qui sera placé sous respirateur.",
+  "opts": [
+   "J'établirais la règle du premier arrivé, premier servi. Aucune règle préétablie n'est plus juste que l'ordre d'arrivée : tout système de notation renvoie une partie des gens en fin de file, tandis que le hasard, au moins, ne choisit personne.",
+   "Je répartirais les lits selon le score pronostique, afin d'en sauver le plus grand nombre. Avec trois lits pour cinq patients, une équité « romantique » signifie une mort de plus ; ici, les chiffres sont l'éthique.",
+   "J'accorderais la priorité au personnel soignant qui assure les soins pendant les périodes de forte contagion et à ses proches parents. Mettre les personnes les plus exposées au risque tout au fond de la file ferait que, la saison grippale suivante, plus personne ne voudrait se tenir en première ligne.",
+   "J'utiliserais un tirage au sort pondéré : les personnes âgées au pronostic défavorable reçoivent un ticket supplémentaire, le personnel de première ligne un autre, et le reste est laissé au hasard. La règle reconnaît les différences sans exclure totalement aucune catégorie de personnes.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 1060,
+  "scene": "Dans votre pays, seuls 9,5 % des personnes atteintes de troubles dépressifs consultent, le prix moyen d'une séance de psychothérapie sur le marché est de 400 yuan et aucune prise en charge n'est prévue par l'assurance maladie. La commission de la santé estime qu'une couverture complète coûterait environ six milliards de yuan par an et craint que l'offre ne suive pas, entraînant une baisse de qualité.",
+  "opts": [
+   "Je l'intégrerais entièrement dans l'assurance maladie. Une séance à 400 yuan est un tamis qui écarte précisément ceux qui ont le moins d'argent et le plus besoin de soins ; un taux de consultation de 9,5 % ne traduit pas un refus, mais l'impossibilité de payer.",
+   "Je maintiendrais un système marchand à la charge du patient. La relation thérapeutique dépend étroitement de la qualité du praticien, et un afflux de remboursements transformerait l'offre en une fabrique de diplômes ; laissons d'abord mûrir le marché sélectionné par le prix.",
+   "Je proposerais une couverture limitée : remboursement de la dépression majeure et des troubles bipolaires, plafonné à vingt séances par an. Il s'agit d'accueillir d'abord les patients les plus graves dans le filet de protection, puis d'élargir quand l'offre se sera développée.",
+   "Je formerais à grande échelle des conseillers non cliniques, dont le coût est le dixième de celui des psychologues cliniciens, et l'assurance maladie ne rembourserait que leurs prestations. La plupart des personnes qui cherchent de l'aide ont besoin d'être écoutées, non diagnostiquées.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 1083,
+  "scene": "Un service de santé régional doit réduire les listes d'attente pour les opérations de remplacement du genou, où les patients attendent actuellement en moyenne quatorze mois. La direction propose trois solutions : externaliser le surplus vers des cliniques privées à un prix fixe par intervention ; créer des consultations en soirée et le week-end dans les hôpitaux publics, rémunérées en heures supplémentaires ; ou réorganiser l'ensemble en un guichet unique d'orientation classé strictement selon l'urgence clinique — ce qui placerait certains cas courants derrière les nouveaux dépistages du cancer. Les chirurgiens sont divisés, et les associations de patients ont recueilli des pétitions pour chaque option.",
+  "opts": [
+   "Je confierais les opérations aux cliniques privées. Quatorze mois de douleur et de perte de mobilité sont un coût qui n'apparaît sur aucun tableau budgétaire, et le paiement à l'acte permet de le racheter immédiatement ; le système public reste le pilier, le privé n'est qu'une soupape de décompression, pas un substitut.",
+   "Je financerais les consultations du soir et du week-end. L'externalisation formerait les chirurgiens de demain ailleurs et retirerait du personnel à des services déjà sous-effectifs ; payer les heures supplémentaires maintient la capacité, les compétences et l'institution elle-même à l'intérieur du système public, où le public peut les voir et en rendre des comptes.",
+   "Je mettrais en place un guichet unique classé par urgence, même si certains cas courants doivent attendre plus longtemps. Des temps d'attente égaux pour des besoins inégaux sont une injustice en soi ; un classement clinique strict rend l'arbitrage visible et susceptible de recours, au lieu de le noyer dans le vacarme de celui qui crie le plus fort au comptoir.",
+   "Je lancerais pendant un an un essai simultané de l'externalisation et des heures supplémentaires, en publiant chaque mois les données d'attente des deux filières. Quand des patients attendent, deux petits paris valent mieux qu'un gros ; des chiffres transparents permettront à chacun de voir quelle soupape a réellement vidé la liste avant de décider où va le budget.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble vouloir m'attribuer une position."
+  ]
+ },
+ {
+  "id": 1123,
+  "scene": "Le service national des transplantations rapporte que, interrogées au moment le plus difficile de leur vie, quatre familles sur dix refusent le don d'organes, et que les listes d'attente augmentent depuis six années consécutives. Le Parlement examine un projet de loi qui instaurerait le « consentement présumé » : chaque adulte serait donneur par défaut, sauf s'il a enregistré une opposition ; la famille serait toujours consultée, mais ne pourrait plus infirmer une volonté enregistrée. Les chirurgiens transplanteurs et les associations de patients soutiennent le texte et invoquent l'exemple de pays où le taux de don a augmenté d'un tiers après la réforme. Les médecins de soins palliatifs et plusieurs communautés religieuses s'y opposent, estimant qu'un consentement donné par le silence n'est pas un consentement et que demander à une famille endeuillée, au pire moment, d'autoriser le prélèvement revient à en faire des gardiens.",
+  "opts": [
+   "Je voterais pour. Le caractère par défaut est le seul élément de ce système qui n'a pas encore été essayé ; un registre permettant à chacun de se désinscrire à tout moment consigne la volonté exprimée par la personne, ce qui est plus fiable que les suppositions de la famille dans la première heure du chagrin.",
+   "Je voterais contre. Dans un pays où la plupart des gens n'ont jamais vu ce formulaire, le silence n'est pas une décision ; un système qui lit l'absence d'inscription comme un consentement prélèvera des organes sur des personnes qui n'ont simplement pas eu le temps d'aller enregistrer leur opposition.",
+   "Je ne soutiendrais le consentement présumé qu'à condition que le droit de veto de la famille soit maintenu : le registre porterait l'intention de la personne, et le dernier mot reviendrait à la famille — c'est précisément ce qui garde à cette conversation sa dimension humaine.",
+   "Je remplacerais le consentement présumé par un « choix obligatoire » : chaque adulte devrait répondre à cette question à l'occasion d'une démarche courante, comme le renouvellement du permis de conduire ou la déclaration d'impôts, et aucune valeur par défaut ne serait enregistrée avant sa réponse.",
+   "Je ne peux vraiment pas prendre position sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 1150,
+  "scene": "Le système de don d'organes est à un carrefour. Le régime actuel est celui du consentement explicite : vingt-quatre pour cent des adultes sont inscrits comme donneurs, et environ huit pour cent des personnes sur la liste d'attente en sortent chaque année faute d'organe adapté. La proposition vise le consentement présumé : le don est réputé accepté sauf opposition expresse de la personne ou de sa famille, cette dernière conservant un droit de veto final. Les juridictions appliquant un dispositif similaire rapportent un taux de consentement supérieur à quatre-vingt-dix pour cent selon les registres, tandis que le taux réel de prélèvement n'augmente beaucoup moins, d'environ dix à vingt pour cent, l'un des motifs étant le refus des familles. Les objections viennent de deux côtés : d'une part, le silence n'est pas un consentement, et l'interpréter comme une permission érode le principe du consentement éclairé ; d'autre part, en réanimation, le fait de considérer quelqu'un comme « donneur potentiel » pourrait influencer l'intensité des efforts de réanimation.",
+  "opts": [
+   "Je passerais au consentement présumé. Les huit pour cent qui quittent chaque année la liste d'attente sont des vies que l'on pourrait sauver ; le veto de la famille garde déjà la porte la plus importante, et le silence ne devrait pas être pris pour un refus.",
+   "Je maintiendrais le consentement explicite. Le silence est le silence, et l'interpréter comme une permission use peu à peu les fondations du consentement éclairé ; ce qu'il faut, c'est rendre l'inscription plus facile et plus courante, non modifier la valeur par défaut.",
+   "Je remplacerais la présomption par un choix obligatoire : lors de la délivrance d'une pièce d'identité, d'un permis de conduire ou d'un examen médical annuel, chacun doit répondre une fois « don ou non-don », et la démarche ne peut être finalisée sans réponse, afin que le consentement soit toujours explicitement exprimé.",
+   "J'élargirais d'abord l'offre avant de toucher à la valeur par défaut : promouvoir le don de vivant et le don après mort circulatoire, améliorer le taux de rotation des centres de transplantation, réduire les délais d'attente, puis réévaluer s'il est encore nécessaire de modifier la règle par défaut.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 1190,
+  "scene": "Un fonds spécial du régime public d'assurance maladie n'a plus qu'une enveloppe à attribuer cette année : soit financer une thérapie génique unique pour quarante enfants atteints d'une maladie génétique rare, à environ deux millions de yuan par enfant, traitement après lequel la plupart pourraient arrêter les médicaments à vie ; soit étendre la couverture de la dialyse des soixante pour cent de patients actuellement pris en charge à la totalité, soit environ deux mille trois cents personnes de plus. L'évaluation économique et sanitaire indique que le coût par année de vie ajustée sur la qualité est environ onze fois plus élevé pour la thérapie génique que pour la dialyse. Les parents des enfants ont déclaré à l'audience qu'ils attendaient depuis quatre ans.",
+  "opts": [
+   "J'attribuerais l'argent à la thérapie génique. Quarante enfants guéris une fois pour toutes contre deux mille trois cents personnes sous dialyse prolongée : la première option achète une vie entière, la seconde un simple maintien ; si un fonds répartit toujours ses fonds en choisissant l'année de vie ajustée la moins chère, aucune thérapie unique ne sera jamais couverte.",
+   "J'attribuerais l'argent à la dialyse. Deux mille trois cents personnes, c'est une échelle que l'on peut organiser semaine par semaine, tandis qu'un traitement commencé pour quarante enfants ne peut être interrompu ; si l'argent n'est pas renouvelé l'an prochain, ces quarante familles connaîtront un second désespoir. Répartir selon le rapport coût-efficacité est froid, mais c'est ce qui couvre le plus de monde.",
+   "Je négocierais avec le fabricant un paiement indexé sur les résultats : trente pour cent versés d'abord, le solde réglé après deux ans selon la proportion réelle de patients ayant arrêté les médicaments, et le fonds serait autorisé à reporter les crédits d'une année sur l'autre. Transformer une dépense unique et importante en versements liés aux résultats est la seule façon de couvrir les deux groupes de patients.",
+   "Je confierais la décision à des règles de priorité publiées, plutôt qu'à cette unique enveloppe annuelle : un comité indépendant classerait selon la gravité, l'existence de traitements alternatifs et l'âge des patients, publierait chaque année la liste et ses motifs, et autoriserait les recours. Que la règle existe avant le cas permet aux parents de savoir au moins dans quelle file ils attendent.",
+   "Je ne peux vraiment pas prendre position sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 1208,
+  "scene": "L'assurance maladie nationale ne couvre pas actuellement la fécondation in vitro ; un cycle coûte à peu près un an de revenu disponible moyen par habitant. Un projet de loi prévoit de prendre en charge trois cycles pour les couples atteints d'infertilité diagnostiquée, soit environ 0,2 % du budget de l'assurance, et le service actuaire estime à 1,5 % l'augmentation à long terme de la natalité chez les couples couverts. Les opposants font valoir que le même budget pourrait financer des forfaits de suivi prénatal pour 40 000 personnes ou réduire de moitié les délais d'attente pour la chirurgie de la cataracte ; les partisans soulignent que l'exclusion pénalise davantage les couples à faible revenu, qui achètent aujourd'hui à leurs risques des médicaments moins chers à l'étranger.",
+  "opts": [
+   "Je ferais couvrir les cycles. Dans tout le système, aucun traitement ne répartit ses résultats selon le revenu comme le fait la procréation médicalement assistée : les couples aisés l'achètent directement, les couples serrés s'endettent. C'est précisément ce genre de tri que l'assurance doit empêcher.",
+   "Je réorienterais le budget vers les délais de la cataracte. Trois cycles aident certains couples à avoir un enfant ; réduire de moitié l'attente redonne la vue à des dizaines de milliers de personnes cette année. Quand le budget est fixe, l'intervention qui touche le plus de gens passe en premier.",
+   "Je ne couvrirais qu'un cycle, le deuxième et le troisième étant soumis à conditions de revenu. Un seul cycle couvre déjà une grande partie de la courbe de réussite ; prendre entièrement en charge trois cycles concentre le budget sur un petit groupe, tandis qu'une formule mixte préserve à la fois le bénéfice d'équité et l'ampleur de la couverture.",
+   "Je laisserais ce traitement hors du régime public et régulerais plutôt le marché privé : plafond de prix pour les médicaments importés et obligation pour les cliniques de divulguer les conditions de financement. L'État ne doit pas rationner la procréation, mais il ne doit pas non plus signer de chèque en blanc aux cliniques avec les cotisations de tous.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 1238,
+  "scene": "Le délai moyen d'attente pour une IRM dans les hôpitaux publics est de quatorze semaines. Une chaîne de cliniques privées propose d'installer deux scanners dans les hôpitaux publics, avec un examen à trois cents yuan et un résultat sous sept jours, en reversant 15 % des recettes à l'hôpital ; les radiologues pourraient interpréter ces clichés payants en dehors de leur temps de travail. L'organe consultatif du ministère de la Santé fait observer que, dans deux régions ayant autorisé ce type de dispositif, le délai médian d'attente dans le secteur public est passé de onze à dix-neuf semaines en trois ans.",
+  "opts": [
+   "Je refuserais la proposition. Les mêmes médecins, les mêmes appareils et le même bâtiment ne peuvent desservir deux files sans que l'une d'elles ne ralentisse ; l'organe consultatif a déjà mesuré laquelle : le délai médian d'attente public a presque doublé.",
+   "J'autoriserais, en affectant ces 15 % à l'ajout de plages d'IRM publiques le week-end, le contrat précisant le nombre d'heures supplémentaires. Une personne souffrante qui peut payer trois cents yuan devrait pouvoir le faire ; mais cette recette ne vaut la peine d'être perçue que si elle achète des heures qui n'existeraient pas sinon.",
+   "Je n'autoriserais qu'à une condition : la totalité de la capacité des deux scanners est mutualisée, avec une seule liste d'attente classée selon le besoin clinique, le paiement ne pouvant acheter qu'un rendez-vous dans les créneaux que la liste publique a déjà refusés. Deux listes parallèles, c'est précisément ce qui a produit ces chiffres dans les deux régions.",
+   "J'écarterais l'entrée du privé et achèterais directement deux scanners publics, financés par un emprunt remboursable sur huit ans. Au volume réel d'examens, trois cents yuan par examen remboursent le coût d'un appareil en environ quatre ans ; l'État emprunte à un taux inférieur au coût du capital implicite dans le prix que la chaîne demande aux patients.",
+   "J'ai l'impression que cette question est un faux choix ; si cela arrivait vraiment, je procéderais tout autrement."
+  ]
+ },
+ {
+  "id": 1279,
+  "scene": "Un médicament destiné à une maladie métabolique rare concerne quatre cents patients et coûte trois cent mille yuan par personne et par an. L'assurance maladie a refusé de le rembourser deux années de suite, et trois patients ont déménagé à l'étranger. Le fabricant affirme que ce prix finance un portefeuille de recherche comprenant deux autres candidats. Un pays voisin de taille similaire a obtenu un prix à 40 % du tarif initial en mutualisant ses achats avec deux autres pays.",
+  "opts": [
+   "Je paierais ce médicament par l'impôt général et auditerais chaque année les résultats cliniques. Quatre cents patients, c'est un nombre qu'un système de santé peut énumérer nommément ; un refus qui a poussé trois personnes à s'exiler a déjà causé plus de bouleversements que le coût du médicament.",
+   "Je maintiendrais le refus et investirais la même somme dans des subventions de recherche pour l'ensemble de cette catégorie de maladies. Trente millions de yuan par an permettent de financer dix ans de traitement pour quatre cents personnes, ou une douzaine de laboratoires travaillant sur les mécanismes ; de ces deux options, une seule laisse quelque chose après dix ans.",
+   "Je l'inclurais sous condition d'efficacité : paiement uniquement tant que les indicateurs restent dans la plage prescrite, avec remboursement en cas de dépassement. Si le médicament est réellement efficace, c'est un prix que le fabricant peut accepter, et cela ramène le débat au médicament lui-même plutôt qu'à une ligne budgétaire.",
+   "Je rejoindrais un achat groupé avec les pays voisins avant toute décision. Un pays de cette taille ne peut fixer un prix face au fabricant en solo ; trois pays assemblés le peuvent, et les quarante pour cent du prix initial sont précisément le chiffre qui transforme un refus en décision de couverture.",
+   "Je ne suis sûr ni d'un côté ni de l'autre ; je voudrais entendre davantage avant de choisir un camp."
+  ]
+ },
+ {
+  "id": 1280,
+  "scene": "Le délai médian d'attente pour une prothèse de hanche atteint quatorze mois. Une proposition autoriserait les chirurgiens des hôpitaux publics à recevoir des patients payants dans les blocs opératoires publics, en dehors de leurs heures rémunérées, en reversant 25 % des honoraires à l'hôpital. Les syndicats estiment que les mêmes chirurgiens réduiraient d'autant le temps consacré à la liste publique ; le ministère de la Santé souligne que trente pour cent des chirurgiens orthopédistes sont partis vers le secteur privé l'an dernier.",
+  "opts": [
+   "J'autoriserais, en affectant ces 25 % exclusivement aux plages opératoires publiques. Trente pour cent des orthopédistes sont déjà partis ; une règle qui garde les soixante-dix pour cent restants dans le bâtiment vaut mieux qu'une règle plus séduisante sur le papier.",
+   "J'interdirais, et je fusionnerais les listes d'attente en une seule, classée strictement selon le besoin clinique et publiée chaque semaine. Ouvrir une deuxième file dans le même couloir, c'est transformer « quatorze mois d'attente » en « une attente qui dépend de ce que vous pouvez payer ».",
+   "Je n'autoriserais une activité privée que dans des locaux distincts, sans usage des blocs publics. Ce qui est rare, ce ne sont pas les heures supplémentaires du chirurgien, mais le bloc opératoire et le lit de réveil ; et ces deux-là ont été financés par des fonds publics.",
+   "J'autoriserais, mais en plafonnant à 10 % la part du temps de bloc vendu à l'extérieur, avec un rapport mensuel. Un plafond convertit un dispositif sans limites en un dispositif mesurable ; sans lui, la première année paraît correcte et, la quatrième, le couloir est devenu à deux vitesses.",
+   "Je n'ai aucun intérêt dans cette issue ; l'une ou l'autre me conviendrait."
+  ]
+ },
+ {
+  "id": 1321,
+  "scene": "Dans une région, le fonds d'assurance maladie affiche un excédent annuel d'environ 300 millions de yuan ; l'exploitant propose d'inclure dans le remboursement un dépistage génétique d'une maladie rare. Le test coûte 4 000 yuan, devrait concerner 20 000 personnes et détecter environ 160 cas précoces, mais produirait environ 12 % de faux positifs, entraînant des frais de contrôle et de l'anxiété. Le dépistage exige trois prélèvements sanguins et une contre-vérification par deux laboratoires indépendants, et l'inscription du résultat dans le dossier pourrait aussi affecter la possibilité de s'assurer à l'avenir. S'il est inclus, il faudra prélever 8 % du budget des subventions aux médicaments contre les maladies chroniques ; sinon, l'excédent pourrait servir à agrandir les centres de soins communautaires. Soutiendriez-vous l'inscription de ce dépistage sur la liste des actes remboursés ?",
+  "opts": [
+   "Je soutiendrais son inclusion, car environ 160 cas précoces supplémentaires seraient détectés parmi 20 000 personnes et les foyers à faible revenu pourraient en profiter ; les 8 % prélevés sur les subventions aux maladies chroniques pourraient être progressivement compensés par la coordination des niveaux de soins.",
+   "Je laisserais le test à la charge des familles, l'assurance ne couvrant que le socle de base : un dépistage à 4 000 yuan entièrement payé par le fonds évincerait 8 % des dépenses de médicaments chroniques, tandis que les familles qui paient elles-mêmes pourraient choisir librement selon leurs revenus.",
+   "Je mettrais d'abord en place un essai pilote d'un an, avec une plateforme de données unifiée pour suivre les faux positifs et les coûts de contrôle, et n'inscrirais le test sur la liste que si les objectifs sont atteints : ainsi, l'excédent de 300 millions de yuan n'est pas gaspillé sans pour autant renoncer à la détection précoce.",
+   "Je confierais la décision à un vote des assurés plutôt qu'à une inclusion uniforme, car les données génétiques sont sensibles, l'anxiété liée aux 12 % de faux positifs doit être appréciée par chacun, et l'agrandissement des centres de soins communautaires devrait aussi être décidé par les habitants.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 1351,
+  "scene": "Une région prévoit de rassembler sur une plateforme unique les dossiers de consultation, d'analyses et de prescriptions des hôpitaux publics et privés, afin que les médecins puissent consulter directement les antécédents médicaux des cinq dernières années d'un patient sans demander son accord à chaque fois. Les autorités estiment que cela réduirait d'environ douze pour cent les examens redondants, économiserait chaque année plusieurs centaines de millions de yuan et faciliterait la recherche d'antécédents d'allergie en cas d'urgence. Mais une seule faille du système pourrait exposer les données de santé de millions de personnes. Le plan demande de choisir entre « inscription par défaut avec possibilité de se retirer » et « autorisation distincte pour chaque consultation ». Quelle formule soutiendriez-vous ?",
+  "opts": [
+   "Je soutiendrais l'inscription par défaut, car en cas d'urgence un antécédent d'allergie s'obtient en quelques secondes, et la baisse des examens redondants réduit d'autant la somme que les patients paient de leur poche.",
+   "Je maintiendrais l'autorisation distincte à chaque consultation, car une fois des données de santé divulguées, on ne peut plus les récupérer, et l'on est plus serein quand chacun tient lui-même l'interrupteur.",
+   "Je soutiendrais l'inscription par défaut, à condition que chaque consultation laisse une trace et que toute fuite entraîne une responsabilité effective, afin de concilier les économies réalisées et un risque maîtrisé.",
+   "Je laisserais cette question à des contrats directs entre hôpitaux et patients, sans plateforme gouvernementale unique, car les niveaux de sécurité des différents établissements devraient être éprouvés par le marché.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 1407,
+  "scene": "Un service public de santé décide s'il doit rembourser une nouvelle thérapie génique pour une maladie rare. Ce traitement peut prolonger de plusieurs années la vie d'un petit nombre de patients, mais son prix suffirait à financer des opérations courantes et des soins de longue durée pour des centaines de personnes sur la liste d'attente. Certains cliniciens estiment qu'un service de santé doit financer en priorité les traitements qui apportent le plus de bénéfice sanitaire par unité d'argent ; les associations de patients répliquent que les malades atteints de maladies rares ne doivent pas être exclus des soins en raison de leur prix. Le comité doit fixer sa règle.",
+  "opts": [
+   "Je l'inclurais dans le remboursement : pour un patient atteint de maladie rare, quelques années de vie supplémentaires sont bien réelles, et un système public ne doit pas exclure des personnes du champ des traitements au seul motif que leur maladie est rare.",
+   "Je ne le rembourserais pas à ce prix : le même budget permettrait d'offrir des soins courants à des centaines de patients, et un service de santé doit expliquer quels traitements il abandonne ailleurs en dépensant l'argent ici.",
+   "Je n'accepterais de l'inclure qu'après que le fabricant aura baissé son prix ou accepté de partager les coûts : la thérapie a une valeur réelle, mais la rembourser au prix actuel évincerait trop d'autres traitements, et un accord de partage permet de concilier les deux exigences.",
+   "Je confierais la décision à un groupe d'évaluation indépendant qui pèserait à la fois le bénéfice pour le patient et le coût pour les autres, car le comité ne doit pas statuer au cas par cas sous la pression ; une règle fixe est équitable pour toutes les pathologies.",
+   "Cela ne me concerne pas vraiment : je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 1420,
+  "scene": "Il ne reste qu'un lit de soins intensifs dans un hôpital, et deux patients pourraient en bénéficier : une personne âgée atteinte de plusieurs maladies chroniques, et un patient plus jeune dont le pronostic à court terme est meilleur mais le traitement coûteux. Les médecins doivent décider qui admettre. L'hôpital applique une politique de classement selon la probabilité de survie, mais les familles estiment que l'âge et la qualité de vie devraient aussi être pris en compte, et l'affaire a suscité l'attention du public.",
+  "opts": [
+   "J'admettrais le patient plus jeune en suivant la règle pronostique, car un critère clinique fixé à l'avance est plus juste qu'un jugement improvisé influencé par l'éloquence de tel ou tel ; c'est ce que je place en premier dans ma décision.",
+   "Je pèserais la qualité de vie et la volonté de la personne âgée elle-même, car un pronostic purement chiffré ignore ce que signifie vivre longtemps avec une maladie pour la personne concernée, et son avis doit compter.",
+   "J'admettrais le patient plus jeune, tout en demandant à l'hôpital de publier sa manière de prendre ce type de décision : la règle est peut-être raisonnable, mais la confiance dépend de ce que les familles puissent voir le raisonnement, et non seulement le résultat.",
+   "Je laisserais le choix aux médecins traitants plutôt qu'à une formule, car ils connaissent les deux patients et les détails qu'une liste de contrôle ne peut saisir, et une décision aussi grave implique que quelqu'un en assume la responsabilité.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 1421,
+  "scene": "Une autorité sanitaire décide s'il faut rendre obligatoire, pour tous les écoliers, la vaccination contre une maladie infectieuse courante, avec des exemptions uniquement pour raisons médicales. Les partisans font valoir qu'une couverture élevée est nécessaire pour protéger les nourrissons qui ne peuvent pas être vaccinés. Certains parents s'y opposent, estimant que l'État ne doit pas imposer un acte médical à un enfant et que la persuasion vaut mieux que la contrainte. L'autorité doit arbitrer entre la protection du plus grand nombre et l'autonomie corporelle.",
+  "opts": [
+   "Je rendrais la vaccination obligatoire, avec seulement des exemptions médicales, car la maladie se propage par les personnes non vaccinées et les nourrissons qui ne peuvent l'être dépendent de l'immunité des autres pour rester en sécurité ; je ne me sentirais redevable de rien envers quiconque pour ce choix.",
+   "Je maintiendrais une vaccination volontaire assortie d'une campagne d'information, car l'État qui impose un acte médical à un enfant franchit une ligne, et la confiance se construit mieux par l'explication que par l'exigence ; après mûre réflexion, c'est ce côté qui me convainc.",
+   "J'exigerais la vaccination pour l'entrée à l'école, tout en autorisant des exemptions non médicales après une séance de conseil : l'école est un espace partagé où les choix de chacun s'influencent mutuellement, mais quelques objections de conscience peuvent être prises en compte.",
+   "Je laisserais la décision à chaque famille et me concentrerais sur la facilité d'accès au vaccin : ce sont les parents qui sont responsables de la santé de leur enfant, et lever les obstacles concrets est plus efficace qu'une obligation qui suscite du ressentiment.",
+   "Franchement, aucune de ces réponses ne me représente sur cette question ; je préférerais la passer."
+  ]
+ },
+ {
+  "id": 1483,
+  "scene": "Un système de transplantation décide comment répartir les organes donnés parmi les patients atteints de maladies en phase terminale. Une proposition classe les patients selon l'urgence médicale ; une autre intègre la durée d'attente dans le calcul. Les partisans de la priorité à l'urgence soutiennent que cela sauve le plus de vies ; ceux de la durée d'attente répondent que les malades les plus graves ne sont pas les seuls à avoir un droit. Le comité doit trancher. Les deux camps souhaitent une utilisation équitable d'un organe rare ; le désaccord porte sur ce qui est le plus juste : sauver le plus grand nombre ou classer selon l'attente.",
+  "opts": [
+   "Je classerais selon l'urgence médicale, car lorsque les organes sont rares, les donner à ceux qui risquent le plus de mourir permet de tirer le meilleur parti de chaque transplantation. Cet argument pèse lourd dans mon arbitrage.",
+   "J'intégrerais la durée d'attente dans le calcul, car les patients qui attendent depuis des années supportent aussi un lourd fardeau, et un système fondé uniquement sur l'urgence risque de les négliger indéfiniment. Ce qui compte le plus pour moi, c'est son effet sur la vie quotidienne.",
+   "Je combinerais l'urgence et la probabilité de succès, car un organe doit être utilisé là où il peut produire un effet durable, et non seulement chez la personne au risque immédiat le plus élevé. Ce n'est pas un choix facile, mais je privilégie cette direction.",
+   "Je publierais les règles d'attribution et autoriserais les recours, car décider qui reçoit un organe est une question assez grave pour que son fondement puisse être examiné. Ce jugement n'est peut-être pas parfait, mais il correspond à ce qui me importe.",
+   "Je ne peux vraiment pas prendre position sur cette question : je n'en sais pas assez pour juger."
+  ]
+ }
+]
