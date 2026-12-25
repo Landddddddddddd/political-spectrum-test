@@ -1251,5 +1251,86 @@
     "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
    }
   ]
+ },
+ {
+  "id": 1423,
+  "scene": "一座城市想用自动化系统决定谁获得住房补贴，取代个案工作人员。系统更快、对所有人适用同样规则，但它是用含有前后不一致的过往决策训练的，官员难以解释任何一次具体拒绝。审查委员会必须决定是采用、要求保留向人工申诉的渠道，还是拒绝。",
+  "scene_en": "A city wants to use an automated system to decide who receives a housing benefit, replacing caseworkers. The system is faster and applies the same rules to everyone, but it was trained on past decisions that contained inconsistencies, and officials cannot easily explain any single rejection. A review board must decide whether to adopt it, require an appeal route to a human, or reject it.",
+  "options": [
+   {
+    "t": "我会采用这套系统，因为对每位申请者适用同样的成文规则，比人工个案人员更一致，人的判断会随心情和工作量而波动。",
+    "t_en": "I would adopt the system, because applying the same written rules to every applicant is more consistent than human caseworkers, whose decisions can vary with mood or workload."
+   },
+   {
+    "t": "我会让系统初筛，但要求任何拒绝在生效前经人工复核，因为人能解释决定，也能纠正训练模型悄悄重复的错误，我更愿意把决定建立在这个考虑之上。",
+    "t_en": "I would allow the system to screen cases but require a human to review any rejection before it is final, because a person can explain a decision and correct the errors that a trained model repeats quietly."
+   },
+   {
+    "t": "我会拒绝自动化系统、保留个案人员，因为当补贴关系到一个人是否有住处，被拒绝者应得到一个由人而非模型坦诚给出的解释。",
+    "t_en": "I would reject the automated system and keep caseworkers, because when a benefit affects whether someone has a home, the person denied deserves an explanation that a person, not a model, can honestly give."
+   },
+   {
+    "t": "我会试用期内让系统与人工并行、公开比较结果，因为速度和公平都不该凭假设，比较结果会显示哪种真正对申请者更有利。",
+    "t_en": "I would run the system alongside human decisions for a trial period and compare outcomes publicly, because neither speed nor fairness should be assumed, and comparative results would show which actually serves applicants better."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1424,
+  "scene": "某公司现在使用一种软件，扫描员工的打字和鼠标操作模式来标记谁可能效率不高。一些经理说这有助于及早发现问题、分配支持。员工说这种测量像持续的监控，奖励的是看得见的活动而非实际成果。公司必须决定是在所有团队部署该工具，还是把监督留给经理。",
+  "scene_en": "A company now uses software that scans a worker's typing and mouse patterns to flag who might be unproductive. Some managers say it helps them spot problems early and allocate support. Workers say being measured this way feels like constant surveillance and rewards visible activity over actual results. The company must decide whether to deploy the tool across all teams or leave monitoring to managers.",
+  "options": [
+   {
+    "t": "我会在所有团队部署该工具，因为一致的数据让经理能在问题扩大前发现谁需要帮助，统一的度量比经理的主观印象更容易站得住。",
+    "t_en": "I would deploy the tool across all teams, because consistent data lets managers notice who needs help before problems grow, and a uniform measure is easier to defend than a manager's subjective impression."
+   },
+   {
+    "t": "我不会部署它，因为追踪每一次敲击把工作场所变成被监控的空间，度量的是动作而非人们实际产出的质量，说到底我更在意这里提到的那个后果。",
+    "t_en": "I would not deploy it, because tracking every keystroke turns the workplace into a monitored space and measures motion rather than the quality of what people actually produce."
+   },
+   {
+    "t": "我只会用它汇总看团队层面的趋势、绝不评判个人，因为群体走向能指导支持，同时让每个员工的个人数据不进入针对他们的决定。",
+    "t_en": "I would use it only in aggregate to spot team-level patterns and never to judge individuals, because group trends can guide support while leaving each worker's personal data out of any decision about them."
+   },
+   {
+    "t": "我会把选择交给每个团队，因为有些群体可能觉得数据有用、另一些觉得它侵蚀信任，能被本地接受的工具比自上而下强加的更有效。",
+    "t_en": "I would leave the choice to each team, because some groups may find the data useful and others find it corrosive, and a tool people can accept locally works better than one imposed from above."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1484,
+  "scene": "一家公司用 AI 工具筛选求职申请，该工具依据过去的录用决定训练。它加快了审阅，但公司发现它会给与历史模式不同的简历打低分，即便候选人很优秀。一些经理想在修正后继续用，另一些想停用。两方都希望招聘高效公平，争点在于修好一个有偏差的工具是否比放弃它更现实。",
+  "scene_en": "A company uses an AI tool to screen job applications, trained on past hiring decisions. It speeds up review, but the firm discovers the tool gives lower scores to resumes that differ from historical patterns, even when the candidates are strong. Some managers want to keep it with fixes; others want to stop using it.",
+  "options": [
+   {
+    "t": "我会保留工具并修正其偏差，因为它能快速处理大量申请，而问题出在训练数据上，是可以修正的。如果只能选一个，我会守住这一边。",
+    "t_en": "I would keep the tool and fix its bias, because it processes a large volume of applications quickly, and the problem lies in the training data, which can be corrected. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会停用它，因为候选人不应被一个从过去歧视中学习的模型打分，而且他们无法质疑它的判断依据。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would stop using it, because a candidate should not be scored by a model that learned from past discrimination and whose reasoning they cannot question. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会把它当作整理工具，最终决定由人来做，因为机器可以归整申请，但不该决定谁能获得面试。我把这个后果放在自己判断的前面。",
+    "t_en": "I would keep it as a sorting aid but have people make the final decisions, because a machine can organize applications but should not decide who gets an interview. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会要求供应商公开训练数据和验证结果，因为一个筛选工具只有在它的行为能被独立检验时，才值得使用。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would require the vendor to disclose the training data and validation results, because a screening tool is only worth using when its behavior can be independently examined. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
  }
 ]

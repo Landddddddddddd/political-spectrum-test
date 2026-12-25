@@ -1,0 +1,548 @@
+[
+ {
+  "id": 111,
+  "scene": "Die Illustratoren, die du regelmäßig verfolgst, erhalten immer weniger Aufträge, weil Kunden festgestellt haben, dass KI in Sekunden ähnliche Bilder erzeugen kann, und das günstiger. Die Kreativen befürchten, ersetzt zu werden, die Plattform spricht von einem Effizienzfortschritt, und das Publikum ist in zwei Lager gespalten.",
+  "opts": [
+   "Ich verlange, dass alle KI-generierten Inhalte klar gekennzeichnet werden, damit das Publikum weiß, ob sie von Menschen oder Maschinen stammen; das Recht auf Information ist wichtiger als Bequemlichkeit.",
+   "Ich meine, ob man KI nutzt, sollte Einzelnen und Unternehmen freistehen; die Technik bringt günstige und praktische Dinge, es besteht kein Grund zur Einschränkung.",
+   "Ich befürworte, in Kernbereichen wie Kunst und Journalismus die vollständige Ersetzung des Menschen durch KI zu begrenzen, um Menschen einen Raum zum Lebensunterhalt zu sichern.",
+   "Ich überlasse es dem Markt: Ob Leser für KI-Inhalte zahlen, entscheidet sich von selbst; ein vorzeitiger Eingriff ist nicht nötig.",
+   "Für mich ist das eine Scheinwahl; falls es wirklich dazu käme, würde ich es auf andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 112,
+  "scene": "Wenn du die Nachrichten-App öffnest, ist die Startseite voller Inhalte, die exakt dem Thema entsprechen, das du letzte Nacht gesucht hast; je weiter du scrollst, desto enger wird es. Du möchtest etwas anderes sehen, findest aber keinen Zugang, und ein Freund sagt ebenfalls: „Sie scheint mir nur zu geben, was ich mag.“",
+  "opts": [
+   "Ich halte es für notwendig, den Nutzern einen Schalter zu geben, mit dem sie personalisierte Empfehlungen mit einem Klick ausschalten und selbst Quellen auswählen können; der Algorithmus sollte nicht für mich entscheiden, was ich sehe.",
+   "Ich finde, Empfehlungen ersparen mir die Mühe der eigenen Suche; wenn das Scrollen praktisch ist, reicht das, und wegen dieser Kontrolle muss man nicht streiten.",
+   "Ich verlange, dass die Plattform verständlich erklärt, wie Empfehlungen berechnet werden und warum gerade dieser Beitrag vorgeschlagen wird; zumindest soll ich wissen, wie man mich behandelt.",
+   "Es ist mir tatsächlich gleichgültig; die Sache hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 113,
+  "scene": "Ein Auto mit aktiviertem autonomem Fahrmodus hat an einer Kreuzung einen Unfall gehabt und eine Person angefahren. Der Halter sagt: „Das Auto ist selbst gefahren.“ Der Hersteller sagt: „Der Halter hat nicht rechtzeitig übernommen.“ Wem die Verantwortung zufällt, vertreten beide Seiten unterschiedlich.",
+  "opts": [
+   "Da das autonome Fahren das Hauptversprechen ist, sollte der Hersteller als Technikanbieter die Hauptverantwortung tragen; man darf die Schuld nicht dem Halter zuschieben, der dem System vertraut hat.",
+   "Da der Halter auf dem Fahrersitz sitzt und das System auf die jederzeitige Übernahme hinweist, bleibt die Verantwortung bei der nutzenden Person.",
+   "Ich schwanken immer wieder; keine der beiden Richtungen erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 114,
+  "scene": "Die Stadt plant einen KI-Assistenten für Behördendienste. Manche stellen sich vor, dass ihn alle kostenlos nutzen können, andere befürchten, dass künftig alles an Maschinen gefragt wird und die Menschen nicht mehr selbst denken. Die Art der Bereitstellung ist streitig.",
+  "opts": [
+   "Ich halte es für richtig, dass der Staat einen für alle kostenlosen KI-Assistenten finanziert, der wie eine Bibliothek zu einer grundlegenden öffentlichen Dienstleistung wird; ärmere Menschen sollen nicht ausgeschlossen sein.",
+   "Ich überlasse solche Dienste einfach dem Markt; wer zahlen will, nutzt sie, der Staat muss sich nicht selbst einschalten.",
+   "Ich präferiere eine von Gemeinschaft und Entwicklern gemeinsam gepflegte Open-Source-Version: transparent, prüfbar und ohne Vorherrschaft eines einzelnen Anbieters.",
+   "Ich befürworte Grenzen für den Einsatz öffentlicher KI, damit Menschen nicht übermäßig von Maschinen abhängig werden und ihre eigene Urteilsfähigkeit verlieren.",
+   "Wer es nutzen will, kann ein kommerzielles Produkt auf eigene Kosten kaufen; dafür braucht es keine öffentlichen Ressourcen.",
+   "Das hängt von Details ab, die das Szenario nicht nennt; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 115,
+  "scene": "Im Internet kursiert ein Video, das aussieht, als spräche eine bekannte Person so; später wurde es als gefälscht bezeichnet, aber es hat sich schon millionenfach verbreitet. Plattform, Aufsicht und Publikum fragen: Wie geht man mit solchen täuschend echten Fälschungen um?",
+  "opts": [
+   "Ich befürworte ein hartes Vorgehen gegen Menschen, die wissen, dass etwas ein Deepfake ist, und es dennoch absichtlich verbreiten; die Kosten für das Erfinden und Weiterverbreiten von Gerüchten müssen hoch werden.",
+   "Ich halte es für ausreichend, verpflichtend zu kennzeichnen: „Dies ist synthetischer Inhalt“. Das Weitere überlässt man dem Urteil des Publikums; ein pauschales Verbot ist nicht nötig.",
+   "Ich vertrete die Ansicht, dass Plattformen die Pflicht zur Prüfung von Deepfake-Inhalten tragen; nicht gekennzeichnete Inhalte sind zu entfernen, und die Last der Erkennung darf nicht vollständig den Nutzern aufgebürdet werden.",
+   "Ich halte es für sinnvoller, die Medienkompetenz zu erhöhen und selbst unterscheiden zu lernen; statt ständiger Regulierung sollte man die Menschen aufmerksamer machen.",
+   "Das betrifft mich nicht; die Beteiligten mögen es selbst klären."
+  ]
+ },
+ {
+  "id": 116,
+  "scene": "Ältere Menschen in entlegenen Ortschaften möchten eine Krankenversicherungsbestätigung online erledigen, haben aber kein Netz und niemanden, der es ihnen zeigt, während Kinder in der Stadt schon mit Tablets unterrichtet werden. Dieselbe Politik wird vor Ort sehr unterschiedlich erlebt.",
+  "opts": [
+   "Ich halte es für richtig, dass die Regierung mit Subventionen Breitband in entlegene Gebiete bringt und benachteiligten Gruppen Geräte gibt; im digitalen Zeitalter darf niemand zurückgelassen werden.",
+   "Ich überlasse die Netzabdeckung den Betreibern, die sie im Rhythmus des Marktes ausbauen; wo Gewinn zu erwarten ist, werden sie investieren, staatlicher Druck ist nicht nötig.",
+   "Ich setze eher auf Wohlfahrtsorganisationen und Freiwillige, die Lücken schließen, alte Menschen an das Handy gewöhnen und örtliche Beratungsstellen einrichten; das wirkt besser als bloß Geld zu vergeben.",
+   "Wenn Enthaltung möglich ist, enthalte ich mich; die Frage ist so gestellt, als wolle sie mir eine Haltung aufdrängen."
+  ]
+ },
+ {
+  "id": 117,
+  "scene": "Ein Unternehmen hat ein KI-System zur Vorauswahl von Lebensläufen eingeführt. Nach einem halben Jahr stellt es fest, dass es stillschweigend Bewerber bestimmter Schularten bevorzugt. Die Bewerbenden merken nichts, während die Personalabteilung vermutet, dass die Maschine voreingenommene Entscheidungen für das Unternehmen trifft.",
+  "opts": [
+   "Ich vertrete die Ansicht, dass KI nicht direkt über Einstellungen entscheiden darf; entscheidende Urteile müssen bei Menschen bleiben, und Maschinen sollten keine Entscheidungen über den Lebensweg von Menschen treffen.",
+   "Ich halte es für unproblematisch, dass KI als Hilfsmittel eine Ersteinschätzung liefert; die endgültige Entscheidung bleibt bei der einstellenden Person.",
+   "Ich verlange, dass die Bewertungskriterien der KI für die Beschäftigten offengelegt werden und dass abgelehnte Bewerber einen Weg zu Beschwerde und Nachprüfung haben.",
+   "Ich finde, KI-Auswahl ist effizient und kostengünstig; Unternehmen haben ein Interesse daran, und Effizienz ist an sich ein Vorteil.",
+   "Ich befürworte regelmäßige unabhängige Prüfungen der Einstellungs-KI; wenn sie Vorurteile etwa nach Geschlecht oder Schulabschluss zeigt, muss sie korrigiert werden.",
+   "Ehrlich gesagt widersteht mir der Gedanke, die Jobsuche an Algorithmen zu überlassen; eine kalte Maschine sollte niemandem die Chance nehmen.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 118,
+  "scene": "Ein Labor hat ein gut funktionierendes KI-Modell trainiert; intern wird gestritten, ob Code und Gewichte veröffentlicht werden sollen. Wer sie veröffentlicht, kann daraus Forschung und Verbesserung betreiben; wer sie geschlossen hält, kann damit Geschäfte machen und die Technik schützen.",
+  "opts": [
+   "Ich meine, das Modell sollte als Open Source geteilt werden; Wissen sollte fließen, und je mehr Menschen es nutzen, desto schneller geht der Fortschritt und desto leichter ist die Kontrolle.",
+   "Ich halte es für das Recht von Unternehmen, in teure Forschung investierte Modelle geschlossen zu halten und damit Geld zu verdienen; das ist ihr geistiges Eigentum und darf nicht moralisch erpresst werden.",
+   "Ehrlich gesagt vertreten diese Aussagen nicht meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 119,
+  "scene": "Ein Kind aus der Verwandtschaft, das zur Grundschule geht, sitzt stundenlang mit einem Tablet; die Eltern haben Sorge um die Augen, benutzen es aber auch, um das Kind ruhig zu halten. Schule und Elternkreis diskutieren, wie man damit umgehen soll.",
+  "opts": [
+   "Ich befürworte für Minderjährige Nutzungszeitgrenzen und Systeme zur Vermeidung übermäßiger Nutzung; die Selbstkontrolle von Kindern ist noch nicht ausgereift, deshalb braucht es einen äußeren Schutz.",
+   "Ich halte es für Sache jeder Familie, wie lange genutzt wird; Außenstehende, auch die Plattform, sollten den Eltern keine Regeln vorschreiben.",
+   "Ich befürworte ein unmittelbares Verbot intelligenter Geräte für Vorschul- und jüngere Kinder; in diesem Alter brauchen sie das Spielen in der realen Welt.",
+   "Mir ist wichtiger, Kindern zu zeigen, wie man Geräte gut nutzt: Informationen suchen, Informationen bewerten. Medienkompetenz zu fördern wirkt grundlegender als bloß die Zeit zu begrenzen.",
+   "Ich fühle mich davon nicht betroffen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 120,
+  "scene": "Ein KI-Unternehmen hat Modelle mit Millionen von Büchern und Bildern aus dem Internet trainiert; die Urheber stellen fest, dass sie „verfüttert“ wurden, ohne einen Cent zu erhalten. Die Kreativen fordern Lizenzgebühren, das Unternehmen spricht von vertretbarer Nutzung.",
+  "opts": [
+   "Ich halte es für erforderlich, vor dem Training die Zustimmung der Urheber einzuholen und zu bezahlen; die Früchte menschlicher Arbeit dürfen nicht einfach zur Gewinnerzielung genutzt werden.",
+   "Ich sehe die Nutzung öffentlich zugänglicher Netz-Inhalte für das Training eher als angemessene Nutzung; zu viele Zustimmungspflichten würden die ganze Branche verlangsamen.",
+   "Ich befürworte einen gesetzlichen Ausgleichsmechanismus: keine Einzelfallverhandlung, sondern eine Mindestvergütung an die Urheber nach Nutzungsumfang.",
+   "Ich kann mich hier nicht festlegen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 341,
+  "scene": "Ein Unternehmen testet, Mitarbeiter monatlich per Algorithmus zu bewerten und nach Leistung zu reihen, und nennt das objektiv und fair. Du merkst, dass der Algorithmus deine schwer quantifizierbaren Beiträge nicht versteht.",
+  "opts": [
+   "Ich befürworte den Algorithmus; er verringert subjektive Bevorzugung.",
+   "Ich bin dagegen; die Bewertung von Menschen darf nicht vollständig an ein Modell abgegeben werden.",
+   "Ich kann mich hier nicht festlegen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 342,
+  "scene": "Ein autonomer Kleinbus muss auf einer Zubringerstrecke im Wohngebiet scharf bremsen, um ein Kind auszuweichen; dabei werden Fahrgäste leicht verletzt. Wer trägt die Verantwortung – Hersteller, Fahrgäste oder System? Darüber streiten alle.",
+  "opts": [
+   "Ich vertrete die Ansicht, dass die Verantwortung beim Hersteller liegt; er muss für das System einstehen.",
+   "Ich halte es so: Fahrgäste tragen das Risiko selbst; wer einsteigt, muss das akzeptieren.",
+   "Ich befürworte einen verpflichtenden Versicherungspool, der im Schadensfall einheitlich entschädigt.",
+   "Ich vertrete die Ansicht, dass algorithmische Entscheidungen nachvollziehbar und öffentlich sein müssen.",
+   "Ich würde die endgültige Verantwortung bei einem menschlichen Fahrer belassen.",
+   "Ich halte es für sinnvoll, Fahrgäste vor der Fahrt selbst ein Risikoniveau wählen zu lassen.",
+   "Für mich ist das eine Scheinwahl; falls es wirklich dazu käme, würde ich es auf andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 343,
+  "scene": "Du siehst oft vom Modell erzeugte Texte, Bilder und Videos; die Plattformen kennzeichnen sie meist nicht. Manche fordern eine verpflichtende Kennzeichnung von KI-Inhalten, andere halten sie für überflüssig.",
+  "opts": [
+   "Ich befürworte die verpflichtende Kennzeichnung; Lesende haben ein Recht auf die Herkunft.",
+   "Ich bin gegen die Kennzeichnung; Inhalte zählen, und es ist egal, wie sie entstanden sind.",
+   "Ich befürworte die Kennzeichnung, aber die Plattform soll die Art selbst festlegen.",
+   "Es ist mir tatsächlich gleichgültig; die Sache hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 344,
+  "scene": "Du entwickelst ein kleines Werkzeug; Freunde raten zu kostenloser Open-Source-Veröffentlichung, andere zu geschlossenem, kostenpflichtigem Angebot. Für beide Varianten gibt es Anhänger.",
+  "opts": [
+   "Ich entscheide mich für Open Source, damit mehr Menschen es verbessern können.",
+   "Ich entscheide mich für geschlossene Software gegen Bezahlung; Arbeit sollte entgolten werden.",
+   "Ich veröffentliche den Kern als Open Source und berechne erweiterte Funktionen.",
+   "Ich übergebe es der gemeinsamen Verwaltung durch die Community, statt selbst zu entscheiden.",
+   "Ich schwanken immer wieder; keine der beiden Richtungen erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 442,
+  "scene": "Ein Unternehmen hat begonnen, Lebensläufe automatisch per Algorithmus zu sichten; die Quote derer, die durchkommen, ist deutlich gesunken, während der Einstellungsprozess kürzer wurde. Manche Bewerber sagen, sie seien aussortiert worden, ohne je einen Menschen getroffen zu haben, und können nicht sagen, warum. Das Unternehmen sagt, das System sei schneller und wende auf alle exakt denselben Maßstab an.",
+  "opts": [
+   "Ich befürworte den Einsatz; ein Algorithmus bildet zumindest keine persönliche Voreingenommenheit aufgrund von Foto oder Akzent.",
+   "Ich bin dagegen; Vorurteile aus historischen Daten werden vom Algorithmus gelernt und als Regeln angewendet.",
+   "Ich befürworte den Einsatz, aber jede abgelehnte Person muss eine menschliche Nachprüfung beantragen und eine Begründung erhalten können.",
+   "Ich befürworte den Einsatz und die Offenlegung der Bewertungsdimensionen und ihrer Gewichte, damit Bewerbende wissen, wie sie gemessen werden.",
+   "Ich kann mich hier nicht festlegen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 443,
+  "scene": "Ein Assistent kann deinen Tonfall so gut imitieren, dass er alltägliche Nachrichten für dich beantwortet; die Antworten sind inzwischen schwer von deinen eigenen zu unterscheiden. In der Kollegen-Gruppe haben manche angefangen, ihn für Smalltalk zu nutzen. Keiner hat es angekündigt. Ich habe es bemerkt, weil eine Antwort an mich etwas zu glatt formuliert war, und dann habe ich mich gefragt, wie viele Gespräche dieser Woche wirklich mit der Person geführt wurden, die ich dahinter vermutet habe.",
+  "opts": [
+   "Ich würde es nutzen; Smalltalk frisst Zeit, und die gewonnene Energie kann in wirklich wichtige Dinge fließen.",
+   "Ich würde es nicht nutzen; der Wert eines Gesprächs zwischen Menschen liegt gerade darin, dass wirklich die Person spricht.",
+   "Ich würde es nutzen, aber jede automatische Antwort als vom Assistenten gesendet kennzeichnen.",
+   "Für mich ist das eine Scheinwahl; falls es wirklich dazu käme, würde ich es auf andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 444,
+  "scene": "Ein autonomes Fahrzeug hat bei kompliziertem Verkehr eine Streifung verursacht. Der Halter sagt, er habe das Lenkrad nie berührt; der Hersteller sagt, der Fahrer hätte jederzeit übernehmen müssen; die Versicherung weigert sich, vorab zu zahlen.",
+  "opts": [
+   "Ich halte die Verantwortung für den Hersteller gegeben; wer das System entworfen hat, muss für seine Entscheidungen gerade stehen.",
+   "Ich halte die Verantwortung für den Halter gegeben; wer die Funktion aktiviert, akzeptiert ihre Risiken.",
+   "Ich befürworte einen branchenweiten Entschädigungsfonds: Erst die Geschädigten bezahlen, dann die Verantwortung in Ruhe klären.",
+   "Ich befürworte eine verpflichtende durchgehende Aufzeichnung der Fahrdaten, die Aufsichtsbehörden einsehen können; sonst lässt sich die Sache nie klären.",
+   "Ich befürworte, dass solche Funktionen erst gar nicht auf öffentliche Straßen gelassen werden, solange die Haftungsregeln unklar sind.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 445,
+  "scene": "Die Schule bemerkt, dass immer mehr Hausaufgaben mit Generierungswerkzeugen erstellt werden; der Stil ist gleichmäßig, aber ein Denkprozess ist nicht erkennbar. Unter den Lehrkräften bestehen Meinungsverschiedenheiten darüber, ob man verbieten oder lehren soll.",
+  "opts": [
+   "Ich befürworte, es zu erlauben und ausdrücklich zu lehren; solche Werkzeuge werden früher oder später zur Grundkompetenz.",
+   "Ich befürworte ein vollständiges Verbot; grundlegendes Lesen, Schreiben und Denken muss man selbst immer wieder üben.",
+   "Ich befürworte die Erlaubnis, aber es müssen ein Entwurf der Gedanken und die Änderungshistorie mit abgegeben werden.",
+   "Es ist mir tatsächlich gleichgültig; die Sache hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 552,
+  "scene": "Ein Startup im Bereich psychische Gesundheit hat einen KI-Begleit-Chatbot gestartet, der rund um die Uhr Gespräche im Stil der kognitiven Verhaltenstherapie anbietet, zum Zehntel des Preises eines menschlichen Therapeuten und jederzeit verfügbar. Er hat jedoch keine klinische Zulassung, darf keine Diagnose stellen und gibt gelegentlich beunruhigende Empfehlungen. Ein Student, der sich keinen menschlichen Therapeuten leisten kann, sagt, der Bot habe ihm wirklich geholfen; eine zugelassene Psychologin warnt, er könne vulnerable Menschen in die Irre führen. Ob eine Regulierung nötig ist, ist zum Streitpunkt geworden.",
+  "opts": [
+   "Ich würde verlangen, dass jedes KI-Werkzeug, das Empfehlungen zur psychischen Gesundheit gibt, eine klinische Zulassung besitzt; unzugelassene Maschinen dürfen nicht an besonders verletzlichen Menschen üben, und der niedrige Preis ist keine Entschuldigung.",
+   "Ich würde es frei betreiben lassen, aber klar kennzeichnen: „Keine professionelle Versorgung“. Bezahlbare Hilfe ist besser als keine Hilfe; die Qualität kann der Markt sortieren.",
+   "Ich würde ein gestuftes System befürworten: einfache emotionale Begleitung durch KI darf laufen, aber Diagnose und Behandlungspläne erfordern eine zugelassene menschliche Fachkraft, notfalls per Fernzugriff.",
+   "Ich bin gegenüber KI im Bereich psychische Gesundheit insgesamt vorsichtig; für Menschen in einer Krise sind die Kosten einer Fehlberatung zu hoch. Statt KI freizulassen, sollte man Energie darauf verwenden, menschliche Versorgung bezahlbar zu machen.",
+   "Wenn Enthaltung möglich ist, enthalte ich mich; die Frage ist so gestellt, als wolle sie mir eine Haltung aufdrängen."
+  ]
+ },
+ {
+  "id": 593,
+  "scene": "Ein mit generativer KI erzeugtes, kaum von Echtem zu unterscheidendes Video, in dem „eine bekannte Person ihre Kandidatur ankündigt“, wurde innerhalb von zwei Stunden über eine Million Mal weitergeteilt; die Aufrufe der Richtigstellung erreichen nicht einmal ein Zehntel davon. Der Entwurf zur Inhaltsregulierung sieht zwei Maßnahmen vor: erstens verpflichtende unsichtbare Wasserzeichen und Metadatenmarkierungen in allen KI-generierten Inhalten, zweitens in den neunzig Tagen vor einer wichtigen Wahl eine „Prüfung vor Veröffentlichung“ für politische KI-Inhalte auf Plattformen. Vertreter der Branche protestieren, Innovation werde durch Genehmigungsverfahren erstickt; die Wahlkommission nennt es den „letzten Flicken des Immunsystems der Information“. Die öffentliche Anhörung ist für nächste Woche angesetzt.",
+  "opts": [
+   "Ich würde beiden Maßnahmen in vollem Umfang zustimmen: Das Wasserzeichen klärt, „was etwas ist“, die Vorabprüfung klärt, „wann es veröffentlicht werden darf“. Redefreiheit schützt menschlichen Ausdruck, nicht maschinelle Massenproduktion; wenn ein Gerücht fast nichts kostet, seine Widerlegung aber unverändert teuer ist, sind vorherige Pflichten der Plattformen die neue notwendige Kostenstelle.",
+   "Ich würde verpflichtende Wasserzeichen befürworten und die Vorabprüfung ablehnen: Die Kennzeichnung von KI-Inhalten ist eine neutrale, technisch überprüfbare Pflicht, die jeder verantwortliche Anbieter erfüllen sollte; die „Prüfung vor Veröffentlichung“ droht jedoch Satire, Parodie und legitime Kritik zu treffen. Man sollte das Publikum mit überprüfbaren Markierungen ausrüsten, statt dem Mut eines Prüfers zu überlassen, was die Öffentlichkeit sehen darf.",
+   "Ich würde beide Maßnahmen ablehnen und den Weg über Gerichte und Markt gehen: Wasserzeichen sollten durch Branchenstandards und Beschaffungsvorgaben vorangetrieben werden, Vorabprüfung dem Wettbewerb überlassen; Plattformen werden in Identifikation und Herabstufung investieren, um Nutzer zu halten, und Betrogene behalten ihre Ansprüche aus Verleumdung und Betrug. Ein gesundes Informationsökosystem beruht am Ende auf Immunität, nicht auf Sterilität.",
+   "Ich würde verpflichtende Wasserzeichen befürworten und zugleich verlangen, dass der öffentliche Sektor den Anfang macht: Eigene Bekanntmachungen, Pressemitteilungen und offizielle Bilder der Regierung vollständig dokumentieren und öffentliche Prüfschnittstellen bereitstellen; Schulen bieten Medienkompetenzunterricht an. Regulieren darf nicht nur die Plattform allein; eine Gesellschaft, die es gewöhnt ist, rasch nachzuprüfen, ist fester als hundert Prüfschleusen.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 594,
+  "scene": "Das automatische Prüfsystem der Krankenkasse hat die Ablehnungsquote im neuen Jahr um dreißig Prozent erhöht: Aufgrund historischer Daten entscheidet es, dass eine bestimmte Therapie bei Patientinnen und Patienten über sechzig keinen signifikanten Nutzen hat. Nach dem Einspruch einer pensionierten Lehrerin kam die zweite Ablehnungsbegründung des Systems zurück, im selben Format wie die erste, unterzeichnet mit „automatische Prüfung“. Die technische Seite nennt eine Gesamtgenauigkeit von 94 Prozent und sagt, die eingesparten Mittel hätten die Abdeckung vergrößert; die Einspruchsführerin sagt: „Ich möchte mit etwas argumentieren, das ich überzeugen kann.“ In der Anhörung warten beide Seiten auf deine Frage.",
+  "opts": [
+   "Ich würde mit einer ehernen Regel beginnen: Jede Ablehnung muss letztlich von einem Menschen unterzeichnet werden, die KI-Ausgabe darf nur als Referenzmeinung dienen. Ein Algorithmus kann Wahrscheinlichkeiten berechnen, aber das Urteil „bei diesem Menschen liegt eine Ausnahme vor“ verlangt ein Subjekt, das man ansprechen und überzeugen kann. 94 Prozent Genauigkeit bedeuten, dass zehntausende konkrete Menschen jedes Jahr vom statistischen Durchschnitt überrollt werden.",
+   "Ich würde befürworten, dass das System weiterläuft und ausgeweitet wird: 94 Prozent Genauigkeit liegen über der menschlichen Prüfung, und das eingesparte Geld hat die Zahl der Versorgten tatsächlich vergrößert. Die Patientinnen und Patienten, die dadurch erst erstattet bekommen, sprechen nicht in der Anhörung, aber ihre Rechnungen sind echt. Zu reparieren sind die schlechten sechs Prozent: schnelle Einspruchsverfahren und veröffentlichte Entscheidungsregeln.",
+   "Ich würde für die Offenlegung des Algorithmus und eine unabhängige Prüfung eintreten: Trainingsdaten, Gewichtungslogik und Fehlerquoten für jede Bevölkerungsgruppe werden Aufsicht und Forschung zugänglich gemacht, wie ein Medikamentenbeipackzettel mit „Anwendungsgebieten und Nebenwirkungen“. Die Öffentlichkeit muss den Code nicht verstehen, aber sie muss das Recht haben, die Regeln zu kennen. Eine Blackbox, die öffentlich entscheidet, ist an sich schon ein Versagen der Verfahrensgerechtigkeit.",
+   "Ich würde für ein gestuftes Verbot in sensiblen Bereichen eintreten: Bei der Ablehnung von Krankenkassenleistungen, bei der Bedürftigkeitsprüfung für Sozialleistungen oder bei Sorgerechtsbewertungen, also in Bereichen, die unmittelbar über das Schicksal einer Person entscheiden, darf KI keine Entscheidungsgrundlage sein, sondern nur Vorarbeiten an Dokumenten leisten. Effizienz gehört der Effizienz, den Menschen den Menschen. Manche Entscheidungen langsamer zu treffen, ist der Preis der Zivilisation.",
+   "Ehrlich gesagt vertreten diese Aussagen nicht meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 642,
+  "scene": "In der Radiologie eures Krankenhauses ist ein KI-gestütztes Befundsystem seit einem Jahr in Betrieb; die Übersehensrate ist deutlich gesunken, die Zeit bis zum Befund von vier Stunden auf vierzig Minuten geschrumpft. Die Kehrseite liegt offen auf dem Tisch: Assistenzärzte verlieren Gelegenheiten, selbst Bilder zu lesen, und die erfahrenen Lehrkräfte befürchten, dass in fünf Jahren niemand mehr schwierige Fälle selbst beurteilen kann; noch heikler sind die hausinternen Auswertungsdaten: Die Falsch-Negativ-Rate des Modells ist bei dunkler Haut deutlich höher, und genau solche Menschen versorgt ihr. Du bist Abteilungsleiter und sollst morgen in der Krankenhausleitung eine Empfehlung geben.",
+  "opts": [
+   "Ich würde befürworten, den Einsatz fortzusetzen und auszuweiten, dabei aber Originalbilder für die Ausbildung der Assistenzärzte reservieren. Diagnostische Effizienz und die Übersehensrate sind meine härtesten Belege gerade jetzt; ob die Ausbildung zurückbleibt, ist ein Managementproblem und darf nicht durch die Entdeckungsrate der Patienten ausgeglichen werden.",
+   "Ich würde verlangen, die Ausweitung zu stoppen und zuerst die Verzerrung zu klären: Die historischen Fälle des Hauses nach Bevölkerungsgruppen stratifiziert auswerten, und jeden Anbieter ersetzen, der keine stratifizierten Daten vorlegt. Ein Werkzeug in meiner Abteilung darf nicht parteiisch sein, sonst ist jedes Befundgutachten, das ich unterschreibe, unrein.",
+   "Ich würde das System zum zweiten Leser herabstufen: Die KI liest zuerst, der Arzt liest unabhängig und vergleicht dann, bei Abweichungen ist eine Doppelunterschrift Pflicht, und die Assistenzärzte behalten ihre Originalbilder zum Üben. So gewinnen wir Effizienz und behalten zugleich die Menschen, die Bilder lesen können, und die letzte Korrekturschleuse.",
+   "Ich würde den Einsatz eines Blackbox-Modells in der Diagnostik ablehnen und es nur bei unterstützenden Aufgaben wie Erinnerungen zur Nachsorge und strukturierter Archivierung belassen. Die medizinische Verantwortungskette muss bis zu einer Person zurückverfolgbar werden; wenn eine Maschine das Urteil fällt und ich nur unter ihrem Ergebnis unterschreibe, stehe ich am Tag des Schadens wieder vor Gericht.",
+   "Wenn Enthaltung möglich ist, enthalte ich mich; die Frage ist so gestellt, als wolle sie mir eine Haltung aufdrängen."
+  ]
+ },
+ {
+  "id": 706,
+  "scene": "In deinem kleinen Team wurde eine automatische Schichtplan-KI eingeführt; aufgrund historischer Daten weist sie ledigen Beschäftigten mehr Nachtschichten zu, mit dem Grund: „Sie haben keine familiären Verpflichtungen“. Ein Kollege beschwert sich, der Algorithmus diskriminiere auf Umwegen. Als Vorgesetzter, wie willst du zwischen Effizienz und Gerechtigkeit ausgleichen? Wenn Effizienz und Gerechtigkeit aneinandergeraten, wie willst du das Brett wieder glatt streichen?",
+  "opts": [
+   "Der Algorithmus optimiert die Effizienz, ledige Kollegen sind tatsächlich flexibler; ich nutze Technik, um Verwaltungskosten zu senken. Solange die Gesamtstunden fair sind und Zulagen stimmen, ist die Konzentration von Nachtschichten keine Benachteiligung.",
+   "Ich würde diese Einstellung sofort stoppen: Schichtpläne nach Familienstand sind Diskriminierung; daraus muss eine menschliche Regel mit gleichmäßiger Rotation und selbst gemeldeten Präferenzen werden. Effizienz darf nicht über die Würde des Menschen gestellt werden.",
+   "Ich würde das ganze Team über die Grundsätze der Schichtplanung diskutieren lassen und sie in einer Teamvereinbarung festschreiben; eine gemeinsam vereinbarte Regel bindet die KI, statt blind dem System zu folgen, und Überstundenzulagen legt die Gruppe selbst fest.",
+   "Ich habe keine Lust, das System zu ändern; wer etwas dagegen hat, kommt privat zu mir, und wir lösen es von Fall zu Fall – das ist weniger Aufwand, als den Algorithmus zu stürzen und jeden Tag über Schichtregeln zu tagen.",
+   "Ich schwanken immer wieder; keine der beiden Richtungen erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 707,
+  "scene": "Die örtliche Bibliothek will die Hälfte der bedienten Ausleihtresen abschaffen und durch Gesichtserkennungsautomaten und eine KI-Führung ersetzen. Ältere Leser beschweren sich, sie könnten es nicht bedienen und fühlten sich vertrieben. Die Leiterin sagt, das sei die unvermeidliche Folge von Kostensenkung und Effizienzsteigerung. Was hältst du davon, menschliche Dienstleistungen durch Maschinen zu ersetzen? Wer kümmert sich nach dem Ersatz durch Maschinen um die Leser, die vor der Tür bleiben? Willst du dich um die kümmern, die du draußen siehst?",
+  "opts": [
+   "Ich bin dafür; öffentliche Dienstleistungen müssen mit der Digitalisierung Schritt halten, und das eingesparte Personal kann in anspruchsvollere Inhaltsarbeit fließen. Überholte Abläufe gehören abgeschafft; die Gesellschaft lässt sich nicht aus Nostalgie bremsen.",
+   "Ich bin dagegen; Technik darf niemanden vor die Tür setzen. Bibliotheken müssen einen manuellen Schalter behalten; die digitale Spaltung ist kein Grund, Schwächere abzuschreiben. Auch ältere Menschen haben das Recht, die Bibliothek zu betreten und zu lesen.",
+   "Intelligente Automatisierung ist möglich, aber es müssen genügend menschliche Stellen bleiben und Freiwillige ältere Menschen anleiten; Nachbarschaftshilfe überbrückt die Zugangshürde. Das eingesparte Geld darf nicht zu Tränen älterer Menschen werden.",
+   "Ich leihe Bücher ohnehin schon per Handy; wenn Ältere nicht mithalten, ist das ihre Sache. Gesellschaftlicher Fortschritt lässt immer jemanden zurück; wegen weniger Ungewohnter kann man die ganze Bibliothek nicht von einer Modernisierung abhalten.",
+   "Das hängt von Details ab, die das Szenario nicht nennt; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 708,
+  "scene": "Das von dir entwickelte Produkt soll an ein großes Modell angeschlossen werden, das automatisch „Wasserarmee“-Inhalte mit gefälschten Nutzerbewertungen erzeugt, um gute Bewertungen aufzublähen. Der Chef sagt, alle Wettbewerber machten das, und wer nicht nachziehe, verliere. Nimmst du den Auftrag an, und überzeugst du dich mit „Alle machen es“? Wenn „alle machen es“ auf deine Grenze trifft: Nimmst du den Auftrag an? Wie kommst du an deinem Gewissen vorbei?",
+  "opts": [
+   "Ich nehme es an; im Wettbewerb zählt das Ergebnis. Wenn alle Konkurrenten KI nutzen, um Zahlen aufzublähen, verliere ich, wenn ich es nicht tue. Technik ist an sich weder gut noch böse; die Hand, die sie führt, entscheidet, nicht das Werkzeug.",
+   "Ich lehne es ab; mit Algorithmen Bewertungen zu fälschen und Verbraucher irrezuführen ist Betrug. Ich würde lieber den Job verlieren, als eine so schädliche Funktion zu schreiben; wem heute geholfen wird, eine Bewertung aufzublähen, dem kann morgen selbst betrogen werden.",
+   "Wir sollten eine Branchenvereinbarung und Regulierung vorantreiben, die KI-generierte falsche Bewertungen verbietet; mit Regeln vertreibt man die schlechten Anbieter vom Markt, statt dass einzelne alles allein tragen, und seriöse Firmen haben ebenfalls eine Chance.",
+   "Es ist mir egal, ob ich es annehme; ich arbeite nach Vertrag und Gehalt und überlasse ethische Fragen dem Chef und den Gesetzgebern. Ich bin bloß ein Zahnrad, das eine Schraube dreht.",
+   "Das betrifft mich nicht; die Beteiligten mögen es selbst klären."
+  ]
+ },
+ {
+  "id": 709,
+  "scene": "In der Schule wurde KI-Bewertung von Aufsätzen eingeführt; die Lehrer sagen, in Sekunden gebe sie Punkte und Verbesserungsvorschläge, die Schüler aber sagen: „Die Maschine versteht mein aufrichtiges Wort nicht.“ Auf der Elternversammlung stehen sich zwei Positionen gegenüber: Soll ein Algorithmus die Texte von Kindern bewerten? Als Elternteil, für welche Seite entscheidest du dich? Zwischen der Punktzahl der Maschine und der Aufrichtigkeit des Kindes: Auf welcher Seite stehst du als Elternteil? Und könnte deine Art, Partei zu ergreifen, dem Kind am Ende eher schaden?",
+  "opts": [
+   "Ich begrüße es; die KI-Bewertung ist effizient und gibt schnelles Feedback, sodass Lehrkräfte sich schwierigeren erzieherischen Aufgaben widmen können. Das ist gut, und sich wiederholende Arbeit an Maschinen abzugeben ist an sich Fortschritt.",
+   "Ich bin dagegen; in Texten stecken Gefühl und eigene Gedanken, und die Bewertung durch Maschinen verengt die Maßstäbe. Das Ausdrucksrecht des Kindes darf nicht an einen Algorithmus abgegeben werden; hinter einer Punktzahl sollte die Wärme eines Menschen stehen.",
+   "Es kann unterstützen, aber die endgültige Punktzahl muss von der Lehrkraft festgelegt werden; die KI gibt nur eine Empfehlung, und die Nutzung sollte die Klasse gemeinsam vereinbaren. Die Maschine darf nicht stillschweigend zur eigentlichen Korrektorin werden.",
+   "Ich lasse mein Kind sich früh an das Werkzeug gewöhnen; künftig arbeitet es ohnehin mit KI, und frühe Gewöhnung ist nützlicher als Widerstand. Wer Neuem ablehnend gegenübersteht, benachteiligt später nur sich selbst.",
+   "Wenn Enthaltung möglich ist, enthalte ich mich; die Frage ist so gestellt, als wolle sie mir eine Haltung aufdrängen."
+  ]
+ },
+ {
+  "id": 710,
+  "scene": "Die Stadt hat eine „Algorithmus-Registrierung“ eröffnet und verlangt von Plattformen für Lieferdienste, Fahrtenvermittlung und andere Dienste, die Auftragszuweisungslogik offenzulegen, um Preistreiberei gegenüber Stammkunden zu verhindern. Manche Unternehmen beklagen, Geschäftsgeheimnisse seien gefährdet. Als jemand, der täglich den Plattformen ausgeliefert ist, unterstützt du die verpflichtende Offenlegung? Zwischen den Geheimnissen der Plattform und deinem Geldbeutel – auf welcher Seite stehst du? Und lassen sich deine letzten Reste Privatsphäre überhaupt noch verteidigen?",
+  "opts": [
+   "Ich bin dafür; Algorithmen beeinflussen die Preise und Chancen von Millionen, die Öffentlichkeit hat ein Recht auf die Regeln, und Transparenz ist besser als willkürliches Verhalten in einer Blackbox. Geheimnisse dürfen kein Schutzschild dafür sein, Nutzer zu melken.",
+   "Ich bin dagegen; Zuweisungsmodelle sind das Kernvermögen eines Unternehmens, verpflichtende Offenlegung vertreibt Innovation. Die Aufsicht kann Stichproben statt vollständiger Transparenz nutzen; das Rezept an Wettbewerber zu geben, ist zu ungünstig.",
+   "Ein Kompromiss: Nur die verbindlichen Regeln gegen Preiserhöhungen für Stammkunden und einen Beschwerdeweg veröffentlichen, technische Kerndetails der geschlossenen Aufsichtsprüfung überlassen. So bekommt man eine Erklärung für die Nutzer und schützt gleichzeitig das Geschäft des Unternehmens.",
+   "Es ist mir egal, ob es offengelegt wird; die Gutscheine der Plattform nehme ich trotzdem an, und ob die Regeln undurchsichtig sind, hat mit meinem täglichen Sparen nichts zu tun. Wird es wirklich teuer, wechsle ich einfach.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 822,
+  "scene": "Ein mittelständisches Unternehmen setzt ein Bewertungsmodell für kurze aufgezeichnete Vorstellungsgespräche ein und reiht Bewerbende, bevor irgendein Mensch eine Akte gelesen hat. Eine Interessenvertretung für Bewerbende hat eine Stichprobenprüfung erhalten, nach der das Modell systematisch Menschen mit regionalem Akzent und solche mit beruflichen Unterbrechungen wegen Care-Arbeit niedriger bewertet. Das Unternehmen antwortet, das Modell habe die Einstellungsdauer in unterbesetzten Werken erheblich verkürzt, und verweist auf interne Zahlen, wonach die von ihm hoch gereihten Bewerber im Durchschnitt länger blieben. Du berätst die Aufsichtsbehörde, die Regeln für diese Art von Systemen entwirft.",
+  "opts": [
+   "Ich würde den Einsatz unerklärlicher Rankings bei Personalentscheidungen verbieten; wenn ein System nicht sagen kann, welche Faktoren zu einer Ablehnung geführt haben, hat die abgelehnte Person nicht einmal einen Ansatzpunkt, um eine Überprüfung zu verlangen.",
+   "Ich würde jährliche unabhängige Bias-Prüfungen mit Aufbewahrung der Unterlagen verlangen und den Einsatz weiterhin erlauben; ein pauschales Verbot schiebt die Auswahl zurück in informelle Netzwerke, die eine externe Stelle viel schwerer prüfen kann.",
+   "Ich würde Offenlegung statt Vorabprüfung vorschreiben: Jede Bewerbende und jeder Bewerber wird darüber informiert, dass ein Modell beteiligt war, die berücksichtigten Faktoren werden veröffentlicht, und es gibt einen menschlichen Überprüfungsweg mit klar genannter Frist.",
+   "Ich würde es dem Marktdruck überlassen; Arbeitgeber, die um knappes Personal konkurrieren, haben Grund, Werkzeuge abzulehnen, die qualifizierte Menschen aussortieren, während verpflichtende Prüfungen oft zu Papierkram werden, der nur festhält, was der Anbieter messen wollte.",
+   "Ich fühle mich davon nicht betroffen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 846,
+  "scene": "Eine städtische Verkehrsbehörde will Fahrkarten, Standortdaten von Mobiltelefonen und Kamerabilder in einer einzigen Betriebsplattform zusammenführen, um Überfüllung vorherzusagen und Fahrkartenbetrug zu erkennen. Ihr Datenschutzbüro berichtet, dass diese Verknüpfung es Mitarbeitenden erlaube, die Bewegungen einer Person über Monate nachzuvollziehen, und dass die Kameras ursprünglich für Sicherheit, nicht für Strafverfolgung installiert wurden. Zur Wahl stehen: die Plattform betreiben, aber Kennungen nach 24 Stunden löschen; nur auf Basis aggregierter Zahlen ohne Individualdatensätze betreiben; vollständig betreiben, aber zahlenden Fahrgästen einen Austritt ermöglichen; oder die Plattform aufgeben und stattdessen Personal an den Schranken einsetzen.",
+  "opts": [
+   "Ich würde die Plattform betreiben und Kennungen nach 24 Stunden löschen; die Vorhersage von Überfüllung braucht einen Tag Bewegungsdaten, und genau das erfordert der Zweck.",
+   "Ich würde sie nur auf aggregierter Zahlenbasis ohne Individualdatensätze betreiben; die Möglichkeit, die Bewegungen einer Person über Monate nachzuvollziehen, ist eine Fähigkeit – und Fähigkeiten werden genutzt.",
+   "Ich würde sie vollständig betreiben, aber gegen einen höheren Fahrpreis einen Austritt anbieten; der Preisunterschied zeigt dann, was die Daten der Behörde wert sind, und Fahrgäste können diese Zahl sehen.",
+   "Ich würde die Plattform aufgeben und Personal an den Schranken einsetzen; Fahrkartenbetrug ist ein Verlust, den die Behörde beziffern kann, Bewegungsverläufe über Monate sind etwas, das sie nicht zurückgeben kann.",
+   "Ich schwanken immer wieder; keine der beiden Richtungen erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 913,
+  "scene": "Der Kundenservice deiner Firma soll vollständig auf KI-Antworten umgestellt werden; das würde den Großteil der Personalkosten einsparen, aber ältere Kunden sagen oft, sie verstünden die Maschine nicht und kämen in einer Schleife nicht weiter.",
+  "opts": [
+   "Ich bin für die Einführung von KI; die Effizienz liegt auf der Hand, aber für Ältere, die damit nicht zurechtkommen, muss ein menschlicher Kanal bleiben.",
+   "Ich bin gegen die vollständige Umstellung; das Erleben der Kunden ist die untere Grenze, und die Ersparnis darf nicht darin bestehen, ältere Menschen sitzen zu lassen.",
+   "Ich befürworte, dass KI Routinesachen bearbeitet und Menschen Kompliziertes übernehmen, mit einem „Ein-Klick-zum-Menschen“; die Verteilung nach Schwierigkeitsgrad ist am sichersten.",
+   "Ich würde zuerst den eigenen älteren Angehörigen den Knopf für die Übergabe an einen Menschen zeigen; die technische Welle lässt sich nicht aufhalten, also schütze ich zuerst die meinen.",
+   "Ehrlich gesagt vertreten diese Aussagen nicht meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 914,
+  "scene": "Dein gewohntes Schreibwerkzeug fügt standardmäßig KI-generierte Inhalte als „Vorschlag“ in Entwürfe ein; du befürchtest, nicht mehr zu unterscheiden, welcher Satz von dir stammt.",
+  "opts": [
+   "Ich schalte die automatische Einfügung aus und nutze es nur, wenn ich aktiv auf „Hilf mir schreiben“ klicke; die Urheberschaft muss in meiner Hand bleiben.",
+   "Ich finde die Hinweise gut; wenn ich nicht weiterweiß, sparen sie Zeit, und am Ende lege ich selbst die endgültige Fassung fest.",
+   "Ich verlange, dass das Werkzeug KI-Inhalte farbig markiert und mit einem Klick vollständig entfernen lässt; Transparenz ist besser als heimliches Einschmuggeln.",
+   "Ich würde mit Kollegen beim Anbieter Feedback einreichen und vorschlagen: standardmäßig aus, ausdrücklich einschalten – die Wahl zurück an die Schreibenden.",
+   "Ehrlich gesagt vertreten diese Aussagen nicht meine Position; ich würde die Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 955,
+  "scene": "Dein Krankenhaus plant ein KI-Triagesystem; die Ersteinschätzung ist etwas genauer als die der diensthabenden Ärzte, aber das System ist eine Blackbox. Wenn es irrt, müssen die Ärzte zusätzliche Zeit für die Nachprüfung aufwenden und tragen die Verantwortung für die Unterschrift.",
+  "opts": [
+   "Ich begrüße die Einführung; eine höhere Gesamtgenauigkeit bedeutet weniger Fehlbeurteilungen, und die Blackbox ist kein Einwand.",
+   "Ich verlange eine erklärbare Version oder zunächst einen Schattenbetrieb; wenn die Verantwortung auf meiner Unterschrift liegt, muss ich verstehen können, warum das System so entscheidet.",
+   "Ich schlage vor, Mensch und KI ein Jahr lang parallel laufen zu lassen und anhand echter Fälle abzugleichen, bevor entschieden wird, wer führt.",
+   "Ich befürchte, dass das Krankenhaus die Gelegenheit nutzt, Arztstellen abzubauen, und verlange im Vertrag, dass KI nur unterstützt und niemals ersetzt.",
+   "Wer unterschreibt, sorgt sich; ich nutze das System, wenn es gut funktioniert, und greife sonst wieder auf die alte Weise zurück.",
+   "Es ist mir tatsächlich gleichgültig; die Sache hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 988,
+  "scene": "Du arbeitest in einem Designstudio mit zwanzig Personen. Seit der Einführung generativer Tools verlangen Kunden: „Erst zehn Versionen mit KI, dann eine weiterentwickeln.“ Die Kreativdirektorin will das Angebot um dreißig Prozent senken, um Aufträge zu halten, und sagt, Wettbewerber machten es schon. Mehrere Kolleginnen und Kollegen befürchten, dass das die Preise in der ganzen Branche nach unten zieht, und dass Kundendaten in das Modell eingespeist werden.",
+  "opts": [
+   "Ich befürworte Preissenkungen, um Aufträge zu halten; die Werkzeuge beschleunigen Entwürfe, und zum alten Preis gehen Kunden woanders hin. Zuerst den Auftrag sichern. Kunden betrachten die zehn Versionen längst als kostenlose Muster; ohne Preissenkung fragen sie zwei andere Studios an.",
+   "Ich befürworte, den Preis zu halten, aber im Vertrag Urheberschaft und Nutzungsumfang der KI-Entwürfe festzuschreiben, damit es später keine Unklarheiten gibt. Letzten Monat hat ein Kunde einen KI-Entwurf für Verpackungen drucken lassen, und unser Vertrag enthielt nichts zu Rechten.",
+   "Ich würde mit anderen Studios eine Mindestpreisempfehlung erarbeiten, damit wir einander nicht weiter unterbieten und die Gewinnspanne der Branche aufzehren. Nach dreißig Prozent Preisnachlass lassen sich zwanzig Gehälter nicht mehr zahlen; zuerst den Preis halten, dann über anderes reden.",
+   "Ich würde KI-Entwürfe als kostenlose erste Entwürfe behandeln und die Weiterentwicklung separat berechnen, damit der Preis dem tatsächlichen Aufwand folgt. Kunden sehen zehn Bilder; die zwanzig Änderungen in der Ausarbeitung sind der Ort, wo die Stunden wirklich hingehen.",
+   "Ich befürchte, dass Kundendaten in das Modelltraining gelangen, und würde das Studio bitten, eine lokal betriebene Version zu nutzen und Datenrückübertragungen abzuschalten. In den Markenhandbüchern der Kunden steht Weitergabeverbot, und letzten Monat hat jemand versehentlich die Standard-Cloud-Version hochgeladen.",
+   "Das betrifft mich nicht; die Beteiligten mögen es selbst klären."
+  ]
+ },
+ {
+  "id": 1006,
+  "scene": "Das Verkehrsleitungszentrum deiner Stadt wird noch von Menschen bedient, die Ampeln manuell steuern. Ein Anbieter bietet ein KI-System an, das die durchschnittliche Pendelzeit um 18 Prozent verkürzen soll, indem es Staus vorhersagt und die Ampeln entsprechend steuert; das System ist jedoch eine Blackbox, und der Anbieter verweigert die Offenlegung des Quellcodes. Es gibt auch eine Open-Source-Alternative mit etwas geringerer Vorhersagegenauigkeit, deren Code aber Zeile für Zeile geprüft werden kann. Der Stadtrat muss im Budgetrahmen eine der beiden wählen; beide Systeme haben einen manuellen Notfall-Übernahme-Schalter.",
+  "opts": [
+   "Ich würde das System des Anbieters wählen und die 18 Prozent nehmen. Staus kosten die Stadt jeden Tag Geld und verursachen Emissionen; der manuelle Übernahme-Schalter plus eine im Vertrag verankerte Haftungsklausel decken die wichtigsten Ausfälle ab. Ein Straßennetz existiert, damit man hindurchkommt.",
+   "Ich würde die Open-Source-Lösung wählen. Wenn ein öffentliches Straßennetz von Code gesteuert wird, den niemand einsehen darf, können Bürger nicht nachfragen, warum die Straße vor ihrer Haustür niedriger priorisiert wurde; ein etwas geringerer Nutzen ist ein akzeptabler Preis für ein System, das die Stadt wirklich beherrschen und überprüfen kann.",
+   "Ich würde nur unterzeichnen, wenn die Stadt alle Daten besitzt, die manuelle Übernahme behält und vertraglich ein Prüfrecht über die Entscheidungen des Modells erhält. Der Code des Anbieters darf geschlossen bleiben, solange die Ergebnisse unabhängig überprüft werden können.",
+   "Ich würde bei der manuellen Steuerung bleiben. Verkehrssteuerung ist eine öffentliche Aufgabe; je tiefer die Automatisierung, desto schwerer ist die Verantwortung im Fehlerfall zuzuordnen. Und die 18 Prozent stammen vom Verkäufer, nicht von den Straßen dieser Stadt.",
+   "Ich schwanken immer wieder; keine der beiden Richtungen erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 1032,
+  "scene": "Seit die Verwaltungshotline deiner Stadt auf einen KI-Assistenten umgestellt wurde, hat sich das tägliche Fallaufkommen verdoppelt, aber Beschwerden älterer Nutzer häufen sich: Dialekte werden nicht erkannt, Unterlagenlisten sind unverständlich, und die Warteschlange für die Übergabe an einen Menschen beträgt vierzig Minuten. Die Budgetanhörung der Hotline steht bevor.",
+  "opts": [
+   "Ich würde zusätzliches Trainingsbudget für die KI bewilligen; Dialekt- und Listenprobleme sind Fragen der Datenmenge. Zurück zu Menschen hieße, die verdoppelte Effizienz wieder abzugeben; die Vermittlung, die ältere Menschen brauchen, brauchen jüngere auch.",
+   "Ich würde den menschlichen Schalter zum Standard machen und die KI nur für Vorab-Einschätzung und Formularvorbefüllung nutzen. Wer eine öffentliche Hotline anruft, muss nicht zuerst ein Gespräch mit einer Maschine führen, bevor ein Mensch dran ist – am wenigsten die, die dieser Stadt seit Jahrzehnten Steuern zahlen.",
+   "Ich würde ein Gesetz vorantreiben: Bei jeder Behördenleistung muss dauerhaft ein persönlicher, menschlicher Kanal erhalten bleiben; KI darf nur ergänzend hinzukommen. Durchsatz ist ein Kennwert der Plattform, keine Pflicht der Bürger.",
+   "Ich würde das Budget in Schulungen zur digitalen Unterstützung für Ältere in den Stadtteilen umlenken, Freiwillige bringen Senioren den Umgang mit der KI-Hotline bei. Die Hürde der Maschine verschwindet mit Übung; was Bürger aussperrt, ist selten die Technik, sondern dass es niemanden gibt, der es zeigt.",
+   "Ich fühle mich davon nicht betroffen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1062,
+  "scene": "Generative-KI-Unternehmen in deinem Land werden von 20.000 Autorinnen, Autoren und Illustratoren verklagt: Die Modelle wurden ohne Lizenz mit ihren Werken trainiert. Die Gerichte haben die Gesetzgebung um eine Stellungnahme gebeten; vier Wege liegen auf dem Tisch.",
+  "opts": [
+   "Ich würde eine vorherige Lizenzierung und Tantiemen verlangen. Das Trainingskorpus ist aus der Arbeit von Millionen aufgeschichtet; ein Modell, das Milliarden wert ist und den Urhebern keinen Cent zahlt, ist keine Innovation, sondern Umschichtung.",
+   "Ich würde die Schranken für angemessene Nutzung bestätigen. Lernen darf für Maschinen und Menschen nicht nach doppelten Maßstäben laufen: Ein Mensch studiert die Meister ohne Tantiemen, eine Maschine, die öffentliche Werke studiert, sollte ebenfalls nichts zahlen.",
+   "Ich würde die Offenlegung der Trainingsdatenquellen vorschreiben und Eigentumsstreitigkeiten im Einzelfall vor Gericht klären. Erst Licht hineinlassen; wem was und wie viel gehört, kann jede einzelne Datensache vor Gericht selbst vorbringen.",
+   "Ich würde gesetzlich die kollektive Verhandlung zwischen Urheberverbänden und Plattformen über Lizenzsätze unterstützen. 20.000 einzelne Urheber können gegen eine Modellfirma nicht bestehen; 20.000 Urheber zusammen sind ein Verhandlungstisch.",
+   "Ich fühle mich davon nicht betroffen; jedes Ergebnis wäre für mich in Ordnung."
+  ]
+ },
+ {
+  "id": 1085,
+  "scene": "Eine städtische Wohnungsbehörde will ein KI-Triagesystem einsetzen, das Wartungsanfragen liest und Reparaturtrupps nach vorhergesagter Dringlichkeit einteilt, was eine Verkürzung der Reaktionszeiten um ein Drittel verspricht. Mieterschutzorganisationen weisen darauf hin, dass die Trainingsdaten aus zehn Jahren Dispositionsprotokollen stammen, in denen wohlhabende Stadtteile häufiger meldeten und schneller bedient wurden, und der Anbieter verweigert die Offenlegung der Gewichte wegen Geschäftsgeheimnissen. Der Stadtrat muss über Annahme, Annahme mit verpflichtender veröffentlichter Prüfung oder Ablehnung zugunsten zusätzlicher menschlicher Disponenten abstimmen.",
+  "opts": [
+   "Ich würde nur mit einer verpflichtenden veröffentlichten Prüfung zustimmen: jährliche Tests der Reaktionszeit-Unterschiede nach Stadtteil, und bei wachsenden Abweichungen wird das Modell ausgetauscht. Geschwindigkeit befreit Mieter früher von Schimmel und Kälte, und die Prüfungsklausel macht die Ausrede „Geschäftsgeheimnis“ zu etwas, das der Anbieter entweder akzeptiert oder verlässt.",
+   "Ich würde es ablehnen und stattdessen Disponenten einstellen. Ein Modell, das mit zehn Jahren ungleicher Versorgung trainiert wurde, lernt genau diese Ungleichheit; ein Disponent, der eine weinende Mieterin am Telefon hört, liest Dinge, die kein Protokoll festhält. Dieser scheinbar günstige Weg verkauft eine Rechenschaft, die die Stadt später nicht zurückkaufen kann.",
+   "Ich würde verlangen, dass der Anbieter die Gewichte unter Geheimhaltungsvereinbarung den Ingenieurinnen und Ingenieuren der Behörde öffnet, und dann zustimmen, mit quartalsweiser Veröffentlichung der Ergebnisse. Die Prüfer sehen alles Wesentliche, das Geschäftsgeheimnis bleibt geschützt, und die Mieter erhalten zugleich Geschwindigkeit und schriftliche Kontrolle.",
+   "Ich würde das System ein Jahr lang in drei Stadtteilen parallel zu menschlich disponierten Vergleichsgebieten laufen lassen und beide Datensätze veröffentlichen. Sobald die Reparaturtrupps den neuen Rhythmus kennen, ist die Einführung eine Einbahnstraße; zwölf Monate Vergleichsbelege sind ein angemessener Preis, bevor man die Warteschlange aller Mieter darauf setzt.",
+   "Ich habe dazu keine feste Haltung; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 1125,
+  "scene": "Das Gesundheitsministerium schlägt ein einziges nationales Archiv diagnostischer Bilder vor: Jede Aufnahme in einem öffentlichen Krankenhaus muss innerhalb von 48 Stunden hochgeladen und mit einer eindeutigen Patientenkennung versehen werden, um KI-Befundwerkzeuge zu trainieren und zu prüfen. Die Verantwortlichen sagen, kein inländischer Anbieter könne mit den Daten eines einzelnen Krankenhauses ein zuverlässiges Modell bauen, und ein gemeinsames Archiv erlaube einer Kreisklinik, die Genauigkeit eines Lehrkrankenhauses zu nutzen. Berufsverbände der Radiologen und Patientinnenorganisationen erheben zwei Einwände: Das Archiv werde selbst zum Angriffsziel, und die Patienten seien nie gefragt worden – die Formulare bei der Aufnahme deckten die Behandlung ab, nicht das Training eines kommerziellen Produkts. Die Krankenhäuser wiederum sagen, ein echtes Opt-out würde genau die unbrauchbarsten Aufnahmen übrig lassen.",
+  "opts": [
+   "Ich würde das Archiv aufbauen, mit der Upload-Pflicht als Bedingung für öffentliche Förderung. Ein Modell, das nur auf den Geräten eines Krankenhauses trainiert wurde, funktioniert anderswo nicht gut, und die Patienten, die am meisten profitieren würden, sitzen gerade in Kreisen, die nie genug eigene Aufnahmen zusammenbekommen.",
+   "Ich würde für jede Aufnahme eine ausdrückliche Einwilligung verlangen, die beim Wechsel des Krankenhauses erneuert wird. Das Formular auf dem Weg in den OP darf nicht als Zustimmung gelesen werden, ein Produkt zu trainieren, das ein Anbieter später verkauft; wie groß das Archiv auch sein mag, es ist kein Grund, diese Frage zu überspringen.",
+   "Ich würde das Archiv befürworten, aber die Kennungen bereits im Krankenhaus entfernen und den Opt-out persönlich am Schalter anbieten statt ihn in die Aufnahmeunterlagen zu verstecken. So behält das Modell seine Größe, und der Patient behält einen Schalter.",
+   "Ich würde das Archiv auf Prüfzwecke beschränken: Die Befunde eines Krankenhauses mit der nationalen Verteilung vergleichen; Trainingszugriffe einzeln genehmigen und Bilder ausdrücklich widersprechender Patienten ausschließen.",
+   "Es ist mir tatsächlich gleichgültig; die Sache hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 1152,
+  "scene": "Nach einer Welle von Betrügereien mit Stimmenklonierung, durch die mehrere Rentner ihr Erspartes verloren, schlägt die Regierung ein nationales Register für Inhaltsauthentizität vor: Jedes KI-generierte Bild, Video oder Audio muss ein bei einer Zentralstelle registriertes Wasserzeichen tragen, und die Öffentlichkeit kann das Register abfragen, um die Herkunft einer Datei zu prüfen. Datenschutzorganisationen widersprechen: Das Register werde zu einer durchsuchbaren Kartei – wer wann was erschaffen hat, liege offen –, und plädieren für Open-Source-Erkennungstools plus kryptografische Signaturen, die ausschließlich lokal auf dem Gerät entstehen und keine zentrale Datenbank berühren. Nachrichtenorganisationen sagen, sie bräuchten eine belastbare Antwort, auf die sie sich berufen können, nicht ein Dutzend einander widersprechender Detektoren.",
+  "opts": [
+   "Ich würde das Zentralregister unterstützen. Solche Betrügereien entwickeln sich schneller als jedes von Freiwilligen gepflegte Werkzeug, und eine autorisierte Stelle, die alle abfragen können, gibt Gerichten, Nachrichtenredaktionen und Banken dieselbe Antwort; die Datenschutzkosten sind real, aber beherrschbar, wenn das Register nur Hashwerte und keine Originaldateien speichert.",
+   "Ich würde die zentrale Datenbank ablehnen. Sobald jedes Erstellungsereignis registriert und abfragbar ist, besteht die Infrastruktur, um jedermanns Lese-, Seh- und Posting-Gewohnheiten zu verfolgen – unabhängig davon, wer heute verspricht, sie ordnungsgemäß zu nutzen; Signaturen auf Geräte-Ebene liefern dieselbe Echtheitsgarantie, ohne diese Kartei überhaupt anzulegen.",
+   "Ich würde den Anwendungsbereich eng fassen: kein allgemeines Register, aber politische Werbung und Wahlkampfmaterialien müssen das Wasserzeichensystem nutzen, denn eine Identitätstäuschung bei Wahlen verursacht Schaden, den man danach nicht mehr wiedergutmachen kann. Normale Kreative nutzen weiterhin offene Werkzeugketten; nach zwei Jahren Beobachtungsdaten entscheidet man, ob der Kreis erweitert wird.",
+   "Ich würde zunächst einen öffentlichen Wettbewerb statt einer Anordnung finanzieren: öffentliche Mittel für mehrere voneinander unabhängige Open-Source-Detektoren, keiner vorgeschrieben, und Nachrichtenredaktionen, Banken und Plattformen können im Wettbewerb den genauesten übernehmen. Standards, die in offener Konkurrenz gewinnen, sind meist robuster als solche, die per Dekret eingesetzt werden.",
+   "Ich schwanken immer wieder; keine der beiden Richtungen erscheint mir wirklich richtig."
+  ]
+ },
+ {
+  "id": 1192,
+  "scene": "Die Bildungsbehörde eines entlegenen Kreises hat mit einem Sonderetat die Nachhilfe an zwölf Dorfschulen durch ein KI-Lernsystem ersetzt: pro Schüler ein Tablet, das System stellt Aufgaben nach den Antworten zusammen, und die Lehrerseite zeigt die Fehlerquote jeder Aufgabe. Nach einem Semester ist der Durchschnitt in der Mathe-Prüfung um elf Punkte gestiegen, und die Lehrkräfte sagen, ihre Vorbereitungszeit habe sich halbiert. Ein Fachberater hat jedoch in Unterrichtsnotizen vermerkt: Bei schwierigen Aufgaben ist die erste Reaktion der Schüler, auf „Hinweis“ zu tippen; kaum jemand hebt noch die Hand, um die Banknachbarin oder den Banknachbarn zu fragen; in einer sechsten Klasse ist die Zahl der Fragen von über vierzig pro Woche auf sieben gesunken.",
+  "opts": [
+   "Ich würde den Einsatz ausweiten. In diesem Kreis unterrichtete früher eine Lehrkraft Mathematik für drei Jahrgänge gleichzeitig, und Nachhilfe bedeutete in der Praxis, am Pult Hefte zu korrigieren; das System lässt wenigstens jeden Schüler an seinen eigenen Fehlern weiterarbeiten, und die elf Punkte kamen nicht durch Zufall.",
+   "Ich würde das System behalten, aber täglich eine gerätefreie Diskussionsstunde vorschreiben, in der die Schüler ihren Lösungsweg selbst laut erklären. Die Punktsteigerung zeigt, dass das System Antworten lehrt; das Fragen an den Nachbarn ist etwas, das seine Struktur von sich aus nicht lehrt.",
+   "Ich würde das System zurückgeben und das Geld in drei zusätzliche Lehrkräfte sowie fachlichen Austausch zwischen Schulen investieren. Elf Punkte mehr und sieben Fragen pro Woche sind zwei Lesarten derselben Sache: Die Kinder lernen, die Maschine zufriedenzustellen, nicht auszusprechen, was sie nicht verstehen.",
+   "Ich würde weitermachen, aber verlangen, dass der Kreis die örtliche Kontrolle über Modell und Daten erhält: Aufgabenspeicher und Fehlerdaten auf den Servern der Kreisverwaltung, Änderungen am Modell nur mit Zustimmung der Fachgruppe, und einmal jährlich eine veröffentlichte Wirkungsevaluation. Das Werkzeug darf geliehen werden, aber eine Dorfschule darf nicht an einen unsichtbaren Anbieter abgeben, was gelehrt wird.",
+   "Es ist mir tatsächlich gleichgültig; die Sache hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 1223,
+  "scene": "Ein Forschungslabor hat ein Sprachmodell fertiggestellt, dessen Gewichte auf eine hochwertige Consumer-Grafikkarte passen. Das Sicherheitsteam schätzt, dass das Entfernen der Ablehnungsmechanismen mit öffentlichen Werkzeugen etwa vierzig GPU-Stunden dauert, und empfiehlt deshalb, nur eine Schnittstelle zu veröffentlichen. Ein Gesetzentwurf verlangt, dass für Modelle oberhalb einer Rechenleistungsschwelle eine Lizenz zur Veröffentlichung der Gewichte nötig ist, die die Aufsicht verweigern kann. Vertreter der Open-Source-Bewegung argumentieren, dieselben Gewichte erlaubten Kliniken und Hochschulen in den Regionen, Werkzeuge zu betreiben, die sie sich sonst nie mieten könnten.",
+  "opts": [
+   "Ich würde die Gewichte veröffentlichen. Eine Lizenzschleuse gießt im Namen der Sicherheit einen Burggraben um drei etablierte Firmen: Die Feinabstimmung zur Entfernung der Ablehnung ist bei kleineren Modellen bereits vorgeführt, das zusätzliche Risiko dieser Veröffentlichung ist also begrenzt, der zusätzliche Zugang dafür groß.",
+   "Ich würde nur die Schnittstelle veröffentlichen und das Lizenzsystem unterstützen. Vierzig GPU-Stunden bedeuten: eine Person, eine gemietete Karte, zwei Tage. Fähigkeiten, die mit einer ungeprüften Gewichtsdatei hinausgehen, lassen sich nicht zurückrufen, und eine Aufsicht, die „Nein“ sagen kann, ist die letzte Stelle, an der ein Zurückrufen noch möglich ist.",
+   "Ich würde die Gewichte mit einer Lizenz veröffentlichen, die Pflichten enthält: Nachnutzer müssen Feinabstimmungen registrieren und Missbrauch innerhalb von sieben Tagen melden, und das Labor finanziert eine unabhängige Prüfung der zehn meistgeladenen Ableitungen. Die Gegner der Veröffentlichung gewinnen ihr Argument aus dem Fehlen von Verantwortlichkeit; Pflichten schließen genau diese Lücke.",
+   "Ich würde die Gewichte im Inland behalten: Veröffentlichung nur an hier registrierte Hochschulen und Unternehmen, Zugang aus dem Ausland nur über die Schnittstelle. Der Vorsprung bei Rechenleistung ist ein nationales Vermögen, und eine Sicherheitserzählung, die am Ende „wer am schnellsten lädt, bekommt es“ bedeutet, ist in der Sache ein Argument für das Verschenken.",
+   "Das hängt von Details ab, die das Szenario nicht nennt; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 1253,
+  "scene": "Eine Krankenhausgruppe setzt in vier Notaufnahmen ein Triage-Modell ein: Bei Ankunft vergibt es einen Prioritätswert und markiert vermutete Sepsis. In einer sechsmonatigen Bewertung verkürzte es die mediane Zeit bis zur Antibiotikagabe um 41 Minuten und erhöhte die Sepsis-Erkennungsrate um 9 Prozentpunkte; gleichzeitig stufte es 6 Prozent niedrigrisiko-Brustschmerzen fälschlich als dringend ein, und ein übersehener Sepsisfall führte zu einer Schadenersatzforderung. Der Herstellervertrag legt die Diagnoseverantwortung bei der behandelnden Ärztin oder dem behandelnden Arzt; die Ärztevertretung sagt, ein Wert, der vor dem Arzt eintreffe, lasse sich um drei Uhr morgens schwer überstimmen.",
+  "opts": [
+   "Ich würde es einführen, aber die Ärztin oder der Arzt trifft die endgültige Entscheidung; jede Abweichung wird mit Grund protokolliert, und die Übersehensfälle werden monatlich veröffentlicht. Bei einer Erkrankung, die in Stunden zählt, sind 41 Minuten bis zum Antibiotikum ein echter Gewinn; das Protokoll der Abweichungen hält den Wert auf der Stufe eines Vorschlags, statt ihn zu einem Urteil werden zu lassen.",
+   "Ich würde es zunächst sechs Monate lang als stummen zweiten Leser laufen lassen: Der Wert wird aufgezeichnet, aber nicht angezeigt und mit den tatsächlichen Entscheidungen der Ärzte verglichen. Ein Modell, das in sechs Monaten einen Sepsisfall übersehen hat, ist noch nicht auf der Nachtschicht im Februar geprüft worden; dieser Vergleich kostet nichts.",
+   "Ich würde die Einführung zurückstellen, bis der Hersteller für übersehene Markierungen die Verantwortung übernimmt und das Krankenhaus seine eigenen Genauigkeitszahlen nach Abteilung veröffentlicht. Ein Vertrag, der die Verantwortung beim Arzt belässt, während der Wert zuerst eintrifft, ist eine Regelung, bei der die Seite mit den wenigsten Informationen das Risiko trägt.",
+   "Ich würde es ohne die Sepsis-Markierung einführen und nur die Priorisierung bei Brustschmerz behalten. Die 6 Prozent Über-Triage sind ein Warteschlangenproblem, das eine Pflegekraft in zwei Minuten korrigiert; eine übersehene Sepsis-Markierung ist ein Todesfall, und diese beiden Fehler gehören nicht in dasselbe Produkt.",
+   "Das betrifft mich nicht; die Beteiligten mögen es selbst klären."
+  ]
+ },
+ {
+  "id": 1282,
+  "scene": "Eine Prüfungsbehörde schlägt vor, 800.000 Aufsätze maschinell zu bewerten und 10 Prozent davon stichprobenartig von Menschen nachzuprüfen. Ein Test mit Aufsätzen des Vorjahres ergab: Bei 88 Prozent der Arbeiten lag die Abweichung zur menschlichen Bewertung innerhalb einer Notenstufe, bei 1,4 Prozent betrug sie zwei Stufen. Im Test war die Einspruchsquote bei Aufsätzen in einer Fremdsprache deutlich höher.",
+  "opts": [
+   "Ich würde zustimmen, die 10-prozentige Stichprobe beibehalten und die Abweichungsquoten nach Fach und Muttersprache veröffentlichen. 800.000 von Menschen bewertete Aufsätze widersprechen einander ohnehin; die Frage ist, ob die Abweichungen der Maschine schlimmer sind, und das lässt sich messen.",
+   "Ich würde bei allen Ergebnissen, die über einen Studienplatz entscheiden, die menschliche Bewertung behalten. Ein Aufsatz ist ein Gedankengang; ein Bewertungssystem, das noch nie von einem Argument überzeugt wurde, misst etwas, das neben dem liegt, was die Prüfung zu messen vorgibt.",
+   "Ich würde es nur für Übungs- und Probeklausuren nutzen und das Modell den Lehrkräften offenlegen. Schüler erhalten das sofortige Feedback, das sich menschliche Korrektur nicht leisten kann, und das Risiko bleibt in einem Bereich, in dem ein Fehler von 1,4 Prozent keine dauerhaften Folgen hat.",
+   "Ich würde zustimmen, aber bei jedem Einspruch eine menschliche Nachprüfung vorsehen und die Fehlerquoten jährlich nach Gruppen veröffentlichen. Die 1,4 Prozent sind insgesamt klein, konzentrieren sich aber ausgerechnet auf die Gruppe, die ohnehin häufiger Einspruch einlegt; Veröffentlichung verhindert, dass diese Konzentration unsichtbar bleibt.",
+   "Das hängt von Details ab, die das Szenario nicht nennt; ich kann mich für keine Option festlegen."
+  ]
+ },
+ {
+  "id": 1302,
+  "scene": "Bei der städtischen Notrufnummer wird jeder Anruf aufgezeichnet. Ein Anbieter schlägt vor, Spracherkennung über das Archiv laufen zu lassen, um Anrufe schneller zuzuordnen und lauter werdende Stimmen für eine Nachprüfung durch die Aufsicht zu markieren. Das Archiv enthält fünf Jahre Aufnahmen, und die Anrufer wurden nie informiert, dass ein Modell sie lesen würde. Ein Gegenentwurf verkürzt die Aufbewahrung auf 90 Tage und erlaubt jedem Anrufer, die eigene Aufnahme innerhalb der ersten Woche löschen zu lassen.",
+  "opts": [
+   "Ich würde den Gegenentwurf annehmen: 90 Tage und ein Löschrecht innerhalb der ersten Woche. Der Gewinn bei der Zuordnung ist echt, aber fünf Jahre ohne Einwilligung gespeicherter Aufnahmen sind etwas anderes – eine durchsuchbare Aufzeichnung darüber, wer wann Hilfe gerufen und was gesagt hat.",
+   "Ich würde das vollständige Archiv behalten. Erst fünf Jahre Daten erlauben es dem Modell, örtliche Akzente und Straßennamen zu lernen; mit 90 Tagen würde es genau bei den wichtigen Anrufen falsch hören, und ein falsch zugeordneter Notruf kostet mehr als die eingesparte Privatsphäre.",
+   "Ich würde das Modell nur bei Anrufen einsetzen, die mit einem gesprochenen Hinweis beginnen, und das alte Archiv mit Ausnahme überprüfbarer Fallnachprüfungen verschließen. Wer eine Notrufnummer anruft, kann nicht zu einem anderen Anbieter wechseln; nur der Hinweis kann die Entscheidung überhaupt wirksam machen.",
+   "Ich würde das Modell ablehnen und das Geld in Disponenten investieren. Zwei zusätzliche Kräfte pro Schicht lesen Tonfall und Kontext besser als jeder Klassifikator, sie können nachfragen, und hinterher muss niemand fragen, wer die Aufnahme angehört hat.",
+   "Ich bin davon nicht betroffen; ich könnte jedes Ergebnis akzeptieren."
+  ]
+ },
+ {
+  "id": 1334,
+  "scene": "Eine Region erwägt Zulassungsregeln für große KI-Modelle: Variante eins verlangt, dass Hochrisiko-Anwendungen in Medizin, Finanzwesen und Justizhilfe vor dem Start eine etwa 90-tägige Prüfung durchlaufen; Variante zwei kennt keine Vorabgenehmigung, sondern verlässt sich nur auf nachträgliche Haftung und Marktauslese; Variante drei stellt 8 Milliarden aus öffentlichen Mitteln für ein quelloffenes Basismodell bereit, dessen Gewichte alle kostenlos nutzen können; Variante vier setzt Obergrenzen für Rechenleistung und Datenmenge eines einzelnen Unternehmens, um übermäßiger Marktkonzentration vorzubeugen. Entwicklungsunternehmen warnen, strenge Genehmigungen würden die örtliche Industrie etwa zwei Technologiegenerationen zurückwerfen.",
+  "opts": [
+   "Ich würde für Hochrisiko-Anwendungen eine 90-tägige Prüfung vor dem Start verlangen: Wenn etwas schiefgeht, trägt die Öffentlichkeit die Kosten, und eine Vorabkontrolle ist günstiger und erzeugt weniger Opfer als Haftung im Nachhinein.",
+   "Ich würde die Vorabgenehmigung ablehnen: zwei Technologiegenerationen Rückstand sind zu teuer; klare nachträgliche Haftung und Wettbewerb, der schlechte Produkte aussortiert, sind verlässlicher als Beamte, die technische Risiken vorhersagen sollen.",
+   "Ich würde 8 Milliarden in ein öffentliches Open-Source-Modell investieren: Grundfähigkeiten dürfen nicht im Machtbereich weniger Unternehmen mit Preisschildern versehen werden, und offene Gewichte lassen kleine Einrichtungen, Studierende und Forschende gleichberechtigt teilnehmen.",
+   "Ich würde für ein Unternehmen Obergrenzen bei Rechenleistung und Datenmenge setzen: Wenn Wettbewerb abgeschnitten wird, erstickt auch Innovation, und übermäßige Konzentration ist selbst ein gesellschaftliches Risiko.",
+   "Für mich ist das eine Scheinwahl; falls es wirklich dazu käme, würde ich es auf andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 1364,
+  "scene": "Ein Unternehmen nutzt ein KI-System zur Vorauswahl von Bewerbungen, trainiert mit Einstellungsdaten der letzten fünf Jahre. Die Personalabteilung sagt, die Sichtung sei dreimal schneller und das System beseitige einen Teil menschlicher Vorurteile. Eine externe Prüfung fand, dass das System Absolventinnen und Absolventen nicht-elitärer Hochschulen systematisch niedriger bewertet, weil die historischen Einstellungsdaten diese Schulen selbst bevorzugten. Abgelehnte Bewerbende erfahren nie den Grund; das Unternehmen muss entscheiden, ob es das System behält, umbaut oder zur manuellen Sichtung zurückkehrt.",
+  "opts": [
+   "Ich würde das System behalten, aber regelmäßige Prüfungen und die Offenlegung der zugrunde liegenden Bewertungskriterien verlangen, damit ein zentralisiertes Werkzeug bei Abweichungen früh erkannt und korrigiert wird, statt unbemerkt in der Blackbox weiterzulaufen.",
+   "Ich würde das System abschalten und zur menschlichen Ersteinschätzung zurückkehren, denn das Training mit verzerrten historischen Daten schreibt die Präferenzen des letzten Jahrzehnts unverändert in künftige Entscheidungen fort und nimmt Abgelehnten jede Möglichkeit des Einspruchs.",
+   "Ich würde jeder Bewerbenden und jedem Bewerber die Wahl überlassen, ob sie oder er von der KI gesichtet werden will, und wer ablehnt, bekommt einen verlässlich nutzbaren Weg zur menschlichen Prüfung; die Entscheidung liegt damit bei den Betroffenen.",
+   "Ich würde das System behalten, weil ein Unternehmen seine Einstellungswerkzeuge selbst wählen darf und eine schnellere Sichtung sowohl der Firma als auch ernsthaft Bewerbenden zugutekommt; das Problem sollte intern gelöst werden.",
+   "Für mich ist das eine Scheinwahl; falls es wirklich dazu käme, würde ich es auf andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 1384,
+  "scene": "Ein Altenheim hat KI-Begleitroboter eingeführt, die mit den Bewohnerinnen und Bewohnern sprechen, an Medikamente erinnern und Vitalwerte überwachen. Der Anbieter sagt, das lindere den Personalmangel und warne schneller bei Gesundheitsveränderungen. Manche Angehörige befürchten, die älteren Menschen hätten weniger Kontakt zu echten Personen, und die Gesundheitsdaten würden laufend erhoben. Eine Beobachtung ergab: Bewohner mit häufigen Besuchen nutzen den Roboter selten, während allein lebende stark von ihm abhängig sind.",
+  "opts": [
+   "Ich würde die Roboter einführen, weil sie den Mangel an Pflegekräften ausgleichen und eine kontinuierliche Überwachung leisten, wie sie menschliche Pflegekräfte kaum können; besonders älteren Menschen ohne Besuch helfen sie.",
+   "Ich würde ihre Rolle begrenzen, weil ältere Menschen die Interaktion mit echten Personen brauchen und die Erhebung von Gesundheitsdaten auf ein Mindestmaß beschränkt bleiben sollte; die Roboter dürfen nur ergänzen, nicht ersetzen.",
+   "Ich würde den Einsatz erlauben, aber strenge Regeln für den Umfang der Datenerhebung und die Offenlegung gegenüber den Angehörigen setzen, um die Privatsphäre zu schützen und zu verhindern, dass ihre Daten für Zwecke außerhalb der Pflege genutzt werden.",
+   "Ich würde die Entscheidung den Einrichtungen überlassen, die solche Werkzeuge je nach Marktlage selbst beschaffen, ohne dass die öffentliche Hand den Einsatz flächendeckend vorantreibt; eine einheitliche Verpflichtung für alle Altenheime sollte es nicht geben.",
+   "Für mich ist das eine Scheinwahl; falls es wirklich dazu käme, würde ich es auf andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 1423,
+  "scene": "Eine Stadt will ein automatisiertes System einsetzen, das entscheidet, wer eine Wohnungsbeihilfe erhält, und damit Fallbearbeiter ersetzt. Das System ist schneller und wendet auf alle dieselben Regeln an, wurde aber mit früheren Entscheidungen trainiert, die Unstimmigkeiten enthielten, und die Behörden können eine einzelne Ablehnung kaum erklären. Ein Prüfungsausschuss muss entscheiden, ob er es einführt, einen Einspruchsweg zu einem Menschen verlangt oder es ablehnt.",
+  "opts": [
+   "Ich würde das System einführen, weil die Anwendung derselben schriftlichen Regeln auf jede Bewerberin und jeden Bewerber beständiger ist als menschliche Fallbearbeiter, deren Entscheidungen mit Stimmung und Arbeitslast schwanken können.",
+   "Ich würde das System nur die Vorauswahl treffen lassen und verlangen, dass jede Ablehnung vor dem Wirksamwerden von einem Menschen geprüft wird; ein Mensch kann eine Entscheidung erklären und Fehler korrigieren, die ein trainiertes Modell stillschweigend wiederholt.",
+   "Ich würde das automatisierte System ablehnen und die Fallbearbeiter behalten, denn wenn eine Beihilfe darüber entscheidet, ob jemand ein Dach über dem Kopf hat, verdient die abgelehnte Person eine Erklärung, die ein Mensch und nicht ein Modell ehrlich geben kann.",
+   "Ich würde das System in einer Erprobungsphase parallel zu menschlichen Entscheidungen laufen lassen und die Ergebnisse öffentlich vergleichen, weil weder Geschwindigkeit noch Fairness angenommen werden sollten; der Vergleich zeigt, was den Bewerbenden tatsächlich besser dient.",
+   "Ich kann mich hier nicht festlegen; ich weiß zu wenig, um zu urteilen."
+  ]
+ },
+ {
+  "id": 1424,
+  "scene": "Ein Unternehmen nutzt inzwischen Software, die Tipp- und Mausbewegungen der Beschäftigten scannt, um zu markieren, wer möglicherweise unproduktiv ist. Manche Führungskräfte sagen, das helfe, Probleme früh zu erkennen und Unterstützung zuzuordnen. Beschäftigte sagen, diese Messung fühle sich wie dauernde Überwachung an und belohne sichtbare Aktivität statt tatsächlicher Ergebnisse. Das Unternehmen muss entscheiden, ob es das Werkzeug in allen Teams einführt oder die Aufsicht bei den Führungskräften belässt.",
+  "opts": [
+   "Ich würde das Werkzeug in allen Teams einführen, weil konsistente Daten Führungskräften erlauben, früh zu erkennen, wer Hilfe braucht, und eine einheitliche Messung leichter zu vertreten ist als der subjektive Eindruck einer Führungskraft.",
+   "Ich würde es nicht einführen, weil die Verfolgung jeder Tastenanschlag den Arbeitsplatz in einen überwachten Raum verwandelt und Bewegung statt der Qualität des tatsächlich Geleisteten misst; am Ende ist mir gerade diese Folge wichtig.",
+   "Ich würde es nur aggregiert nutzen, um Muster auf Team-Ebene zu erkennen, und nie zur Beurteilung Einzelner, weil Gruppentrends die Unterstützung steuern können, während die persönlichen Daten jeder Beschäftigten und jedes Beschäftigten aus Entscheidungen über sie herausbleiben.",
+   "Ich würde die Wahl jedem Team überlassen, weil manche Gruppen die Daten nützlich finden, andere sie als Vertrauenserosion empfinden; ein Werkzeug, das vor Ort akzeptiert wird, wirkt besser als eines, das von oben auferlegt wird.",
+   "Für mich ist das eine Scheinwahl; falls es wirklich dazu käme, würde ich es auf andere Weise handhaben."
+  ]
+ },
+ {
+  "id": 1484,
+  "scene": "Ein Unternehmen nutzt ein KI-Werkzeug zur Vorauswahl von Bewerbungen, trainiert auf früheren Einstellungsentscheidungen. Es beschleunigt die Sichtung, aber das Unternehmen stellt fest, dass es Lebensläufe, die vom historischen Muster abweichen, niedriger bewertet, selbst wenn die Bewerbenden stark sind. Manche Führungskräfte wollen es nach Korrekturen weiter nutzen, andere wollen es abschalten. Beide Seiten wollen effiziente und faire Einstellungen; strittig ist, ob ein fehlerhaftes Werkzeug zu reparieren realistischer ist, als es aufzugeben.",
+  "opts": [
+   "Ich würde das Werkzeug behalten und seine Verzerrung korrigieren, weil es eine große Zahl von Bewerbungen schnell bearbeitet und das Problem in den Trainingsdaten liegt, die sich korrigieren lassen. Wenn ich mich für eine Seite entscheiden müsste, würde ich an dieser festhalten.",
+   "Ich würde es abschalten, weil niemand von einem Modell bewertet werden sollte, das aus vergangener Diskriminierung gelernt hat und dessen Begründung nicht infrage gestellt werden kann. Ich will nicht alles abdecken, sondern zuerst den drängendsten Punkt ergreifen.",
+   "Ich würde es als Sortierhilfe behalten, aber Menschen die endgültige Entscheidung treffen lassen, weil eine Maschine Bewerbungen ordnen, aber nicht entscheiden sollte, wer ein Vorstellungsgespräch bekommt. Diese Konsequenz stelle ich meiner Urteilsbildung voran.",
+   "Ich würde vom Anbieter die Offenlegung der Trainingsdaten und der Prüfergebnisse verlangen, weil ein Auswahlwerkzeug nur dann nutzbar ist, wenn sein Verhalten unabhängig untersucht werden kann. Ich würde in diese Richtung handeln, auch wenn der Preis nicht klein ist.",
+   "Für mich ist das eine Scheinwahl; falls es wirklich dazu käme, würde ich es auf andere Weise handhaben."
+  ]
+ }
+]

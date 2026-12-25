@@ -1,0 +1,227 @@
+[
+ {
+  "id": 111,
+  "scene": "Los ilustradores que sueles ver reciben cada vez menos encargos, porque los clientes han descubierto que con IA se generan imágenes parecidas en segundos y más baratas. Los creadores temen ser reemplazados, la plataforma dice que se trata de una mejora de eficiencia, y el público se divide en dos bandos.",
+  "opts": [
+   "Yo exijo que todo contenido generado por IA esté claramente etiquetado, para que el público sepa si lo hizo una persona o una máquina; el derecho a saber es más importante que la comodidad.",
+   "Yo considero que usar IA o no es una libertad de las personas y las empresas; la tecnología ofrece cosas baratas y útiles, y no hay necesidad de limitarla.",
+   "Yo propongo limitar que la IA sustituya por completo a los seres humanos en ámbitos esenciales como la creación y el periodismo, para preservar el espacio en que las personas reales puedan ganarse la vida.",
+   "Yo dejo que el mercado decida: si los lectores están dispuestos a pagar por contenido generado por IA, naturalmente se decidirá quién gana y quién pierde, sin necesidad de intervenir de antemano.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 112,
+  "scene": "Abres la aplicación de noticias y la portada está llena de contenidos idénticos al tema que buscaste anoche; cuanto más deslizas, más se estrecha el abanico. Quieres ver algo distinto pero no encuentras la entrada, y un amigo dice que «parece que solo le da de comer lo que le gusta».",
+  "opts": [
+   "Yo considero que hay que dar a los usuarios un interruptor que permita desactivar las recomendaciones personalizadas con un solo clic y elegir las fuentes por sí mismos; el algoritmo no debería decidir por mí qué ver.",
+   "Yo creo que las recomendaciones me ahorran el trabajo de buscar por mi cuenta y con tal de que deslizar resulte cómodo basta; no hace falta obsesionarse por ese grado de control.",
+   "Yo exijo que la plataforma explique claramente cómo se calculan las recomendaciones y por qué se me muestra tal contenido; al menos quiero entender cómo se me está tratando.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 113,
+  "scene": "Un coche con la conducción automática activada sufre un accidente en un cruce y atropella a una persona. El propietario dice que «lo conducía el coche solo» y el fabricante asegura que «el propietario no tomó el relevo a tiempo». ¿A quién debe atribuirse la responsabilidad? Ambas partes mantienen su versión.",
+  "opts": [
+   "Yo considero que, dado que se anuncia precisamente la conducción autónoma, cuando ocurre un accidente el fabricante, como proveedor de la tecnología, debe asumir la responsabilidad principal y no puede culpar al propietario que confió en el sistema.",
+   "Yo creo que, puesto que el propietario está sentado en el asiento del conductor y el sistema le avisa de que debe estar listo para tomar el relevo en todo momento, la responsabilidad sigue recayendo en el usuario.",
+   "Dudo una y otra vez con esta pregunta; ninguna de las dos posturas me convence del todo."
+  ]
+ },
+ {
+  "id": 114,
+  "scene": "La ciudad planea ofrecer asistentes de IA para gestiones administrativas a los ciudadanos. Unos imaginan que todos puedan usarlos gratis, mientras otros temen que la gente acabe preguntándole todo a la máquina y deje de pensar por sí misma. La forma de prestar el servicio se ha convertido en un punto de debate.",
+  "opts": [
+   "Yo considero que el gobierno debería financiar asistentes de IA gratuitos para todos, convirtiéndolos en un servicio público básico como las bibliotecas, a fin de que a los pobres no les resulte inaccesible.",
+   "Yo creo que este tipo de servicios basta con dejarlos al mercado: quien quiera pagarlos que los use, y el gobierno no tiene por qué intervenir directamente.",
+   "Yo me inclino por que la comunidad y los desarrolladores mantengan conjuntamente una versión de código abierto: transparente, auditable y que evite que una sola empresa acapare el mercado.",
+   "Yo propongo establecer límites de uso para la IA pública, a fin de evitar que la gente dependa demasiado de las máquinas y pierda su capacidad de juicio.",
+   "Yo considero que quien quiera usarlo puede pagar por un producto comercial; no hace falta destinar recursos públicos a desplegar esto.",
+   "Depende de detalles que el escenario no aporta, así que no puedo comprometerme con ninguna opción."
+  ]
+ },
+ {
+  "id": 115,
+  "scene": "En internet circula un vídeo que parece mostrar a una figura pública hablando; después se ha señalado que es falso, pero ya se ha vuelto viral. Plataformas, reguladores y espectadores se preguntan: ¿cómo hay que gestionar este tipo de contenido falso y tan realista?",
+  "opts": [
+   "Yo apoyo castigar con dureza a quienes, sabiendo que se trata de una falsificación profunda (deepfake), la difunden a propósito: el coste de inventar y propagar rumores tiene que ser alto.",
+   "Yo considero que basta con exigir la etiqueta obligatoria «este contenido es sintético»; lo demás que lo juzgue el propio público, sin necesidad de prohibirlo lisa y llanamente.",
+   "Yo propongo que las plataformas asuman la responsabilidad de filtrar los contenidos deepfake y retiren los que detecten sin etiquetar; no hay que cargar todo el peso de identificarlos sobre los usuarios.",
+   "Yo creo que es más práctico mejorar la alfabetización mediática y aprender a distinguir por uno mismo; entre tanto regular y regular, mejor que todos estemos más atentos.",
+   "Esto no me concierne; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 116,
+  "scene": "Los ancianos de un municipio remoto quieren hacer la certificación en línea del seguro médico, pero no tienen conexión a internet ni nadie que les enseñe, mientras que en la ciudad los niños ya asisten a clase con tabletas. Ante la misma política, la experiencia de unos y otros al aplicarla es radicalmente distinta.",
+  "opts": [
+   "Yo considero que el gobierno debería usar subsidios para llevar la banda ancha a las zonas remotas y entregar equipos a los colectivos con dificultades, a fin de que nadie se quede atrás en la era digital.",
+   "Yo creo que la cobertura de red basta con dejarla en manos de los operadores, que la ampliarán al ritmo del mercado; allí donde haya negocio irán por sí solos, sin necesidad de forzarla con dinero público.",
+   "Yo confío más en que las organizaciones benéficas y los voluntarios cubran los vacíos: enseñar a los ancianos a usar el móvil y crear puntos de servicio comunitarios da más resultado que simplemente tirar dinero.",
+   "Si se pudiera abstener, me abstendría: la forma en que está planteada esta pregunta parece querer que adopte una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 117,
+  "scene": "Una empresa puso en marcha un sistema de IA para preseleccionar currículums y, medio año después, descubrió que mostraba una preferencia silenciosa por los solicitantes de cierto tipo de universidades. Los candidatos no se dan cuenta de nada, pero Recursos Humanos empieza a sospechar que la máquina está tomando decisiones sesgadas en nombre de la empresa.",
+  "opts": [
+   "Yo propongo que la IA no pueda decidir directamente a quién contratar: las decisiones clave deben quedarse en manos de las personas, y una máquina no debería tomar por nosotros decisiones que marcan el rumbo de una vida.",
+   "Yo considero que no hay problema en que la IA actúe como herramienta de apoyo y ofrezca una preselección orientativa; la decisión final sigue correspondiendo al responsable de contratación.",
+   "Yo exijo que los criterios de puntuación de la IA se hagan públicos para los empleados y que se habilite una vía de reclamación y revisión para quienes hayan sido descartados.",
+   "Yo creo que preseleccionar personas con IA es eficiente y barato, y que las empresas tienen incentivos para usarla; la eficiencia es en sí misma una ventaja.",
+   "Yo apoyo realizar auditorías independientes periódicas de la IA de contratación y, si se detectan sesgos de género, de procedencia universitaria u otros, exigir correcciones obligatorias.",
+   "La verdad, me incomoda entregar algo como la búsqueda de empleo a un algoritmo; una máquina fría no debería decidir las oportunidades de una persona.",
+   "No tengo una postura fija al respecto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 118,
+  "scene": "Un laboratorio ha entrenado un modelo de IA que funciona bien y en su interior se debate si conviene hacer públicos el código y los pesos. Quienes lo defienden arguyen que así se puede investigar y mejorar; quienes prefieren mantenerlo cerrado señalan que permite hacer negocio y protege la tecnología.",
+  "opts": [
+   "Yo considero que el modelo debería compartirse como código abierto: el conocimiento debe circular, y cuanto más gente lo use, más rápido se avanza y más fácil resulta supervisarlo.",
+   "Yo creo que una empresa que ha invertido mucho en investigar y desarrollar un modelo tiene derecho a mantenerlo cerrado y monetizarlo; es su propiedad intelectual y no debería ser objeto de chantaje moral.",
+   "La verdad, ninguna de estas posturas me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 119,
+  "scene": "El hijo de unos parientes que va a la escuela primaria se pasa medio día absorto con una tableta; los padres, por un lado, temen que le dañe la vista y, por otro, la usan para calmarlo. La escuela y el grupo de padres están debatiendo cómo gestionar esto.",
+  "opts": [
+   "Yo apoyo fijar un límite de tiempo de uso para los menores y sistemas de prevención de la adicción; los niños aún no han desarrollado suficiente autocontrol y necesitan barreras de protección externas.",
+   "Yo considero que cuánto tiempo usarlo debe decidirlo cada familia; nadie de fuera, incluida la plataforma, debería imponer reglas a los padres.",
+   "Yo propongo prohibir directamente el uso de dispositivos inteligentes a los niños en edad preescolar y a los más pequeños; en esa etapa lo que necesitan es jugar en el mundo real.",
+   "Yo doy más importancia a enseñar a los niños a usar bien el dispositivo: buscar información, distinguir su fiabilidad; elevar su alfabetización es más eficaz a largo plazo que limitar simplemente el tiempo.",
+   "Esto no me afecta personalmente; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 120,
+  "scene": "Una empresa de IA entrenó su modelo con millones de libros e imágenes de internet; los autores descubren que los «introdujeron» en él sin recibir ni un centavo. Los creadores piden regalías y la empresa dice que se trata de un uso razonable.",
+  "opts": [
+   "Yo considero que antes del entrenamiento hay que obtener la autorización de los creadores y pagarles; el fruto del trabajo humano no debe aprovecharse gratuitamente para ganar dinero.",
+   "Yo me inclino por considerar uso razonable el empleo de contenidos públicos de internet para el entrenamiento; una autorización excesiva frenaría a todo el sector.",
+   "Yo apoyo establecer un mecanismo legal de compensación, sin negociar caso por caso, que garantice a los creadores una remuneración mínima según el volumen de uso.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 341,
+  "scene": "La empresa prueba un algoritmo que puntúa mensualmente a los empleados para ordenar su rendimiento y lo presenta como objetivo y justo. Tú descubres que el algoritmo no entiende esas aportaciones tuyas que son difíciles de cuantificar.",
+  "opts": [
+   "Yo apoyo usar el algoritmo, para reducir el sesgo subjetivo de las personas.",
+   "Yo me opongo; la evaluación de las personas no puede dejarse por completo en manos de un modelo.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 342,
+  "scene": "Un minibús autónomo frenó en seco en la ruta de lanzadera de una urbanización para esquivar a un niño, y los pasajeros sufrieron lesiones leves. ¿De quién es la responsabilidad, del fabricante, del pasajero o del sistema? Todos siguen discutiendo.",
+  "opts": [
+   "Yo sostengo que la responsabilidad es del fabricante, que debe responder por su sistema.",
+   "Yo considero que el pasajero asume el riesgo: si se sube, debe aceptarlo.",
+   "Yo apoyo crear un fondo de seguros obligatorio que indemnice de forma unificada cuando ocurra un accidente.",
+   "Yo propongo que las decisiones del algoritmo sean explicables y públicas.",
+   "Yo me inclino por mantener al conductor humano como responsable final.",
+   "Yo creo que los pasajeros deberían poder elegir su nivel de riesgo antes de subir.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 343,
+  "scene": "Sueles ver imágenes, textos y vídeos generados por modelos, y la mayoría de las plataformas no lo indica. Unos proponen exigir por ley el etiquetado de los contenidos generados por IA; otros lo consideran innecesario.",
+  "opts": [
+   "Yo apoyo el etiquetado obligatorio; los lectores tienen derecho a conocer el origen.",
+   "Yo me opongo al etiquetado; lo que importa es el contenido, y poco importa cómo se haya producido.",
+   "Yo apoyo el etiquetado, pero que cada plataforma decida la forma de hacerlo.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 344,
+  "scene": "Creas una pequeña herramienta: unos amigos te aconsejan liberarla como código abierto y gratis, mientras otros te recomiendan mantenerla cerrada y cobrar por ella. Ambas opciones tienen sus partidarios.",
+  "opts": [
+   "Yo elijo el código abierto, para que más gente pueda mejorarlo.",
+   "Yo elijo mantenerla cerrada y cobrar; el trabajo debe tener recompensa.",
+   "Yo libero el núcleo como código abierto y cobro por las funciones avanzadas.",
+   "Yo la entrego a la comunidad para que la gestione de forma compartida, sin decidir yo solo.",
+   "Dudo una y otra vez con esta pregunta; ninguna postura me convence del todo."
+  ]
+ },
+ {
+  "id": 442,
+  "scene": "Una empresa empezó a filtrar currículums automáticamente con un algoritmo: la tasa de aprobación cayó claramente, pero el ciclo de contratación se acortó. Algunos candidatos afirman que los descartaron sin haber visto a ninguna persona.",
+  "opts": [
+   "Yo apoyo seguir usándolo; al menos el algoritmo no desarrolla prejuicios personales a causa de una foto o del acento.",
+   "Yo me opongo; los sesgos presentes en los datos históricos son aprendidos por el algoritmo y amplificados hasta convertirse en reglas.",
+   "Yo apoyo usarlo, pero hay que permitir que cualquier persona rechazada solicite una revisión humana y se le den las razones.",
+   "Yo apoyo usarlo y, a la vez, publicar las dimensiones y los pesos de la puntuación para que los candidatos sepan cómo se les mide.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 443,
+  "scene": "Un asistente puede imitar tu tono y responder automáticamente a mensajes cotidianos, con una calidad ya difícil de distinguir de la tuya. En el chat de los compañeros de trabajo, algunos han empezado a usarlo para despachar los saludos de cortesía.",
+  "opts": [
+   "Yo lo usaría; las formalidades ya consumen tiempo, y la energía ahorrada puede dedicarse a lo que de verdad importa.",
+   "Yo no lo usaría; el valor de que una persona hable con otra está en que es la propia persona quien habla.",
+   "Yo lo usaría, pero cada respuesta automática iría marcada como enviada por el asistente.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 444,
+  "scene": "Un coche autónomo sufre un rozamiento en un tráfico complicado. El propietario dice que no tocó el volante, el fabricante sostiene que el conductor debía mantenerse listo para tomar el relevo, y la aseguradora se niega a pagar por adelantado.",
+  "opts": [
+   "Yo considero que la responsabilidad debe recaer en el fabricante: quien diseñó el sistema debe responder por sus decisiones.",
+   "Yo considero que la responsabilidad es del propietario: activar esa función equivale a aceptar sus riesgos.",
+   "Yo propongo que todo el sector financie un fondo común de indemnización: primero pagar a los afectados y después ir repartiendo responsabilidades con calma.",
+   "Yo propongo registrar obligatoriamente todos los datos de conducción y permitir que el regulador los solicite; de lo contrario nunca podrá aclararse nada.",
+   "Yo propongo que, mientras no estén claras las normas de responsabilidad, este tipo de funciones no deberían permitirse en las vías públicas.",
+   "No tengo una postura fija al respecto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 445,
+  "scene": "La escuela ha notado que cada vez más trabajos se hacen con herramientas de generación: la redacción es ordenada, pero no se ve rastro del proceso de reflexión. Entre los profesores hay desacuerdo sobre si hay que prohibirlas o enseñar a usarlas.",
+  "opts": [
+   "Yo apoyo permitirlas y enseñar explícitamente a usarlas; tarde o temprano estas herramientas serán una competencia básica.",
+   "Yo apoyo prohibirlas por completo: la lectura, la escritura y el razonamiento básicos tienen que ejercitarse una y otra vez por uno mismo.",
+   "Yo apoyo permitirlas, pero exijo que se entreguen junto con el trabajo un borrador del planteamiento y el historial de modificaciones.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 552,
+  "scene": "Una startup de salud mental ha lanzado un chatbot de compañía emocional con IA, que ofrece conversaciones de estilo terapia cognitivo-conductual las 24 horas, a un décimo del precio de un consejero humano y disponible cuando se le llama. Pero no tiene licencia clínica, no puede hacer diagnósticos y a veces da consejos inquietantes. Un estudiante universitario que no puede pagar a un consejero humano dice que realmente le ha ayudado; un psicólogo titulado advierte que podría inducir a error a personas vulnerables. La necesidad de regularlo se ha convertido en el centro del debate.",
+  "opts": [
+   "Yo apoyaría exigir una licencia clínica a cualquier herramienta de IA que ofrezca consejos de salud mental: no se puede permitir que máquinas sin licencia practiquen con personas vulnerables, y que sea barata no es excusa.",
+   "Yo la dejaría operar libremente, pero exigiría que indique claramente «no es atención profesional»: una ayuda asequible es mejor que ninguna ayuda, y que el mercado determine la calidad.",
+   "Yo apoyaría un sistema por niveles: la IA de acompañamiento emocional básico puede operar, pero el diagnóstico y los planes de tratamiento deben contar con la participación de un especialista humano titulado, aunque sea por vía remota.",
+   "Yo soy cauteloso en general respecto al uso de IA en salud mental: para alguien en crisis, el coste de un consejo engañoso es demasiado alto. En lugar de dejar a la IA actuar sin control, conviene concentrar los esfuerzos en hacer que la atención humana sea asequible.",
+   "Si se pudiera abstener, me abstendría: la forma en que está planteada esta pregunta parece querer que adopte una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 593,
+  "scene": "La IA generativa ha producido un vídeo casi indistinguible de la realidad en el que «una figura pública anuncia que se presenta a las elecciones»; se compartió más de un millón de veces en dos horas, mientras que la desmentida recibió menos de una décima parte de esas visitas. Un borrador de regulación de contenidos propone dos medidas: primero, incorporar obligatoriamente marcas de agua invisibles y metadatos a todo contenido generado por IA; segundo, en los noventa días previos a unas elecciones importantes, someter los contenidos políticos generados por IA en las plataformas a un «examen previo a la publicación». Los representantes del sector protestan que la innovación quedará asfixiada por los trámites de aprobación, mientras la comisión electoral lo denomina «el último parche del sistema inmunitario de la información». La audiencia pública está prevista para la próxima semana.",
+  "opts": [
+   "Yo apoyaría aplicar íntegramente ambas medidas: las marcas de agua responden a «qué es», y el examen previo responde a «cuándo puede publicarse». La libertad de expresión protege la expresión humana, no la producción en masa de máquinas; cuando el coste de fabricar un rumor tiende a cero y el de desmentirlo sigue siendo el mismo, la obligación previa de las plataformas es un coste nuevo y necesario.",
+   "Yo apoyaría las marcas de agua obligatorias y me opondría a la revisión previa: etiquetar el contenido de IA es una obligación neutra y verificable técnicamente que cualquier proveedor responsable debería cumplir; pero el «examen previo a la publicación» acabará inevitablemente perjudicando la sátira, la parodia y la crítica legítima. Conviene armar al público con etiquetas verificables, en lugar de dejar que el criterio de un revisor decida qué puede ver la ciudadanía.",
+   "Yo me opondría a ambas y seguiría la vía judicial y de mercado: las marcas de agua deberían impulsarse mediante estándares sectoriales y requisitos de contratación pública, y la revisión previa dejarse a la competencia: las plataformas invertirán en detección y reducción de visibilidad para retener usuarios, y las víctimas de engaño conservarán las acciones por difamación y fraude. La salud del ecosistema informativo depende al final de la inmunidad, no de la esterilidad.",
+   "Yo apoyaría las marcas de agua obligatorias y exigiría que el sector público vaya primero: todos los anuncios, comunicados de prensa e imágenes oficiales del gobierno deben conservarse con constancia y ofrecer interfaces públicas de verificación, y las escuelas deben impartir clases de alfabetización mediática. El objeto de la regulación no deberían ser solo las plataformas: una sociedad acostumbrada a verificar de un vistazo es más sólida que cien compuertas de revisión.",
+   "No tengo una postura fija al respecto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 594,
+  "scene": "El sistema de revisión automatizada de la oficina del seguro médico ha elevado este año la tasa de rechazo en un treinta por ciento: basándose en datos históricos, determina automáticamente que «esa terapia no aporta beneficios significativos a pacientes mayores de sesenta años». Tras apelar un profesor jubilado, recibió un segundo motivo de rechazo generado por el sistema, con el mismo formato que el primero y firmado como «revisión automática». El equipo técnico afirma que el sistema tiene una precisión global del noventa y cuatro por ciento y que el dinero ahorrado ha ampliado la cobertura; el apelante dice: «Quiero razonar con algo que pueda ser convencido por mí». En la audiencia, ambas partes esperan tu pregunta.",
+  "opts": [
+   "Yo empezaría por una regla inquebrantable: toda denegación debe llevar la firma final de una persona, y la salida de la IA solo puede servir de opinión orientativa. Un algoritmo puede calcular probabilidades, pero el juicio de que «este caso es una excepción» requiere un sujeto al que se pueda suplicar y persuadir. Una precisión del noventa y cuatro por ciento significa que cada año decenas de miles de personas concretas son aplastadas por el promedio estadístico.",
+   "Yo apoyaría que el sistema siga funcionando y se amplíe: su precisión del noventa y cuatro por ciento supera la revisión humana, y el ahorro ha ampliado de verdad el número de personas cubiertas; esos pacientes que ahora reciben reembolsos no tienen voz en la audiencia, pero sus facturas son reales. Lo que hay que arreglar es el seis por ciento malo: crear una vía rápida de apelación y publicar las reglas de decisión.",
+   "Yo defendería publicar el algoritmo e introducir auditorías independientes: los datos de entrenamiento, la lógica de los pesos y las tasas de error de cada grupo poblacional deben estar abiertos a reguladores e investigadores, publicando «indicaciones y efectos secundarios» como si fuera el prospecto de un medicamento. El público no necesita entender el código, pero debe tener derecho a conocer las reglas: una caja negra que decide asuntos públicos es ya de por sí una injusticia procedimental.",
+   "Yo defendería una prohibición por niveles en las decisiones sensibles: en ámbitos que deciden directamente el destino de una persona, como la denegación de cobertura médica, la evaluación de ayudas económicas o la valoración de la custodia, se debe prohibir a la IA servir de base para decidir y permitirle solo el preprocesamiento de documentos. Que la eficiencia sea para la eficiencia y las personas para las personas: que algunas decisiones sean más lentas es el precio de la civilización.",
+   "La verdad, ninguna de estas posturas me representa; prefiero saltarme esta pregunta."
+  ]
+ }
+]

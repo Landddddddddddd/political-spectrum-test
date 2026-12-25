@@ -1235,5 +1235,86 @@
     "t_en": "I'm genuinely indifferent — this barely affects my life either way."
    }
   ]
+ },
+ {
+  "id": 1425,
+  "scene": "一个国家正在考虑让法官使用一款根据过往案件建议量刑的软件。支持者说它减少了类似罪行刑期悬殊的不一致。批评者说用过去判决训练的工具可能复制旧有偏见，而法官必须能在法庭上解释量刑。司法部门必须决定是否采用该工具以及扮演何种角色。",
+  "scene_en": "A country is considering letting judges use a software tool that suggests sentences based on past cases. Supporters say it reduces inconsistent sentencing, where similar crimes get very different terms. Critics say a tool trained on past rulings can reproduce past biases, and that a judge must be able to explain a sentence in open court. The judiciary must decide whether to adopt the tool and in what role.",
+  "options": [
+   {
+    "t": "我会让法官参考该工具，因为类似罪行目前刑期悬殊，一个一致的参照点能让各地法院的过程更公平，这样处理我心里是清楚的，也能说明白。",
+    "t_en": "I would let judges consult the tool, because similar crimes currently receive very different sentences, and a consistent reference point makes the process fairer across courts."
+   },
+   {
+    "t": "我不会把它用于量刑，因为量刑是法官必须解释的公开判断，而推理无法在法庭展示的工具不能成为解释的一部分，这个取舍我在心里已经掂量过好几次。",
+    "t_en": "I would not use it in sentencing, because a sentence is a public judgment that a judge must explain, and a tool whose reasoning cannot be shown in court cannot be part of that explanation."
+   },
+   {
+    "t": "我只允许它作为对异常宽松或严厉量刑的核对，并要求法官说明何时不采纳，因为辅助核对能提示不一致，而不决定结果。",
+    "t_en": "I would allow it only as a check on unusually lenient or harsh sentences and require judges to state when they disagree, because a secondary check can flag inconsistency without deciding the outcome."
+   },
+   {
+    "t": "我会把工具建议和法官的最终推理都公开，因为监督只有在外部能看到决策如何达成时才起作用，无论是否使用该工具。",
+    "t_en": "I would make both the tool's suggestions and the judge's final reasoning public, because oversight works only when outsiders can see how decisions are reached, whether or not the tool is used."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1466,
+  "scene": "一个法院系统正在考虑使用软件，根据以往案件的模式给出量刑建议。支持者说它减少了法官之间难以解释的差异；批评者说工具可能继承过去的偏见，被告也无法质询一个不公开的模型如何得出某个数字。司法委员会必须决定。双方都希望量刑一致，争点在于算法带来的统一是否值得失去可解释性。",
+  "scene_en": "A court system is considering software that recommends sentences based on patterns in past cases. Supporters say it reduces unexplained differences between judges. Critics say the tool may inherit past bias and that defendants cannot challenge how a proprietary model reached its number. The judicial council must decide.",
+  "options": [
+   {
+    "t": "我会采用这套软件，因为案情相似的两个被告，不该因为抽到哪位法官而得到差别很大的刑期。如果只能选一个，我会守住这一边。",
+    "t_en": "I would adopt the software, because two defendants with similar cases should not receive very different sentences depending on which judge they draw. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会拒绝它，因为被告有权理解并质询量刑的依据，而一个不透明的模型让这一点无法实现。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would reject it, because a defendant has a right to understand and question the basis of a sentence, and an opaque model makes that impossible. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会只把它当作可供法官偏离的参考，偏离时须写明理由，因为这样既保留一致性，又不取消人的判断。我把这个后果放在自己判断的前面。",
+    "t_en": "I would use it only as an advisory check that judges can depart from with a written reason, because that keeps consistency without removing human judgment. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会在独立审计其偏见、完整公开输入变量之后才采用，因为用于量刑的工具必须能接受公众检验。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would adopt it only after an independent audit of its bias and full disclosure of the inputs, because a tool used in sentencing must be open to public examination. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1467,
+  "scene": "一家检察机关正在考虑提供辩诉交易，让被告以较轻罪名认罪，换取较短刑期。支持者说这能清理积压案件，也让受害者免于漫长的庭审；批评者说这会迫使无辜者认罪，以免在审判中承担更重的后果。两方都希望司法高效，争点在于效率是否以牺牲真相为代价。",
+  "scene_en": "A prosecutor's office is considering offering plea deals that let defendants plead guilty to a lesser charge in exchange for a shorter sentence. Supporters say this clears backlogs and spares victims a long trial. Critics say it pressures innocent people to plead guilty rather than risk a harsher outcome at trial.",
+  "options": [
+   {
+    "t": "我会扩大辩诉交易的适用，因为拖延已久的系统对受害者和被告都不公平，一个确定的较短刑期比不确定的审判更清楚。",
+    "t_en": "I would expand plea deals, because a system with long delays fails both victims and defendants, and a guaranteed shorter sentence is clearer than an uncertain trial."
+   },
+   {
+    "t": "我会限制辩诉交易，因为审判可能判得更重的威胁，会逼一个无辜的人为了稳妥而认罪。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would restrict them, because the threat of a much harsher sentence at trial can push someone who did nothing wrong to plead guilty just to be safe. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我只在证据已经充分、且有法官审核条款时允许交易，因为这样交易反映案情，而不是反映出庭的压力。这不是轻松的选择，但我更认可这个方向。",
+    "t_en": "I would allow them only when the evidence is already strong and with a judge reviewing the terms, because then the deal reflects the case rather than the pressure to plead. It is not an easy choice, but I favour this direction."
+   },
+   {
+    "t": "我会保留交易，但要求控方在签约前披露全部证据，因为被告看不到案卷里的东西，就无法权衡这个选择。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would keep them but require the prosecution to disclose all evidence before a deal is signed, because a defendant cannot weigh a choice without seeing what the case contains. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
  }
 ]
