@@ -1247,5 +1247,86 @@
     "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
    }
   ]
+ },
+ {
+  "id": 1441,
+  "scene": "一个国家需要更多电力，正在决定是快速建设一座大型燃煤电厂，还是投资风能、太阳能加储能的组合，但后者并网耗时更长。燃煤的支持者强调可靠性和速度。可再生能源的支持者强调长期排放和下降的成本。能源部必须在不远的将来避免停电的压力下作出选择。",
+  "scene_en": "A country needs more electricity and is deciding between building a large coal plant quickly and investing in a mix of wind and solar with storage that will take longer to come online. Supporters of coal cite reliability and speed. Supporters of renewables cite long-term emissions and falling costs. The energy ministry must choose under pressure to avoid blackouts in the near term.",
+  "options": [
+   {
+    "t": "我会建燃煤电厂，因为国家现在就需要可靠电力，可再生能源组合无法填补近期缺口，而停电会立刻伤害家庭和企业，这也是我在这个情景里比较看重的一点。",
+    "t_en": "I would build the coal plant, because the country needs reliable power now and the renewable mix will not cover the near-term gap, and blackouts harm households and businesses immediately."
+   },
+   {
+    "t": "我会投资可再生能源与储能，因为新建煤电会把排放锁定几十年，而可再生能源成本持续下降，这个选择塑造一代人的能源体系。",
+    "t_en": "I would invest in renewables and storage, because building new coal locks in emissions for decades while the cost of renewables keeps falling, and the choice shapes the energy system for a generation."
+   },
+   {
+    "t": "我会把燃煤电厂作为有明确关停日期的过渡，同时推进可再生能源，因为眼前的可靠和未来的低排放都重要，过渡能依次兼顾两者。",
+    "t_en": "I would build the coal plant as a temporary bridge with a fixed closure date while renewables come online, because both reliability now and a lower-emission future matter, and a bridge can serve them in sequence."
+   },
+   {
+    "t": "我会让各地区在国家排放标准下自行选择组合，因为日照、风力和电网条件各异，单一国家项目未必适合每个地区，这也是我能给出的、前后一致的答复。",
+    "t_en": "I would let regions choose their own mix under a national emissions standard, because conditions differ in sun, wind and grid capacity, and a single national project may not fit every area."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1442,
+  "scene": "一个国家正在决定是否新建核电站。支持者说它提供稳定的低碳电力，减少对进口燃料的依赖。反对者指出成本、漫长工期，以及废料储存地点这一未解决问题。政府必须在能源安全与开支和风险之间权衡，而邻国之间并无共识，本国公众的看法也分歧很大。",
+  "scene_en": "A country is deciding whether to build a new nuclear plant. Supporters say it provides steady low-carbon power and reduces dependence on imported fuel. Opponents point to the cost, the long construction time, and the unresolved question of where to store waste. The government must weigh energy security against expense and risk, with no consensus among neighbouring countries.",
+  "options": [
+   {
+    "t": "我会建核电站，因为稳定的低碳电力既减少排放，也降低对进口燃料的依赖，对一个需求增长的国家而言，能源安全值得这份投资。",
+    "t_en": "I would build the plant, because steady low-carbon power reduces both emissions and reliance on imported fuel, and energy security is worth the investment for a country with growing demand."
+   },
+   {
+    "t": "我不会建，因为废料储存问题仍未解决，成本和延误都很严重，会给后代留下他们未曾选择的负担，我不会因为这个选择而觉得自己亏欠谁。",
+    "t_en": "I would not build it, because the waste-storage question is still unresolved and the cost and delays are severe, leaving future generations a burden they did not choose."
+   },
+   {
+    "t": "我只在事先就落实资金与废料处置方案的前提下推进，因为这项技术能提供可靠电力，但只有坦诚面对全生命周期成本，建设才算是负责任的。",
+    "t_en": "I would proceed only with a funded waste-disposal plan agreed in advance, because the technology can supply reliable power but it is only responsible to build it if the full lifecycle cost is faced honestly."
+   },
+   {
+    "t": "我会交由公开调查决定、只有当地同意的地区才可承建，因为一个有长期风险的设施不应建在当地居民反对的地方，权衡下来我愿意接受这个选择带来的取舍。",
+    "t_en": "I would put the decision to a public inquiry and let regions host the plant only if they agree, because a facility with long-lived risks should not be sited where the local population objects."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1487,
+  "scene": "一个国家需要新的基荷电力，正在考虑在沿海城镇附近建核电站。支持者说它提供可靠的低碳电力；居民担心安全和废料的长期储存，附近依赖旅游的社区担心一旦出事游客会多年不来。监管机构必须决定。两方都需要能源，争点在于稳定低碳的电力是否值得当地承担这些风险。",
+  "scene_en": "A country needs new baseload power and is considering a nuclear plant near a coastal town. Supporters say it provides reliable low-carbon electricity. Residents worry about safety and about the long-term storage of waste. A nearby tourism-dependent community fears visitors will stay away for years after any incident.",
+  "options": [
+   {
+    "t": "我会批准建站，因为稳定低碳的电力同时支撑经济和减排目标，而现代设计的安全标准远比早期严格。这一点在我做取舍时分量很重。",
+    "t_en": "I would approve the plant, because reliable low-carbon power supports both the economy and emission goals, and modern designs meet far stricter safety standards than earlier ones. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会否决这个选址，因为一旦出事，影响会延续当地社区几代人，而长期废料储存至今没有各方都接受的方案。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would reject the site, because an accident would affect the local community for generations, and no fully accepted solution for long-term waste storage yet exists. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会要求公开听证和独立安全评估后再决定，因为对当地影响如此之大的项目，不该在没有居民真正参与的情况下推进。",
+    "t_en": "I would require public hearings and an independent safety review before deciding, because a project with this much local impact should not proceed without genuine community involvement."
+   },
+   {
+    "t": "我会先比较可再生能源加储能的成本，因为如果它们能以可接受成本提供同样稳定的电力，就不必承担核电的风险。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would first compare the cost of renewables plus storage, because if those can provide equally reliable power at an acceptable cost, the nuclear risks need not be taken. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
  }
 ]

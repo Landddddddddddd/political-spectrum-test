@@ -1235,5 +1235,86 @@
     "t_en": "I have no fixed position; my answer might be different on another day."
    }
   ]
+ },
+ {
+  "id": 1430,
+  "scene": "一座城市正在决定是否扩大巡逻警员随身摄像头的运用，录像会被存储与调阅。支持者说录音为冲突现场提供记录，既保护警员也保护市民。公民自由团体担心公共空间的持续录像以及谁能调取录像。警察局长必须制定政策，规定摄像头何时录制、文件保存多久。",
+  "scene_en": "A city is deciding whether to expand the use of body cameras for patrol officers, with footage stored and reviewed. Supporters say recordings protect both officers and citizens by providing an account of encounters. Civil-liberties groups worry about constant recording in public spaces and about who can access the footage. The police chief must set a policy on when cameras record and how long files are kept.",
+  "options": [
+   {
+    "t": "我会要求所有巡逻警员值班时佩戴摄像头，因为对冲突的记录既保护被冤枉的警员，也保护受虐待的市民，证据比各执一词对双方都更有利。",
+    "t_en": "I would require cameras on all patrol officers during shifts, because a record of an encounter protects the officer falsely accused and the citizen mistreated, and both are better served by evidence than by competing accounts."
+   },
+   {
+    "t": "我会把录制限于特定冲突场景并尽快删除，因为全面记录公共生活把每位市民都当作潜在嫌疑人，还积累了大量敏感资料。",
+    "t_en": "I would limit recording to specific encounters and delete footage quickly, because blanket recording of public life treats every citizen as a potential suspect and creates a store of sensitive material."
+   },
+   {
+    "t": "我会要求佩戴摄像头，但录像只保存一段较短的固定期限，仅在申请或调查时调取，因为记录有助于问责，又不致成为普通冲突的永久档案。",
+    "t_en": "I would require cameras but keep footage for a short fixed period and release it only on request or in an investigation, because a record is useful for accountability without becoming a permanent archive of ordinary encounters."
+   },
+   {
+    "t": "我会让警员自行决定何时录制，因为他们知道哪些冲突可能要紧，而事事录像会让日常执法变得对立，我愿意为这个选择承担相应的代价。",
+    "t_en": "I would let individual officers decide when to record, because they know which encounters are likely to matter and a rule that records everything can make routine policing feel adversarial."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1473,
+  "scene": "一座城市正在决定是否把经费从统一巡逻转向社区警务，让警察与居民建立持续关系、处理反复出现的本地问题。警方领导说可见的巡逻能震慑犯罪；一些居民说他们往往在事情出了之后才见到警察。两方都想减少犯罪，争点在于警力应当更多地出现在街上还是融入社区。",
+  "scene_en": "A city is deciding whether to shift funding from uniform patrols toward community policing, where officers build ongoing relationships with residents and focus on recurring local problems. Police leaders say visible patrols deter crime. Some residents say they mainly see officers after something has already gone wrong.",
+  "options": [
+   {
+    "t": "我会扩大社区警务，因为熟悉本地警察的居民更愿意在问题变严重之前早早报告，这比事后处置更有效。这一点在我做取舍时分量很重。",
+    "t_en": "I would expand community policing, because residents who know local officers are more willing to report problems early, before they turn into serious incidents. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会保留统一巡逻，因为可见的警力能起到建立关系所达不到的震慑作用，而且同一时刻能覆盖更大的范围。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would keep uniform patrols, because a visible police presence discourages crime in a way that relationship-building cannot, and it covers a wider area at any moment. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会让每个警区根据自己的犯罪情况选择配比，因为繁华市区和安静郊区面对的问题很不一样，需要不同的做法。这不是轻松的选择，但我更认可这个方向。",
+    "t_en": "I would let each precinct choose the mix based on its own crime patterns, because a busy downtown and a quiet suburb face very different problems and need different approaches. It is not an easy choice, but I favour this direction."
+   },
+   {
+    "t": "我会要求两种做法都公布成效，再决定要不要转移更多经费，因为这样重大的决定应当依据可比较的证据，而不是偏好。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would require both approaches to publish their results before shifting more money, because a decision this consequential should follow comparable evidence rather than preference. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1494,
+  "scene": "一座城市考虑在高犯罪率地区安装带实时面部识别的街头摄像头，以威慑犯罪、协助破案。民权团体警告，不间断的身份识别会让监控成为日常的一部分，并使守法行为受到抑制。警方说这项工具能节省侦查时间。市议会必须决定。两方都希望减少犯罪，争点在于集中监控带来的安全是否值得以日常隐私为代价。",
+  "scene_en": "A city is considering installing street cameras with real-time facial recognition in high-crime areas to deter offending and help solve cases. Civil liberties groups warn that constant identification would make surveillance a normal part of daily life and chill lawful behaviour. Police say the tool saves investigative time. The council must decide. Both sides want less crime, but the dispute is whether the safety gained from central monitoring justifies the loss of everyday privacy.",
+  "options": [
+   {
+    "t": "我会支持部署，因为在犯罪高发区识别嫌疑人能加快破案、威慑潜在犯罪，让当地居民生活得更安全。这一点在我做取舍时分量很重。",
+    "t_en": "I would support deployment, because identifying suspects in high-crime areas speeds up investigations and deters potential offenders, making residents safer. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会反对，因为走到哪里都被识别会彻底改变公共生活的性质，人们不该为正常的出行付出隐私代价。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose it, because being identified wherever one goes changes the nature of public life, and people should not pay a privacy price for ordinary movement. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会限定只在特定高发点、特定时段启用，并让数据短期自动删除，在协助破案的同时降低滥用风险。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would limit it to specific hotspots and hours with short automatic data deletion, helping solve cases while reducing the risk of misuse. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会选择增加巡逻警力和改善照明，而不是技术监控，因为可见的警务同样有威慑力，且不留数据。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would add patrols and better lighting instead of technical monitoring, because visible policing deters as well and leaves no data behind. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
  }
 ]

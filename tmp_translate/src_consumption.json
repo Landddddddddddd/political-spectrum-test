@@ -1223,5 +1223,86 @@
     "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
    }
   ]
+ },
+ {
+  "id": 1440,
+  "scene": "一家监管机构正在考虑设定短期消费贷款的利率上限。支持者说高利率让借款人陷入无法摆脱的债务循环。放贷机构说上限会迫使它们退出市场，让借款人没有合法选择、转向不受监管的来源。监管机构必须决定上限是保护消费者，还是拿走了他们的选择。",
+  "scene_en": "A regulator is considering a rule that would cap the interest rates lenders may charge on short-term consumer loans. Supporters say high rates trap borrowers in cycles of debt they cannot escape. Lenders say a cap would push them out of the market, leaving borrowers with no legal option and driving them to unregulated sources. The regulator must decide whether a cap protects consumers or removes their options.",
+  "options": [
+   {
+    "t": "我会设定利率上限，因为高到借款人还不清本金的利率让人无限期负债，上限能阻止贷款变成陷阱，这样处理我心里是清楚的，也能说明白。",
+    "t_en": "I would cap the interest rates, because rates so high that borrowers cannot clear the principal keep people in debt indefinitely, and a ceiling stops a loan from becoming a trap."
+   },
+   {
+    "t": "我不会设上限，因为合法放贷者离开后，借款人会转向条件更差的无监管来源，上限拿走了安全选项，却没拿走需求本身，这个取舍我在心里已经掂量过好几次。",
+    "t_en": "I would not cap them, because if legal lenders leave, borrowers turn to unregulated sources with worse terms, and a cap can remove the safe option without removing the need."
+   },
+   {
+    "t": "我会设利率上限，但对风险最大的超短期小额贷款允许更高利率，因为单一上限对所有借贷一视同仁，可能拿走人们短期确实需要的信贷。",
+    "t_en": "I would cap rates but allow higher ones for very short, small loans where the risk is greatest, because a single ceiling treats all lending alike and may remove credit that people genuinely need briefly."
+   },
+   {
+    "t": "我会放开利率，但要求放贷者用通俗方式标明总成本，因为许多借款人是被自己没看懂的条款困住，清晰的信息让他们自行判断。",
+    "t_en": "I would leave rates free but require lenders to show the total cost in plain terms, because many borrowers are trapped by terms they did not understand, and clear information lets them judge for themselves."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1479,
+  "scene": "一位监管者正在考虑限制短期消费贷款的成本，包括设定利息和费用的上限。放贷方说上限会剥夺信用记录薄弱者的借款渠道；消费者团体说高成本贷款让借款人陷入无法摆脱的债务循环。委员会必须决定。两方都关心普通人，争点在于限制成本是保护借款人还是关掉了他们唯一的门。",
+  "scene_en": "A regulator is considering caps on the cost of short-term consumer loans, including a ceiling on interest and fees. Lenders say the cap would remove credit for people with thin or poor records. Consumer groups say high-cost loans trap borrowers in a cycle of debt they cannot escape. A commission must decide.",
+  "options": [
+   {
+    "t": "我会限制利息和费用，因为一笔不借新债就还不上的贷款是个陷阱，设定上限能让借款人免于越陷越深。这一点在我做取舍时分量很重。",
+    "t_en": "I would cap interest and fees, because a loan that cannot be repaid without taking another one is a trap, and a limit protects borrowers from that spiral. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我不会设定上限，因为把贷款价格压得太低时，放贷方会干脆不再服务风险较高的借款人，他们反而一点借款渠道都没有了。",
+    "t_en": "I would not cap them, because when the price of lending is fixed too low, lenders simply stop serving riskier borrowers, who then lose access to any credit at all."
+   },
+   {
+    "t": "我会设一个适中的上限，并要求放贷方核查还款能力，因为无限制的价格和过硬的切断点，都会伤害这项政策本想帮助的人。",
+    "t_en": "I would set a moderate cap and require lenders to check affordability, because both an unlimited price and a hard cutoff can harm the people this is meant to help."
+   },
+   {
+    "t": "我会扩大低成本信贷和理财咨询的渠道，而不是限制价格，因为给人更好的选择，比限制现有选择更有帮助。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would expand access to low-cost credit and financial advice instead of capping prices, because giving people better options helps more than restricting the existing ones. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1500,
+  "scene": "在年轻人小额贷款违约大幅上升后，一位监管者正考虑限制消费信贷额度和利率。消费者团体说易得的信贷把人拖入看不清全成本的债务。放贷方则认为限额会切断许多负责任使用、按时还款的人的信贷。两方都希望保护借款人，争点在于限制产品，还是让成年人自行管理借贷，才是更好的保护。",
+  "scene_en": "A regulator is considering caps on consumer credit limits and interest rates, after a sharp rise in young people defaulting on small loans. Consumer groups say easy credit pulls people into debt they cannot see the full cost of. Lenders argue that caps would cut off credit for many who use it responsibly and manage repayments well. Both sides want borrowers protected, but the dispute is whether restricting the product or leaving adults to manage their own borrowing is the better protection.",
+  "options": [
+   {
+    "t": "我会支持设上限，因为许多人低估了分期和小额贷款累积的成本，规则能防止他们被营销牵着走。这一点在我做取舍时分量很重。",
+    "t_en": "I would support caps, because many people underestimate the accumulated cost of instalments and small loans, and rules can keep them from being led by marketing. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会反对，因为成年人应当为自己的借贷负责，一刀切的额度限制会剥夺许多能按时还款的人的便利。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose it, because adults should be responsible for their own borrowing, and blanket limits would strip convenience from many who repay on time. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会要求放贷方充分披露总成本并提供免费债务咨询，让人在知情的前提下自己做决定。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would require lenders to disclose the full cost and offer free debt counselling, so people decide with clear information. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会让市场自行调节，通过竞争压低利率，而不是由监管者替借款人决定什么额度合适。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would let the market adjust, with competition pushing rates down, rather than have a regulator decide what limit suits each borrower. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我宁愿不回答，对这一题我没有成型的看法。",
+    "t_en": "I'd rather not answer — I don't have a settled view on this one."
+   }
+  ]
  }
 ]

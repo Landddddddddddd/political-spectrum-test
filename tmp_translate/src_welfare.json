@@ -1247,5 +1247,86 @@
     "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
    }
   ]
+ },
+ {
+  "id": 1433,
+  "scene": "一个国家正在审视其失业救济金，目前它在有限期内替代劳动者此前工资的固定比例。一个提案提高替代率，另一个延长领取期限。预算固定，政府必须二选一。提高替代率的支持者说它更能保护生活水平；延长期限的支持者说风险在于找到工作前救济就用完了。",
+  "scene_en": "A country is reviewing its unemployment benefit, which currently replaces a fixed share of a worker's previous wage for a limited period. One proposal raises the replacement rate; another extends the duration. With a fixed budget, the government must choose. Supporters of a higher rate say it better protects living standards; supporters of longer duration say the risk is running out of support before finding work.",
+  "options": [
+   {
+    "t": "我会提高替代率，因为失业会让家庭收入骤降，只替代一小部分的救济金让人无法支付基本开销，说到底我更在意这里提到的那个后果。",
+    "t_en": "I would raise the replacement rate, because unemployment can cut a household's income sharply and a benefit that replaces only a small share leaves people unable to meet basic costs."
+   },
+   {
+    "t": "我会改为延长期限，因为失业越久找工作越难，过早结束的救济会让人们在最难的时候一无所有，我愿意为这个选择承担相应的代价。",
+    "t_en": "I would extend the duration instead, because the longer someone is out of work the harder it is to find a job, and support that ends early leaves people with nothing during the hardest stretch."
+   },
+   {
+    "t": "我会对低工资者提高替代率、对长期失业者延长期限，因为两个问题击中不同人群，单一调整会漏掉其中一类，我不会因为这个选择而觉得自己亏欠谁。",
+    "t_en": "I would raise the rate for low wages and extend duration for the long-term unemployed, because the two problems hit different people and a single adjustment misses one of them."
+   },
+   {
+    "t": "我会维持现行救济、在重新就业临近时逐步减少，因为骤然终止的救济会打消就业意愿，递减则让人们返岗时仍保有一部分支持。",
+    "t_en": "I would keep the current benefit and reduce it gradually as re-employment approaches, because a benefit that ends abruptly can discourage taking work, while a taper lets people keep some support as they return."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1434,
+  "scene": "一座城市有固定的救助预算，正在决定是资助更多应急床位，还是更多长期支持性住房。应急床位能帮人度过今晚，却不解决无家可归的成因。支持性住房长期更省钱，但目前服务的人更少、见效更慢。议会必须决定下一轮资金投向哪里，以及这一选择会影响哪些人。",
+  "scene_en": "A city has a fixed budget for shelters and is deciding whether to fund more emergency beds or more long-term supported housing. Emergency beds help people tonight but do not address the causes of homelessness. Supported housing is cheaper over time but serves fewer people now and takes time to provide. The council must decide where the next round of funding goes.",
+  "options": [
+   {
+    "t": "我会资助更多应急床位，因为今晚没床的人面临眼下伤害，一个无法安置所有人的系统，首先应确保没人被拒之门外，这个取舍我在心里已经掂量过好几次。",
+    "t_en": "I would fund more emergency beds, because a person without a bed tonight faces immediate harm, and a system that cannot house everyone now should first make sure no one is turned away."
+   },
+   {
+    "t": "我会资助支持性住房，因为它处理人们失去住所的原因、长期成本更低，反复只投应急床位是在治标而病因仍在，我不想看到一个相反的结果落在眼前。",
+    "t_en": "I would fund supported housing, because it addresses why people lose their homes and costs less over time, and repeatedly funding only emergency beds treats the symptom while the cause persists."
+   },
+   {
+    "t": "我会把资金分开，保留足以满足今晚需求的应急床位、其余投入支持性住房，因为眼前的义务和长远的修复都得兑现，这是我反复比较之后仍然会作出的判断。",
+    "t_en": "I would split the funding, keeping enough emergency beds to meet tonight's need and putting the rest into supported housing, because both a present obligation and a long-term fix have to be honoured."
+   },
+   {
+    "t": "我会把服务交给社区组织、资助他们证明在本地有效的方案，因为离问题最近的人往往比中心办公室更清楚哪种方式真正触及需要者。",
+    "t_en": "I would hand delivery to community organisations and fund whichever they show works locally, because people closest to the problem often know better than a central office which approach actually reaches those in need."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1486,
+  "scene": "一个国家正在考虑全民基本收入试点，每月无条件给每个成年人一笔小额款项。支持者说它减少不安全感，让人有余力再培训或照顾家人；批评者说成本需要大幅加税，还可能降低工作的意愿。两方都希望减少贫困，争点在于无条件发放是给人自由还是削弱了工作的动力。",
+  "scene_en": "A country is considering a pilot of universal basic income, giving every adult a small monthly payment with no conditions attached. Supporters say it reduces insecurity and gives people room to retrain or care for family. Critics say the cost would require large tax increases and may reduce the willingness to work.",
+  "options": [
+   {
+    "t": "我会支持这个试点，因为一份有保障的最低收入让人能安心再培训或照顾家人，而不必害怕毫无依靠。如果只能选一个，我会守住这一边。",
+    "t_en": "I would support the pilot, because a guaranteed floor lets people retrain or care for relatives without the fear of having nothing to fall back on. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会反对它，因为给每个成年人发钱意味着把大笔资金送给并不需要的人，而这些钱来自有工作者缴纳的税。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose it, because paying every adult means sending large sums to people who do not need them, funded by taxes that fall on those who do work. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会小范围试点并仔细评估，因为效果还不确定，有限试验的证据比直接全国铺开更可靠。我把这个后果放在自己判断的前面。",
+    "t_en": "I would pilot it on a small scale with careful evaluation, because the effects are uncertain and evidence from a limited trial is a better basis than a national rollout. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会改用负所得税，因为把支持集中在收入最低者身上，比给所有人发同样的钱更高效地减少贫困。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would use a negative income tax instead, because concentrating support on the lowest earners reduces poverty more efficiently than paying everyone the same amount. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
  }
 ]

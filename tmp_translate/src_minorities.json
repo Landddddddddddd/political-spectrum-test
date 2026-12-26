@@ -1239,5 +1239,86 @@
     "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
    }
   ]
+ },
+ {
+  "id": 1449,
+  "scene": "一座城市正在决定是否为某个长期在公共就业中代表性不足的公认少数群体预留固定数量的市政岗位。支持者说需要针对性措施来纠正持续存在的格局。批评者说按群体身份预留岗位对群体外个人不公平，也可能让被录用者被贴上资历不足的标签。议会必须决定这项政策。",
+  "scene_en": "A city is deciding whether to reserve a fixed number of municipal jobs for members of a recognised minority group that has long been underrepresented in public employment. Supporters say targeted measures are needed to correct a persistent pattern. Critics say reserving posts by group identity is unfair to individuals outside it and may stigmatise those hired as less qualified. The council must decide on the policy.",
+  "options": [
+   {
+    "t": "我会预留固定数量的岗位，因为持续数十年的格局不会仅靠善意改变，明确的目标是看清代表性是否真有改善的办法，这个取舍我在心里已经掂量过好几次。",
+    "t_en": "I would reserve a fixed number of posts, because a pattern that has lasted for decades will not change through good intentions alone, and a clear target is the way to see whether representation actually improves."
+   },
+   {
+    "t": "我不会按群体预留岗位，因为工作应给最佳申请者，预留名额会因一段并非个人造成的历史而不公地对待他人，同时让被录用者被视为受惠。",
+    "t_en": "I would not reserve posts by group, because a job should go to the best applicant and reserving places can treat individuals unfairly for a history they did not create, while marking those hired as favours."
+   },
+   {
+    "t": "我会扩大招聘范围、对申请者而非录用设目标，因为能扩大来源而不按身份决定结果，入口阶段更公平的机会同样能改变格局。",
+    "t_en": "I would widen recruitment and set a target for applicants rather than hires, because a broader pool can be reached without deciding outcomes by identity, and fairer access at the entry stage still shifts the pattern."
+   },
+   {
+    "t": "我只在能证明存在具体障碍时预留岗位并定期检讨，因为针对措施是对已识别障碍的回应，不应成为永久安排，所以这一次我会按这个方向去处理。",
+    "t_en": "I would reserve posts only where a specific barrier can be shown and review the policy regularly, because targeted measures make sense as a response to an identified obstacle, not as a permanent arrangement."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1450,
+  "scene": "一家公共广播机构正在决定节目是否应主动纳入来自少数社群的主持人，而不只是避免歧视。支持者说观众需要在公共媒体中看到与自己相似的人，服务所有人的广播机构应反映这一点。批评者说聘用应只看能力，统计身份会把同事变成符号。董事会必须决定给代表性多大权重。",
+  "scene_en": "A public broadcaster is deciding whether its programmes should actively include presenters from minority communities, beyond simply avoiding discrimination. Supporters say audiences need to see people like themselves represented in public media, and that a broadcaster serving everyone should reflect that. Critics say hiring should be by merit alone and that counting identities turns colleagues into symbols. The board must decide what weight to give representation.",
+  "options": [
+   {
+    "t": "我会主动纳入少数社群的主持人，因为一家从不展示这类人的公共广播机构，会让部分观众觉得自己不属于公共领域，我把这一点放在自己决定的最前面考虑。",
+    "t_en": "I would actively include presenters from minority communities, because a public broadcaster that never shows such people tells part of its audience they do not belong in the public sphere."
+   },
+   {
+    "t": "我会只按能力聘用，因为主持人应凭履职能力选出，为填补身份类别而选人，有把人当作符号而非同事的风险，这个理由对我来说已经足够充分了。",
+    "t_en": "I would hire by merit alone, because a presenter should be chosen for the ability to do the job, and selecting people to fill an identity category risks treating them as symbols rather than colleagues."
+   },
+   {
+    "t": "我会扩大主持人的搜寻范围、用同一标准要求所有人，因为来自代表性不足群体的优秀候选人常根本未被考虑，扩大搜寻能解决这一点而不降低标准。",
+    "t_en": "I would widen the search for presenters and judge everyone by the same standard, because excellent candidates from underrepresented groups are often never considered, and a wider search addresses that without lowering the bar."
+   },
+   {
+    "t": "我会要求广播机构公布代表性情况、让公众评判，因为问责通过可见性实现，服务所有人的广播机构应对自己展示了谁负责。",
+    "t_en": "I would ask the broadcaster to publish who is represented and let the public judge, because accountability works through visibility, and a broadcaster serving everyone should be answerable for whom it shows."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1490,
+  "scene": "一个国家正在考虑资助用少数民族语言、同时教授国家通用语言的学校。支持者说一种语言只有在机构日常使用时才能存续；批评者说单独的学校可能限制孩子在更大经济中的机会，也加深社群之间的分隔。议会必须决定。两方都希望孩子有前途，争点在于保护语言会不会以牺牲机会和共融为代价。",
+  "scene_en": "A country is considering funding schools that teach in a minority language alongside the national language. Supporters say a language survives only when institutions use it every day. Critics say separate schools may limit children's opportunities in the wider economy and deepen separation between communities.",
+  "options": [
+   {
+    "t": "我会资助这类学校，因为一种语言一旦不再于日常机构中使用就会消失，而对这个社群来说，它承载着身份认同。如果只能选一个，我会守住这一边。",
+    "t_en": "I would fund the schools, because a language disappears once it stops being used in daily institutions, and for the community it carries their identity. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我不会资助单独的学校，因为孩子需要通用语言才能在更大的经济中竞争，按语言把他们分开会限制选择。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would not fund separate schools, because children need the national language to compete in the wider economy, and separating them by language can limit their options. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会资助双语项目，而不是单独的学校，因为保留本族语言和掌握通用语言并不冲突，两者可以一起学。我把这个后果放在自己判断的前面。",
+    "t_en": "I would fund bilingual programs rather than separate schools, because keeping the home language and mastering the national one are not in conflict and can be learned together. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会让每个社群自己决定是否办这样的学校，因为语言的存续取决于社群自身的投入，外部规定无法创造这种投入。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would let each community decide whether to run such a school, because language preservation depends on the community's own commitment, which outside rules cannot create. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
  }
 ]

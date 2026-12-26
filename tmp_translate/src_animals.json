@@ -1227,5 +1227,86 @@
     "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
    }
   ]
+ },
+ {
+  "id": 1436,
+  "scene": "一个地区正在决定是否禁止用小笼饲养产蛋母鸡，要求农民以更高成本给予更大空间。支持者说笼子造成明显痛苦，改变早该进行。农民说成本会转嫁给消费者，小农场可能负担不起改造，使生产集中到更少人手里。农业委员会必须决定时间表。",
+  "scene_en": "A region is deciding whether to ban keeping laying hens in small cages, requiring farmers to give them more space at higher cost. Supporters say the cages cause obvious suffering and that the change is overdue. Farmers say the cost will be passed to consumers and that smaller farms may not afford the conversion, concentrating production in fewer hands. The agriculture board must decide on a timeline.",
+  "options": [
+   {
+    "t": "我会按固定时间表禁用小笼，因为无法转身的母鸡所承受的痛苦超过成本，明确的期限给农民时间适应，我不会因为这个选择而觉得自己亏欠谁。",
+    "t_en": "I would ban small cages on a fixed timeline, because a hen that cannot turn around suffers in a way that outweighs the cost, and a clear deadline gives farmers time to adapt."
+   },
+   {
+    "t": "我不会禁用，因为食品价格会上涨、小农场可能被挤垮，使产蛋集中到少数大企业手中，而它们在其他方面也未见得更仁慈。",
+    "t_en": "I would not ban them, because food prices would rise and small farms could be squeezed out, concentrating egg production in fewer large operations that are no kinder in other ways."
+   },
+   {
+    "t": "我会分阶段推行并支持小农场，因为福利目标值得追求，但骤然变化若让小生产者无力应对，会削弱相关农村社区，权衡下来我愿意接受这个选择带来的取舍。",
+    "t_en": "I would phase it in with support for small farms, because the welfare goal is worth pursuing but a sudden change that banks on small producers being unable to cope would undercut the rural communities involved."
+   },
+   {
+    "t": "我会让农民自行选择并要求如实标注，因为这样消费者能决定母鸡的活动空间对自己值多少，而不是一刀切适用于所有人。",
+    "t_en": "I would let farmers choose and require honest labelling, because consumers can then decide how much the space given to hens is worth to them, rather than a single rule applying to all."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1475,
+  "scene": "一个国家正在考虑为集约化畜牧制定更严格的福利规则，包括增加每只动物的空间和限制某些做法。养殖户说规则会抬高成本，让本国产品在与进口货的竞争中处于劣势；福利团体说现有标准造成了本可避免的痛苦。两方都关心动物的处境，争点在于改善福利的成本该由谁承担。",
+  "scene_en": "A country is considering stricter welfare rules for intensive livestock farming, including more space per animal and limits on certain practices. Farmers say the rules would raise costs and make domestic products uncompetitive against imports. Welfare groups say current standards cause suffering that could be avoided.",
+  "options": [
+   {
+    "t": "我会支持更严格的规则，因为动物受到的对待反映了一个社会的样子，本可避免的痛苦不该只被当成一项生产成本。这一点在我做取舍时分量很重。",
+    "t_en": "I would support stricter rules, because the way animals are treated reflects on the society that permits it, and avoidable suffering should not be treated as a production cost. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会反对这些规则，因为本国养殖户要承担进口方不必承担的成本，结果可能只是同样的产品从不那么规范的地方运来。",
+    "t_en": "I would oppose them, because domestic farmers would face costs that importers do not, and the result could be that the same products are simply shipped from less regulated places."
+   },
+   {
+    "t": "我会分阶段推行规则并对小农户给予支持，因为逐步提高标准让生产者有时间调整，而不至于一夜之间被外国竞争挤垮。",
+    "t_en": "I would phase the rules in with support for small farms, because raising standards gradually lets producers adjust without being undercut overnight by foreign competition."
+   },
+   {
+    "t": "我会要求清晰的福利标注并让购买者自己决定，因为消费者的选择能奖励更高的标准，而不必把一条统一规则强加给所有生产者。",
+    "t_en": "I would require clear welfare labeling and let buyers decide, because consumer choice can reward higher standards without forcing a single rule on every producer."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1496,
+  "scene": "一个国家正考虑禁止传统的蛋鸡笼养，改为散养。动物福利团体欢迎这一改变。农户警告改造成本高，小生产者可能负担不起新设施，从而推高蛋价、让生产集中到更少人手里。农业部必须决定。两方都希望鸡蛋保持可负担，争点在于动物福利标准是否应优先于小农场和消费者的成本。",
+  "scene_en": "A country is considering banning conventional cage systems for laying hens and requiring free-range housing. Animal welfare groups welcome the change. Farmers warn that the transition is costly, and that smaller producers may be unable to afford the new housing, pushing egg prices up and concentrating production in fewer hands. The ministry must decide. Both sides want eggs to remain affordable, but the dispute is whether animal welfare standards should outweigh the cost to small farms and consumers.",
+  "options": [
+   {
+    "t": "我会支持禁笼养，因为让蛋鸡终生困在狭小笼里本就不该被接受，改善福利是文明社会该守的底线。这一点在我做取舍时分量很重。",
+    "t_en": "I would support the ban, because confining hens in tiny cages for life should not be accepted, and improving welfare is a baseline a decent society should keep. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会反对，因为改造成本最终会转嫁给消费者，小农户也可能被挤垮，福利改善不该由他们独自承担。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose it, because the cost will be passed to consumers and small farmers may be squeezed out, and they should not bear the burden of welfare gains alone. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会支持分阶段过渡并给小农户补贴，这样既朝着改善福利走，也不让最脆弱的生产者被一次性淘汰。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would support a phased transition with subsidies for small farmers, moving toward better welfare without knocking out the most vulnerable producers all at once. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会让消费者用购买选择来决定，通过标注散养或笼养，让市场自己给动物福利定价。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would let consumers decide through their purchases, labelling free-range or caged so the market itself puts a price on animal welfare. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会让直接受影响的人来定，我自己没有明确的看法。",
+    "t_en": "I'd leave it to the people directly affected — I have no firm view myself."
+   }
+  ]
  }
 ]

@@ -1227,5 +1227,86 @@
     "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
    }
   ]
+ },
+ {
+  "id": 1428,
+  "scene": "一个国家正在决定是否要求食品标注生产所耗水量。支持者说水足迹能让购物者选择对稀缺水源压力更小的食品。农民和加工商说这类标签计算成本高、令人困惑，也不太会改变购买习惯。农业部必须决定这项标注规定是否值得投入，以及测算成本该由谁承担。",
+  "scene_en": "A country is deciding whether to require labels showing how much water was used to produce each food item. Supporters say water footprints let shoppers choose foods that place less strain on scarce supplies. Farmers and processors say the labels are costly to calculate, confusing, and unlikely to change buying habits much. The agriculture ministry must decide whether a labelling rule is worth the expense.",
+  "options": [
+   {
+    "t": "我会要求标注，因为在水资源稀缺时，向购物者提供所购商品的信息让他们能把这纳入选择，隐藏信息则少了一种应对方式。",
+    "t_en": "I would require the labels, because when water is scarce, giving shoppers information about what they buy lets them factor that into their choices, and hiding it removes one way to respond."
+   },
+   {
+    "t": "我不会要求标注，因为为每件产品测算水足迹成本高、代价会转到消费者身上，而标签改变习惯的证据并不充分，这是我反复比较之后仍然会作出的判断。",
+    "t_en": "I would not require them, because measuring a water footprint for every product is expensive and the cost will reach consumers, while evidence that labels change habits is thin."
+   },
+   {
+    "t": "我只对耗水最多的作物要求标注，因为聚焦少数足迹最大的产品能获得大部分好处，而不必给每个生产者增加负担，所以这一次我会按这个方向去处理。",
+    "t_en": "I would require labels only for the most water-intensive crops, because focusing on the few products with the largest footprint delivers most of the benefit without burdening every producer."
+   },
+   {
+    "t": "我会先做自愿标注试点、观察购物者是否响应，因为没人据此行动的收效甚微，试点能显示信息是否真的改变行为，这样处理我心里是清楚的，也能说明白。",
+    "t_en": "I would run a voluntary labelling pilot first and see whether shoppers respond, because a rule that nobody acts on achieves little, and a trial would show whether the information changes behaviour."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1471,
+  "scene": "一个国家正在决定是否要求对含转基因成分的食品加贴标签。生产商说强制标签暗示了一种监管者认为并不存在的风险，还抬高农民的成本；消费者团体说人们有权知道食物里有什么，才能自己作出选择。两方都认可食品安全监管，争点在于标签是提供信息还是制造不必要的恐慌。",
+  "scene_en": "A country is deciding whether to require labels on foods containing genetically modified ingredients. Producers say mandatory labels imply a warning where regulators see no added risk and raise costs for farmers. Consumer groups say people have a right to know what is in their food so they can choose for themselves.",
+  "options": [
+   {
+    "t": "我会要求清晰标注，因为购物者应当能根据自己的判断选择，而不必完全依赖官方对安全性的一个结论。这一点在我做取舍时分量很重。",
+    "t_en": "I would require clear labels, because a shopper should be able to choose based on their own views without needing to trust an official judgment about safety. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我不会要求特别标注，因为对已获批产品加标签可能被读成警告，误导人们以为它比实际更不安全。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would not require special labels, because a label on an approved product can be read as a warning and mislead people into thinking it is less safe than it is. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会使用中性的、只陈述成分的事实性标签，不带任何健康声明，因为这样提供了信息，又不替购物者下结论。这不是轻松的选择，但我更认可这个方向。",
+    "t_en": "I would use a neutral, factual label that states the ingredient without any health claim, because that informs without steering the shopper toward a conclusion. It is not an easy choice, but I favour this direction."
+   },
+   {
+    "t": "我会让标注出于自愿，同时要求公开安全评估，因为公开的证据比一个本身就说明不了多少的标签更能帮助人。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would keep labeling voluntary and require the safety assessment to be published, because open evidence gives people more than a label that says little on its own. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1492,
+  "scene": "一个地区正在决定是否批准一种抗病、少用农药的基因编辑作物。支持者说它会提高产量，并减少本已承压的农场的化学品使用。反对者担心它对食品安全的长期影响，以及小农世代保存的地方种子多样性。农业委员会必须决定。两方都希望农业得以维持，争点在于增产的承诺是否值得承担多年后才显现的风险。",
+  "scene_en": "A region is deciding whether to approve a gene-edited crop that resists disease and needs fewer pesticides. Supporters say it will raise yields and cut chemical use on farms already under pressure. Opponents worry about long-term effects on food safety and on the diversity of local seed varieties that small farmers have kept for generations. The agriculture board must decide. Both sides want farming to stay viable, but the dispute is whether the promise of higher output justifies risks that would only be clear years later.",
+  "options": [
+   {
+    "t": "我会批准种植，因为抗病作物能减少农药使用、稳定产量，对靠天吃饭的农户是实实在在的帮助。这一点在我做取舍时分量很重。",
+    "t_en": "I would approve the crop, because a disease-resistant variety cuts pesticide use and stabilises yields, which is concrete help for farmers exposed to the weather. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会反对批准，因为地方种子的多样性一旦丧失就难以恢复，而食品安全的长期影响还没有足够的证据。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose approval, because the diversity of local seeds is hard to recover once lost, and there is not enough evidence yet on long-term food safety. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会要求先行多年的田间评估和强制标识，让消费者自主选择，再决定是否大面积推广。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would require years of field evaluation and mandatory labelling first, letting consumers choose for themselves before any wide release. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会让每位农民自行决定是否种植，因为最了解自家土地和风险承受力的是他们，而不是委员会。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would let each farmer decide whether to plant it, because they know their own land and tolerance for risk better than a committee does. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
  }
 ]

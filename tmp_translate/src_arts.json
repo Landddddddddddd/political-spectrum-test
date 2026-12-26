@@ -1239,5 +1239,86 @@
     "t_en": "I can't really take a side here — I don't know enough about this to judge."
    }
   ]
+ },
+ {
+  "id": 1437,
+  "scene": "一家国家美术馆预算有限，必须在收藏一位成名艺术家的重要作品，与资助一个来自代表性不足背景的新艺术家项目之间选择。收藏的支持者说标志性作品能吸引观众、提升美术馆地位。项目的支持者说公共资金应扩大艺术入门机会，而非为本已名家云集的馆藏添砖加瓦。",
+  "scene_en": "A national gallery has a limited budget and must choose between acquiring a major work by an established artist and funding a programme of new artists from underrepresented backgrounds. Supporters of the acquisition say a landmark work draws visitors and raises the gallery's standing. Supporters of the programme say public money should widen who gets a start in the arts, not add to a collection already rich in famous names.",
+  "options": [
+   {
+    "t": "我会收藏那件重要作品，因为标志性作品能吸引观众、为馆藏带来持久价值，而美术馆吸引公众的能力本就是其公共角色的一部分。",
+    "t_en": "I would acquire the major work, because a landmark piece brings visitors and lasting value to the collection, and a gallery's ability to draw the public is part of its public role."
+   },
+   {
+    "t": "我会资助新艺术家，因为公共资金应为机会少的人打开门，名家云集的馆藏不缺一件，而新兴艺术家更需要一个起步，所以这一次我会按这个方向去处理。",
+    "t_en": "I would fund the new artists, because public money should open doors for people who have had few, and a collection rich in famous names does not need another one as much as emerging artists need a start."
+   },
+   {
+    "t": "我会把预算分给较小的收藏和该项目，因为扎实的馆藏和新作的来源都重要，只选其一会让美术馆要么停滞、要么失去根基。",
+    "t_en": "I would split the budget between a smaller acquisition and the programme, because both a strong collection and a pipeline of new work matter, and choosing only one makes the gallery either static or ungrounded."
+   },
+   {
+    "t": "我会让策展人与社区成员组成的公开小组决定，因为国家美术馆的选择反映公众，公开作出的决定所依据的不只是馆长一人的品味。",
+    "t_en": "I would let a public panel of curators and community members decide, because a national gallery's choices reflect the public, and a decision made openly draws on more than a single director's taste."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1476,
+  "scene": "一座城市的文化经费有限，必须在一件中央广场的大型公共雕塑和众多小型社区艺术项目之间选择。支持雕塑的人说地标能带来自豪感、吸引游客；另一方说同样的钱通过社区项目能惠及多得多的居民。两方都希望艺术有益公众，争点在于集中打造地标还是广泛铺开参与。",
+  "scene_en": "A city has a small arts budget and must choose between funding one large public sculpture in the central square and supporting many small neighborhood art projects. Supporters of the sculpture say a landmark builds pride and draws visitors. Others say the same money could reach far more residents through local projects.",
+  "options": [
+   {
+    "t": "我会资助这件雕塑，因为一个持久的地标给城市带来共同象征，在小项目结束后很久仍能吸引游客。如果只能选一个，我会守住这一边。",
+    "t_en": "I would fund the sculpture, because a lasting landmark gives a city a shared symbol and can keep drawing visitors long after a small project has ended. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会资助社区项目，因为公共资金应当惠及尽可能多的居民，小项目让人参与其中，而不只是站在旁边看。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would fund the neighborhood projects, because public money should reach as many residents as possible, and small projects let people take part rather than just look. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会把预算分开，用一部分做广场雕塑、其余投入本地项目，因为共同象征和广泛参与都有价值。我把这个后果放在自己判断的前面。",
+    "t_en": "I would split the budget, using a modest amount for the square and the rest for local work, because both a shared symbol and broad participation have value. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会让各社区投票决定自己那份经费怎么用，因为人们最清楚什么样的艺术对自己居住的地方有意义。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would let neighborhoods vote on how their share is spent, because people are the best judges of what art would matter where they live. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1497,
+  "scene": "一座城市计划拆除历史街区的一部分，建造现代商业综合体。文化遗产团体希望保留老街风貌，认为它承载城市身份、吸引游客。开发商说老建筑效率低，项目会带来就业和投资。市议会必须决定。两方都希望该区域繁荣，争点在于保护过去还是为发展腾出空间，更有助于城市。",
+  "scene_en": "A city plans to demolish part of a historic district to build a modern commercial complex. Heritage groups want the old streetscapes preserved, arguing they carry the city's identity and draw visitors. Developers say the old buildings are inefficient and the project would bring jobs and investment. The council must decide. Both sides want the area to thrive, but the dispute is whether preserving the past or making room for development serves the city better.",
+  "options": [
+   {
+    "t": "我会支持保护，因为历史街区一旦拆除就无法复原，它承载的城市记忆和文化身份比短期投资更难得。这一点在我做取舍时分量很重。",
+    "t_en": "I would support preservation, because a historic district cannot be rebuilt once demolished, and the city memory and identity it carries are rarer than short-term investment. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会支持开发，因为老建筑能耗高、功能落后，新项目带来的就业和投资能让这片区域真正活起来。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would support development, because the old buildings are inefficient and outdated, and the jobs and investment of a new project would genuinely revive the area. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会选择保留外立面、内部现代化改造，这样既留住街区的历史面貌，也让建筑能适应今天的用途。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would keep the facades and modernise the interiors, preserving the historic look while letting the buildings serve today's uses. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会让居民和专家共同评议方案，因为这片街区属于整座城市，决定不该只由开发商或单一部门做出。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would have residents and experts review the plan together, because the district belongs to the whole city and the decision should not rest with developers or one department alone. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "这超出我了解的范围，没法选，我会跳过。",
+    "t_en": "This is outside what I know enough about to choose, so I'd pass."
+   }
+  ]
  }
 ]

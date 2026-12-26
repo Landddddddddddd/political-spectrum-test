@@ -1231,5 +1231,86 @@
     "t_en": "I'm genuinely indifferent — this barely affects my life either way."
    }
   ]
+ },
+ {
+  "id": 1439,
+  "scene": "一个老龄化国家正在决定是否逐步提高退休年龄。支持者说随着劳动者与退休者比例下降，养老金将难以维持。反对者说从事体力要求高工作的人无法简单地延长工作年限，提高年龄对选择最少的人打击最大。政府必须决定是统一提高，还是允许某些职业提前退休。",
+  "scene_en": "A country with an ageing population is deciding whether to raise the retirement age gradually. Supporters say pensions would otherwise become unaffordable as the ratio of workers to retirees falls. Opponents say people in physically demanding jobs cannot simply work longer, and that a rise hits those with the least choice hardest. The government must decide whether to raise it uniformly or allow early retirement for certain occupations.",
+  "options": [
+   {
+    "t": "我会对所有人逐步提高退休年龄，因为支撑每位退休者的劳动者变少，现行系统无法支付承诺的养老金，渐进调整让人们有时间规划。",
+    "t_en": "I would raise the retirement age gradually for everyone, because with fewer workers supporting each retiree the current system cannot pay the promised pensions, and a gradual change lets people plan."
+   },
+   {
+    "t": "我不会统一提高，并允许高强度工作者提前退休，因为忽视人们工作方式的规则，等于要求一些人继续做身体已无法承受的工作。",
+    "t_en": "I would not raise it uniformly and would allow those in demanding jobs to retire earlier, because a rule that ignores how people work asks some to keep doing work their bodies can no longer sustain."
+   },
+   {
+    "t": "我会提高年龄，同时为年长劳动者增设公共再培训，因为更长的工作年限正在到来，人们需要现实的途径转向体力要求较低的岗位。",
+    "t_en": "I would raise the age but add a public retraining scheme for older workers, because longer working lives are coming, and people need a realistic way to move into less physically demanding roles."
+   },
+   {
+    "t": "我会维持退休年龄、改为提高缴费，因为对按既定安排规划的人作出的承诺不该改变，通过缴费填补缺口让劳动人口分担成本。",
+    "t_en": "I would keep the age and raise contributions instead, because promises made to people who planned around them should not be changed, and funding the gap through contributions shares the cost across the working population."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1478,
+  "scene": "一个国家人口老龄化、养老金基金承压，正在考虑逐步提高退休年龄。工会说这对从事体力劳动、无法继续工作的工人不公平；官员说若不调整，未来退休者的待遇将不得不削减。政府必须决定。两方都希望养老制度可持续，争点在于调整的成本该由哪一代人来承担。",
+  "scene_en": "A country with an aging population and a pension fund under pressure is considering gradually raising the retirement age. Unions say this is unfair to workers in physically demanding jobs who cannot continue. Officials say without change, benefits for future retirees will have to be reduced. The government must decide.",
+  "options": [
+   {
+    "t": "我会逐步提高退休年龄，因为人们活得更久，而劳动力在减少，同样的缴费无法支撑更多退休者领取相同待遇。如果只能选一个，我会守住这一边。",
+    "t_en": "I would raise the retirement age gradually, because people live longer and the system cannot pay the same benefits to more retirees from a shrinking workforce. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会反对统一提高，因为从事高强度体力劳动的工人往往撑不到那个年龄，对他们来说这是更差的安排，而不是更好的。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose a uniform increase, because workers in physically demanding jobs often cannot continue to that age, and for them it means a worse deal, not a better one. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会按工作类型设定不同年龄，对体力劳动允许更早退休，因为一个统一的数字把截然不同的职业生涯当成一回事。我把这个后果放在自己判断的前面。",
+    "t_en": "I would set different ages by type of work, allowing earlier retirement for physically demanding jobs, because a single number treats very different working lives as the same. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会缓慢提高年龄，同时改善年长工人的再培训，因为目标是让能继续工作的人有机会继续，而不是逼所有人都延长工作。",
+    "t_en": "I would raise it slowly while improving retraining for older workers, because the goal is to let people continue if they can, not to force everyone to work longer."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1499,
+  "scene": "一个国家人口迅速老龄化，养老金基金承压。政府正在考虑提高退休年龄。官员说人们活得更久，否则体系无法兑现承诺的待遇。工会回应说，从事高强度体力劳动的人无法一直工作到六十多岁，而负担最重地落在他们身上。两方都希望养老金保持可靠，争点在于这份可靠应当如何筹资。",
+  "scene_en": "A country's population is aging rapidly and its pension fund is under strain. The government is considering raising the retirement age. Officials say people live longer and the system cannot pay promised benefits otherwise. Unions reply that workers in physically demanding jobs cannot simply work into their late sixties, and that the burden falls hardest on them. Both sides want pensions to remain secure, but the dispute is how that security should be financed.",
+  "options": [
+   {
+    "t": "我会支持延迟退休，因为寿命延长后，让更多人在更长时间里缴费、更短时间领取，是维持体系运转的现实做法。这一点在我做取舍时分量很重。",
+    "t_en": "I would support raising the retirement age, because with longer lives, having people contribute longer and draw benefits for less time is a realistic way to keep the system running. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会反对，因为体力劳动者到了六十岁身体已难以支撑，把调整成本压在他们身上并不公平。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose it, because manual workers' bodies can hardly sustain work into their sixties, and loading the adjustment cost onto them is unfair. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会按职业设定弹性退休年龄，让体力劳动者可以早退、其他岗位逐步延后，而不是一刀切。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would set flexible retirement ages by occupation, letting manual workers retire earlier and other roles move later, rather than applying one blanket rule. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会选择提高缴费比例而不是延迟退休，让仍在工作的人共同承担，避免把代价集中到临近退休者身上。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would raise contribution rates rather than the retirement age, spreading the cost across those still working instead of concentrating it on people near retirement. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "这个问法省略了太多东西，我无法在此表态。",
+    "t_en": "The framing leaves out too much for me to take a position here."
+   }
+  ]
  }
 ]

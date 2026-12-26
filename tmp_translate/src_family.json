@@ -1235,5 +1235,86 @@
     "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
    }
   ]
+ },
+ {
+  "id": 1435,
+  "scene": "一个国家正在考虑离婚分财产时，是否把家务和育儿明确纳入考量，即便一方挣钱、另一方从事无酬照护。支持者说照护劳动有价值，法院却忽视了。批评者说这让财产分割难以预测，把婚姻变成算账合同。家庭法委员会必须决定如何权衡无酬劳动。",
+  "scene_en": "A country is considering whether to make household chores and childcare an explicit factor in dividing property after a divorce, even when one spouse earned the income and the other did unpaid care work. Supporters say care work has value that courts ignore. Critics say it makes division unpredictable and treats marriage as a contract of accounting. The family law committee must decide how to weight unpaid work.",
+  "options": [
+   {
+    "t": "我会明确计入无酬照护劳动，因为为抚养孩子放弃收入的配偶为家庭保障作出贡献，忽视这份贡献会让一方在同一段关系后处境更差。",
+    "t_en": "I would count unpaid care work explicitly, because a spouse who gave up earnings to raise children contributed to the household's security, and ignoring that contribution leaves one partner worse off after the same partnership."
+   },
+   {
+    "t": "我只分割由收入共同积累的资产，因为给照护定价会让每个案件都变成对估算的争议，可预测的规则让夫妻能安排自己的事务。",
+    "t_en": "I would divide only assets that were jointly built from income, because introducing a value for care makes every case a dispute over estimates, and predictable rules let couples plan their affairs."
+   },
+   {
+    "t": "我会在照护明显限制了配偶收入时予以承认，因为那才是牺牲可衡量的地方，其余安排留给夫妻自行约定，这也是我能给出的、前后一致的答复。",
+    "t_en": "I would recognise care work where it clearly limited a spouse's earnings, because that is where the sacrifice is measurable, while leaving other arrangements to the couple's own agreement."
+   },
+   {
+    "t": "我会让法院逐案权衡而非设固定公式，因为家庭差异很大，僵化规则在未曾预料的情况下可能产生不公结果，我更愿意把决定建立在这个考虑之上。",
+    "t_en": "I would let courts weigh each case individually rather than set a fixed formula, because families differ greatly and a rigid rule can produce an unfair result in cases it did not anticipate."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1474,
+  "scene": "一个国家正在考虑在离婚生效前设置强制等待期，让夫妻有时间重新考虑。支持者说这保护家庭和孩子免于仓促的决定；批评者说它把人困在有害的关系里，也把成年人当成无法判断自己婚姻的人。两方都希望减少草率决定，争点在于冷静的机会是否值得以延长痛苦为代价。",
+  "scene_en": "A country is considering a mandatory waiting period before a divorce can be finalized, intended to give couples time to reconsider. Supporters say it protects families and children from hasty decisions. Critics say it traps people in harmful situations and treats adults as unable to judge their own marriages.",
+  "options": [
+   {
+    "t": "我会支持一个较短的等待期，因为一个影响孩子和双方家庭的决定，不该只凭一时怒气就定下来。如果只能选一个，我会守住这一边。",
+    "t_en": "I would support a short waiting period, because a decision that affects children and extended families deserves more than a single moment of anger. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会反对等待期，因为成年人有能力判断自己的婚姻，强制等待只会延长一个本就有害的处境。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose the waiting period, because adults are capable of judging their own marriages and forcing them to wait can prolong a situation that is already harmful. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会只对有未成年子女的夫妻适用，并对有记录的虐待情形豁免，因为目的在于保护被扶养者，而不是拖延所有人。我把这个后果放在自己判断的前面。",
+    "t_en": "I would apply it only to couples with young children and allow an exemption for documented abuse, because the aim is to protect dependents, not to delay everyone. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会用强制咨询代替等待期，因为把后果谈清楚能帮助夫妻作出清醒的决定，而不必由国家设定一个固定的期限。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would replace the wait with mandatory counseling, because talking through the consequences can help a couple reach a clear decision without the state setting a fixed delay. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1495,
+  "scene": "一对夫妻在结婚二十年后离婚。一方当年放弃事业、专职抚养子女和操持家务，如今几乎没有收入；另一方的高薪正是在那些年里积累起来的。法院必须决定，居家一方是否有权分享收入，并获得对多年无偿照护的补偿。双方都承认婚姻成就了那份薪水，但对这份贡献值多少存在分歧。",
+  "scene_en": "A couple is divorcing after twenty years. One spouse gave up a career to raise children and manage the home and now has little income; the other has a high salary built during those years. The court must decide whether the stay-at-home spouse is entitled to a share of the income and a form of compensation for years of unpaid care. Both acknowledge the marriage contributed to the salary, but they dispute what that contribution is worth.",
+  "options": [
+   {
+    "t": "我会支持补偿，因为多年的无偿照护让另一方能专心赚钱，这份牺牲应当在离婚时得到实际的经济承认。这一点在我做取舍时分量很重。",
+    "t_en": "I would support compensation, because years of unpaid care let the other spouse focus on earning, and that sacrifice deserves real economic recognition at divorce. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会反对分割，因为婚前没有约定共同财产，收入是谁挣的就该归谁，用强制补偿替代约定并不妥当。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose the split, because there was no prenuptial agreement on shared property, and income should belong to the earner rather than be reassigned by force. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会鼓励双方按各自贡献协商一个方案，法院只在谈不成时介入，因为当事人最清楚这些年各自付出了什么。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would encourage the two to negotiate based on their contributions, with the court stepping in only if they cannot agree, because they know best what each gave over the years. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会让法官按个案裁量，因为每段婚姻的付出安排都不同，用一个统一公式很难做到公平。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would leave it to the judge's discretion case by case, because every marriage has a different arrangement of effort and a single formula rarely achieves fairness. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我一直觉得这题不好答，所以宁愿不选边。",
+    "t_en": "I've never found this question easy, so I'd rather not commit to a side."
+   }
+  ]
  }
 ]

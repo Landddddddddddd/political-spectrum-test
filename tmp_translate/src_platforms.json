@@ -1251,5 +1251,86 @@
     "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
    }
   ]
+ },
+ {
+  "id": 1445,
+  "scene": "一家大型社交平台正在决定是否让外部研究者查看用于排序用户动态的软件。支持者说外部研究能发现公司遗漏或淡化的有害影响。公司担心开放系统让竞争对手复制、让不良行为者学会操控动态。监管机构正考虑要求一定程度的开放，各方对此尚无一致意见。",
+  "scene_en": "A large social platform is deciding whether to make the software that orders users' feeds available for outside researchers to inspect. Supporters say outside study can uncover harmful effects that the company has missed or understated. The company worries that exposing the system lets competitors copy it and lets bad actors learn how to manipulate the feed. Regulators are considering requiring some access.",
+  "options": [
+   {
+    "t": "我会要求外部研究者查看系统，因为对用户的伤害不该只由从平台获利的公司评判，独立研究能发现内部审查遗漏的东西。",
+    "t_en": "I would require outside researchers to inspect the system, because harms to users should not be judged only by the company that profits from the platform, and independent study can find what internal review misses."
+   },
+   {
+    "t": "我会保持系统私密，因为公开它等于把多年成果交给竞争对手，也教会想操控动态的人具体做法，从其他方面伤害用户，权衡下来我愿意接受这个选择带来的取舍。",
+    "t_en": "I would keep the system private, because releasing it hands competitors a copy of years of work and teaches those who want to manipulate feeds exactly how to do it, harming users in other ways."
+   },
+   {
+    "t": "我会允许经审核的研究者在协议下研究系统但不公开代码，因为这能独立审视有害影响，同时限制竞争对手和操控者所能拿到的东西。",
+    "t_en": "I would allow vetted researchers to study the system under agreement without publishing the code, because that permits independent scrutiny of harmful effects while limiting what competitors and manipulators can take."
+   },
+   {
+    "t": "我会把访问权留在公司，但要求它定期公布研究结论摘要，因为公众需要的是重要结论，而不必公开整个系统，我愿意为这个选择承担相应的代价。",
+    "t_en": "I would leave access to the company but require it to publish regular summaries of research findings, because the public needs the results that matter without requiring the full system to be exposed."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1446,
+  "scene": "一款即时通讯服务正在决定是否在用户设备上扫描消息、在发送前查找非法内容。支持者说它能拦截本会扩散的内容，防止严重伤害。隐私团体说扫描设备上的每条消息破坏了私人交谈的预期，即便目标正当，误判也会暴露无辜用户。公司必须决定是否部署。",
+  "scene_en": "A messaging service is deciding whether to scan messages on users' devices for illegal material before they are sent. Supporters say it prevents serious harm by catching content that would otherwise spread. Privacy groups say scanning every message on a device undermines the expectation of private conversation, even if the goal is worthy, and that errors would expose innocent users. The company must decide whether to deploy it.",
+  "options": [
+   {
+    "t": "我会部署扫描，因为阻止非法内容传播是重大责任，在发送前拦截能阻止一旦扩散便无法挽回的伤害，所以这一次我会按这个方向去处理。",
+    "t_en": "I would deploy the scanning, because preventing the spread of illegal material is a serious responsibility, and catching it before it is sent stops harm that cannot be undone once shared."
+   },
+   {
+    "t": "我不会部署，因为扫描个人设备上的每条消息终结了交谈的隐私预期，一个会误判无辜用户的系统不值得被赋予这种权限。",
+    "t_en": "I would not deploy it, because scanning every message on a person's own device ends the expectation of privacy in conversation, and a system that flags innocent users by mistake cannot be trusted with that reach."
+   },
+   {
+    "t": "我只对已知非法内容而非普通消息扫描，并提供明确的申诉渠道，因为限定范围缩小了触及面，申诉保护被误判的用户，这个取舍我在心里已经掂量过好几次。",
+    "t_en": "I would apply scanning only to known illegal material and never to ordinary messages, with a clear route to challenge a flag, because targeting narrows the reach and an appeal protects users who are wrongly caught."
+   },
+   {
+    "t": "我会让每位用户自行选择是否启用，因为有人看重保护、有人看重隐私，影响私人消息的工具不该默认对所有人开启，我不想看到一个相反的结果落在眼前。",
+    "t_en": "I would let each user choose whether to enable it, because some people value the protection and others value the privacy, and a tool that affects personal messages should not be switched on for everyone by default."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1489,
+  "scene": "一家大型在线平台正在决定对有害但法律上界限模糊的内容采取多强的删除力度。更严格的做法减少滥用，但可能误删正当表达；更宽松的做法保护表达，却让用户暴露在伤害中。监管者正在考虑要求平台发布透明度报告。两方都希望平台安全，争点在于由谁来判断模糊内容的界线。",
+  "scene_en": "A large online platform is deciding how firmly to remove harmful but legally ambiguous content. A stricter approach reduces abuse but risks taking down legitimate expression. A looser approach protects expression but leaves users exposed to harm. Regulators are considering requiring the platform to publish transparency reports.",
+  "options": [
+   {
+    "t": "我会更积极地删除，因为用户不该为了使用一个服务就不得不接触明显有害的内容，而这样规模的平台负有责任。这一点在我做取舍时分量很重。",
+    "t_en": "I would remove more aggressively, because users should not have to encounter material that is plainly harmful simply to use a service, and a platform of this scale carries responsibility. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会把删除范围收窄，因为判断模糊言论容易出错，正当表达一旦被删就很难恢复，还会让其他人自我噤声。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would keep removal narrow, because judging ambiguous speech is error-prone, and once legitimate expression is taken down it is hard to restore, which chills others. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会要求清晰的规则和一个申诉流程，因为当用户能看到标准、能对错误提出质疑时，删除决定更容易被接受。这不是轻松的选择，但我更认可这个方向。",
+    "t_en": "I would require clear rules and an appeals process, because a decision is easier to accept when users can see the standard and challenge a mistake. It is not an easy choice, but I favour this direction."
+   },
+   {
+    "t": "我会给用户自己的过滤工具，而不是集中删除，因为不同的人对界线的划定不同，个人过滤引发的争议更少。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would give users their own filtering tools instead of central removal, because different people draw the line in different places and personal filters cause less dispute. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
  }
 ]

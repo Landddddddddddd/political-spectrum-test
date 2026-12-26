@@ -1247,5 +1247,86 @@
     "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
    }
   ]
+ },
+ {
+  "id": 1429,
+  "scene": "一家新闻网站想用自动化工具根据官方声明撰写突发新闻短摘要，以便更快发布。支持者说速度让读者更早获得信息。编辑担心一个只复述官方说法、不加核实的工具，会把这些说法当成既定事实呈现。网站必须决定是否发布摘要以及如何标注。",
+  "scene_en": "A news website wants to use an automated tool to write short summaries of breaking stories from official statements, to publish faster. Supporters say speed helps readers get information sooner. Editors worry that a tool which simply restates official claims without checking them presents those claims as settled fact. The site must decide whether to publish the summaries and how to label them.",
+  "options": [
+   {
+    "t": "我会发布摘要以便尽快提供信息，因为在快速变化的事件中读者受益于及时叙述，而工具只是压缩声明本身的内容，这个理由对我来说已经足够充分了。",
+    "t_en": "I would publish the summaries to get information out quickly, because in a fast-moving story readers benefit from a timely account and the tool only condenses what the statement already says."
+   },
+   {
+    "t": "我不会在未经编辑核实前发布，因为不加核查复述官方说法的摘要会被读成已证实的新闻，而没有任何自动工具能承担这份责任。",
+    "t_en": "I would not publish them without editorial checking, because a summary that repeats official claims unchecked reads as verified news, and that is a responsibility no automatic tool can carry."
+   },
+   {
+    "t": "我会发布但明确标注为未经编辑的官方声明摘要，因为只要读者清楚那是什么、由谁负责，他们就能利用快速信息，我更愿意把决定建立在这个考虑之上。",
+    "t_en": "I would publish them but clearly label them as unedited summaries of official statements, because readers can use fast information as long as they know exactly what it is and who stands behind it."
+   },
+   {
+    "t": "我只在例行、低风险条目上用工具，凡有争议的都留给人工记者，因为当摘要可能在争议事件上误导时，准确性比速度更重要。",
+    "t_en": "I would use the tool only for routine, low-stakes items and keep anything controverted for human reporters, because speed matters less than accuracy when a summary could mislead on a disputed event."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1472,
+  "scene": "一家新闻平台正在权衡是否调整推荐算法，让用户看到更多平时不看的立场。内部数据显示个性化推送让用户停留更久；编辑担心不调整的话，读者很少遇到自己不认同的观点，久而久之失去对公共事务的共同认识。两方都想让平台有价值，争点在于顺应偏好和拓宽视野哪个优先。",
+  "scene_en": "A news platform is weighing whether to change its recommendation algorithm so users see more viewpoints outside their usual preferences. Internal data suggests personalized feeds keep users engaged longer. Editors worry that without adjustment, readers rarely encounter views they disagree with and gradually lose a shared picture of public affairs.",
+  "options": [
+   {
+    "t": "我会保留个性化推送，因为用户自己选择读什么，平台应当服务于这些选择，而不是替每个人决定该看什么。如果只能选一个，我会守住这一边。",
+    "t_en": "I would keep personalization, because users choose what to read and the platform should serve those choices rather than decide what each person ought to see. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会加入多样性指标，因为只不断印证读者既有看法的推送，会缩窄他们对他人想法的认识，也削弱公共讨论。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would add a diversity measure, because a feed that only confirms a reader's existing views narrows their sense of what other people think and weakens public discussion. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会给用户一个开关，让他们自己选择是否拓宽推送内容，因为这样既尊重个人选择，也让这个选项确实存在。我把这个后果放在自己判断的前面。",
+    "t_en": "I would give users a switch to broaden their feed, because letting each person decide whether to see other viewpoints respects choice while making the option available. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会保留个性化，但公开排序机制，因为读者理解某条内容为何出现，比一次看不见的重新排序更能帮助他们判断。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would keep personalization but publish how ranking works, because understanding why something is shown helps readers judge it more than a hidden reshuffle would. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1493,
+  "scene": "一家非营利调查新闻机构资金紧张，正在考虑是否接受政府拨款。编辑们担心，即便有编辑独立的保证，拿公共资金也可能悄悄影响报道选题。另一些人认为，没有资金，针对权力机构的调查报道就会消失。理事会必须决定。两方都希望报道继续，争点在于公共资金是在保护新闻业，还是在损害它。",
+  "scene_en": "A non-profit investigative newsroom is running short of funds and is weighing whether to accept a government grant. Editors worry that taking public money could quietly shape which stories get pursued, even with guarantees of editorial independence. Others argue that without funding, investigative reporting on powerful institutions would simply disappear. The board must decide. Both sides want the reporting to continue, but the dispute is whether public funding protects journalism or compromises it.",
+  "options": [
+   {
+    "t": "我会接受拨款，因为调查报道本身是公共品，若没有稳定资金，监督权力的重要工作会直接停摆。这一点在我做取舍时分量很重。",
+    "t_en": "I would accept the grant, because investigative reporting is a public good and without steady funding the vital work of holding power to account would simply stop. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会拒绝拨款，完全靠读者订阅和捐赠维持，因为拿谁的钱就容易看谁的脸色，独立是新闻的根基。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would refuse the grant and rely entirely on subscriptions and donations, because taking money tends to bend coverage toward the payer, and independence is the foundation of journalism. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会接受但设立资金防火墙和公开披露机制，把拨款与选题之间隔开，让外界能监督这笔钱。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would accept it but set up a funding firewall and public disclosure, separating the grant from editorial decisions so outsiders can scrutinise the money. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会把是否接受交给读者众筹投票决定，因为这家机构本就靠公众支持，重大取舍应由他们来判断。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would put the decision to a reader-funded vote, because the outlet lives on public support and a choice this significant should be judged by them. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
  }
 ]

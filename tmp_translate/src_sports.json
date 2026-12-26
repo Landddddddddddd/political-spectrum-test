@@ -1239,5 +1239,86 @@
     "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
    }
   ]
+ },
+ {
+  "id": 1438,
+  "scene": "国家反兴奋剂机构正在决定对首次违规的处罚，运动员称所涉物质是通过受污染的补剂意外摄入的。现行规则不分意图一律禁赛两年。一些人主张禁令必须绝对，否则运动员都会声称自己不知情。另一些人主张意图应当计入，意外案例应获减轻处罚。",
+  "scene_en": "A national anti-doping agency is deciding the penalty for a first-time offence involving a substance that was taken accidentally, according to the athlete, through a contaminated supplement. Current rules impose a two-year ban regardless of intent. Some argue the ban must stay absolute or athletes will claim ignorance. Others argue that intent should matter and an accidental case deserves a reduced sanction.",
+  "options": [
+   {
+    "t": "我会维持两年禁赛、不问意图，因为绝对规则是唯一易于执行、难以利用的规则，例外会让每位运动员都声称物质是意外摄入。",
+    "t_en": "I would keep the two-year ban regardless of intent, because an absolute rule is the only one that is simple to enforce and hard to exploit, and exceptions invite every athlete to claim the substance was accidental."
+   },
+   {
+    "t": "我会在运动员证明摄入属意外时减轻处罚，因为惩罚作弊的规则应区分谋取优势者与并未谋取者，我更愿意把决定建立在这个考虑之上。",
+    "t_en": "I would reduce the sanction where the athlete proves the intake was accidental, because a penalty meant to punish cheating should distinguish someone who sought an advantage from someone who did not."
+   },
+   {
+    "t": "我会保留禁赛，但在污染经独立证实时允许缩短，因为严格标准对威慑仍重要，而经证实的意外不该与蓄意用药受同等处罚。",
+    "t_en": "I would keep a ban but allow a shorter one where contamination is independently verified, because a strict standard still matters for deterrence while a verified accident does not deserve the same penalty as deliberate doping."
+   },
+   {
+    "t": "我会公布每个案件的证据、交由独立小组决定，因为一致性来自透明的推理，而非把蓄意作弊与意外一视同仁，我把这一点放在自己决定的最前面考虑。",
+    "t_en": "I would publish the evidence in each case and let an independent panel decide, because consistency comes from transparent reasoning, not from treating a deliberate cheat and an accident as identical."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1477,
+  "scene": "一个体育联合会正在考虑扩大赛外的随机药检。运动员说频繁的突击检测干扰训练、侵犯隐私；反兴奋剂官员说只有不可预测的检测才能起到威慑作用，因为提前通知的检查可以被绕开。联合会必须决定范围和频率。两方都希望比赛公平，争点在于检测的代价是否超过了它带来的公正。",
+  "scene_en": "A sports federation is considering expanding random out-of-competition drug testing. Athletes say frequent unannounced tests disrupt training and invade privacy. Anti-doping officials say only unpredictable testing can deter use, since scheduled checks can be planned around. The federation must decide on scope and frequency.",
+  "options": [
+   {
+    "t": "我会扩大随机检测，因为公平竞争依赖可信的威慑，而运动员能预料的检测，他们是能设法避开的。这一点在我做取舍时分量很重。",
+    "t_en": "I would expand random testing, because fair competition depends on a credible deterrent, and a test that athletes can anticipate is one they can plan around. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会限制赛外检测，因为运动员在赛场之外有私人生活，反复突击上门在没有证明作弊的情况下干扰了训练。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would limit out-of-competition testing, because athletes have a private life outside the arena and repeated unannounced visits disrupt training without proving cheating. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会使用随机检测，但按项目和风险等级来安排，因为把力量集中在已知有问题的地方，避免让所有运动员承担同样的负担。",
+    "t_en": "I would use random testing but target it by sport and risk level, because concentrating effort where problems are known avoids burdening every athlete equally."
+   },
+   {
+    "t": "我会保留检测，但公开关于频率和样本处理的清晰规则，因为一个可理解的程序即便严格，也更容易被人接受。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would keep testing but publish clear rules on frequency and handling of samples, because an understandable process is easier to accept even when it is strict. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1498,
+  "scene": "一个国际体育机构正在考虑对运动员进行全面的基因检测以防范兴奋剂，这将建立一份基因档案数据库。支持者说这是维护公平竞赛唯一可靠的办法。批评者警告，储存如此敏感的数据会威胁隐私，并可能在体育之外被滥用。联合会必须决定。两方都希望竞赛公平，争点在于集中检测带来的公正是否值得掌握运动员最私人的数据。",
+  "scene_en": "An international sporting body is considering comprehensive genetic testing of athletes to deter doping, which would create a database of genetic profiles. Supporters say it is the only reliable way to keep competition fair. Critics warn that storing such sensitive data threatens privacy and could be misused beyond sport. The federation must decide. Both sides want fair competition, but the dispute is whether the integrity gained from central testing justifies holding athletes' most personal data.",
+  "options": [
+   {
+    "t": "我会支持全面检测，因为只有统一而可靠的检查才能遏制兴奋剂，让守规矩的运动员不吃亏。这一点在我做取舍时分量很重。",
+    "t_en": "I would support comprehensive testing, because only a uniform and reliable check can deter doping and keep honest athletes from being disadvantaged. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会反对，因为基因档案是最私密的数据，一旦集中保存就难以保证不被泄露或挪作他用。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose it, because genetic profiles are the most private of data and once centralised it is hard to guarantee they will not leak or be repurposed. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会只对被怀疑的运动员检测，并让数据短期保存后删除，把公平和隐私之间的损害降到最小。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would test only suspected athletes and delete data after a short period, minimising the harm to both fairness and privacy. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会让各单项赛事自行制定规则，因为不同项目的风险不同，统一的基因数据库未必适合每一项运动。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would let each sport set its own rules, because risks differ across disciplines and a single genetic database may not suit every sport. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "每一边我都能看到道理，所以我不会选其中任何一项。",
+    "t_en": "I can see reasons on every side, so I wouldn't pick one."
+   }
+  ]
  }
 ]

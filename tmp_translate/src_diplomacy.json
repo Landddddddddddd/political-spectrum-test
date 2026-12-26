@@ -1235,5 +1235,86 @@
     "t_en": "I am genuinely indifferent; this barely affects my life."
    }
   ]
+ },
+ {
+  "id": 1431,
+  "scene": "一个国家正在决定是否向一项多国维和行动派兵，而该地区与它并没有直接的战略或经济利益。支持者提到对盟友的义务和集体安全的价值；反对者指出这笔开销原本可以用于国内项目，并追问为什么要为远离本土的风险买单。议会须批准或否决这次派兵，国内也没有明确的群体在推动此事。",
+  "scene_en": "A country is deciding whether to contribute troops to a multinational peacekeeping mission in a region with no direct strategic or economic interest of its own. Supporters cite obligations to allies and the value of collective security. Opponents point to the cost, which could fund domestic programmes, and ask why the country should bear risks far from home. Parliament must approve or decline the deployment, with no clear domestic constituency pressing for it.",
+  "options": [
+   {
+    "t": "我会批准派兵，因为对盟友的承诺和集体安全只有在一国并无直接收益时仍履行才有意义，而这种可靠性值得维护，所以这一次我会按这个方向去处理。",
+    "t_en": "I would approve the deployment, because commitments to allies and collective security only mean something when a country honours them even where it gains nothing directly, and that reliability is worth preserving."
+   },
+   {
+    "t": "我会否决，因为这笔钱本可用于国内项目，眼下也没有直接利益，让士兵为远方风险承担责任，难以向为此付账的人交代，这样处理我心里是清楚的，也能说明白。",
+    "t_en": "I would decline, because the money would fund domestic programmes and there is no direct interest at stake, so asking soldiers to take risks far from home is hard to justify to the people who pay for it."
+   },
+   {
+    "t": "我会批准派出后勤和医疗人员而非作战部队，因为这样既支持行动、履行部分同盟义务，又不让国家为并无直接利害的冲突作战。",
+    "t_en": "I would approve sending logistics and medical staff rather than combat troops, because that supports the mission and honours part of the alliance commitment without asking the country to fight in a conflict where it has no direct stake."
+   },
+   {
+    "t": "我会交由议会表决，并全面公开成本与风险，因为一次没有直接利益的派兵，应建立在承担代价者的明确同意之上，我不想看到一个相反的结果落在眼前。",
+    "t_en": "I would put it to a parliamentary vote with a full public accounting of cost and risk, because a deployment with no direct benefit should rest on the explicit agreement of those who bear its price."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1432,
+  "scene": "一个国家正在决定是否加入一项国际协定，通过共同的碳收费限制航运排放。支持者说协定是防止船舶转向规则较松港口的唯一途径，共同收费比各国单独行动更公平。批评者说它会抬高运费、伤害本国出口商，因为后者要与协定之外的国家竞争。",
+  "scene_en": "A country is deciding whether to join an international agreement that would limit emissions from shipping by setting a shared carbon charge. Supporters say the agreement is the only way to stop ships switching to ports with weaker rules, and that a shared charge is fairer than separate national ones. Critics say it would raise freight costs and hurt the country's exporters, who compete with nations outside the agreement.",
+  "options": [
+   {
+    "t": "我会加入协定，因为共同收费能阻止船舶转向规则更松的港口，没有共同规则，任何单一国家的努力都会被其他国家抵消。",
+    "t_en": "I would join the agreement, because a shared charge stops ships from simply diverting to laxer ports, and without common rules any single country's effort is cancelled out by the others."
+   },
+   {
+    "t": "我不会加入，因为它抬高了本国出口商的运费，而他们要与协定之外地区的生产者竞争，这让国内就业处于实际劣势，这也是我在这个情景里比较看重的一点。",
+    "t_en": "I would not join, because it raises freight costs for the country's exporters, who must compete with producers in places outside the agreement, and that puts domestic jobs at a real disadvantage."
+   },
+   {
+    "t": "我会加入，同时争取给受影响的出口商返还，因为环境目标共享，但调整成本分布不均，返还能减轻国际竞争者的负担，我把这一点放在自己决定的最前面考虑。",
+    "t_en": "I would join while pressing for a rebate to affected exporters, because the environmental goal is shared but the adjustment cost falls unevenly, and a rebate eases the burden on those who compete internationally."
+   },
+   {
+    "t": "我会等到主要竞争者签署后再加入，因为单独行动把优势让给对手，而让本国贸易受损的收费在政治上无法维持，这个理由对我来说已经足够充分了。",
+    "t_en": "I would hold out until major competitors also sign, because acting alone hands an advantage to rivals and a charge that leaves the country's trade exposed cannot be sustained politically."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1485,
+  "scene": "一个国家正在决定是否在其他国家发生严重旱灾后增加对外援助预算。官员说援助能防止跨境蔓延的不稳定；批评者说国内基础设施和家庭仍有未满足的需求，新增支出应当等到这些得到解决。两方都关心本国民众，争点在于对外的援助是否应以国内需求为先。",
+  "scene_en": "A country is deciding whether to increase its foreign aid budget after a severe drought abroad. Officials say aid can prevent instability that spills across borders. Critics say domestic infrastructure and households still have unmet needs, and that new spending should wait until those are addressed.",
+  "options": [
+   {
+    "t": "我会增加援助，因为附近的严重危机会以波及我国边界的方式扩散，及早提供帮助比日后处理后果花费更少。这一点在我做取舍时分量很重。",
+    "t_en": "I would increase aid, because a severe crisis nearby can spread in ways that reach our own borders, and early help costs less than dealing with the consequences later. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会保持预算不变，因为公共资金应首先满足国内需求，那里的基础设施和家庭仍有明显的缺口。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would keep the budget unchanged, because public money should first meet needs at home, where infrastructure and households still face clear shortfalls. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会通过国际组织提供援助，因为多边渠道分担了负担，也让援助不至于绑上我们自己的条件。这不是轻松的选择，但我更认可这个方向。",
+    "t_en": "I would channel the aid through international organizations, because a multilateral route shares the burden and keeps the assistance from being tied to our own conditions. It is not an easy choice, but I favour this direction."
+   },
+   {
+    "t": "我会提供贷款和专业技术而不是无偿拨款，因为帮助一个地区重建自身能力能恢复稳定，资金也能循环使用。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would offer loans and technical expertise rather than grants, because helping a region rebuild its own capacity can restore stability while the funds can be reused. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
  }
 ]

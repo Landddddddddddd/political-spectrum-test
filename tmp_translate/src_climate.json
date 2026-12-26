@@ -1239,5 +1239,86 @@
     "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
    }
   ]
+ },
+ {
+  "id": 1443,
+  "scene": "一个沿海地区面临日益上升的洪水风险，必须决定如何使用有限的适应预算。一个选项是建更高的海堤保护整条海岸线；另一个是恢复湿地、逐步把部分住宅后撤。工程师因确定性支持海堤，生态学家因灵活性和栖息地支持湿地。地区当局只能大规模资助其中一种。",
+  "scene_en": "A coastal region faces rising flood risk and must decide how to spend a limited adaptation budget. One option is to build higher sea walls protecting the whole coastline. Another is to restore wetlands and move some homes back from the shore over time. Engineers favour walls for certainty; ecologists favour wetlands for flexibility and habitat. The regional authority must choose with funding for only one approach at scale.",
+  "options": [
+   {
+    "t": "我会建更高的海堤，因为它们为现有住宅提供清晰、可衡量的保护且可维护，当眼下生命财产面临风险时，确定性很重要，我不想看到一个相反的结果落在眼前。",
+    "t_en": "I would build higher sea walls, because they offer a clear, measurable level of protection to existing homes and can be maintained, and certainty matters when lives and property are at stake now."
+   },
+   {
+    "t": "我会恢复湿地并后撤住宅，因为海堤可能失效、只保护其后的东西，而湿地能吸水并随条件变化而适应，这是我反复比较之后仍然会作出的判断。",
+    "t_en": "I would restore wetlands and move homes back, because walls can fail and protect only what stands behind them, while wetlands absorb water and adapt as conditions change."
+   },
+   {
+    "t": "我会在人口密集区建堤保护当下、其余海岸恢复湿地，因为不同地段风险不同，单一方法哪一段都难以适配，所以这一次我会按这个方向去处理。",
+    "t_en": "I would build walls to protect dense areas now and restore wetlands along the rest of the coast, because different stretches face different risks and a single method fits none of them well."
+   },
+   {
+    "t": "我会让社区在技术建议和共同资金下自行决定本地地段，因为与洪水风险共处的人应参与塑造他们将要依赖的保护，这样处理我心里是清楚的，也能说明白。",
+    "t_en": "I would let communities decide for their own stretch with technical advice and shared funding, because people who live with the flood risk should help shape the protection they will depend on."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1444,
+  "scene": "一场严重热浪之后，一座城市正在决定是否强制所有新建筑安装屋顶降温设施与绿化。开发商说要求抬高建造成本、拖慢住房交付。公共卫生官员说这些措施能降低密集社区的温度、减少与高温相关的疾病。城市必须决定是强制推行，还是改用激励。",
+  "scene_en": "After a severe heatwave, a city is deciding whether to make rooftop cooling and green space mandatory in all new buildings. Developers say the requirement raises construction costs and slows housing delivery. Public-health officials say the measures lower temperature in dense neighbourhoods and reduce heat-related illness. The city must decide whether to mandate the measures or offer incentives instead.",
+  "options": [
+   {
+    "t": "我会在新建筑中强制推行，因为屋顶和街道更凉的地方高温疾病更少，适用于所有新建筑的规定避免了绿化与未绿化地区杂乱并存。",
+    "t_en": "I would make it mandatory in new buildings, because heat illness falls where roofs and streets are cooler, and a rule applied to all new construction avoids a patchwork of green and ungreen districts."
+   },
+   {
+    "t": "我会用激励而非强制，因为建造成本已高、住房紧缺，一项拖慢建设的规定可能加剧它本想缓解的问题，这也是我能给出的、前后一致的答复。",
+    "t_en": "I would use incentives rather than a mandate, because construction costs are already high and housing is scarce, and a requirement that slows building can worsen the problem it was meant to help."
+   },
+   {
+    "t": "我会先在最密集、最热的地区要求并执行评估，因为那里高温危害最大，证据能指导是否把规定推广开来，我更愿意把决定建立在这个考虑之上。",
+    "t_en": "I would require it only in the densest, hottest districts first and review results, because that is where heat does the most harm and where evidence can guide whether to extend the rule."
+   },
+   {
+    "t": "我会留给开发商、并公布热区地图让买卖双方和租客看到差异，因为如果凉爽的建筑被看重，市场会提供它们，而不必抬高每个项目的成本。",
+    "t_en": "I would leave it to developers and publish heat maps so buyers and tenants can see the difference, because if cooler buildings are valued, the market will supply them without raising every project's cost."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1488,
+  "scene": "一座沿海城市反复遭受洪水，正在考虑收购受灾最严重社区的房子，把土地恢复为湿地。一些居民想留下，用更坚固的防护保护家园；官员说反复为灾害重建买单正变得难以为继。市政议会必须决定。两方都想减少损失，争点在于退让换来的长期安全是否值得社区因此散开。",
+  "scene_en": "A coastal city faces repeated flooding and is considering buying out homes in the worst-affected neighborhood and restoring the land to wetland. Some residents want to stay and protect their homes with stronger defenses. Officials say paying for repeated disaster recovery is becoming unsustainable.",
+  "options": [
+   {
+    "t": "我会支持收购并恢复湿地，因为湿地能吸收洪水，而反复修筑防护的长期花费，比把土地还给水更高。如果只能选一个，我会守住这一边。",
+    "t_en": "I would support the buyout and wetland restoration, because wetland absorbs floodwater and repeated defenses cost more over time than giving the land back to water. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会反对让人迁走，因为社区的历史和关系扎根在一个地方，一笔收购款重建不了会失去的生活。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose moving people out, because a community's history and ties are rooted in a place, and a buyout payment cannot rebuild the life that would be lost. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会让居民集体决定，因为留下或离开的代价主要由他们承担，外部方案不该代替他们对家园的判断。我把这个后果放在自己判断的前面。",
+    "t_en": "I would let residents decide collectively, because the costs of staying or leaving fall mainly on them, and an outside plan should not substitute for their judgment of home. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会资助更坚固的防护和预警，而不是收购，因为这样既保住社区完整，也减少反复洪水造成的损失。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would fund stronger defenses and early warning instead of a buyout, because that keeps the community intact while reducing the losses that repeated floods cause. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
  }
 ]

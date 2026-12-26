@@ -1,0 +1,548 @@
+[
+ {
+  "id": 111,
+  "scene": "Los ilustradores que sueles ver reciben cada vez menos encargos, porque los clientes han descubierto que con IA se generan imágenes parecidas en segundos y más baratas. Los creadores temen ser reemplazados, la plataforma dice que se trata de una mejora de eficiencia, y el público se divide en dos bandos.",
+  "opts": [
+   "Yo exijo que todo contenido generado por IA esté claramente etiquetado, para que el público sepa si lo hizo una persona o una máquina; el derecho a saber es más importante que la comodidad.",
+   "Yo considero que usar IA o no es una libertad de las personas y las empresas; la tecnología ofrece cosas baratas y útiles, y no hay necesidad de limitarla.",
+   "Yo propongo limitar que la IA sustituya por completo a los seres humanos en ámbitos esenciales como la creación y el periodismo, para preservar el espacio en que las personas reales puedan ganarse la vida.",
+   "Yo dejo que el mercado decida: si los lectores están dispuestos a pagar por contenido generado por IA, naturalmente se decidirá quién gana y quién pierde, sin necesidad de intervenir de antemano.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 112,
+  "scene": "Abres la aplicación de noticias y la portada está llena de contenidos idénticos al tema que buscaste anoche; cuanto más deslizas, más se estrecha el abanico. Quieres ver algo distinto pero no encuentras la entrada, y un amigo dice que «parece que solo le da de comer lo que le gusta».",
+  "opts": [
+   "Yo considero que hay que dar a los usuarios un interruptor que permita desactivar las recomendaciones personalizadas con un solo clic y elegir las fuentes por sí mismos; el algoritmo no debería decidir por mí qué ver.",
+   "Yo creo que las recomendaciones me ahorran el trabajo de buscar por mi cuenta y con tal de que deslizar resulte cómodo basta; no hace falta obsesionarse por ese grado de control.",
+   "Yo exijo que la plataforma explique claramente cómo se calculan las recomendaciones y por qué se me muestra tal contenido; al menos quiero entender cómo se me está tratando.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 113,
+  "scene": "Un coche con la conducción automática activada sufre un accidente en un cruce y atropella a una persona. El propietario dice que «lo conducía el coche solo» y el fabricante asegura que «el propietario no tomó el relevo a tiempo». ¿A quién debe atribuirse la responsabilidad? Ambas partes mantienen su versión.",
+  "opts": [
+   "Yo considero que, dado que se anuncia precisamente la conducción autónoma, cuando ocurre un accidente el fabricante, como proveedor de la tecnología, debe asumir la responsabilidad principal y no puede culpar al propietario que confió en el sistema.",
+   "Yo creo que, puesto que el propietario está sentado en el asiento del conductor y el sistema le avisa de que debe estar listo para tomar el relevo en todo momento, la responsabilidad sigue recayendo en el usuario.",
+   "Dudo una y otra vez con esta pregunta; ninguna de las dos posturas me convence del todo."
+  ]
+ },
+ {
+  "id": 114,
+  "scene": "La ciudad planea ofrecer asistentes de IA para gestiones administrativas a los ciudadanos. Unos imaginan que todos puedan usarlos gratis, mientras otros temen que la gente acabe preguntándole todo a la máquina y deje de pensar por sí misma. La forma de prestar el servicio se ha convertido en un punto de debate.",
+  "opts": [
+   "Yo considero que el gobierno debería financiar asistentes de IA gratuitos para todos, convirtiéndolos en un servicio público básico como las bibliotecas, a fin de que a los pobres no les resulte inaccesible.",
+   "Yo creo que este tipo de servicios basta con dejarlos al mercado: quien quiera pagarlos que los use, y el gobierno no tiene por qué intervenir directamente.",
+   "Yo me inclino por que la comunidad y los desarrolladores mantengan conjuntamente una versión de código abierto: transparente, auditable y que evite que una sola empresa acapare el mercado.",
+   "Yo propongo establecer límites de uso para la IA pública, a fin de evitar que la gente dependa demasiado de las máquinas y pierda su capacidad de juicio.",
+   "Yo considero que quien quiera usarlo puede pagar por un producto comercial; no hace falta destinar recursos públicos a desplegar esto.",
+   "Depende de detalles que el escenario no aporta, así que no puedo comprometerme con ninguna opción."
+  ]
+ },
+ {
+  "id": 115,
+  "scene": "En internet circula un vídeo que parece mostrar a una figura pública hablando; después se ha señalado que es falso, pero ya se ha vuelto viral. Plataformas, reguladores y espectadores se preguntan: ¿cómo hay que gestionar este tipo de contenido falso y tan realista?",
+  "opts": [
+   "Yo apoyo castigar con dureza a quienes, sabiendo que se trata de una falsificación profunda, la difunden a propósito: el coste de inventar y propagar rumores tiene que ser alto.",
+   "Yo considero que basta con exigir la etiqueta obligatoria «este contenido es sintético»; lo demás que lo juzgue el propio público, sin necesidad de prohibirlo lisa y llanamente.",
+   "Yo propongo que las plataformas asuman la responsabilidad de filtrar los contenidos de falsificación profunda y retiren los que detecten sin etiquetar; no hay que cargar todo el peso de identificarlos sobre los usuarios.",
+   "Yo creo que es más práctico mejorar la alfabetización mediática y aprender a distinguir por uno mismo; entre tanto regular y regular, mejor que todos estemos más atentos.",
+   "Esto no me concierne; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 116,
+  "scene": "Los ancianos de un municipio remoto quieren hacer la certificación en línea del seguro médico, pero no tienen conexión a internet ni nadie que les enseñe, mientras que en la ciudad los niños ya asisten a clase con tabletas. Ante la misma política, la experiencia de unos y otros al aplicarla es radicalmente distinta.",
+  "opts": [
+   "Yo considero que el gobierno debería usar subsidios para llevar la banda ancha a las zonas remotas y entregar equipos a los colectivos con dificultades, a fin de que nadie se quede atrás en la era digital.",
+   "Yo creo que la cobertura de red basta con dejarla en manos de los operadores, que la ampliarán al ritmo del mercado; allí donde haya negocio irán por sí solos, sin necesidad de forzarla con dinero público.",
+   "Yo confío más en que las organizaciones benéficas y los voluntarios cubran los vacíos: enseñar a los ancianos a usar el móvil y crear puntos de servicio comunitarios da más resultado que simplemente tirar dinero.",
+   "Si se pudiera abstener, me abstendría: la forma en que está planteada esta pregunta parece querer que adopte una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 117,
+  "scene": "Una empresa puso en marcha un sistema de IA para preseleccionar currículums y, medio año después, descubrió que mostraba una preferencia silenciosa por los solicitantes de cierto tipo de universidades. Los candidatos no se dan cuenta de nada, pero Recursos Humanos empieza a sospechar que la máquina está tomando decisiones sesgadas en nombre de la empresa.",
+  "opts": [
+   "Yo propongo que la IA no pueda decidir directamente a quién contratar: las decisiones clave deben quedarse en manos de las personas, y una máquina no debería tomar por nosotros decisiones que marcan el rumbo de una vida.",
+   "Yo considero que no hay problema en que la IA actúe como herramienta de apoyo y ofrezca una preselección orientativa; la decisión final sigue correspondiendo al responsable de contratación.",
+   "Yo exijo que los criterios de puntuación de la IA se hagan públicos para los empleados y que se habilite una vía de reclamación y revisión para quienes hayan sido descartados.",
+   "Yo creo que preseleccionar personas con IA es eficiente y barato, y que las empresas tienen incentivos para usarla; la eficiencia es en sí misma una ventaja.",
+   "Yo apoyo realizar auditorías independientes periódicas de la IA de contratación y, si se detectan sesgos de género, de procedencia universitaria u otros, exigir correcciones obligatorias.",
+   "La verdad, me incomoda entregar algo como la búsqueda de empleo a un algoritmo; una máquina fría no debería decidir las oportunidades de una persona.",
+   "No tengo una postura fija al respecto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 118,
+  "scene": "Un laboratorio ha entrenado un modelo de IA que funciona bien y en su interior se debate si conviene hacer públicos el código y los pesos. Quienes lo defienden arguyen que así se puede investigar y mejorar; quienes prefieren mantenerlo cerrado señalan que permite hacer negocio y protege la tecnología.",
+  "opts": [
+   "Yo considero que el modelo debería compartirse como código abierto: el conocimiento debe circular, y cuanto más gente lo use, más rápido se avanza y más fácil resulta supervisarlo.",
+   "Yo creo que una empresa que ha invertido mucho en investigar y desarrollar un modelo tiene derecho a mantenerlo cerrado y monetizarlo; es su propiedad intelectual y no debería ser objeto de chantaje moral.",
+   "La verdad, ninguna de estas posturas me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 119,
+  "scene": "El hijo de unos parientes que va a la escuela primaria se pasa medio día absorto con una tableta; los padres, por un lado, temen que le dañe la vista y, por otro, la usan para calmarlo. La escuela y el grupo de padres están debatiendo cómo gestionar esto.",
+  "opts": [
+   "Yo apoyo fijar un límite de tiempo de uso para los menores y sistemas de prevención de la adicción; los niños aún no han desarrollado suficiente autocontrol y necesitan barreras de protección externas.",
+   "Yo considero que cuánto tiempo usarlo debe decidirlo cada familia; nadie de fuera, incluida la plataforma, debería imponer reglas a los padres.",
+   "Yo propongo prohibir directamente el uso de dispositivos inteligentes a los niños en edad preescolar y a los más pequeños; en esa etapa lo que necesitan es jugar en el mundo real.",
+   "Yo doy más importancia a enseñar a los niños a usar bien el dispositivo: buscar información, distinguir su fiabilidad; elevar su alfabetización es más eficaz a largo plazo que limitar simplemente el tiempo.",
+   "Esto no me afecta personalmente; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 120,
+  "scene": "Una empresa de IA entrenó su modelo con millones de libros e imágenes de internet; los autores descubren que los «introdujeron» en él sin recibir ni un centavo. Los creadores piden regalías y la empresa dice que se trata de un uso razonable.",
+  "opts": [
+   "Yo considero que antes del entrenamiento hay que obtener la autorización de los creadores y pagarles; el fruto del trabajo humano no debe aprovecharse gratuitamente para ganar dinero.",
+   "Yo me inclino por considerar uso razonable el empleo de contenidos públicos de internet para el entrenamiento; una autorización excesiva frenaría a todo el sector.",
+   "Yo apoyo establecer un mecanismo legal de compensación, sin negociar caso por caso, que garantice a los creadores una remuneración mínima según el volumen de uso.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 341,
+  "scene": "La empresa prueba un algoritmo que puntúa mensualmente a los empleados para ordenar su rendimiento y lo presenta como objetivo y justo. Tú descubres que el algoritmo no entiende esas aportaciones tuyas que son difíciles de cuantificar.",
+  "opts": [
+   "Yo apoyo usar el algoritmo, para reducir el sesgo subjetivo de las personas.",
+   "Yo me opongo; la evaluación de las personas no puede dejarse por completo en manos de un modelo.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 342,
+  "scene": "Un minibús autónomo frenó en seco en la ruta de lanzadera de una urbanización para esquivar a un niño, y los pasajeros sufrieron lesiones leves. ¿De quién es la responsabilidad, del fabricante, del pasajero o del sistema? Todos siguen discutiendo.",
+  "opts": [
+   "Yo sostengo que la responsabilidad es del fabricante, que debe responder por su sistema.",
+   "Yo considero que el pasajero asume el riesgo: si se sube, debe aceptarlo.",
+   "Yo apoyo crear un fondo de seguros obligatorio que indemnice de forma unificada cuando ocurra un accidente.",
+   "Yo propongo que las decisiones del algoritmo sean explicables y públicas.",
+   "Yo me inclino por mantener al conductor humano como responsable final.",
+   "Yo creo que los pasajeros deberían poder elegir su nivel de riesgo antes de subir.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 343,
+  "scene": "Sueles ver imágenes, textos y vídeos generados por modelos, y la mayoría de las plataformas no lo indica. Unos proponen exigir por ley el etiquetado de los contenidos generados por IA; otros lo consideran innecesario.",
+  "opts": [
+   "Yo apoyo el etiquetado obligatorio; los lectores tienen derecho a conocer el origen.",
+   "Yo me opongo al etiquetado; lo que importa es el contenido, y poco importa cómo se haya producido.",
+   "Yo apoyo el etiquetado, pero que cada plataforma decida la forma de hacerlo.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 344,
+  "scene": "Creas una pequeña herramienta: unos amigos te aconsejan liberarla como código abierto y gratis, mientras otros te recomiendan mantenerla cerrada y cobrar por ella. Ambas opciones tienen sus partidarios.",
+  "opts": [
+   "Yo elijo el código abierto, para que más gente pueda mejorarlo.",
+   "Yo elijo mantenerla cerrada y cobrar; el trabajo debe tener recompensa.",
+   "Yo libero el núcleo como código abierto y cobro por las funciones avanzadas.",
+   "Yo la entrego a la comunidad para que la gestione de forma compartida, sin decidir yo solo.",
+   "Dudo una y otra vez con esta pregunta; ninguna postura me convence del todo."
+  ]
+ },
+ {
+  "id": 442,
+  "scene": "Una empresa empezó a filtrar currículums automáticamente con un algoritmo: la tasa de aprobación cayó claramente, pero el ciclo de contratación se acortó. Algunos candidatos afirman que los descartaron sin haber visto a ninguna persona.",
+  "opts": [
+   "Yo apoyo seguir usándolo; al menos el algoritmo no desarrolla prejuicios personales a causa de una foto o del acento.",
+   "Yo me opongo; los sesgos presentes en los datos históricos son aprendidos por el algoritmo y amplificados hasta convertirse en reglas.",
+   "Yo apoyo usarlo, pero hay que permitir que cualquier persona rechazada solicite una revisión humana y se le den las razones.",
+   "Yo apoyo usarlo y, a la vez, publicar las dimensiones y los pesos de la puntuación para que los candidatos sepan cómo se les mide.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 443,
+  "scene": "Un asistente puede imitar tu tono y responder automáticamente a mensajes cotidianos, con una calidad ya difícil de distinguir de la tuya. En el grupo de conversación de los compañeros de trabajo, algunos han empezado a usarlo para despachar los saludos de cortesía.",
+  "opts": [
+   "Yo lo usaría; las formalidades ya consumen tiempo, y la energía ahorrada puede dedicarse a lo que de verdad importa.",
+   "Yo no lo usaría; el valor de que una persona hable con otra está en que es la propia persona quien habla.",
+   "Yo lo usaría, pero cada respuesta automática iría marcada como enviada por el asistente.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 444,
+  "scene": "Un coche autónomo sufre un rozamiento en un tráfico complicado. El propietario dice que no tocó el volante, el fabricante sostiene que el conductor debía mantenerse listo para tomar el relevo, y la aseguradora se niega a pagar por adelantado.",
+  "opts": [
+   "Yo considero que la responsabilidad debe recaer en el fabricante: quien diseñó el sistema debe responder por sus decisiones.",
+   "Yo considero que la responsabilidad es del propietario: activar esa función equivale a aceptar sus riesgos.",
+   "Yo propongo que todo el sector financie un fondo común de indemnización: primero pagar a los afectados y después ir repartiendo responsabilidades con calma.",
+   "Yo propongo registrar obligatoriamente todos los datos de conducción y permitir que el regulador los solicite; de lo contrario nunca podrá aclararse nada.",
+   "Yo propongo que, mientras no estén claras las normas de responsabilidad, este tipo de funciones no deberían permitirse en las vías públicas.",
+   "No tengo una postura fija al respecto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 445,
+  "scene": "La escuela ha notado que cada vez más trabajos se hacen con herramientas de generación: la redacción es ordenada, pero no se ve rastro del proceso de reflexión. Entre los profesores hay desacuerdo sobre si hay que prohibirlas o enseñar a usarlas.",
+  "opts": [
+   "Yo apoyo permitirlas y enseñar explícitamente a usarlas; tarde o temprano estas herramientas serán una competencia básica.",
+   "Yo apoyo prohibirlas por completo: la lectura, la escritura y el razonamiento básicos tienen que ejercitarse una y otra vez por uno mismo.",
+   "Yo apoyo permitirlas, pero exijo que se entreguen junto con el trabajo un borrador del planteamiento y el historial de modificaciones.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 552,
+  "scene": "Una empresa emergente de salud mental ha lanzado un asistente conversacional de compañía emocional con IA, que ofrece conversaciones de estilo terapia cognitivo-conductual las 24 horas, a un décimo del precio de un consejero humano y disponible cuando se le llama. Pero no tiene licencia clínica, no puede hacer diagnósticos y a veces da consejos inquietantes. Un estudiante universitario que no puede pagar a un consejero humano dice que realmente le ha ayudado; un psicólogo titulado advierte que podría inducir a error a personas vulnerables. La necesidad de regularlo se ha convertido en el centro del debate.",
+  "opts": [
+   "Yo apoyaría exigir una licencia clínica a cualquier herramienta de IA que ofrezca consejos de salud mental: no se puede permitir que máquinas sin licencia practiquen con personas vulnerables, y que sea barata no es excusa.",
+   "Yo la dejaría operar libremente, pero exigiría que indique claramente «no es atención profesional»: una ayuda asequible es mejor que ninguna ayuda, y que el mercado determine la calidad.",
+   "Yo apoyaría un sistema por niveles: la IA de acompañamiento emocional básico puede operar, pero el diagnóstico y los planes de tratamiento deben contar con la participación de un especialista humano titulado, aunque sea por vía remota.",
+   "Yo soy cauteloso en general respecto al uso de IA en salud mental: para alguien en crisis, el coste de un consejo engañoso es demasiado alto. En lugar de dejar a la IA actuar sin control, conviene concentrar los esfuerzos en hacer que la atención humana sea asequible.",
+   "Si se pudiera abstener, me abstendría: la forma en que está planteada esta pregunta parece querer que adopte una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 593,
+  "scene": "La IA generativa ha producido un vídeo casi indistinguible de la realidad en el que «una figura pública anuncia que se presenta a las elecciones»; se compartió más de un millón de veces en dos horas, mientras que la desmentida recibió menos de una décima parte de esas visitas. Un borrador de regulación de contenidos propone dos medidas: primero, incorporar obligatoriamente marcas de agua invisibles y metadatos a todo contenido generado por IA; segundo, en los noventa días previos a unas elecciones importantes, someter los contenidos políticos generados por IA en las plataformas a un «examen previo a la publicación». Los representantes del sector protestan que la innovación quedará asfixiada por los trámites de aprobación, mientras la comisión electoral lo denomina «el último parche del sistema inmunitario de la información». La audiencia pública está prevista para la próxima semana.",
+  "opts": [
+   "Yo apoyaría aplicar íntegramente ambas medidas: las marcas de agua responden a «qué es», y el examen previo responde a «cuándo puede publicarse». La libertad de expresión protege la expresión humana, no la producción en masa de máquinas; cuando el coste de fabricar un rumor tiende a cero y el de desmentirlo sigue siendo el mismo, la obligación previa de las plataformas es un coste nuevo y necesario.",
+   "Yo apoyaría las marcas de agua obligatorias y me opondría a la revisión previa: etiquetar el contenido de IA es una obligación neutra y verificable técnicamente que cualquier proveedor responsable debería cumplir; pero el «examen previo a la publicación» acabará inevitablemente perjudicando la sátira, la parodia y la crítica legítima. Conviene armar al público con etiquetas verificables, en lugar de dejar que el criterio de un revisor decida qué puede ver la ciudadanía.",
+   "Yo me opondría a ambas y seguiría la vía judicial y de mercado: las marcas de agua deberían impulsarse mediante estándares sectoriales y requisitos de contratación pública, y la revisión previa dejarse a la competencia: las plataformas invertirán en detección y reducción de visibilidad para retener usuarios, y las víctimas de engaño conservarán las acciones por difamación y fraude. La salud del ecosistema informativo depende al final de la inmunidad, no de la esterilidad.",
+   "Yo apoyaría las marcas de agua obligatorias y exigiría que el sector público vaya primero: todos los anuncios, comunicados de prensa e imágenes oficiales del gobierno deben conservarse con constancia y ofrecer interfaces públicas de verificación, y las escuelas deben impartir clases de alfabetización mediática. El objeto de la regulación no deberían ser solo las plataformas: una sociedad acostumbrada a verificar de un vistazo es más sólida que cien compuertas de revisión.",
+   "No tengo una postura fija al respecto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 594,
+  "scene": "El sistema de revisión automatizada de la oficina del seguro médico ha elevado este año la tasa de rechazo en un treinta por ciento: basándose en datos históricos, determina automáticamente que «esa terapia no aporta beneficios significativos a pacientes mayores de sesenta años». Tras apelar un profesor jubilado, recibió un segundo motivo de rechazo generado por el sistema, con el mismo formato que el primero y firmado como «revisión automática». El equipo técnico afirma que el sistema tiene una precisión global del noventa y cuatro por ciento y que el dinero ahorrado ha ampliado la cobertura; el apelante dice: «Quiero razonar con algo que pueda ser convencido por mí». En la audiencia, ambas partes esperan tu pregunta.",
+  "opts": [
+   "Yo empezaría por una regla inquebrantable: toda denegación debe llevar la firma final de una persona, y la salida de la IA solo puede servir de opinión orientativa. Un algoritmo puede calcular probabilidades, pero el juicio de que «este caso es una excepción» requiere un sujeto al que se pueda suplicar y persuadir. Una precisión del noventa y cuatro por ciento significa que cada año decenas de miles de personas concretas son aplastadas por el promedio estadístico.",
+   "Yo apoyaría que el sistema siga funcionando y se amplíe: su precisión del noventa y cuatro por ciento supera la revisión humana, y el ahorro ha ampliado de verdad el número de personas cubiertas; esos pacientes que ahora reciben reembolsos no tienen voz en la audiencia, pero sus facturas son reales. Lo que hay que arreglar es el seis por ciento malo: crear una vía rápida de apelación y publicar las reglas de decisión.",
+   "Yo defendería publicar el algoritmo e introducir auditorías independientes: los datos de entrenamiento, la lógica de los pesos y las tasas de error de cada grupo poblacional deben estar abiertos a reguladores e investigadores, publicando «indicaciones y efectos secundarios» como si fuera el prospecto de un medicamento. El público no necesita entender el código, pero debe tener derecho a conocer las reglas: una caja negra que decide asuntos públicos es ya de por sí una injusticia procedimental.",
+   "Yo defendería una prohibición por niveles en las decisiones sensibles: en ámbitos que deciden directamente el destino de una persona, como la denegación de cobertura médica, la evaluación de ayudas económicas o la valoración de la custodia, se debe prohibir a la IA servir de base para decidir y permitirle solo el preprocesamiento de documentos. Que la eficiencia sea para la eficiencia y las personas para las personas: que algunas decisiones sean más lentas es el precio de la civilización.",
+   "La verdad, ninguna de estas posturas me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 642,
+  "scene": "El servicio de radiología de su hospital lleva un año utilizando un sistema de IA de apoyo a la lectura de imágenes: la tasa de omisiones diagnósticas ha bajado claramente y el tiempo de emisión de informes se ha reducido de cuatro horas a cuarenta minutos. Los costes también están sobre la mesa: el sistema ha desplazado las oportunidades de los residentes para practicar la lectura de placas, y los docentes temen que dentro de cinco años nadie sepa interpretar por sí solo los casos difíciles; más espinoso aún es el dato de la revisión interna: la tasa de falsos negativos del modelo es claramente más alta en personas de piel oscura, justamente el colectivo que ustedes atienden. Usted es el jefe del servicio y mañana debe dar su recomendación en la reunión de dirección del hospital.",
+  "opts": [
+   "Yo defendería mantenerlo y ampliar su cobertura, reservando por separado las placas originales para la formación de los residentes. La eficiencia diagnóstica y la tasa de omisiones son mis pruebas más sólidas en este momento; si la enseñanza se retrasa es un problema de gestión, y no debe cubrirse a costa de la tasa de detección de los pacientes.",
+   "Yo pediría suspender la ampliación hasta aclarar el sesgo: evaluar los casos históricos del hospital con indicadores estratificados por grupo de población y sustituir a cualquier proveedor que no pueda aportar datos estratificados. Una herramienta en mi servicio no puede ser parcial; de lo contrario, todos los informes que firmo quedan contaminados.",
+   "Yo degradaría el sistema a segundo lector: la IA lee primero, el médico lee de forma independiente y luego compara los resultados, las discrepancias exigen firma doble y los residentes conservan su entrenamiento con las placas originales. Así se obtiene eficiencia y se preservan tanto a quienes saben leer imágenes como la última compuerta de corrección de errores.",
+   "Yo me opondría a usar un modelo de caja negra en la fase diagnóstica y lo mantendría solo en tareas auxiliares como los recordatorios de seguimiento y el archivo estructurado. La cadena de responsabilidad médica debe remontar a una persona; cuando una máquina emite el juicio y yo solo firmo su conclusión, quien se sienta en el banquillo el día del incidente sigo siendo yo.",
+   "Si se pudiera abstener, me abstendría: la forma en que está planteada esta pregunta parece querer que adopte una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 706,
+  "scene": "El pequeño equipo que dirige ha incorporado una IA de programación automática de turnos que, a partir de datos históricos, asigna más turnos de noche a los empleados solteros con el argumento de que «no tienen cargas familiares». Un compañero ha denunciado que el algoritmo discrimina de forma encubierta. Como responsable, ¿cómo equilibra la eficiencia y la equidad? Cuando ambas se enfrentan, ¿cómo piensa ordenar esta situación?",
+  "opts": [
+   "El algoritmo optimiza la eficiencia; los compañeros solteros son efectivamente más flexibles, y uso la tecnología para reducir costes de gestión. Siempre que el total de horas sea justo y las compensaciones estén cubiertas, concentrar los turnos de noche no supone un trato desfavorable.",
+   "Detendría de inmediato ese ajuste: programar los turnos según el estado civil es discriminación, y debería sustituirse por una regla centrada en las personas, con rotación igualitaria y declaración voluntaria de preferencias; la eficiencia no puede situarse por encima de la dignidad de las personas.",
+   "Haría que todo el equipo debatiera los principios de programación y los escribiera en un pacto del equipo, de modo que una norma acordada colectivamente limite a la IA en lugar de aceptar por defecto lo que dice el sistema; entre todos decidirían también cómo compensar a quienes hacen más horas extra.",
+   "No me molestaría en modificar el sistema; quien tenga objeciones que me lo plantee en privado y lo ajusto caso por caso, lo cual resulta más cómodo que desmontar el algoritmo. El equipo no debería consumirse en reuniones diarias por unas reglas de turnos.",
+   "Dudo una y otra vez con esta pregunta; ninguna postura me convence del todo."
+  ]
+ },
+ {
+  "id": 707,
+  "scene": "La biblioteca local planea retirar la mitad de los mostradores de préstamo atendidos por personal y sustituirlos por máquinas de préstamo con reconocimiento facial y una guía de IA. Los lectores mayores se quejan de que no saben usarlas y se sienten expulsados. El director afirma que es una consecuencia inevitable de reducir costes y aumentar la eficiencia. ¿Qué opina de sustituir el servicio humano por máquinas? Tras ese reemplazo, ¿quién se ocupa de los lectores que quedan fuera? ¿Piensa ocuparse de la persona a la que se ha dejado ante la puerta?",
+  "opts": [
+   "Yo apoyo la medida: el servicio público debe seguir el ritmo de la digitalización y el personal ahorrado puede dedicarse a servicios de contenido más profundos; las partes obsoletas deben eliminarse, y no se puede frenar a toda la sociedad por nostalgia.",
+   "Yo me opongo: la tecnología no debe dejar a nadie fuera; la biblioteca debe conservar un mostrador atendido por personas, y la brecha digital no es motivo para descartar a los más vulnerables. Las personas mayores también tienen derecho a entrar y leer.",
+   "La digitalización es aceptable, pero deben conservarse suficientes puestos atendidos por personal y contar con voluntarios que enseñen a las personas mayores; la ayuda mutua en la comunidad puede salvar la barrera de uso, sin convertir el dinero ahorrado en lágrimas de los ancianos.",
+   "Yo ya pido los libros con el móvil; si las personas mayores no siguen el ritmo, es asunto suyo. El progreso social siempre deja a alguien atrás, y no se puede impedir que toda la biblioteca se modernice por unas pocas personas que no se adaptan.",
+   "Depende de detalles que el escenario no aporta, así que no puedo comprometerme con ninguna opción."
+  ]
+ },
+ {
+  "id": 708,
+  "scene": "En el producto que desarrolla se le pide integrar un modelo de gran escala que genere automáticamente reseñas falsas de usuarios para inflar las valoraciones. El jefe dice que todos los competidores lo hacen y que no seguir la corriente supone una desventaja. ¿Aceptaría ese encargo y se convencería a sí mismo con el argumento de que «todo el mundo lo hace»? Cuando la práctica general choca con su línea roja, ¿acepta el trabajo? ¿Cómo supera el filtro de su propia conciencia?",
+  "opts": [
+   "Lo aceptaría: la competencia comercial se juzga por resultados; si los demás usan IA para inflar cifras, no hacerlo me perjudica. La tecnología no es buena ni mala en sí misma; quien maneja la herramienta determina si es buena o mala, no la herramienta misma.",
+   "Me negaría: usar algoritmos para fabricar contenidos que engañan a los consumidores es un fraude, y prefiero perder el empleo antes que programar una función tan perjudicial; hoy ayudo a inflar valoraciones ajenas y mañana puedo ser yo el engañado.",
+   "Conviene impulsar un código sectorial y una regulación que prohíban las reseñas falsas generadas por IA, de modo que las normas expulsen del mercado a quienes actúan mal en lugar de dejar que cada persona cargue sola con el conflicto, y que las empresas que cumplen puedan seguir adelante.",
+   "Me da igual aceptarlo o no: cumplo con el contrato y el salario, y dejo las cuestiones éticas al jefe y a los legisladores; yo no soy más que un engranaje que aprieta tornillos.",
+   "Esto no me concierne; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 709,
+  "scene": "La escuela ha incorporado IA para corregir redacciones: los docentes dicen que en segundos ofrecen una nota y sugerencias de pulido, mientras los alumnos afirman que «la máquina no entiende lo que de verdad quiero decir». En la reunión de padres se enfrentan dos posturas: ¿debe permitirse que un algoritmo puntúe los textos de los niños? Como madre o padre, ¿qué posición toma? Entre la nota de la máquina y la sinceridad del hijo, ¿de qué lado se pone? ¿Podría esa postura acabar perjudicando al niño?",
+  "opts": [
+   "Lo celebro: la corrección con IA es eficiente y ofrece retroalimentación inmediata, lo que libera a los docentes para dedicarse a la labor formativa más exigente; es algo positivo, y encargar a las máquinas el trabajo repetitivo es precisamente el sentido del progreso.",
+   "Me opongo: en un texto hay emoción y pensamiento propio, y la puntuación automática estrecha los criterios académicos; el derecho del niño a expresarse no debe entregarse a un algoritmo, y detrás de una nota debería haber la mirada cálida de una persona.",
+   "Puede servir de apoyo, pero la nota final debe fijarla el docente: la IA solo orienta, y el uso de la herramienta debe acordarse colectivamente en el aula, para que la máquina no se convierta, sin que nadie lo note, en dueña de la corrección.",
+   "Dejo que mi hijo se acostumbre a la herramienta: en el futuro trabajará junto a la IA de todos modos, y adaptarse pronto es más útil que resistirse; rechazar lo nuevo acaba perjudicándole a él en la sociedad.",
+   "Si se pudiera abstener, me abstendría: la forma en que está planteada esta pregunta parece querer que adopte una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 710,
+  "scene": "La ciudad ha abierto una ventanilla de «registro de algoritmos» que exige a plataformas de reparto y transporte hacer público su procedimiento de asignación de pedidos para evitar la discriminación de precios basada en datos. Algunas empresas se quejan de que se perjudican sus secretos comerciales. Como usuario cotidiano de estas plataformas, ¿apoya la divulgación obligatoria? Entre los secretos de la plataforma y su bolsillo, ¿de qué lado está? ¿Logra conservar realmente la poca privacidad que le queda?",
+  "opts": [
+   "Yo apoyo la medida: los algoritmos afectan los precios y las oportunidades de millones de personas, y el público tiene derecho a conocer las reglas; la transparencia supera las decisiones arbitrarias de una caja negra, y el secreto no puede servir de amuleto a la plataforma para exprimir a los usuarios.",
+   "Yo me opongo: el modelo de asignación es un activo central de la empresa, y obligar a divulgarlo equivale a ahuyentar la innovación; el regulador podría sustituir la transparencia total por inspecciones por muestreo, y entregar la receta a las empresas rivales resulta demasiado desventajoso.",
+   "Una solución intermedia: publicar únicamente las normas vinculantes contra la discriminación de precios y el canal de reclamaciones, dejando los detalles técnicos esenciales a una revisión cerrada por el regulador; así se rinde cuentas a los usuarios sin poner en peligro el sustento de la empresa.",
+   "Me da igual que se publique o no: sigo aprovechando los cupones de la plataforma, y que las reglas sean opacas no afecta a mi ahorro cotidiano; si resulta caro, cambio de proveedor.",
+   "No tengo una postura fija al respecto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 822,
+  "scene": "Una empresa mediana ha empezado a utilizar un modelo de puntuación para evaluar breves entrevistas grabadas y ordenar a los candidatos antes de que nadie lea un currículum. Una organización de defensa de los derechos de los solicitantes obtuvo una auditoría de muestra que señala que el modelo reduce sistemáticamente la puntuación de quienes hablan con acento regional y de quienes interrumpieron su trayectoria profesional para cuidar a familiares. La empresa responde que el modelo acortó considerablemente los plazos de contratación en sus plantas con escasez de personal y aporta cifras internas según las cuales los empleados mejor clasificados permanecen más tiempo de media. Usted asesora al regulador que redacta las normas para este tipo de sistemas.",
+  "opts": [
+   "Prohibiría el uso de clasificaciones incomprensibles en decisiones de personal; cuando un sistema no puede indicar qué factores llevaron al rechazo, la persona rechazada ni siquiera tiene un punto de partida para pedir que se revise su caso.",
+   "Exigiría auditorías independientes anuales de sesgo con conservación de registros, permitiendo al mismo tiempo su uso; una prohibición absoluta devolvería la preselección a redes informales de conocidos, que un organismo externo tiene mucho más difícil de inspeccionar.",
+   "Impondría la obligación de informar, en lugar de una revisión previa: comunicar a cada candidato que un modelo participa en la decisión, publicar los factores que pondera y ofrecer una vía de revisión humana con un plazo determinado.",
+   "Dejaría esto a la presión del mercado: los empleadores que compiten por personal tienen motivos para abandonar herramientas que descartan a candidatos cualificados, mientras que las auditorías obligadas suelen convertirse en un trámite documental que solo registra aquello que el proveedor decidió medir.",
+   "Esto no me afecta personalmente; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 846,
+  "scene": "Una autoridad municipal de transporte quiere vincular las tarjetas de transporte, los datos de localización de teléfonos y las imágenes de cámaras en una única plataforma operativa para predecir aglomeraciones y detectar eludiciones de pago. Su oficina de privacidad informa de que esa vinculación permitiría al personal reconstruir los desplazamientos de una persona durante meses, y que las cámaras se instalaron originalmente por seguridad, no para labores de control sancionador. Las propuestas sobre la mesa son: operar la plataforma y borrar los identificadores a las 24 horas; operarla solo con recuentos agregados sin conservar registros individuales; operarla íntegramente permitiendo excluirse a cambio de una tarifa más alta; o renunciar a la plataforma y reforzar el personal en los torniquetes.",
+  "opts": [
+   "Yo operaría la plataforma y borraría los identificadores a las 24 horas: predecir aglomeraciones requiere un día de datos de movimiento, y ese es exactamente el plazo que necesita este uso.",
+   "Yo la operaría solo con recuentos agregados, sin conservar registros individuales: poder reconstruir meses de desplazamientos de una persona es una capacidad, y las capacidades acaban utilizándose.",
+   "Yo la operaría íntegramente, permitiendo excluirse a quien pague una tarifa más alta: la diferencia de precio refleja cuánto valen estos datos para la autoridad, y los viajeros pueden ver esa cifra.",
+   "Yo renunciaría a la plataforma y reforzaría el personal en los torniquetes: la elusión de pago es una pérdida que la autoridad puede calcular, mientras que meses de historial de desplazamientos son algo que no puede devolver.",
+   "Dudo una y otra vez con esta pregunta; ninguna postura me convence del todo."
+  ]
+ },
+ {
+  "id": 913,
+  "scene": "Su empresa planea sustituir por completo el servicio de atención al cliente por respuestas de IA, lo que ahorraría la mayor parte de los costes de personal, pero los clientes mayores suelen decir que no entienden a la máquina y que no logran resolver sus problemas.",
+  "opts": [
+   "Yo apoyo implantar la IA; la eficiencia está a la vista, pero debe conservarse un canal atendido por personas para quienes no se las arreglan.",
+   "Yo me opongo a la sustitución total; la experiencia de quienes reciben el servicio es el límite infranqueable, y el ahorro no debe lograrse dejando a las personas mayores abandonadas.",
+   "Yo propongo que la IA atienda los casos habituales y las personas los complejos, con un botón de «paso a un agente con un toque»; derivar según la dificultad es la opción más sólida.",
+   "Primero enseñaría a los mayores de mi familia a usar el botón para pasar a un agente; la ola tecnológica no se puede detener, así que conviene proteger primero a los propios.",
+   "La verdad, ninguna de estas posturas me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 914,
+  "scene": "La herramienta de escritura que usa habitualmente ha empezado a insertar por defecto contenido generado por IA en los borradores, marcándolo como «sugerencia», y le preocupa no saber distinguir qué frases son suyas.",
+  "opts": [
+   "Desactivaría la inserción automática y solo usaría la función cuando yo pulse «ayúdame a escribir»; la autoría debe permanecer en mis manos.",
+   "Me parecen útiles las sugerencias: cuando me bloqueo me dan una dirección y ahorran tiempo, y al final yo doy el texto por terminado.",
+   "Exigiría que la herramienta marque claramente con un fondo de color el contenido de IA y permita eliminarlo todo con un solo clic; la transparencia es mejor que la inserción furtiva.",
+   "Me uniría a mis compañeros para enviar comentarios al proveedor y pedir que la opción venga desactivada por defecto y se active de forma explícita, devolviendo así la elección a quien escribe.",
+   "La verdad, ninguna de estas posturas me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 955,
+  "scene": "El hospital donde trabaja planea incorporar un sistema de IA para la clasificación inicial de pacientes; su precisión supera ligeramente a la de los médicos de guardia, pero funciona como una caja negra y, cuando se equivoca, los médicos deben dedicar tiempo extra a revisarlo y asumen la responsabilidad de la firma.",
+  "opts": [
+   "Yo celebro su puesta en marcha: mayor precisión global significa menos personas mal evaluadas, y ser una caja negra no es un motivo en contra.",
+   "Yo exigiría una versión explicable o, en su defecto, una fase de funcionamiento en paralelo sin aplicación clínica; si la responsabilidad de la firma recae sobre mí, debo entender por qué el sistema decide de ese modo.",
+   "Yo propongo mantener durante un año dos vías paralelas, humana y de IA, y contrastar casos reales antes de decidir cuál dirige el proceso.",
+   "Yo temo que el hospital aproveche la ocasión para reducir la plantilla médica, y exigiría que el contrato establezca por escrito que la IA solo asiste y no sustituye.",
+   "Quien firma es quien se preocupa; yo usaré el sistema mientras funcione bien y, si no, seguiré trabajando como siempre.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 988,
+  "scene": "Trabaja en un estudio de diseño de veinte personas. Tras adoptar una herramienta generativa, los clientes han empezado a pedir «primero diez versiones hechas con IA y luego desarrollar una». El director de diseño planea rebajar las tarifas un treinta por ciento para conservar los encargos, y dice que los competidores ya lo están haciendo. Varios compañeros temen que esto arrastre a la baja los precios de todo el sector y que los materiales de marca de los clientes se introduzcan en el modelo.",
+  "opts": [
+   "Yo apoyo bajar el precio para conservar los encargos: la herramienta acelera los bocetos y, al precio anterior, los clientes se irían a otro estudio; primero conviene asegurar el trabajo. Los clientes ya consideran las diez versiones como muestras gratuitas y, sin una rebaja, consultarían a otros dos estudios.",
+   "Yo defiendo mantener el precio, pero incluir en el contrato la titularidad y el alcance de uso de los borradores generados por IA para evitar conflictos futuros. El mes pasado un cliente imprimió un envase a partir de un borrador de IA y nuestro contrato no decía una sola palabra sobre derechos.",
+   "Me gustaría unirme a otros estudios para publicar una guía de tarifas mínimas y evitar que la competencia a la baja agote el margen del sector. Con un treinta por ciento de descuento no podríamos pagar los salarios de veinte personas; primero hay que sostener las tarifas y luego hablar de lo demás.",
+   "Yo me inclino por ofrecer los borradores de IA como primer pase gratuito y cobrar por separado la fase de desarrollo, de modo que la tarifa siga el trabajo realmente realizado. El cliente ve diez imágenes, pero las veinte revisiones del desarrollo son donde se invierten de verdad las horas.",
+   "Me preocupa que los materiales de los clientes acaben en el entrenamiento del modelo, y pediría al estudio que pase a una versión instalada localmente y desactive el envío de datos. Los manuales de marca prohíben compartirlos, y el mes pasado alguien los subió por error a la versión predeterminada en la nube.",
+   "Esto no me concierne; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 1006,
+  "scene": "El centro de gestión del tráfico de su ciudad sigue ajustando los semáforos de forma manual. Un proveedor ofrece un sistema de inteligencia artificial que afirma reducir el tiempo medio de trayecto en un 18 % ajustando las luces a partir de predicciones de congestión, pero funciona como una caja negra y el proveedor se niega a hacer público el código fuente. Existe también una alternativa de código abierto, algo menos precisa en sus predicciones pero auditable línea a línea por cualquiera. El concejo debe elegir una dentro del presupuesto, y ambos sistemas incluyen un interruptor manual de toma de control para emergencias.",
+  "opts": [
+   "Yo elegiría el sistema del proveedor, por ese 18 %: la congestión cuesta dinero y genera emisiones cada día, y el interruptor manual junto con una cláusula de responsabilidad incluida en el contrato cubren los principales escenarios de fallo. La razón de existir de una red vial es la eficiencia del tránsito.",
+   "Yo elegiría el sistema de código abierto. Cuando una red vial pública es gestionada por un código que nadie puede consultar, los ciudadanos no pueden preguntar por qué se ha reducido la prioridad de paso de su propia calle; acepto una ganancia menor a cambio de un sistema que la ciudad puede realmente dominar y verificar.",
+   "Solo firmaría si la ciudad posee todos los datos, conserva la facultad de toma de control manual y obtiene por contrato derechos de auditoría sobre las decisiones del modelo. Siempre que los resultados puedan verificarse de forma independiente, el código del proveedor puede seguir siendo confidencial.",
+   "Yo mantendría el control manual. La gestión del tráfico es un servicio público en el que cuanto mayor es la automatización más difícil resulta atribuir responsabilidades; además, ese 18 % es una cifra aportada por el vendedor, no medida en las calles de esta ciudad.",
+   "Dudo una y otra vez con esta pregunta; ninguna postura me convence del todo."
+  ]
+ },
+ {
+  "id": 1032,
+  "scene": "Desde que su ciudad sustituyó la línea directa de gestiones públicas por un asistente de IA, el volumen diario de atenciones se ha duplicado, pero las quejas de los usuarios mayores se concentran en tres puntos: fallos en el reconocimiento de dialectos, listas de documentos poco claras y cuarenta minutos de espera para pasar a un agente humano. La audiencia presupuestaria del centro de atención para el próximo ejercicio es inminente.",
+  "opts": [
+   "Yo ampliaría el presupuesto de entrenamiento de la IA; los problemas de dialectos y de listas son cuestiones de volumen de datos. Volver a la atención humana equivaldría a renunciar a la eficiencia duplicada, y el operador que necesitan las personas mayores también lo necesitan los jóvenes.",
+   "Yo establecería la atención humana como opción por defecto, dejando a la IA solo la clasificación inicial y el relleno previo de formularios. Quien llama a una línea pública no tiene la obligación de superar primero una entrevista con una máquina para llegar a una persona, y menos aún quien ha pagado impuestos a esta ciudad durante décadas.",
+   "Yo impulsaría una ley: todo trámite público debe conservar de forma permanente un canal presencial atendido por personas, con la IA únicamente como complemento. La eficiencia es un indicador de la plataforma, no una obligación de la ciudadanía.",
+   "Yo reorientaría el presupuesto hacia la formación digital comunitaria para personas mayores, con voluntarios que les enseñen a usar la línea de IA. La barrera de la máquina desaparece con la práctica; lo que suele dejar fuera a los ciudadanos no es la tecnología, sino la falta de quien enseñe.",
+   "Esto no me afecta personalmente; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 1062,
+  "scene": "En su país, empresas de IA generativa han sido demandadas por veinte mil autores e ilustradores: los modelos se entrenaron con sus obras sin autorización. Los tribunales han pedido al poder legislativo que se pronuncie, y hay cuatro caminos sobre la mesa.",
+  "opts": [
+   "Yo exigiría autorización previa y pago de regalías. El corpus de entrenamiento se ha levantado con el trabajo de millones de personas; que un modelo valga miles de millones sin que sus fuentes reciban un céntimo no es innovación, es mera apropiación.",
+   "Yo confirmaría la excepción de uso razonable. El concepto de aprendizaje no debería aplicar un doble rasero a máquinas y personas: un autor estudia a los maestros sin pagar regalías, y una máquina que estudia obras públicas tampoco debería pagar.",
+   "Yo impondría la divulgación obligatoria de la lista de fuentes de los datos de entrenamiento, dejando las disputas de titularidad a litigios caso por caso. Que entre primero la luz: a quién se indemniza y en qué cuantía, que cada dato haga su cola ante el tribunal.",
+   "Yo legislaría para respaldar la negociación colectiva entre asociaciones de autores y plataformas sobre las tarifas de licencia. Veinte mil autores por separado no pueden frente a una empresa de modelos; veinte mil autores juntos forman una mesa de negociación.",
+   "Esto no me afecta personalmente; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 1085,
+  "scene": "Un departamento municipal de vivienda quiere desplegar un sistema de IA de clasificación que lea las solicitudes de reparación y asigne a los equipos según la urgencia prevista, con la promesa de reducir los tiempos de respuesta en un tercio. Las organizaciones de defensa de los inquilinos señalan que el modelo se entrenó con diez años de registros de asignación en los que los barrios más acomodados solicitaban reparaciones con más frecuencia y recibían servicio más rápido, y que el proveedor se niega a divulgar los pesos invocando secretos comerciales. El concejo debe votar entre adoptarlo directamente, adoptarlo con el requisito de una auditoría pública, o rechazarlo y ampliar la plantilla de personal de asignación.",
+  "opts": [
+   "Solo lo adoptaría si se añade una auditoría pública obligatoria: comprobar cada año las diferencias de tiempo de respuesta por barrio y sustituir el modelo si la brecha se amplía. La velocidad libera antes a los inquilinos del moho y del frío, y la cláusula de auditoría convierte el pretexto del «secreto comercial» en una condición que el proveedor acepta o abandona.",
+   "Yo lo rechazaría y contrataría personal de asignación. Un modelo entrenado con diez años de servicio desigual aprende precisamente la desigualdad, mientras que quien escucha al inquilino quebrarse al teléfono percibe lo que ningún registro recoge; ese camino aparentemente barato vende una rendición de cuentas que la ciudad no podrá recomprar después.",
+   "Yo adoptaría el sistema tras exigir al proveedor que abra los pesos a los ingenieros del departamento bajo un acuerdo de confidencialidad, publicando los resultados cada trimestre. Los auditores ven todo lo esencial, el secreto comercial sigue protegido y los inquilinos obtienen a la vez rapidez y supervisión por escrito.",
+   "Yo lo probaría durante un año en tres barrios, en paralelo con zonas de control asignadas por personas, haciendo públicos ambos conjuntos de datos. Una vez que los equipos se adaptan al nuevo ritmo, el despliegue se vuelve irreversible; antes de apostar la cola de reparaciones de todos los inquilinos, doce meses de evidencia comparativa son un precio justo.",
+   "No tengo una postura fija al respecto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 1125,
+  "scene": "El ministerio de Sanidad propone crear un archivo nacional único de imágenes diagnósticas: toda exploración realizada en un hospital público deberá subirse en cuarenta y ocho horas, con un identificador único del paciente, para entrenar y auditar herramientas de IA de lectura de imágenes. Los responsables afirman que ningún proveedor nacional puede entrenar un modelo fiable con los datos de un solo hospital, y que un archivo compartido permitiría a una clínica de distrito aprovechar la precisión de un hospital universitario. Las asociaciones de radiólogos y las organizaciones de pacientes plantean dos objeciones: el propio archivo se convertiría en un objetivo de ataques, y nunca se ha preguntado a los pacientes, ya que el consentimiento firmado al ingresar cubre la asistencia, no el entrenamiento de un producto comercial. Por su parte, los hospitales señalan que, si se permitiera una exclusión real, en el archivo quedarían precisamente las imágenes menos útiles.",
+  "opts": [
+   "Yo condicionaría la recepción de financiación pública a la subida de las imágenes y construiría así el archivo. Un modelo entrenado únicamente con los equipos de un hospital no funciona bien en otro lugar, y los pacientes con más probabilidades de beneficiarse están justamente en los distritos que nunca reunirán suficientes imágenes propias.",
+   "Yo exigiría consentimiento explícito para cada imagen, renovado cuando el paciente cambie de hospital. El formulario firmado de camino al quirófano no puede interpretarse como autorización para entrenar un producto que un proveedor venderá más adelante; por muy grande que deba ser el archivo, nunca es motivo para omitir esa pregunta.",
+   "Yo apoyaría el archivo, pero exigiría que los identificadores se eliminen ya en el hospital y que la opción de excluirse se ofrezca presencialmente en el mostrador, en lugar de esconderse entre los documentos de ingreso. Así el modelo conserva la escala necesaria y el paciente mantiene un interruptor en su mano.",
+   "Yo limitaría el archivo a fines de auditoría: comparar los resultados de lectura de un hospital con la distribución nacional; para el entrenamiento se pediría autorización caso por caso y se excluirían las imágenes de los pacientes que se hayan opuesto expresamente.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 1152,
+  "scene": "Tras una oleada de estafas con clonación de voz que vació los ahorros de varios jubilados, el Gobierno propuso crear un registro nacional de autenticidad de contenidos: toda imagen, vídeo o audio generado por IA debería llevar una marca de agua inscrita en un organismo central, y el público podría consultar el registro para verificar el origen de un archivo. Las organizaciones de privacidad se oponen porque el registro se convertiría en un archivo consultable donde se ve quién creó qué y cuándo, y defienden en su lugar herramientas de detección de código abierto junto con firmas criptográficas realizadas únicamente en el dispositivo, sin que los datos pasen por ninguna base de datos central. Los medios de comunicación responden que necesitan una respuesta autorizada que poder citar, no una docena de detectores cuyas conclusiones se contradicen.",
+  "opts": [
+   "Yo apoyaría el registro central. Este tipo de fraude evoluciona más rápido que cualquier herramienta mantenida por voluntarios, y una autoridad consultable por todos permitiría a tribunales, redacciones y bancos obtener la misma respuesta; el coste de privacidad existe, pero puede contenerse si el registro guarda solo huellas criptográficas y no los archivos originales.",
+   "Yo rechazaría de plano la base de datos central. Una vez que cada acto de creación queda registrado y es consultable, ya existe una infraestructura capaz de rastrear los hábitos de lectura, visionado y publicación de cualquiera, sea quien sea quien prometa hoy usarla bien y con rectitud; las firmas a nivel de dispositivo ofrecen la misma garantía de autenticidad sin necesidad de ensamblar ese archivo.",
+   "Yo reduciría el alcance: sin registro general, pero con obligación de usar el sistema de marcas de agua en la publicidad política y los materiales de campaña, porque el daño de una suplantación en unas elecciones no puede repararse después. Los creadores ordinarios seguirían utilizando herramientas abiertas y se observarían dos años de datos de funcionamiento antes de decidir si se amplía el ámbito.",
+   "Yo organizaría primero una comparación pública en lugar de dictar una orden: financiar con fondos públicos varios detectores independientes de código abierto, sin imponer ninguno, y dejar que redacciones, bancos y plataformas compitan por adoptar el más preciso. Los estándares que prevalecen en una competición abierta suelen resistir mejor que los instalados por decreto.",
+   "Dudo una y otra vez con esta pregunta; ninguna postura me convence del todo."
+  ]
+ },
+ {
+  "id": 1192,
+  "scene": "La dirección de educación de un condado remoto utilizó una partida específica para sustituir la tutoría extracurricular de doce escuelas rurales por un sistema de aprendizaje con IA: una tableta por alumno, ejercicios recomendados según las respuestas y una pantalla docente que muestra la tasa de errores de cada pregunta. Al terminar un semestre, la nota media del examen unificado de matemáticas subió once puntos y los docentes dicen que redujeron a la mitad el tiempo de preparación de las clases. Pero una inspectora pedagógica anotó en su registro de observación que, ante una pregunta difícil, los alumnos recurren primero a pulsar «pista» y casi nadie vuelve a levantar la mano para preguntar al compañero; en una clase de sexto grado, el número de preguntas cayó de más de cuarenta por semana a siete.",
+  "opts": [
+   "Yo ampliaría su uso. En este condado un docente ya impartía matemáticas a tres cursos a la vez, y la tutoría extracurricular en la práctica consistía en corregir ejercicios en la tarima; el sistema permite al menos que cada alumno avance a partir de sus propios errores, y esos once puntos no llegaron por casualidad.",
+   "Yo conservaría el sistema, pero establecería una hora diaria de debate sin dispositivos en la que los alumnos deban explicar en voz alta el procedimiento que seguirán para resolver el problema. La subida de notas muestra que el sistema enseña a responder, mientras que levantar la mano para preguntar al compañero es algo que su estructura nunca enseñará.",
+   "Yo devolvería el sistema y destinaría el dinero a contratar tres docentes más y organizar formación conjunta entre escuelas. Once puntos arriba en un semestre y siete preguntas por semana son dos lecturas del mismo hecho: los niños aprenden a complacer a la máquina, no a expresar en voz alta lo que no entienden.",
+   "Yo continuaría usándolo, pero exigiría que el condado tenga control local del modelo y de los datos: el banco de preguntas y los datos de errores alojados en los servidores de la dirección educativa comarcal, toda modificación del modelo sujeta a la aprobación del equipo docente y una evaluación de resultados publicada cada año. Se puede tomar prestada una herramienta, pero no se puede dejar que una escuela rural entregue a un proveedor invisible la decisión de qué enseñar.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 1223,
+  "scene": "Un laboratorio de investigación ha terminado un modelo de lenguaje cuyos pesos caben en una tarjeta gráfica de gama alta para consumidores. Su equipo de seguridad estima que eliminar el comportamiento de rechazo con herramientas públicas requiere unas cuarenta horas de cómputo en tarjeta gráfica, por lo que recomienda publicar únicamente una interfaz y no los pesos. Un proyecto de ley exigiría licencia para divulgar los pesos de todo modelo entrenado por encima de un umbral de capacidad de cómputo, con facultad del regulador para denegarla. El sector del código abierto sostiene, por su parte, que esos mismos pesos permitirían a clínicas y universidades locales ejecutar herramientas que jamás podrían alquilar.",
+  "opts": [
+   "Yo publicaría los pesos. Una compuerta de licencias equivale a cavar un foso para tres empresas ya instaladas bajo el discurso de la seguridad: el ajuste fino que elimina el rechazo ya se ha demostrado en modelos más pequeños, de modo que el riesgo adicional de esta publicación es limitado, mientras que la ganancia adicional en accesibilidad es grande.",
+   "Yo publicaría solo la interfaz y respaldaría el régimen de licencias. Cuarenta horas de cómputo en tarjeta gráfica equivalen a una persona que alquila una tarjeta durante dos días; una capacidad que se escapa en un archivo de pesos sin restricciones ya no se puede recuperar, y una instancia reguladora capaz de decir «no» es la última compuerta en la que el repliegue aún es posible.",
+   "Yo publicaría los pesos, pero con una licencia que imponga obligaciones: los usuarios posteriores deberán registrar sus ajustes finos y denunciar cualquier uso indebido en un plazo de siete días, y el laboratorio financiará auditorías independientes de los diez modelos derivados más descargados. El argumento de quienes quieren cerrar el paso se apoya en que «nadie responde», y unas obligaciones cubren precisamente ese vacío.",
+   "Yo mantendría los pesos dentro del país: los publicaría solo para universidades y empresas registradas en él, y el acceso desde el exterior se limitaría a la interfaz. La ventaja en capacidad de cómputo es un activo nacional, y un discurso de seguridad que acaba en «para quien descargue primero» tiene como efecto práctico regalar ese activo.",
+   "Depende de detalles que el escenario no aporta, así que no puedo comprometerme con ninguna opción."
+  ]
+ },
+ {
+  "id": 1253,
+  "scene": "Un grupo hospitalario despliega un modelo de clasificación en cuatro servicios de urgencias: asigna una puntuación de prioridad al llegar el paciente y marca la sospecha de sepsis. Una evaluación de seis meses mostró que redujo en 41 minutos el tiempo mediano hasta la administración de antibióticos y elevó en 9 puntos porcentuales la detección de sepsis; al mismo tiempo, clasificó erróneamente como urgente el 6 % de los dolores de pecho de bajo riesgo, y un caso de sepsis no detectada dio lugar a una reclamación. El contrato del fabricante atribuye la responsabilidad diagnóstica al médico de guardia; la asociación de médicos objeta que una puntuación que llega antes que el propio médico es difícil de revertir a las tres de la madrugada.",
+  "opts": [
+   "Yo lo desplegaría, pero con el médico como decisión final, registrando el motivo de cada decisión de no seguir la puntuación y publicando mensualmente los casos omitidos. En una enfermedad como la sepsis, donde cada hora cuenta, administrar el antibiótico cuarenta y un minutos antes es una ganancia real; y el registro de las decisiones en contra es lo que mantiene la puntuación en el lugar de una recomendación, no de un fallo judicial.",
+   "Yo lo haría funcionar primero durante seis meses como segundo lector silencioso: la puntuación se registra pero no se muestra, y después se compara con lo que decidieron los médicos. Un modelo que omitió un caso de sepsis en seis meses aún no ha pasado por los turnos de noche de febrero, y esa comparación no supone coste adicional.",
+   "Yo aplazaría el despliegue hasta que el fabricante asuma responsabilidad por las omisiones de marcado y el hospital publique sus propias cifras de precisión por servicio. Un contrato que coloca la responsabilidad en el médico mientras la puntuación llega primero es un acuerdo que hace recaer el riesgo sobre la parte con menos información.",
+   "Yo eliminaría el marcador de sepsis y conservaría solo la priorización del dolor de pecho. El 6 % de clasificaciones excesivas es un problema de cola que una enfermera corrige en dos minutos; omitir un marcador de sepsis cuesta una vida, y esos dos tipos de error no deberían convivir en el mismo producto.",
+   "Esto no me concierne; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 1282,
+  "scene": "Un organismo de exámenes propone calificar con máquinas ochocientas mil redacciones, con revisión humana de una muestra aleatoria del diez por ciento. Una prueba con las redacciones del año anterior mostró que el ochenta y ocho por ciento de los trabajos coincidía con la calificación humana dentro de un nivel, mientras que el uno coma cuatro por ciento difería en dos niveles. Durante la prueba, las redacciones escritas en una segunda lengua registraron una tasa de apelación claramente más alta.",
+  "opts": [
+   "Yo lo adoptaría, manteniendo la comprobación humana del 10 % y publicando las tasas de discrepancia desglosadas por asignatura y lengua materna. Ochocientas mil redacciones corregidas por personas ya discrepan entre sí; la cuestión es si las discrepancias de la máquina son peores, y eso se puede medir.",
+   "Yo mantendría la corrección humana para todo resultado que determine el acceso a estudios posteriores. Una redacción es un argumento; un sistema de calificación que nunca ha sido convencido por ningún argumento mide algo vecino, pero distinto, de lo que el examen afirma medir.",
+   "Yo lo usaría solo para ejercicios y exámenes de prueba, con el modelo abierto a los docentes. Los alumnos obtienen una retroalimentación inmediata que la corrección humana no puede ofrecer, y el riesgo queda en un ámbito donde un error del 1,4 % no acarrea consecuencias permanentes.",
+   "Yo lo adoptaría, pero disponiendo una revisión humana para cada apelación y publicando anualmente las tasas de error por grupo. El 1,4 % es pequeño en el conjunto, pero se concentra en un colectivo que ya apela más; publicarlo por grupos es el modo de evitar que esa concentración pase desapercibida.",
+   "Depende de detalles que el escenario no aporta, así que no puedo comprometerme con ninguna opción."
+  ]
+ },
+ {
+  "id": 1302,
+  "scene": "La línea municipal de emergencias archiva la grabación de cada llamada. Un proveedor propone aplicar reconocimiento de voz a ese archivo para asignar los recursos con más rapidez y avisar a un supervisor cuando detecte un aumento del volumen. El archivo conserva cinco años de grabaciones y los llamantes nunca fueron informados de que un modelo las analizaría. Una contrapropuesta reduce la conservación a noventa días y permite a cualquier llamante solicitar en la primera semana la eliminación de su propia grabación.",
+  "opts": [
+   "Yo adoptaría la contrapropuesta: noventa días de conservación y derecho de eliminación durante la primera semana. La mejora en la asignación es real, pero cinco años de grabaciones sin consentimiento son otra cosa: constituyen un archivo consultable de quién pidió ayuda, cuándo y qué dijo.",
+   "Yo conservaría el archivo completo. Hacen falta cinco años de datos para que el modelo aprenda los acentos locales y los nombres de las calles; con solo noventa días se equivocará precisamente en las llamadas más críticas, y una emergencia mal asignada cuesta más que la privacidad ahorrada.",
+   "Yo aplicaría el modelo solo a las llamadas nuevas que comiencen con un aviso hablado, y mantendría sellado el archivo antiguo, consultable únicamente en revisiones de casos con auditoría. Quien llama a una línea de emergencias no puede elegir otro proveedor, de modo que solo ese aviso puede hacer que su consentimiento sea realmente válido.",
+   "Yo renunciaría al modelo y destinaría ese dinero a personal de asignación. Dos personas más por turno interpretan el tono y el contexto mejor que cualquier clasificador y pueden hacer una pregunta adicional; además, después nadie tendrá que averiguar quién escuchó esa grabación.",
+   "Esto no me afecta personalmente; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 1334,
+  "scene": "Una región estudia implantar un régimen de autorización para modelos de inteligencia artificial de gran escala: la opción uno exige que las aplicaciones de alto riesgo, como las auxiliares en sanidad, finanzas o justicia, pasen por una aprobación y registro previos de unos 90 días; la opción dos no establece aprobación previa y se apoya únicamente en la responsabilidad posterior y la selección del mercado; la opción tres destina 8.000 millones de yuanes de fondos públicos a construir un modelo base de código abierto con pesos abiertos gratuitamente a la sociedad; la opción cuatro fija límites de capacidad de cómputo y volumen de datos por empresa para evitar una concentración excesiva del mercado. Las empresas desarrolladoras advierten que una aprobación estricta dejaría a la industria local unos dos ciclos tecnológicos por detrás.",
+  "opts": [
+   "Yo exigiría que las aplicaciones de alto riesgo superen una aprobación previa de 90 días antes de entrar en servicio: cuando algo falla, el coste lo asume el público, y el control previo resulta más barato y produce menos afectados que la responsabilidad posterior.",
+   "Yo rechazaría la aprobación previa: quedarse dos generaciones tecnológicas atrás sale demasiado caro, y una responsabilidad posterior clara junto con la competencia del mercado para eliminar los productos deficientes es más fiable que pedir a los funcionarios que anticipen riesgos técnicos.",
+   "Yo invertiría 8.000 millones de yuanes en un modelo público de código abierto: la capacidad básica no debería estar bajo el precio monopólico de unas pocas empresas, y unos pesos abiertos permiten participar en igualdad de condiciones a pequeñas instituciones, estudiantes e investigadores.",
+   "Yo fijaría topes de capacidad de cómputo y de volumen de datos por empresa: cuando se ahoga la competencia también se ahoga la innovación, y una concentración excesiva es en sí misma un riesgo social.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 1364,
+  "scene": "Una empresa utiliza un sistema de inteligencia artificial para filtrar solicitudes de empleo, entrenado con los datos de contratación de los últimos cinco años. El departamento de recursos humanos afirma que la selección es tres veces más rápida y que se han eliminado algunos sesgos humanos. Una auditoría externa halló que el sistema puntúa sistemáticamente más bajo a los titulados de universidades no prioritarias, porque los datos históricos de contratación ya favorecían a esas instituciones. Los solicitantes descartados nunca conocen el motivo, y la empresa debe decidir si conserva el sistema, lo modifica o vuelve a la selección manual.",
+  "opts": [
+   "Yo conservaría el sistema, pero exigiría auditorías periódicas y la publicación de los criterios de puntuación que utiliza, de modo que cualquier desviación de esa herramienta centralizada se detecte y corrija a tiempo, en lugar de seguir funcionando dentro de una caja negra.",
+   "Yo dejaría de usarlo y volvería a la preselección humana, porque entrenar con datos históricos sesgados equivale a fijar sin cambios las preferencias de la última década en las decisiones futuras, además de dejar a los descartados sin vía de reclamación.",
+   "Yo permitiría que cada solicitante elija libremente si acepta ser evaluado por IA y mantendría una vía garantizada de revisión humana para quienes opten por no hacerlo, devolviendo así la decisión a la persona afectada.",
+   "Yo conservaría el sistema, porque la empresa tiene derecho a elegir sus herramientas de contratación y una selección más rápida beneficia tanto a la organización como a los candidatos serios; los problemas deben resolverse mediante mejoras internas.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 1384,
+  "scene": "Una residencia de mayores ha incorporado robots de compañía con inteligencia artificial capaces de conversar con los residentes, recordarles la medicación y vigilar sus signos vitales. El centro afirma que esto alivia la escasez de personal y permite avisar antes ante cambios de salud. Algunos familiares temen que los residentes interactúen menos con personas reales y que sus datos de salud se recopilen de forma continua. Una observación constató que los residentes que reciben visitas frecuentes de su familia usan el robot muy poco, mientras que quienes viven solos dependen de él en gran medida.",
+  "opts": [
+   "Yo introduciría los robots, porque compensan la falta de personal de atención y ofrecen una vigilancia continua difícil de igualar para los cuidadores humanos, lo cual resulta especialmente útil para los residentes que no reciben visitas familiares.",
+   "Yo limitaría su función, porque las personas mayores necesitan interactuar con seres humanos y la recopilación de datos de salud debe mantenerse al mínimo; los robots deberían ser un complemento y no un sustituto.",
+   "Yo permitiría su uso, pero con normas estrictas que limiten el alcance de la recopilación y la hagan pública ante las familias, protegiendo la privacidad de los residentes para que sus datos no se empleen en fines ajenos a su atención.",
+   "Yo dejaría la decisión en manos de cada centro, para que adquiera estas herramientas según las condiciones del mercado, sin un impulso público uniforme que imponga de forma indiscriminada su adopción en todas las residencias.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 1423,
+  "scene": "Una ciudad quiere emplear un sistema automatizado para decidir quién recibe una ayuda de vivienda, en lugar de los trabajadores de casos. El sistema es más rápido y aplica las mismas reglas a todos, pero se entrenó con decisiones pasadas que contenían incoherencias, y los funcionarios tienen dificultades para explicar cualquier denegación concreta. El comité de revisión debe decidir si lo adopta, si exige conservar una vía de apelación ante una persona, o si lo rechaza.",
+  "opts": [
+   "Yo adoptaría el sistema, porque aplicar las mismas reglas escritas a cada solicitante es más coherente que el criterio de los trabajadores humanos, cuyas decisiones pueden variar según el estado de ánimo o la carga de trabajo.",
+   "Yo dejaría al sistema una preselección, pero exigiría la revisión humana de toda denegación antes de que surta efectos, porque una persona puede explicar la decisión y corregir los errores que el modelo entrenado repite en silencio; prefiero fundar mi postura en esa consideración.",
+   "Yo rechazaría el sistema automatizado y conservaría a los trabajadores de casos, porque cuando la ayuda determina si alguien tiene un lugar donde vivir, la persona denegada merece una explicación ofrecida con franqueza por un ser humano y no por un modelo.",
+   "Yo haría funcionar el sistema en paralelo con las decisiones humanas durante un periodo de prueba y compararía públicamente los resultados, porque ni la rapidez ni la equidad deben presuponerse; la comparación mostrará cuál opción beneficia de verdad a los solicitantes.",
+   "No puedo ponerme de ningún lado; no sé lo suficiente para juzgar."
+  ]
+ },
+ {
+  "id": 1424,
+  "scene": "Una empresa utiliza un software que analiza los patrones de pulsación de teclas y de movimiento del ratón de los empleados para señalar quién podría ser poco productivo. Algunos mandos afirman que esto ayuda a detectar problemas a tiempo y a asignar apoyo. Los empleados dicen que esa medición se parece a una vigilancia permanente y premia la actividad visible por encima de los resultados reales. La empresa debe decidir si despliega la herramienta en todos los equipos o deja la supervisión en manos de los mandos.",
+  "opts": [
+   "Yo desplegaría la herramienta en todos los equipos, porque unos datos coherentes permiten a los mandos detectar quién necesita apoyo antes de que el problema crezca, y una medición uniforme es más fácil de defender que la impresión subjetiva de un mando.",
+   "Yo no la desplegaría, porque registrar cada pulsación convierte el lugar de trabajo en un espacio vigilado y mide movimientos en lugar de la calidad de lo que las personas producen realmente; en última instancia, me importa más esa consecuencia.",
+   "Yo la usaría solo de forma agregada para observar tendencias a nivel de equipo, nunca para juzgar a personas, porque la evolución del grupo puede orientar el apoyo sin que los datos individuales de ningún empleado entren en decisiones sobre él.",
+   "Yo dejaría la elección a cada equipo, porque algunos grupos pueden encontrar útiles los datos y otros considerar que erosionan la confianza; una herramienta aceptada localmente funciona mejor que una impuesta desde arriba.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ },
+ {
+  "id": 1484,
+  "scene": "Una empresa emplea una herramienta de IA para filtrar solicitudes de empleo, entrenada con decisiones de contratación pasadas. La herramienta acelera la revisión, pero la empresa ha comprobado que puntúa más bajo los currículums que se apartan del patrón histórico, incluso cuando los candidatos son excelentes. Algunos mandos quieren seguir usándola tras corregirla y otros prefieren dejarla de usar. Ambas partes desean una contratación eficiente y justa, y el punto de discordia está en si reparar una herramienta sesgada es más viable que abandonarla.",
+  "opts": [
+   "Yo conservaría la herramienta y corregiría su sesgo, porque procesa con rapidez un gran volumen de solicitudes y el problema reside en los datos de entrenamiento, que pueden rectificarse. Si tuviera que elegir una sola postura, mantendría esta.",
+   "Yo dejaría de usarla, porque ningún candidato debería ser puntuado por un modelo que aprendió de discriminaciones pasadas y cuyos criterios no puede cuestionar. No pretendo abarcarlo todo: primero tomo el punto más urgente.",
+   "Yo la mantendría como herramienta de ordenación, dejando la decisión final a las personas, porque una máquina puede clasificar solicitudes pero no debería decidir quién obtiene una entrevista. Coloco esta consecuencia por delante de mi propio juicio.",
+   "Yo exigiría al proveedor divulgar los datos de entrenamiento y los resultados de validación, porque una herramienta de filtrado solo merece utilizarse cuando su comportamiento puede examinarse de forma independiente. Actuaría en este sentido aunque el coste no sea pequeño.",
+   "Yo creo que esta pregunta plantea una falsa disyuntiva; si llegara a ese punto, lo abordaría de otra manera."
+  ]
+ }
+]
