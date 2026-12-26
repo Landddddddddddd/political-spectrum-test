@@ -1316,5 +1316,59 @@
     "t_en": "I've never found this question easy, so I'd rather not commit to a side."
    }
   ]
+ },
+ {
+  "id": 1523,
+  "scene": "一对夫妻在婚前讨论是否签订财产协议。一方认为书面约定能把双方家庭赠与和共同投入说清楚，减少未来争议；另一方担心提前谈划分会显得不信任，冲淡共同经营婚姻的意愿。双方都希望关系稳固，争点在于规则与信任如何摆放。",
+  "scene_en": "A couple is discussing whether to sign a premarital property agreement. One thinks a written arrangement clarifies family gifts and joint contributions and reduces future disputes; the other worries that discussing divisions in advance signals distrust and weakens the willingness to build a shared life. Both want a stable relationship, but disagree on the place of rules versus trust.",
+  "options": [
+   {
+    "t": "我会支持签订协议，因为把各自家庭赠与和出资写清楚，反而能减少日后因账目不明产生的怨气。",
+    "t_en": "I'd support signing an agreement, because writing down family gifts and contributions clearly can reduce resentment caused by unclear accounts later."
+   },
+   {
+    "t": "我会反对婚前划分，因为婚姻不是合伙合同，过早谈条件会让双方把注意力放在防守而不是共同生活。",
+    "t_en": "I'd oppose dividing property beforehand, because marriage is not a partnership contract and early conditions shift attention toward defense rather than shared life."
+   },
+   {
+    "t": "我会只把双方父母明确指定的赠与和债务列成清单，其余婚后所得仍按共同财产处理。",
+    "t_en": "I'd list only gifts and debts specifically designated by parents, treating other post-marriage income as shared property."
+   },
+   {
+    "t": "我会先请第三方做一次透明财务盘点，再决定是否需要协议，避免在信息不清时仓促表态。",
+    "t_en": "I'd start with a neutral financial inventory before deciding whether an agreement is needed, rather than taking a position with unclear information."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1553,
+  "scene": "一对伴侣在共同购房时讨论产权登记方式：按出资比例登记，能反映各自投入；按共同共有登记，则在法律和心理上更强调两人一体。双方都希望安排稳妥，争点在于精确计量与共同身份如何平衡。",
+  "scene_en": "A couple buying a home together is discussing how to register ownership: recording shares by contribution reflects each person's input, while joint ownership emphasizes shared identity legally and emotionally. Both want a secure arrangement, but disagree on balancing precise accounting with a shared status.",
+  "options": [
+   {
+    "t": "我会按出资比例登记，因为把各自投入写明清楚，未来若发生变动也更容易核算，减少争议。",
+    "t_en": "I'd register shares by contribution, because writing down each input clearly makes future calculations easier and reduces disputes."
+   },
+   {
+    "t": "我会选择共同共有，因为婚姻中的共同经营很难按金额逐笔折算，产权形式也承载相互承诺。",
+    "t_en": "I'd choose joint ownership, because shared effort in a marriage is hard to price item by item and the form of title also carries mutual commitment."
+   },
+   {
+    "t": "我会按首付与贷款偿还分别记录，产权共同共有，另附一份不对外公开的出资备忘。",
+    "t_en": "I'd record down payments and loan repayments separately while holding title jointly, with a private contribution memo between the two."
+   },
+   {
+    "t": "我会先请独立法律咨询说明两种登记在债务和继承上的差别，再按共同理解决定，不急于当场定案。",
+    "t_en": "I'd first get independent legal advice on debt and inheritance differences under each form, then decide together rather than settling on the spot."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
  }
 ]

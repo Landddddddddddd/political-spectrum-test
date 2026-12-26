@@ -1320,5 +1320,59 @@
     "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
    }
   ]
+ },
+ {
+  "id": 1527,
+  "scene": "沿海城市讨论是否对易涝街区的低层住宅提供自愿搬迁补助。市政府认为搬迁能降低极端降雨时的人员风险，部分居民则不愿离开熟悉的邻里与生计，希望先改善排水和堤防。双方都希望减少灾害损失，争点在于迁走还是就地防护。",
+  "scene_en": "A coastal city is considering voluntary relocation subsidies for ground-floor homes in flood-prone blocks. The city argues relocation reduces risk during extreme rainfall; some residents do not want to leave familiar neighbors and livelihoods and prefer better drainage and defenses first. Both want to reduce disaster losses, but disagree on relocating versus protecting in place.",
+  "options": [
+   {
+    "t": "我会支持自愿搬迁补助，因为排水工程有上限，而极端降雨强度仍在上升，降低暴露人数是最直接的办法。",
+    "t_en": "I'd support voluntary relocation subsidies, because drainage has limits while extreme rainfall intensifies, and reducing exposure is the most direct measure."
+   },
+   {
+    "t": "我会优先升级排水泵站和挡水设施，因为多数居民愿意留在原地，就地防护能保住社区和生计。",
+    "t_en": "I'd prioritize upgrading drainage pumps and flood barriers, since most residents want to stay and in-place protection preserves community and livelihoods."
+   },
+   {
+    "t": "我会把补助与就地改造同时提供，让每户按自身情况选择，并公开两类方案的成本与风险测算。",
+    "t_en": "I'd offer both relocation subsidies and in-place upgrades, letting each household choose after publishing cost and risk estimates for both."
+   },
+   {
+    "t": "我会要求先完成分街区风险图并逐户告知，再决定补助优先级，避免按行政区一刀切。",
+    "t_en": "I'd require block-level risk maps and household-level notice before setting subsidy priorities, avoiding blanket district-wide rules."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1557,
+  "scene": "一个山区县在经历滑坡后考虑为高危坡脚住户提供加固补助或易地安置。部分家庭希望留在原址并加固房屋，因为土地和生计都在附近；另一部分家庭希望搬至镇上，方便就医和上学。双方都希望远离风险，争点在于安全与生计的结合方式。",
+  "scene_en": "After a landslide, a mountain county is considering either home-strengthening subsidies or relocation for households at the foot of high-risk slopes. Some families want to stay and reinforce their homes because land and livelihoods are nearby; others want to move to town for access to healthcare and schools. Both want to leave danger behind, but disagree on how safety and livelihoods combine.",
+  "options": [
+   {
+    "t": "我会支持易地安置为主，因为高危坡体在极端降雨下仍有不确定性，搬离是最稳妥的风险削减。",
+    "t_en": "I'd prioritize relocation, because unstable slopes remain uncertain under extreme rainfall and moving is the surest way to cut risk."
+   },
+   {
+    "t": "我会支持原址加固加监测预警，因为保住土地与生计能避免家庭在搬迁后失去收入来源。",
+    "t_en": "I'd support in-place reinforcement with monitoring and warnings, because keeping land and livelihoods avoids losing income after moving."
+   },
+   {
+    "t": "我会让每户在加固与搬迁补助中二选一，并公开地质评估和两类方案的全周期成本。",
+    "t_en": "I'd let each household choose between reinforcement and relocation subsidies after publishing geological assessments and full lifecycle costs."
+   },
+   {
+    "t": "我会先对坡体做工程治理并设避险临时安置点，再按治理后的风险等级决定是否强制搬迁。",
+    "t_en": "I'd first stabilize the slope and set up temporary shelters, then decide whether relocation is mandatory based on post-treatment risk levels."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
  }
 ]

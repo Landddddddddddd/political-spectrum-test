@@ -1320,5 +1320,59 @@
     "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
    }
   ]
+ },
+ {
+  "id": 1528,
+  "scene": "一家服务残障人士的机构计划在招聘时保留一定比例岗位给残障候选人，并在办公区完成无障碍改造。管理层认为这能扩大就业机会，部分员工担心改造期间工位紧张、同时担心比例目标被误解为降低标准。双方都希望机构有效运作，争点在于目标与标准的表达。",
+  "scene_en": "An organization serving people with disabilities plans to reserve a share of positions for disabled candidates and make workplace accessibility upgrades. Management says this expands employment; some staff worry about workspace shortages during renovation and that ratio targets could be misread as lowering standards. Both want the organization to work well, but disagree on how to frame targets and standards.",
+  "options": [
+   {
+    "t": "我会支持保留岗位比例，因为无障碍岗位少，若没有明确目标，招聘惯性会持续把残障候选人排除在外。",
+    "t_en": "I'd support reserved positions, because accessible roles are scarce and without an explicit target hiring habits keep excluding disabled candidates."
+   },
+   {
+    "t": "我会把重点放在统一岗位能力标准和无障碍改造上，不为任一群体设数字保留，避免引发标准争议。",
+    "t_en": "I'd focus on uniform job criteria and accessibility upgrades rather than numeric reservations for any group, avoiding disputes over standards."
+   },
+   {
+    "t": "我会先公布改造时间表与临时工位安排，再设阶段性招聘目标，让员工看到配套而不是只看到指标。",
+    "t_en": "I'd publish a renovation timetable and temporary workspace plan before setting phased hiring targets, so staff see support rather than only a quota."
+   },
+   {
+    "t": "我会要求所有岗位先做职责清单复核，确认哪些环节可通过调整流程完成，再按公开标准录用。",
+    "t_en": "I'd review job descriptions to see which tasks can be adapted through process changes, then hire against published criteria."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1558,
+  "scene": "一家公共服务机构计划在服务大厅增设安静等候区，供感官敏感人士使用，同时保留普通等候区。部分访客认为这是必要的无障碍支持，另一些人担心特殊区域会造成隔离感、减少不同群体接触。双方都希望大厅好用，争点在于专门空间与融合安排。",
+  "scene_en": "A public service hall plans a quiet waiting area for people with sensory sensitivities alongside the standard waiting area. Some visitors see it as necessary accessibility support; others worry a separate space could feel isolating and reduce contact between groups. Both want the hall to work well, but disagree on dedicated space versus integration.",
+  "options": [
+   {
+    "t": "我会支持增设安静区，因为嘈杂灯光和人流对部分人士构成实际障碍，提供选择比强制适应更包容。",
+    "t_en": "I'd support adding a quiet area, because noise, lighting, and crowds are real barriers for some people and offering a choice is more inclusive than forcing adaptation."
+   },
+   {
+    "t": "我会反对单独分区，改为整体降低大厅音量、提供耳塞和柔和照明，让所有人共享同一空间。",
+    "t_en": "I'd oppose a separate zone and instead lower overall noise, offer earplugs, and soften lighting so everyone shares one space."
+   },
+   {
+    "t": "我会把安静区设为开放可选、不设身份门槛，任何需要安静的人都可进入，避免形成标签。",
+    "t_en": "I'd make the quiet area open and optional with no eligibility check, so anyone needing calm can use it without being labeled."
+   },
+   {
+    "t": "我会先请不同访客群体参与大厅动线和照明测试，再按实测反馈决定分区范围与标识方式。",
+    "t_en": "I'd invite visitor groups to test layout and lighting first, then decide zone size and signage from measured feedback."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
  }
 ]

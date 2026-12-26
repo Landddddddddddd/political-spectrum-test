@@ -1316,5 +1316,59 @@
     "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
    }
   ]
+ },
+ {
+  "id": 1518,
+  "scene": "一座城市试点对首次轻微盗窃改用社区服务与赔偿和解，不再进入正式起诉程序。支持者说这减少轻罪标签、让受害者更快获得赔偿；反对者担心处理过轻会削弱规则威慑，尤其是反复发生时缺少记录。双方都希望治安改善，争点在于轻罪处理的尺度。",
+  "scene_en": "A city is piloting community service and restitution agreements for first-time minor theft instead of formal prosecution. Supporters say this reduces criminal labeling and gets victims compensated sooner; critics worry lenient handling weakens deterrence and leaves no record if behavior repeats. Both want public safety to improve, but disagree on how to handle minor offenses.",
+  "options": [
+   {
+    "t": "我会支持分流处理，因为首次轻微案件进入正式程序带来的标签成本，常常超过案件本身的危害。",
+    "t_en": "I'd support diversion, because the labeling cost of formal processing for a first minor offense often exceeds the harm of the offense itself."
+   },
+   {
+    "t": "我会要求保留内部记录而不公开，再犯时并入正式程序，兼顾受害者补偿与累计风险。",
+    "t_en": "I'd keep a non-public internal record so repeat offenses feed into formal proceedings, balancing victim compensation with cumulative risk."
+   },
+   {
+    "t": "我会反对不经起诉的和解，因为规则边界需要清晰可预期，否则公众难以判断何种行为会被追责。",
+    "t_en": "I'd oppose settlement without prosecution, because rule boundaries need to be clear and predictable so people can tell what conduct carries consequences."
+   },
+   {
+    "t": "我会把和解限定在受害者明确同意且全额赔偿的案件，并由社区矫正人员跟踪完成情况。",
+    "t_en": "I'd limit diversion to cases with explicit victim consent and full restitution, with community officers tracking completion."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1548,
+  "scene": "一座城市试点在轻微交通违法中用人身安全警示教育替代部分罚款，违法者可选择参加课程或按原标准缴纳罚款。交警认为教育能减少再犯，部分市民担心这会让经济条件较好的人更容易「花钱免学」。双方都希望道路更安全，争点在于替代机制是否公平。",
+  "scene_en": "A city is piloting safety education in place of part of the fine for minor traffic violations, letting offenders choose between a course and paying the standard fine. Traffic police say education reduces repeat offenses; some residents worry it lets better-off individuals simply pay to skip the course. Both want safer roads, but disagree on whether the alternative is fair.",
+  "options": [
+   {
+    "t": "我会支持二选一，因为让违法者自主选择更能接受的方式，有利于真正理解规则，而不是只把罚款当成本。",
+    "t_en": "I'd support the choice, because letting offenders pick a route they accept helps them understand the rule rather than treating a fine as just a price."
+   },
+   {
+    "t": "我会要求教育课程与原罚款并行，不能用缴费替代学习，避免经济能力决定责任轻重。",
+    "t_en": "I'd require the course in addition to the fine, with no option to pay instead of attending, so financial means do not alter the obligation."
+   },
+   {
+    "t": "我会按违法类型限定替代范围，涉及安全隐患的必须学习，纯程序性违规才可选缴费。",
+    "t_en": "I'd limit substitution by offense type: safety-related violations require the course, while purely procedural ones may be settled by payment."
+   },
+   {
+    "t": "我会公开参加课程与缴费人群的再犯率，再依据数据决定是否保留或调整二选一机制。",
+    "t_en": "I'd publish repeat-offense rates for the course and payment groups, then decide whether to keep or adjust the choice based on results."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
  }
 ]

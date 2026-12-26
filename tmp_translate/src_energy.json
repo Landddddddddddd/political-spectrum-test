@@ -1328,5 +1328,59 @@
     "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
    }
   ]
+ },
+ {
+  "id": 1526,
+  "scene": "一个地区计划建设高压输电线路把远端风电送入负荷中心，以替代部分煤电。线路沿途居民担心占地与景观影响，支持者说如果不建新线，清洁电力无法消纳，减排目标会落空。双方都希望能源可靠，争点在于线路选线与补偿。",
+  "scene_en": "A region plans a high-voltage transmission line to bring distant wind power to demand centers and replace some coal generation. Residents along the route worry about land use and visual impact; supporters say without the new line clean power cannot be delivered and emissions targets will be missed. Both want reliable energy, but disagree on routing and compensation.",
+  "options": [
+   {
+    "t": "我会支持尽快建设，因为弃风与继续依赖煤电的代价由全体居民承担，线路影响集中在较短一段路径上。",
+    "t_en": "I'd support building it promptly, because curtailed wind and continued coal reliance impose costs on everyone while the line's impact is concentrated along a narrow corridor."
+   },
+   {
+    "t": "我会要求先论证沿既有道路和已有走廊铺设的可能性，尽量避开村庄和耕地再批准新线。",
+    "t_en": "I'd require studying routes along existing roads and utility corridors first, avoiding villages and farmland before approving a new alignment."
+   },
+   {
+    "t": "我会支持建设并提高沿线补偿标准，同时设立维修和景观恢复基金，让承担成本的家庭得到持续回应。",
+    "t_en": "I'd support construction with higher compensation for affected households plus a maintenance and landscape-restoration fund."
+   },
+   {
+    "t": "我会把输电线路与本地分摊的清洁电力优惠配套，让沿线居民在承受影响的同时获得可见收益。",
+    "t_en": "I'd pair the line with locally shared clean-power benefits so residents bearing the impact also see a concrete return."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1556,
+  "scene": "一个工业园区计划建设分布式屋顶光伏和储能，白天供电、夜间削峰，但初期投资需由园区企业共同出资。大企业认为回报稳定愿意参与，小企业担心资金占用和设备维护责任。双方都希望降低用电成本，争点在于投资分摊与收益归属。",
+  "scene_en": "An industrial park plans rooftop solar plus storage to supply daytime power and shave evening peaks, requiring joint upfront investment from tenant firms. Large companies see stable returns and are willing to join; small firms worry about tied-up capital and maintenance liability. Both want lower electricity costs, but disagree on cost sharing and returns.",
+  "options": [
+   {
+    "t": "我会按用电量比例出资并分配收益，因为用得多的企业获得更多节电收益，分摊逻辑最直观。",
+    "t_en": "I'd allocate investment and returns in proportion to electricity use, since heavier users capture more savings and the logic is straightforward."
+   },
+   {
+    "t": "我会由园区统一投资，企业按约定电价购电，不要求小企业承担设备和运维风险。",
+    "t_en": "I'd have the park fund the build and sell power at an agreed tariff, sparing small firms from equipment and maintenance risk."
+   },
+   {
+    "t": "我会设立共同投资平台，允许企业自愿认购份额，并规定设备维护和保险由平台统一承担。",
+    "t_en": "I'd set up a shared investment vehicle where firms subscribe voluntarily, with maintenance and insurance handled centrally by the vehicle."
+   },
+   {
+    "t": "我会优先由外部能源服务公司投资，园区只提供屋顶和协调，企业按实际用电节省分成。",
+    "t_en": "I'd have an external energy-service company finance the build, with the park supplying roofs and coordination and firms sharing measured savings."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
  }
 ]

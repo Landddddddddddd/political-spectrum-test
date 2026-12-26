@@ -1316,5 +1316,59 @@
     "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
    }
   ]
+ },
+ {
+  "id": 1512,
+  "scene": "一座城市允许在公共图书馆内设置宗教经典阅览专架，但要求与世俗书目分区陈列、不得附设布告或传单。宗教团体认为这方便了信众查阅，也体现公共空间对不同传统的尊重；另一些读者担心公共财政支持的场所在视觉上偏向某一信仰。双方都希望图书馆保持开放，争点在于展示边界。",
+  "scene_en": "A city allows a dedicated shelf for religious classics in a public library, provided it is separated from general collections and carries no notices or leaflets. Religious groups say this helps believers consult texts and shows respect for different traditions in public space; some readers worry a publicly funded venue appears to favor a faith. Both want the library to stay open to all, but disagree on the display boundary.",
+  "options": [
+   {
+    "t": "我会支持设置专架，因为公共图书馆本就收藏各类思想文本，按主题分区便于检索，不等于官方背书。",
+    "t_en": "I'd support the dedicated shelf, because a public library collects texts across traditions and thematic shelving aids browsing without implying official endorsement."
+   },
+   {
+    "t": "我会反对在公共馆舍内单设宗教专架，因为公共财政应保持中立，相关典籍可由宗教场所自行提供。",
+    "t_en": "I'd oppose a separate religious shelf inside a public library, since public funding should remain neutral and such texts can be provided by religious venues."
+   },
+   {
+    "t": "我会允许列入总目录并按主题分类，但不设独立专区，也不由馆方筛选推荐书目。",
+    "t_en": "I'd allow the texts in the general catalog under subject classification, without a separate zone or staff-curated recommendations."
+   },
+   {
+    "t": "我会要求所有宗教与世俗经典采用同一陈列标牌格式，并公开馆藏遴选规则，避免隐性偏向。",
+    "t_en": "I'd require a uniform labeling format for religious and secular classics and publish collection-selection rules to avoid hidden preference."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1542,
+  "scene": "一所公立学校在考试周为有宗教饮食要求的学生设置单独用餐区，并允许在课前静默时段自行阅读，不组织集体宗教活动。校方认为这照顾了学生实际需要，部分家长担心公共学校按信仰分桌会强化差异。双方都希望学生被平等对待，争点在于这些便利安排应如何呈现。",
+  "scene_en": "A public school is setting up a separate dining area for students with religious dietary requirements during exam week and allowing personal reading during a quiet pre-class period, without organizing group religious activity. The school says it meets practical needs; some parents worry separating tables by faith in a public school highlights differences. Both want students treated equally, but disagree on how accommodations are presented.",
+  "options": [
+   {
+    "t": "我会支持单独用餐安排，因为饮食禁忌关系到能否安心在校吃饭，具体照顾不等于宣扬信仰。",
+    "t_en": "I'd support separate dining arrangements, because dietary rules affect whether students can eat comfortably at school and practical accommodation is not promotion of a faith."
+   },
+   {
+    "t": "我会反对按信仰分桌，因为公共学校应让学生混合就餐，饮食需要可通过菜单标注解决。",
+    "t_en": "I'd oppose separate tables by faith, because a public school should have students eat together and dietary needs can be handled through menu labeling."
+   },
+   {
+    "t": "我会把特殊餐食统一标注过敏原与成分，由学生按需自取，不设独立区域，也不点名身份。",
+    "t_en": "I'd label ingredients and allergens on all meals so students choose as needed, without a separate zone or identifying anyone by faith."
+   },
+   {
+    "t": "我会允许静默阅读但由学生自行选择内容、不按宗教分组，餐食则与过敏和素食需求合并登记。",
+    "t_en": "I'd allow silent personal reading without faith-based grouping, and handle religious meals alongside allergy and vegetarian requests in one register."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
  }
 ]

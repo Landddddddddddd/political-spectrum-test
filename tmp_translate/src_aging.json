@@ -1312,5 +1312,59 @@
     "t_en": "The framing leaves out too much for me to take a position here."
    }
   ]
+ },
+ {
+  "id": 1524,
+  "scene": "一家养老机构计划为每位入住老人佩戴带定位功能的腕带，以便走失时快速查找。院方说能缩短搜寻时间，部分老人和家属觉得持续定位让人像被看管，希望只在出门时启用。双方都希望安全，争点在于定位的使用时段。",
+  "scene_en": "A care home plans to give each resident a wristband with location tracking to speed up searches if someone goes missing. Staff say it shortens search time; some residents and families feel constant tracking makes them feel supervised and want it active only outside the building. Both want safety, but disagree on when tracking should operate.",
+  "options": [
+   {
+    "t": "我会支持全天定位，因为认知障碍老人一旦走失，风险随小时数快速上升，腕带是低成本的兜底措施。",
+    "t_en": "I'd support round-the-clock tracking, because once a resident with cognitive impairment goes missing, risk rises quickly with each hour and a wristband is a low-cost safeguard."
+   },
+   {
+    "t": "我会要求仅在离开院区或老人本人同意时启用，室内活动不应默认持续记录位置。",
+    "t_en": "I'd require tracking only outside the premises or with the resident's consent, with no default continuous indoor location logging."
+   },
+   {
+    "t": "我会把腕带做成可自行摘取的呼叫按钮，走失报警由老人主动触发，院区门禁另设无需定位的防走失设计。",
+    "t_en": "I'd make the wristband a removable call button triggered by the resident, with exit-design safeguards that do not require location logging."
+   },
+   {
+    "t": "我会先由家属、老人和院方共同签署使用范围与查看权限，并定期复核是否仍有佩戴必要。",
+    "t_en": "I'd have families, residents, and staff jointly sign off on scope and access permissions, then review periodically whether continued wearing is needed."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1554,
+  "scene": "一家社区食堂为高龄老人提供低价助餐，但预算只覆盖每日一餐。管理者建议统一提供午餐，志愿组织建议按老人营养评估分配餐次和菜单。双方都希望补助用得有效，争点在于统一发放还是按需求差异化。",
+  "scene_en": "A community canteen offers subsidized meals for older residents, but the budget covers only one meal per day. Managers propose a standardized lunch; volunteer groups suggest allocating meal frequency and menus by nutritional assessment. Both want the subsidy used well, but disagree on uniform provision versus needs-based differentiation.",
+  "options": [
+   {
+    "t": "我会支持统一午餐，因为标准清晰、发放简便，能让所有高龄老人稳定获得一顿热饭，减少排队争议。",
+    "t_en": "I'd support a uniform lunch, because a clear standard is simple to administer and gives every older resident a reliable hot meal with fewer disputes."
+   },
+   {
+    "t": "我会按营养评估分配餐次，把有限预算优先给独居、咀嚼或慢性病负担更重的老人。",
+    "t_en": "I'd allocate meals by nutritional assessment, directing limited funds first to residents living alone or with chewing and chronic-condition burdens."
+   },
+   {
+    "t": "我会统一提供基础午餐，同时对评估需要加餐者开放低成本加购或配送，兼顾公平与弹性。",
+    "t_en": "I'd provide a basic lunch for everyone while offering low-cost add-ons or delivery for those assessed as needing more, balancing fairness and flexibility."
+   },
+   {
+    "t": "我会公开预算、单餐成本和覆盖人数，让居民参与讨论下一年度的餐次标准，而不是由单一方决定。",
+    "t_en": "I'd publish the budget, per-meal cost, and coverage so residents can join the discussion on next year's meal standard."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
  }
 ]

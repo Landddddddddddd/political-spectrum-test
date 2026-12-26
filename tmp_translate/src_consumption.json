@@ -1304,5 +1304,59 @@
     "t_en": "I'd rather not answer — I don't have a settled view on this one."
    }
   ]
+ },
+ {
+  "id": 1525,
+  "scene": "一家电商平台推出先收货后付款的分期服务，无需首付，但逾期手续费高于普通信用卡。平台说能缓解短期现金流压力，消费者组织担心没有首付会让年轻用户低估累计负担。双方都希望消费便利，争点在于是否设置首付或额度冷静期。",
+  "scene_en": "An e-commerce platform is offering buy-now-pay-later instalments with no down payment, but higher late fees than ordinary credit cards. The platform says it eases short-term cash-flow pressure; consumer groups worry zero down payment leads young users to underestimate cumulative costs. Both want convenient purchasing, but disagree on requiring a deposit or cooling-off period.",
+  "options": [
+   {
+    "t": "我会支持免首付分期，因为临时周转困难并不等于缺乏还款能力，把门槛抬高会把需要的人挡在门外。",
+    "t_en": "I'd support zero-down instalments, because temporary cash-flow strain does not mean an inability to repay and a higher barrier excludes people who need it."
+   },
+   {
+    "t": "我会要求设置单笔额度上限和二十四小时冷静期，并把逾期费率降到与常规信贷可比的区间。",
+    "t_en": "I'd require a per-order cap and a 24-hour cooling-off period, and bring late fees into a range comparable with standard credit."
+   },
+   {
+    "t": "我会规定首期至少支付一定比例，让使用者先有真金白银的投入，再决定是否分期。",
+    "t_en": "I'd require a minimum first instalment so users have real money at stake before choosing to spread payments."
+   },
+   {
+    "t": "我会让平台在结算页用同一格式展示总价、手续费和逾期成本，由用户在清楚代价后自行选择。",
+    "t_en": "I'd require the checkout page to show total price, fees, and late costs in one consistent format, leaving the choice to users once costs are clear."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1555,
+  "scene": "一家电信运营商把默认套餐改为自动续约合约，用户若未在水到期前主动取消，将自动延长十二个月并收取违约金。公司称能锁定优惠价，消费者组织认为默认续约利用了用户的疏忽。双方都希望价格与服务稳定，争点在于默认选项的设置。",
+  "scene_en": "A telecom operator is switching default plans to auto-renewing contracts: unless users actively cancel before the term ends, the contract extends another twelve months with an early-exit fee. The company says it locks in discounted pricing; consumer groups say auto-renewal exploits inattention. Both want stable prices and service, but disagree on the default setting.",
+  "options": [
+   {
+    "t": "我会支持默认自动续约，因为锁定的价格让运营商敢投入网络，用户也省去反复办理的麻烦。",
+    "t_en": "I'd support default auto-renewal, because locked-in pricing lets the operator invest in the network and saves users from repeated paperwork."
+   },
+   {
+    "t": "我会要求改为默认到期不续约，由用户主动确认再延长，并取消不合理的违约金。",
+    "t_en": "I'd require contracts to end by default unless the user actively confirms renewal, and remove disproportionate exit fees."
+   },
+   {
+    "t": "我会保留自动续约但强制到期前三十天醒目提醒，并允许无违约金宽松退订窗口。",
+    "t_en": "I'd allow auto-renewal with a prominent reminder 30 days before expiry and a penalty-free cancellation window."
+   },
+   {
+    "t": "我会要求续约条款与原签约页同等醒目展示，把原价、优惠期和违约成本并列，让用户自己权衡。",
+    "t_en": "I'd require renewal terms to be shown as prominently as the original signup, listing base price, discount period, and exit cost side by side."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
  }
 ]

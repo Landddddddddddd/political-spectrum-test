@@ -1320,5 +1320,59 @@
     "t_en": "This is outside what I know enough about to choose, so I'd pass."
    }
   ]
+ },
+ {
+  "id": 1529,
+  "scene": "一座美术馆计划把馆藏中来源存疑的文物单独展出，并附调查说明，而不是直接撤下或继续按常规陈列。策展人认为公开信息能让观众参与讨论，部分捐赠者担心标注会影响机构声誉和后续捐赠。双方都希望馆藏管理负责，争点在于公开与保留的平衡。",
+  "scene_en": "An art museum plans to display objects with uncertain provenance in a separate gallery accompanied by research notes, rather than removing them or showing them as ordinary holdings. Curators say opening the information invites public discussion; some donors worry labels could harm the institution's reputation and future gifts. Both want responsible stewardship, but disagree on how to balance disclosure and retention.",
+  "options": [
+   {
+    "t": "我会支持单独展出并附调查说明，因为把来源问题摆到台面上，比悄悄撤下或照常陈列都更经得起检验。",
+    "t_en": "I'd support a separate display with research notes, because putting provenance questions in the open is more accountable than quiet removal or unchanged display."
+   },
+   {
+    "t": "我会主张先撤下争议藏品，待来源查清后再决定是否展出，避免展览本身被当作默认背书。",
+    "t_en": "I'd remove contested objects pending investigation, so displaying them does not implicitly endorse an unclear provenance."
+   },
+   {
+    "t": "我会把说明放在展签和官网可查位置，藏品仍按主题陈列，兼顾学术可读性与机构声誉。",
+    "t_en": "I'd place provenance notes on labels and the website while keeping objects in thematic displays, balancing scholarly access and institutional standing."
+   },
+   {
+    "t": "我会委托独立来源研究小组复核并公开报告，再由理事会按统一规则决定每件的处置方式。",
+    "t_en": "I'd commission an independent provenance panel to publish findings, then let the board decide each case under a uniform rule."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1559,
+  "scene": "一座城市计划把旧厂房改造成艺术家工作室，租金低于市场价，但要求创作者每年向公众开放两次。艺术家认为低价空间需要有公共回报，管理机构担心开放日频次影响创作与安全管理。双方都希望旧厂房活化，争点在于公共开放的义务强度。",
+  "scene_en": "A city plans to convert old factory buildings into artist studios at below-market rent, requiring creators to open to the public twice a year. Artists accept a public return for affordable space; the managing body worries open days disrupt work and complicate safety management. Both want the old buildings revived, but disagree on how strong the public-access obligation should be.",
+  "options": [
+   {
+    "t": "我会支持每年开放两次，因为公共财政或低价空间换来的应是公众可进入的机会，而不只是外观改造。",
+    "t_en": "I'd support two open days a year, because public support or below-market space should yield real public access rather than only a facade upgrade."
+   },
+   {
+    "t": "我会要求开放次数由创作者按项目自定，管理方只负责安全与预约，避免把创作空间变成展演场地。",
+    "t_en": "I'd let creators set open days by project while management handles safety and booking, so studios do not turn into performance venues."
+   },
+   {
+    "t": "我会把开放日与工作室使用面积挂钩，大面积单元承担更多开放频次，小单元按自愿参与。",
+    "t_en": "I'd tie open-day frequency to studio size, with larger units taking on more public days and smaller ones participating voluntarily."
+   },
+   {
+    "t": "我会先试行一年开放一次加线上作品介绍，再根据访客量和安全记录决定是否增加频次。",
+    "t_en": "I'd try one open day a year plus online introductions first, then decide on frequency from visitor numbers and safety records."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
  }
 ]

@@ -1316,5 +1316,59 @@
     "t_en": "I'm genuinely indifferent — this barely affects my life either way."
    }
   ]
+ },
+ {
+  "id": 1519,
+  "scene": "两个邻国就跨境河流水量分配展开谈判。上游国计划新建水库用于灌溉与发电，下游国担心枯水期水量减少影响农田。双方都承认需要合作，争点在于按历史用量分配，还是按人口与新增需求重新协商。",
+  "scene_en": "Two neighboring countries are negotiating allocation of a shared river. The upstream country plans a new reservoir for irrigation and power, while the downstream country worries reduced dry-season flow will affect farmland. Both acknowledge the need for cooperation, but disagree on allocating by historical use or renegotiating by population and new demand.",
+  "options": [
+   {
+    "t": "我会主张维持历史用量基准，因为长期形成的农田和供水设施依赖稳定预期，突然重算会冲击既有生计。",
+    "t_en": "I'd argue for keeping historical use as the baseline, since long-established farms and water infrastructure rely on stable expectations and sudden recalculation disrupts livelihoods."
+   },
+   {
+    "t": "我会主张按人口与实际需求重新分配，因为用水权利不应由过去谁先开发决定。",
+    "t_en": "I'd argue for reallocating by population and actual need, because water rights should not be fixed by who developed capacity first."
+   },
+   {
+    "t": "我会支持设立枯水期最低下泄流量和联合监测站，在上游开发的同时给下游设定可核查的保障线。",
+    "t_en": "I'd support a minimum dry-season release and joint monitoring stations, allowing upstream development while setting a verifiable floor for downstream users."
+   },
+   {
+    "t": "我会建议把灌溉、发电与下游补偿打包成跨期协议，用定期复核替代一次性划定永久份额。",
+    "t_en": "I'd bundle irrigation, power, and downstream compensation into a phased agreement with periodic review instead of fixing permanent shares once."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
+ },
+ {
+  "id": 1549,
+  "scene": "两个国家就跨境快递包裹的通关检验达成新安排：低值包裹可走简化申报，高风险品类仍逐件查验。物流业希望扩大简化范围，海关担心某些违禁品借低值渠道流入。双方都希望贸易便利与边境安全兼顾，争点在于风险分级的可信度。",
+  "scene_en": "Two countries agreed on a new customs arrangement for cross-border parcels: low-value shipments use simplified declarations while high-risk categories remain subject to item-by-item inspection. Logistics firms want broader simplification; customs agencies worry prohibited goods could slip through low-value channels. Both want easier trade and secure borders, but disagree on how reliable risk tiering is.",
+  "options": [
+   {
+    "t": "我会支持扩大简化申报，因为低值包裹逐件查验的行政成本常高于税款，便利普通用户更重要。",
+    "t_en": "I'd support broader simplified declarations, because inspecting every low-value parcel often costs more than the duty and convenience for ordinary users matters more."
+   },
+   {
+    "t": "我会要求先公开风险分级模型和抽检误差，再按实测结果逐步扩大简化范围，不一次放开。",
+    "t_en": "I'd require publication of the risk-tiering model and inspection error rates, expanding simplification gradually based on measured results."
+   },
+   {
+    "t": "我会保留低值简化但设年度抽检配额与追责条款，发现违规即上调该品类的风险等级。",
+    "t_en": "I'd keep simplified low-value entry with annual random inspection quotas and liability rules, raising a category's risk tier once violations appear."
+   },
+   {
+    "t": "我会反对简化申报，因为跨境违禁品一旦流入，事后追查成本远高于通关环节多花的时间。",
+    "t_en": "I'd oppose simplified declarations, because tracing prohibited goods after entry costs far more than the time saved at the border."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
  }
 ]

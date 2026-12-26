@@ -1332,5 +1332,59 @@
     "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
    }
   ]
+ },
+ {
+  "id": 1522,
+  "scene": "一个二手交易平台打算按卖家信用分决定商品在搜索结果中的排序，信用分包含退货率与响应时长。平台称这能帮买家识别可靠卖家；部分卖家担心新账号缺少历史记录，即便商品合适也难以被看到。双方都希望交易更顺畅，争点在于排序信号的权重。",
+  "scene_en": "A second-hand marketplace plans to rank listings partly by seller credit scores covering return rates and response times. The platform says this helps buyers identify reliable sellers; some sellers worry new accounts lack history and become invisible even when their goods are suitable. Both want smoother transactions, but disagree on how much weight ranking signals should carry.",
+  "options": [
+   {
+    "t": "我会支持提高信用分权重，因为二手交易的信息不对称明显，过往履约记录是买家最可用的参考。",
+    "t_en": "I'd support giving credit scores more weight, because second-hand trades involve clear information asymmetry and past fulfillment is the most usable signal for buyers."
+   },
+   {
+    "t": "我会要求给新卖家保留一定比例的曝光名额，并允许通过保证金或验货服务建立初始信任。",
+    "t_en": "I'd reserve a share of visibility for new sellers and let them build initial trust through deposits or inspection services."
+   },
+   {
+    "t": "我会把信用分作为筛选标签而非主导排序，让用户自行选择按价格、距离或信用排序。",
+    "t_en": "I'd make credit scores a filter rather than the main ranking driver, letting users sort by price, distance, or credit themselves."
+   },
+   {
+    "t": "我会公开排序因子的构成与申诉方式，并定期检测是否对特定卖家群体产生系统性偏差。",
+    "t_en": "I'd publish the ranking factors and an appeal route, and regularly test for systematic bias against particular seller groups."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
+ },
+ {
+  "id": 1552,
+  "scene": "一款地图应用计划根据用户实时位置推送附近商家优惠，但位置只在本地设备匹配、不上传服务器。用户欢迎更相关的推荐，隐私研究者担心即便不上传，应用权限和屏幕信息仍可能被其他方式读取。双方都希望服务精准，争点在于端侧处理的信任边界。",
+  "scene_en": "A map app plans to push nearby offers based on real-time location, with matching done on the device and no upload to servers. Users welcome more relevant suggestions; privacy researchers warn that even without upload, app permissions and screen content could still be read by other means. Both want relevant service, but disagree on the trust boundary of on-device processing.",
+  "options": [
+   {
+    "t": "我会支持端侧匹配，因为位置不离开设备就大幅降低了数据汇集风险，推荐精准度也能保留。",
+    "t_en": "I'd support on-device matching, because keeping location off servers sharply reduces aggregation risk while preserving relevant suggestions."
+   },
+   {
+    "t": "我会要求公开第三方SDK权限清单并接受独立审计，否则端侧处理的承诺难以核验。",
+    "t_en": "I'd require a published list of third-party SDK permissions and independent audits, since an on-device claim is hard to verify otherwise."
+   },
+   {
+    "t": "我会反对基于实时位置的推送，改为用户主动搜索或订阅固定区域，从源头减少持续定位。",
+    "t_en": "I'd oppose real-time location pushes and shift to active searches or subscriptions to fixed areas, removing continuous location use at the source."
+   },
+   {
+    "t": "我会允许端侧推荐但提供一次性授权和明显关闭入口，并默认不读取其他应用信息。",
+    "t_en": "I'd allow on-device recommendations with one-time permission and a clearly visible off switch, defaulting to no access to other apps' data."
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me."
+   }
+  ]
  }
 ]

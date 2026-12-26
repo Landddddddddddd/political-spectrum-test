@@ -1308,5 +1308,59 @@
     "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
    }
   ]
+ },
+ {
+  "id": 1514,
+  "scene": "一家食品企业推出本地溯源标签，标注农场距离与采收时间，但认证费用使小农户难以负担。消费者表示愿意了解来源，却不确定是否愿为此多付钱；小农户希望由合作社统一申请，大农场则已自行完成认证。双方都希望标签可信，争点在于认证成本如何分担。",
+  "scene_en": "A food company is introducing a local-origin label showing farm distance and harvest time, but certification fees are hard for smallholders to afford. Consumers say they want to know the source but are unsure about paying more; small farmers hope cooperatives will apply jointly, while large farms have already certified on their own. Both want a trustworthy label, but disagree on how to share certification costs.",
+  "options": [
+   {
+    "t": "我会支持由地方合作社统一申请认证，把费用摊薄，让小农户也能进入同一套溯源体系。",
+    "t_en": "I'd support having local cooperatives apply jointly, spreading fees so smallholders can join the same traceability system."
+   },
+   {
+    "t": "我会让企业按自愿原则承担认证补贴，谁推出标签谁负责成本，不把费用转嫁给农户或消费者。",
+    "t_en": "I'd have companies fund certification voluntarily under their own labels, rather than shifting costs onto farmers or consumers."
+   },
+   {
+    "t": "我会建立分级认证，小农户先用简化记录获得基础标识，再按销售规模逐步升级，避免起步门槛过高。",
+    "t_en": "I'd create tiered certification: smallholders start with simplified records for a basic mark and upgrade as sales grow, avoiding a high entry barrier."
+   },
+   {
+    "t": "我会要求公开认证机构收费与抽检结果，由市场判断标签溢价是否值得，而不预设补贴对象。",
+    "t_en": "I'd require publication of certifier fees and inspection results, letting the market judge whether any label premium is worthwhile without preset subsidies."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
+ },
+ {
+  "id": 1544,
+  "scene": "一个地区计划对农田施用有机肥设定补贴，并限制部分合成氮肥用量，以降低水体硝酸盐污染。农户担心肥效不稳定、短期产量波动，环保部门认为土壤与水质改善会在数年后显现。双方都希望土地持续产出，争点在于补贴力度与过渡节奏。",
+  "scene_en": "A region plans to subsidize organic fertilizer while limiting some synthetic nitrogen use to reduce nitrate pollution in waterways. Farmers worry about less predictable yields and short-term output swings; the environmental agency says soil and water improvements appear after several years. Both want land to stay productive, but disagree on subsidy levels and transition pace.",
+  "options": [
+   {
+    "t": "我会支持提高有机肥补贴并分三年递减氮肥上限，给农户试错和土壤适应的时间。",
+    "t_en": "I'd support higher organic-fertilizer subsidies alongside a three-year phased cap on nitrogen, giving farmers time to test and soil to adjust."
+   },
+   {
+    "t": "我会只设自愿示范田和免费检测，不强制减量，让农户根据实测肥效自行决定。",
+    "t_en": "I'd rely on voluntary demonstration plots and free soil testing rather than mandatory cuts, letting farmers decide from measured results."
+   },
+   {
+    "t": "我会把补贴与水质监测挂钩，按田块实际减排效果发放，避免只领补贴不改变做法。",
+    "t_en": "I'd tie subsidies to water-quality monitoring and pay according to measured reductions per plot, so support reflects actual practice change."
+   },
+   {
+    "t": "我会反对强制限肥，因为产量波动会直接影响农户收入，在替代肥效未稳定前应先扩大试验。",
+    "t_en": "I'd oppose mandatory fertilizer limits, because yield swings directly affect farm income and trials should come first while alternatives remain unproven."
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely."
+   }
+  ]
  }
 ]

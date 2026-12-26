@@ -1320,5 +1320,59 @@
     "t_en": "I can see reasons on every side, so I wouldn't pick one."
    }
   ]
+ },
+ {
+  "id": 1530,
+  "scene": "一项业余联赛考虑引入自动越位判罚系统，减少人工误判。裁判组担心设备延迟和细线判罚会打断比赛节奏，球队希望关键场次至少保留人工复核通道。双方都希望判罚准确，争点在于技术裁决与现场判断的分工。",
+  "scene_en": "An amateur sports league is considering automated offside calls to reduce human error. Referees worry equipment delays and millimeter-level decisions will disrupt the flow of play; teams want a human review channel at least in key matches. Both want accurate calls, but disagree on how to divide authority between technology and on-field judgment.",
+  "options": [
+   {
+    "t": "我会支持自动判罚，因为清晰一致的规则执行比个别回合的流畅度更能维护比赛公信力。",
+    "t_en": "I'd support automated calls, because consistent rule enforcement sustains the credibility of the competition better than smoothness in a single passage of play."
+   },
+   {
+    "t": "我会保留人工主裁的最终决定权，技术只提供辅助画面，避免比赛变成逐帧争议。",
+    "t_en": "I'd keep the referee's final authority with technology as an aid, so matches do not turn into frame-by-frame disputes."
+   },
+   {
+    "t": "我会按赛事级别区分：常规轮次由人工执裁，升级和决赛启用自动判罚并设一次人工申诉。",
+    "t_en": "I'd differentiate by stage: human officiating in regular rounds, automated calls in promotion and final matches with one human appeal."
+   },
+   {
+    "t": "我会先公开系统误差率和平均判罚耗时，试运行一季后再决定是否扩大使用范围。",
+    "t_en": "I'd publish error rates and average decision time, then decide on wider use after a one-season trial."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1560,
+  "scene": "一项社区赛事考虑把报名费改为按收入分档，低收入选手减免，同时设置名额上限以保证场地质量。组织者认为能扩大参与，部分付费选手担心分档核查增加流程、也可能引起对申报真实性的争议。双方都希望赛事公平运行，争点在于普惠与执行成本。",
+  "scene_en": "A community sports event is considering income-tiered entry fees with waivers for lower-income participants, while keeping a cap on entries to protect venue quality. Organizers say it broadens participation; some paying entrants worry income checks add paperwork and invite disputes over truthful disclosure. Both want a fair event, but disagree on inclusion versus administrative cost.",
+  "options": [
+   {
+    "t": "我会支持按收入分档减免，因为场地和赛事属于公共资源，费用不应把经济条件作为参与门槛。",
+    "t_en": "I'd support income-tiered waivers, because venues and events are shared resources and cost should not become a barrier based on income."
+   },
+   {
+    "t": "我会保留统一报名费，另设少量由赞助覆盖的公益名额，避免逐人核查收入带来的争议。",
+    "t_en": "I'd keep a single entry fee with a small number of sponsored free places, avoiding per-person income checks and the disputes they invite."
+   },
+   {
+    "t": "我会采用自愿申报加抽查核验，减免名单仅由财务核对后使用，不向其他选手公开身份。",
+    "t_en": "I'd use self-declaration with spot checks, with waiver lists verified by finance only and not disclosed to other entrants."
+   },
+   {
+    "t": "我会把减免名额与公开报名同步抽签，不核查收入，用随机方式降低门槛并控制执行成本。",
+    "t_en": "I'd allocate waiver places by lottery during open registration without income checks, lowering barriers while keeping administration simple."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
  }
 ]

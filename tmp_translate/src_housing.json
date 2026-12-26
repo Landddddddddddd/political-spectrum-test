@@ -1320,5 +1320,59 @@
     "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
    }
   ]
+ },
+ {
+  "id": 1513,
+  "scene": "老城区计划对出租房设定租金年度涨幅上限，以稳定租户支出。租客组织支持，认为频繁涨租迫使长期居民搬离；房东协会反对，称维修和税费成本也在上升，上限会抑制出租房供给。双方都希望租房市场稳定，争点在于用价格管制还是供给调节。",
+  "scene_en": "An old urban district plans to cap annual rent increases for leased apartments to stabilize tenant costs. Tenant groups support it, arguing frequent hikes push long-term residents out; landlord associations oppose it, saying maintenance and tax costs also rise and caps would discourage rental supply. Both want a stable rental market, but disagree on price caps versus supply measures.",
+  "options": [
+   {
+    "t": "我会支持涨幅上限，因为住户搬迁成本高，限制年度涨幅能避免熟人社区被一次性打散。",
+    "t_en": "I'd support a cap on annual increases, because moving is costly for tenants and a cap prevents long-standing neighborhoods from being broken up all at once."
+   },
+   {
+    "t": "我会反对租金上限，因为压低回报会让房东减少维修或退出出租，最终可租房源反而更少。",
+    "t_en": "I'd oppose rent caps, because lower returns lead owners to defer maintenance or leave the rental market, leaving fewer available units."
+   },
+   {
+    "t": "我会把涨幅上限与维修成本申诉通道配套，对完成安全改造的房东允许另行协商，避免一刀切。",
+    "t_en": "I'd pair an increase cap with an appeal channel for documented maintenance costs, allowing separate negotiation after safety upgrades rather than a blanket rule."
+   },
+   {
+    "t": "我会优先增加保障性租赁住房供给并公开空置率，用扩大供给缓解租金压力，而非直接限价。",
+    "t_en": "I'd prioritize expanding affordable rental housing and publishing vacancy rates, easing rent pressure through supply rather than direct price controls."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
+ },
+ {
+  "id": 1543,
+  "scene": "一座城市计划把闲置办公楼改造为租赁住房，但需放宽部分层高与采光标准才能满足户型需求。住建部门认为能快速补充中心区房源，周边居民担心改造后人口密度上升、停车和学校名额承压。双方都希望盘活存量，争点在于标准放宽与配套同步。",
+  "scene_en": "A city plans to convert vacant office buildings into rental housing, which requires relaxing some ceiling-height and daylight standards to make usable units. The housing authority says it can quickly add central-area homes; nearby residents worry higher density will strain parking and school places. Both want to reuse existing buildings, but disagree on relaxing standards alongside infrastructure.",
+  "options": [
+   {
+    "t": "我会支持放宽部分标准，因为空置楼宇闲置越久越难盘活，先增加住房供给比等待完美条件更实际。",
+    "t_en": "I'd support relaxing some standards, because the longer vacant buildings sit unused the harder they are to reuse, and adding housing sooner is more practical than waiting for ideal conditions."
+   },
+   {
+    "t": "我会要求先核算学位和停车承载，配套补齐后再批准改造，避免住房增加却挤压既有公共服务。",
+    "t_en": "I'd require an assessment of school and parking capacity, approving conversions only after supporting services are addressed."
+   },
+   {
+    "t": "我会按楼栋逐项评估采光与通风，只放宽非安全类指标，并同步规定每栋的户数上限。",
+    "t_en": "I'd assess daylight and ventilation building by building, relaxing only non-safety metrics while setting a cap on units per building."
+   },
+   {
+    "t": "我会反对放宽标准，因为居住的最低采光和空间条件关系到长期健康，不能为赶进度降低底线。",
+    "t_en": "I'd oppose relaxing standards, because minimum daylight and space affect long-term health and should not be lowered to speed up conversion."
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge."
+   }
+  ]
  }
 ]

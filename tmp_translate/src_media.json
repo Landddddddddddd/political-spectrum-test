@@ -1328,5 +1328,59 @@
     "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
    }
   ]
+ },
+ {
+  "id": 1515,
+  "scene": "一家地方新闻网站打算在报道中标注作者是否使用生成式工具整理资料，但不必逐句列出使用范围。编辑认为这能提示读者核对方式，又不打断阅读；读者团体要求同时公开原始采访记录和编辑修改痕迹。双方都希望报道透明，争点在于披露到什么程度。",
+  "scene_en": "A local news site plans to label whether generative tools were used to organize material in a report, without listing every sentence affected. Editors say this alerts readers without disrupting reading; reader groups ask for original interview notes and editing trails as well. Both want transparency, but disagree on how much to disclose.",
+  "options": [
+   {
+    "t": "我会支持简化标注，因为逐句披露会占用版面，读者更需要的是知道报道经过哪些辅助环节。",
+    "t_en": "I'd support a simple label, because sentence-by-sentence disclosure clutters the page and readers mainly need to know what kind of assistance was used."
+   },
+   {
+    "t": "我会要求公开原始采访记录与修改痕迹，因为只有能回溯来源，标注才不会变成形式上的免责声明。",
+    "t_en": "I'd require original interview notes and edit trails, because only traceable sources make the label more than a formal disclaimer."
+   },
+   {
+    "t": "我会按报道类型分级披露：调查报道公开核验步骤，快讯只标工具类别，兼顾成本与可信度。",
+    "t_en": "I'd disclose by report type: investigative pieces publish verification steps, while briefs list only tool categories, balancing cost and credibility."
+   },
+   {
+    "t": "我会设立独立读者评议员抽查标注真实性，并把结果定期公开，而不把所有底稿一次性上网。",
+    "t_en": "I'd have an independent reader ombudsman audit label accuracy and publish findings periodically, rather than putting all drafts online at once."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
+ },
+ {
+  "id": 1545,
+  "scene": "一家公共广播机构计划在晚间时段增加一档由听众投稿参与的事实核查节目，核查人员会公开数据来源和结论，但不对投稿人作身份背书。编辑认为能扩大公众参与，记者担心未经核实的线索会占用调查资源甚至被误读为定论。双方都希望信息可靠，争点在于开放投稿的边界。",
+  "scene_en": "A public broadcaster plans an evening fact-checking segment with listener submissions, where verifiers publish sources and conclusions without endorsing contributors. Editors say it broadens public participation; journalists worry unverified leads consume investigative resources or get read as settled conclusions. Both want reliable information, but disagree on the boundary of open submissions.",
+  "options": [
+   {
+    "t": "我会支持开放投稿，因为把核查过程和来源摊开，能让公众看到判断依据，也扩大可核查的议题范围。",
+    "t_en": "I'd support open submissions, because publishing sources and reasoning lets the public see how conclusions are reached and widens the range of checkable claims."
+   },
+   {
+    "t": "我会要求先由编辑筛选再进入核查，并在节目中明确区分「待核查线索」与「核查结论」。",
+    "t_en": "I'd require editorial screening before a lead enters verification and clearly distinguish 'unverified leads' from 'verified conclusions' on air."
+   },
+   {
+    "t": "我会反对听众投稿核查，因为专业核查需要固定流程，开放征集容易把争议变成立场表演。",
+    "t_en": "I'd oppose listener-submitted fact-checks, because professional verification needs a steady process and open calls can turn disputes into performance."
+   },
+   {
+    "t": "我会把投稿限定为提出核查请求，不预设立场，由独立核查组按公开标准决定是否立项并公布理由。",
+    "t_en": "I'd limit submissions to requests for checks without preset conclusions, with an independent team deciding under published criteria and explaining its choices."
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way."
+   }
+  ]
  }
 ]

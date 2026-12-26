@@ -1308,5 +1308,59 @@
     "t_en": "I'd leave it to the people directly affected — I have no firm view myself."
    }
   ]
+ },
+ {
+  "id": 1521,
+  "scene": "一座城市要求宠物店在出售犬只时提供血统与繁育场所记录，并限制从无证繁育场进货。店主说追溯成本会抬高售价，也让小型合规店铺更难经营；动物保护团体认为记录能减少近亲繁殖和遗弃。双方都希望交易更规范，争点在于追溯义务的严格程度。",
+  "scene_en": "A city requires pet shops to provide lineage and breeding-facility records when selling dogs, and to avoid unlicensed breeders. Shop owners say traceability raises prices and burdens small compliant stores; animal-welfare groups say records reduce inbreeding and abandonment. Both want better-regulated trade, but disagree on how strict the traceability duty should be.",
+  "options": [
+   {
+    "t": "我会支持强制记录，因为繁育来源不透明会带来健康与福利风险，买家也需要基本信息作判断。",
+    "t_en": "I'd support mandatory records, because opaque breeding origins carry health and welfare risks and buyers need basic information to decide."
+   },
+   {
+    "t": "我会只对大型经营者强制完整追溯，小店铺采用简化登记，避免合规成本把小店挤出市场。",
+    "t_en": "I'd require full traceability only for larger operators, with simplified registration for small shops so compliance costs do not push them out."
+   },
+   {
+    "t": "我会由行业协会建立统一登记平台并公开抽检结果，让店铺按规模分担费用，而不是逐店重复填报。",
+    "t_en": "I'd have an industry association run a shared registry with published spot checks, letting shops share costs by scale instead of filing separately."
+   },
+   {
+    "t": "我会把要求限定在繁育端而非销售端，先给繁育场发证并定期核查，减少对零售环节的价格冲击。",
+    "t_en": "I'd place the duty on breeders rather than retailers, licensing and inspecting breeding facilities first to limit price pressure at the point of sale."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
+ },
+ {
+  "id": 1551,
+  "scene": "一座城市计划限制在住宅区开设宠物美容与寄养店，理由是噪音和异味投诉集中；行业协会认为规范经营比一刀切限制更可行，建议设定营业时段与隔音标准。双方都希望邻里安宁，争点在于准入限制还是过程监管。",
+  "scene_en": "A city plans to restrict pet grooming and boarding shops in residential areas, citing concentrated noise and odor complaints. The industry association argues that regulated operation is more workable than blanket limits and proposes operating hours and soundproofing standards. Both want neighborhood peace, but disagree on entry restrictions versus process regulation.",
+  "options": [
+   {
+    "t": "我会支持住宅区限制准入，因为宠物寄养的噪音和气味难以完全靠店家自觉消除，居民休息应优先保障。",
+    "t_en": "I'd support limiting entry in residential areas, because boarding noise and odors are hard to eliminate through goodwill alone and residents' rest deserves priority."
+   },
+   {
+    "t": "我会反对准入限制，改用营业时段、隔音和排泄物处理标准执法，让合规店铺有生存空间。",
+    "t_en": "I'd oppose entry limits and instead enforce hours, soundproofing, and waste-handling standards so compliant shops can operate."
+   },
+   {
+    "t": "我会按楼宇类型分层：纯住宅楼禁止寄养，临街商住楼允许美容但须满足隔音与投诉响应要求。",
+    "t_en": "I'd differentiate by building type: no boarding in purely residential blocks, grooming allowed in street-facing mixed-use buildings subject to soundproofing and complaint response."
+   },
+   {
+    "t": "我会要求先公开近三年投诉分布并试点标准整改，再评估是否需要限制新店开设。",
+    "t_en": "I'd require publishing three years of complaint data and a pilot of standards-based fixes before deciding whether to restrict new shops."
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it."
+   }
+  ]
  }
 ]

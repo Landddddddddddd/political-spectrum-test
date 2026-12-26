@@ -1328,5 +1328,59 @@
     "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
    }
   ]
+ },
+ {
+  "id": 1520,
+  "scene": "一个地区把失业救济的申领流程改为每月一次线上资格确认，并自动比对社保参保记录。主管部门说能减少漏发和冒领，工会担心部分年龄较大或不熟悉手机的失业者因此中断领取。双方都希望救济准确到位，争点在于核验方式与可及性。",
+  "scene_en": "A region is changing unemployment benefit claims to monthly online eligibility checks, automatically cross-checked against social-insurance records. Authorities say this reduces underpayment and fraud; unions worry older or less phone-literate claimants could lose benefits. Both want benefits delivered accurately, but disagree on verification method and accessibility.",
+  "options": [
+   {
+    "t": "我会支持自动比对，因为把参保和就业数据核对清楚，能把有限资金更可靠地发给真正符合条件的人。",
+    "t_en": "I'd support automatic cross-checking, because matching insurance and employment data directs limited funds more reliably to eligible claimants."
+   },
+   {
+    "t": "我会要求保留线下窗口和人工复核，不因未按时线上确认就自动停发，避免数字门槛变成实际断供。",
+    "t_en": "I'd require in-person counters and manual review, with no automatic suspension for missed online checks, so a digital hurdle does not become a real cutoff."
+   },
+   {
+    "t": "我会把线上确认设为默认，但对首次申领和异常变动安排电话回访，兼顾效率与误判风险。",
+    "t_en": "I'd make online confirmation the default while adding phone follow-up for first-time claims and unusual changes, balancing efficiency and error risk."
+   },
+   {
+    "t": "我会公开自动核验的误判率和申诉处理时长，并要求停发前先发出可查收的书面通知。",
+    "t_en": "I'd publish automatic-check error rates and appeal processing times, and require a traceable written notice before any suspension."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1550,
+  "scene": "一个地区把最低生活保障的资格复核周期从一年缩短为半年，并引入跨部门收入数据比对。民政部门说能更快反映家庭收入变化，申领者担心频繁复核带来材料负担，也可能因临时波动被误停。双方都希望救助准确，争点在于复核频率与容错。",
+  "scene_en": "A region is shortening eligibility review for minimum living allowances from annual to semiannual, adding cross-agency income data checks. Civil affairs officials say it reflects household changes faster; claimants worry frequent reviews add paperwork and temporary income swings could cause wrongful suspension. Both want accurate support, but disagree on review frequency and tolerance for error.",
+  "options": [
+   {
+    "t": "我会支持半年复核，因为家庭就业和收入变化可能很快，及时更新能让救助真正跟上实际情况。",
+    "t_en": "I'd support semiannual review, because employment and income can change quickly and updating eligibility keeps support aligned with real circumstances."
+   },
+   {
+    "t": "我会保留一年复核，只在主动申报或数据出现明显异常时启动临时核查，避免频繁打扰困难家庭。",
+    "t_en": "I'd keep annual review, triggering ad hoc checks only on reported changes or clear data anomalies so households are not repeatedly burdened."
+   },
+   {
+    "t": "我会采用数据自动比对加一次人工确认，复核期间不先停发，确认变化后再调整金额。",
+    "t_en": "I'd combine automatic data checks with one human confirmation, maintaining payments during review and adjusting only after verification."
+   },
+   {
+    "t": "我会要求公开误停率和补发时长，并设快速恢复通道，让复核频率不以牺牲基本生活为代价。",
+    "t_en": "I'd require publication of wrongful-suspension rates and back-payment times, plus a fast reinstatement channel so reviews do not jeopardize basic living."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
  }
 ]

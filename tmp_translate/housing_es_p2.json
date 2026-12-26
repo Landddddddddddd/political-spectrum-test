@@ -1,0 +1,100 @@
+[
+ {
+  "id": 351,
+  "scene": "En tu ciudad se empieza a hablar de un precio orientativo del alquiler. El propietario dice que retirará viviendas y reducirá la oferta; el inquilino dice que por fin podrá respirar. Tú alquilas casa y también entiendes las cuentas del propietario.",
+  "opts": [
+   "Apoyo la regulación: el alquiler no puede fijarse a gritos.",
+   "Me opongo a la regulación: el propietario tiene derecho a fijar su precio.",
+   "Apoyo limitar solo la subida, no el precio absoluto.",
+   "No puedo tomar partido en esto: sé demasiado poco para juzgarlo."
+  ]
+ },
+ {
+  "id": 352,
+  "scene": "Votación en un edificio antiguo para instalar un ascensor: los vecinos de los pisos altos lo impulsan con fuerza y los de primero y segundo se oponen rotundamente por la luz, el ruido y la pérdida de valor. Tú vives en un piso intermedio y debes atender a ambos lados.",
+  "opts": [
+   "Voto a favor: a los mayores les cuesta demasiado subir y bajar escaleras.",
+   "Voto en contra: los derechos de los pisos bajos no pueden sacrificarse.",
+   "Propongo que los pisos altos compensen a los bajos antes de instalarlo.",
+   "Sostengo que el gobierno pague las pérdidas de los pisos bajos.",
+   "Sugiero instalar primero un ascensor exterior adosado y ponerlo a prueba.",
+   "Me abstengo y dejo que lo decidan los directamente afectados.",
+   "Me parece que esta pregunta es una elección falsa; si de verdad llegara el caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 353,
+  "scene": "Un ayuntamiento va a reformar una calle comercial; el plan lo redacta el instituto de diseño de arriba y los vecinos solo pueden opinar durante el periodo de exposición pública. Tú querrías participar antes.",
+  "opts": [
+   "Pido que se convoque a los vecinos ya desde la fase de diseño.",
+   "Confío en el diseño profesional; con la exposición pública basta.",
+   "Propongo abrir una consulta en línea para que más gente dé su opinión.",
+   "Sostengo que la solución se decida por voto mayoritario de los residentes.",
+   "Sinceramente me da igual; esto no afecta mucho a mi vida."
+  ]
+ },
+ {
+  "id": 452,
+  "scene": "En un casco antiguo, la estructura de las viviendas está deteriorada y las instalaciones son viejas. La opción uno es reparar y reforzar tal como están: cuesta caro y los interiores siguen siendo incómodos. La opción dos es demoler y construir de nuevo: los vecinos recibirían casas más grandes y seguras. Con la segunda opción, los callejones del barrio no sobrevivirían, y quienes llevan más tiempo viviendo allí son los que menos seguros están de querer cambiar las calles que conocen por más metros cuadrados.",
+  "opts": [
+   "Apoyo la rehabilitación protectora: el aspecto y la memoria de los callejones, una vez derribados, ya no vuelven a crecer.",
+   "Apoyo demoler y reconstruir, para que la gente viva primero en casas seguras y amplias; la nostalgia no sirve de pared.",
+   "Apoyo que lo decidan los residentes originales con su voto y que se fijen por escrito el porcentaje de realojo y el plazo.",
+   "Este asunto no me afecta personalmente; cualquier resultado me parece aceptable."
+  ]
+ },
+ {
+  "id": 453,
+  "scene": "En tu bloque hay cada vez más viviendas convertidas en alojamientos turísticos por días, con visitantes que entran y salen a todas horas. Los propietarios dicen que es su casa; los residentes de larga estancia se quejan de que el control de acceso ya no sirve para nada y de que los alquileres han subido.",
+  "opts": [
+   "Apoyo permitirlo: la vivienda es propiedad privada y el dueño decide cómo usarla y a quién alquilarla.",
+   "Apoyo prohibirlo por completo: el alquiler corto encarece la renta y convierte el edificio en medio hotel.",
+   "Apoyo permitirlo solo con el consentimiento por escrito de los vecinos de la misma planta y con un límite de días al año.",
+   "Apoyo permitirlo con un recargo elevado, destinado a subvencionar la oferta de alquiler de larga duración.",
+   "No puedo tomar partido en esto: sé demasiado poco para juzgarlo."
+  ]
+ },
+ {
+  "id": 454,
+  "scene": "La ciudad estudia declarar varias calles céntricas zonas sin automóviles durante todo el día, reservadas solo a peatones y bicicletas. Los comercios de alrededor temen perder clientes, y los vecinos esperan calles más tranquilas.",
+  "opts": [
+   "Apoyo convertirlas en zonas sin coches: la calle pertenece primero a quien camina por ella.",
+   "Me opongo: ir al trabajo y las entregas de los pequeños comercios se volverán más difíciles, y el coste recaerá sobre quienes menos pueden soportarlo.",
+   "Me parece que esta pregunta es una elección falsa; si de verdad llegara el caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 506,
+  "scene": "En el casco antiguo donde vives hay una zona de casas bajas construida en los años cincuenta. Los edificios están envejecidos, pero el ambiente de comunidad es fuerte y muchas familias de tres generaciones viven allí. La oficina de planeamiento propone demoler toda la zona para construir un complejo comercial de alta densidad y vivienda moderna, con el argumento de que mejorará la imagen de la ciudad y la eficiencia del suelo. Los residentes serían realojados en nuevos desarrollos de la periferia lejana. Se convoca una asamblea vecinal y te eligen como representante de los residentes.",
+  "opts": [
+   "Me opondría a la demolición: los vínculos sociales y la memoria colectiva de una comunidad no se miden en dinero, y la ciudad no debería sacrificar la vida de la gente solo por eficiencia.",
+   "Apoyaría la reforma: los edificios viejos tienen riesgos de seguridad y la renovación urbana puede traer mejores infraestructuras y oportunidades económicas.",
+   "Exigiría una rehabilitación puntual en el mismo lugar en vez de una demolición total: conservar las fachadas y la trama de callejones y mejorar los interiores.",
+   "Creo que la indemnización debe incluir la diferencia futura de valor de la vivienda y los costes de mudanza; los residentes no deben pagar el precio de la mejora de la ciudad.",
+   "Propondría incorporar planificadores comunitarios para diseñar la renovación junto con los vecinos, de modo que los afectados participen en la decisión en lugar de aceptarla pasivamente.",
+   "Me parece que esta pregunta es una elección falsa; si de verdad llegara el caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 526,
+  "scene": "Vives en un antiguo conjunto residencial de los años ochenta, de seis plantas y sin ascensor. La mitad de los vecinos son personas mayores con movilidad reducida a quienes subir escaleras les resulta cada vez más difícil. La propuesta de instalar un ascensor lleva años discutiéndose, pero los vecinos de primero y segundo se oponen con firmeza: dicen que les quitará luz, que hará ruido y que tendrán que pagar parte de algo que no van a usar. Los de los pisos altos sostienen que los bajos frenan una mejora necesaria, y las dos partes están bloqueadas.",
+  "opts": [
+   "Me pondría del lado de los mayores de los pisos altos: instalar un ascensor es una adaptación básica para la edad, los pisos bajos deberían mirar por el bien común, los efectos sobre la luz y el ruido pueden mitigarse con soluciones técnicas y el interés de unos pocos no debe frenar una mejora general.",
+   "Respeto los derechos e intereses de los vecinos de los pisos bajos: el ascensor cambia lo que esperaban cuando compraron, merecen una compensación razonable o que los altos asuman más coste; no se debe imponer.",
+   "Creo que hacen falta subvenciones públicas y una planificación conjunta: la reforma de conjuntos antiguos no puede depender de que los propietarios se peleen; el poder público debe coordinarse y aportar fondos, convirtiendo el ascensor en obra pública y no en disputa privada.",
+   "Propondría instalar un ascensor exterior pequeño que solo pare en plantas impares o en plantas alternas, para reducir el impacto en los pisos bajos y hacer más flexible el reparto de costes, buscando un punto de encuentro siempre que sea posible.",
+   "Me parece que esta pregunta es una elección falsa; si de verdad llegara el caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 555,
+  "scene": "El ayuntamiento anuncia la construcción de 200 viviendas sociales en un barrio de renta media-alta, para reducir la segregación residencial y que las familias de bajos ingresos puedan acceder a mejores escuelas y al transporte. Los vecinos se organizan rápidamente para protestar: dicen que bajarán los precios, que se llenarán las escuelas y que cambiará el carácter del barrio. La oficina de planeamiento debe decidir: seguir con el plan original, reducir su escala o trasladar el proyecto a una zona donde el suelo es más barato.",
+  "opts": [
+   "Apoyaría la construcción con firmeza: la integración residencial es clave para romper el ciclo de la pobreza, y los barrios acomodados no deben monopolizar buenas escuelas y buen transporte excluyendo la vivienda social.",
+   "Me pondría del lado de los vecinos: un barrio tiene derecho a proteger su calidad de vida y el valor de sus viviendas, y el gobierno no debería imponer un experimento social por encima de la voluntad real de quienes viven allí.",
+   "Apoyaría la versión reducida, exigiendo al promotor que financie al mismo tiempo la ampliación de escuelas e infraestructuras, para que los residentes actuales no carguen con el coste del cambio.",
+   "Creo que lo que de verdad hay que hacer es exigir un porcentaje de vivienda social en todos los distritos, en lugar de meterla a la fuerza en un solo barrio: repartir es más justo y más fácil de aceptar.",
+   "Este asunto no me afecta personalmente; cualquier resultado me parece aceptable."
+  ]
+ }
+]
