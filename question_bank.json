@@ -80912,5 +80912,2765 @@
     "tags": []
    }
   ]
+ },
+ {
+  "id": 1501,
+  "domain": "社区邻里",
+  "domain_en": "Community & Neighborhood",
+  "scene": "老小区准备把一块闲置空地改造成公共空间。居委会收到两种方案：一是建收费停车场缓解停车难，二是改成免费绿地和儿童活动区。支持停车的人说车位紧张已经影响消防通道，支持绿地的人说孩子缺少户外活动场地。两方都希望空地能改善生活，争点在于优先解决谁的痛点。",
+  "scene_en": "An old neighborhood is planning to convert a vacant lot into a shared space. The residents committee received two proposals: a paid parking area to ease a parking shortage, or a free green area with a children's play space. Parking supporters say the shortage already blocks fire lanes; green-space supporters say children lack outdoor places. Both want the lot to improve daily life, but disagree on whose problem comes first.",
+  "options": [
+   {
+    "t": "我会优先建停车场，因为消防通道被占用是现实安全风险，先排除隐患再谈休闲设施。",
+    "t_en": "I'd prioritize parking, because blocked fire lanes are a real safety risk, and hazards should be removed before adding leisure facilities.",
+    "tags": [
+     "COL:M",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会优先建绿地，因为停车位可以另想办法，而孩子和小场地一旦消失就很难补回来。",
+    "t_en": "I'd prioritize the green area, because parking can be addressed in other ways, while children's play space is hard to recover once lost.",
+    "tags": [
+     "ENV:S",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会把空地分时段使用，白天留作活动和绿地，夜间开放部分车位，并另找街角增设停车。",
+    "t_en": "I'd split the lot by time of day: play space and greenery in daylight, some parking at night, plus additional street-corner parking elsewhere.",
+    "tags": [
+     "GOV:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会让直接受影响的住户投票决定，并公开两种方案的维护成本，再由多数意见落地。",
+    "t_en": "I'd let directly affected households vote after publishing the maintenance costs of both options, then follow the majority result.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1502,
+  "domain": "职场雇佣",
+  "domain_en": "Workplace & Employment",
+  "scene": "一家公司打算在招聘中取消学历门槛，改用匿名实操测试筛选候选人。人事认为这能找到实际操作能力强的人，也减少只看履历带来的偏差；部分老员工担心，缺少学历筛选会让团队标准变得模糊，培训成本上升。双方都希望招到合适的人，争点在于用什么方式判断能力。",
+  "scene_en": "A company plans to drop degree requirements in hiring and use anonymous practical tests instead. HR argues this finds people with stronger hands-on ability and reduces résumé-based bias; some long-serving staff worry that removing the degree filter blurs team standards and raises training costs. Both want to hire well, but disagree on how ability should be judged.",
+  "options": [
+   {
+    "t": "我会支持取消学历门槛，因为匿名实操更能反映真实能力，也让没有名校履历的人有公平机会。",
+    "t_en": "I'd support dropping degree requirements, because anonymous practical tests reflect real ability better and give people without elite résumés a fair chance.",
+    "tags": [
+     "ECO:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会保留学历作为初筛，因为它是低成本的基准信号，完全取消会增加筛选和培训负担。",
+    "t_en": "I'd keep degree requirements as an initial screen, since they are a low-cost baseline signal and removing them raises screening and training burdens.",
+    "tags": [
+     "ECO:R",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会让学历作为参考而非硬门槛，先用实操测核心技能，再结合岗位需要的资质要求。",
+    "t_en": "I'd treat degrees as a reference rather than a hard gate: test core skills first, then add qualifications only where the role requires them.",
+    "tags": [
+     "GOV:L",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会要求公司公布试点数据，比如入职半年后的绩效和离职率，再决定是否全面推开。",
+    "t_en": "I'd ask the company to publish pilot data, such as six-month performance and turnover, before deciding whether to roll it out widely.",
+    "tags": [
+     "GOV:A",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1503,
+  "domain": "言论表达",
+  "domain_en": "Speech & Expression",
+  "scene": "一个社区论坛打算对涉及公共事务的匿名发言实行实名绑定，但前台仍可匿名显示。版主说实名能减少人身攻击和谣言，管理员担心有人因此不敢反映问题，尤其是与单位或邻里有关的敏感事项。两方都希望讨论更健康，争点在于责任与匿名保护如何兼得。",
+  "scene_en": "A community forum plans to require real-name verification for posts on public affairs while keeping display names anonymous. Moderators say verification reduces personal attacks and rumors; administrators worry people will hesitate to report problems, especially sensitive matters involving employers or neighbors. Both want healthier discussion, but weigh accountability against anonymity differently.",
+  "options": [
+   {
+    "t": "我会支持后台实名，因为发言者需要为明显的人身攻击承担责任，前台匿名仍能保护日常隐私。",
+    "t_en": "I'd support backend verification, because speakers should be accountable for clear personal attacks while anonymous display still protects everyday privacy.",
+    "tags": [
+     "GOV:A",
+     "TECH:K"
+    ]
+   },
+   {
+    "t": "我会反对实名绑定，因为涉及邻里或单位的问题一旦可追溯，很多人会选择沉默。",
+    "t_en": "I'd oppose real-name binding, because when matters involving neighbors or employers become traceable, many people will simply stay silent.",
+    "tags": [
+     "GOV:L",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会只对涉嫌违法或反复攻击的账号启动实名核验，普通发言保持匿名，并设申诉渠道。",
+    "t_en": "I'd trigger verification only for accounts suspected of unlawful conduct or repeated attacks, keeping ordinary posts anonymous and adding an appeal channel.",
+    "tags": [
+     "GOV:L",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会把实名范围限定在帖文编辑和举报处理环节，由独立小组保管信息，避免平台随意调取。",
+    "t_en": "I'd limit verification to post editing and complaint handling, with records held by an independent panel so the platform cannot access them at will.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1504,
+  "domain": "经济分配",
+  "domain_en": "Economic Distribution",
+  "scene": "一座城市把公共交通补贴从按票价普降，改为直接发放给低收入住户的交通券。财政部门说定向发放能把钱用在最需要的人身上，交通部门担心普降取消后通勤客流下降，线路运营更难维持。两方都希望公共交通可负担，争点在于补贴给谁更合适。",
+  "scene_en": "A city is replacing across-the-board fare discounts on public transit with travel vouchers issued directly to low-income households. The finance department says targeted support puts money where it is most needed; the transit agency worries that ending general discounts will reduce ridership and make routes harder to sustain. Both want affordable transit, but disagree on who should receive the subsidy.",
+  "options": [
+   {
+    "t": "我会支持定向交通券，因为普降也补贴了并不困难的高收入通勤者，定向发放更能把资源留给低收入住户。",
+    "t_en": "I'd support targeted vouchers, because general discounts also subsidize high-income commuters who do not need help, and targeting reserves resources for lower-income households.",
+    "tags": [
+     "ECO:L",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会保留普惠降价，因为公共交通使用率越高，线路越稳定，整体成本和拥堵压力都更低。",
+    "t_en": "I'd keep general fare reductions, because higher transit use stabilizes routes and lowers overall costs and congestion pressure.",
+    "tags": [
+     "COL:M",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会同时保留基础票价折扣并叠加低收入交通券，用分层设计兼顾客流与困难群体。",
+    "t_en": "I'd keep a modest base discount alongside low-income vouchers, using a layered design that supports both ridership and households under strain.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会把补贴改为按线路客流核算拨给运营方，要求其公开成本，再由票价听证决定调整幅度。",
+    "t_en": "I'd shift subsidies to operators based on route ridership, require cost disclosure, and let fare hearings decide any adjustment.",
+    "tags": [
+     "ECO:R",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1505,
+  "domain": "贸易产业",
+  "domain_en": "Trade & Industry",
+  "scene": "一个国家考虑对进口光伏组件加征关税，理由是本地工厂开工率不足。下游安装商测算，关税会让电站建设成本上升，延缓减排项目；本地制造商则说，没有缓冲期就难以保住产线和技工。双方都希望产业和能源转型继续，争点在于用贸易限制还是其他方式扶持制造。",
+  "scene_en": "A country is considering tariffs on imported solar panels because local factories are running below capacity. Downstream installers estimate higher tariffs would raise power-station costs and slow emissions-reduction projects; domestic manufacturers say without a buffer they cannot keep production lines and skilled workers. Both want industry and the energy transition to continue, but disagree on how to support manufacturing.",
+  "options": [
+   {
+    "t": "我会支持加征关税，因为关键制造能力一旦停摆，重新建立产线和技工队伍的成本更高。",
+    "t_en": "I'd support tariffs, because once key manufacturing capacity shuts down, rebuilding production lines and skilled teams costs more.",
+    "tags": [
+     "NAT:N",
+     "ENV:G"
+    ]
+   },
+   {
+    "t": "我会反对关税，因为组件涨价会直接抬高清洁电力成本，拖慢已经规划好的减排项目。",
+    "t_en": "I'd oppose tariffs, because higher panel prices directly raise clean-power costs and delay planned emissions reductions.",
+    "tags": [
+     "ENV:S",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会用阶段性补贴和技改贷款支持本地工厂，同时保持组件进口开放，避免把成本转给安装方。",
+    "t_en": "I'd support local factories with time-limited subsidies and upgrade loans while keeping imports open, rather than passing costs to installers.",
+    "tags": [
+     "ECO:L",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会设定进口组件的本地含量与劳工标准门槛，而不是单纯加税，让竞争围绕标准展开。",
+    "t_en": "I'd set local-content and labor-standard thresholds for imported panels instead of a plain tariff, so competition centers on standards.",
+    "tags": [
+     "NAT:C",
+     "ENV:S"
+    ]
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1506,
+  "domain": "环境生态",
+  "domain_en": "Environment & Ecology",
+  "scene": "一条河的沿岸工厂需要按新标准安装废水处理设备。环保部门给出两年过渡期，理由是设备采购和安装需要时间；下游村民团体要求一年内完成，因为鱼类减少和异味已经影响生活。双方都承认必须治理，争点在于过渡期长短。",
+  "scene_en": "Factories along a river must install wastewater treatment equipment under new standards. The environmental agency proposes a two-year transition, arguing procurement and installation take time; downstream villagers demand completion within one year because declining fish and odors already affect daily life. Both accept that cleanup is needed, but disagree on the timeline.",
+  "options": [
+   {
+    "t": "我会支持一年期限，因为下游居民已经承受了实际损失，治理进度不应以企业排期为先。",
+    "t_en": "I'd support the one-year deadline, because downstream residents have already borne real losses and cleanup should not wait on corporate schedules.",
+    "tags": [
+     "ENV:S",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会支持两年过渡期，因为设备改造需要采购、施工和调试，过短期限可能导致应付了事。",
+    "t_en": "I'd support the two-year transition, because upgrades require procurement, construction, and testing, and a tighter deadline invites box-ticking.",
+    "tags": [
+     "ENV:G",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会要求一年内先完成关键的预处理和在线监测，全量设备可在两年内分批到位。",
+    "t_en": "I'd require basic pretreatment and online monitoring within one year, with full equipment installed in phases over two years.",
+    "tags": [
+     "ENV:S",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会让沿岸工厂共同出资设立下游补偿与监测基金，同时按统一时间表改造排放设施。",
+    "t_en": "I'd have riverside factories jointly fund a compensation and monitoring fund for downstream residents, alongside a common upgrade timetable.",
+    "tags": [
+     "COL:M",
+     "ENV:S"
+    ]
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1507,
+  "domain": "学校教育",
+  "domain_en": "School & Education",
+  "scene": "一所中学打算把班级里表现最稳定的学生与需要更多支持的学生混合分组，便于同伴互助。部分教师认为这能减少标签化，另一些人担心进度被拉扯，成绩较好的学生缺少挑战。双方都希望每组都有收获，争点在于分组方式的取舍。",
+  "scene_en": "A middle school plans to mix students who perform steadily with those needing more support in the same groups, to encourage peer help. Some teachers say this reduces labeling; others worry pacing becomes uneven and steadier students lack challenge. Both want every group to benefit, but disagree on how to form groups.",
+  "options": [
+   {
+    "t": "我会支持混合分组，因为同伴互助能让不同进度的学生都有参与感，也减少按成绩划线带来的标签。",
+    "t_en": "I'd support mixed grouping, because peer help gives students at different paces a sense of participation and reduces labels drawn by grades.",
+    "tags": [
+     "COL:M",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会倾向于按进度分组，因为老师可以针对同一水平安排教材和练习，避免两边都迁就。",
+    "t_en": "I'd prefer grouping by pace, so teachers can match materials and exercises to one level without compromising either side.",
+    "tags": [
+     "COL:I",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会按科目灵活分组，语文和项目课混合，数学按进度分层，并定期允许调整。",
+    "t_en": "I'd vary grouping by subject: mixed groups for language and projects, level-based groups for math, with regular chances to move.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会先试行一个学期，记录不同进度学生的作业负担和进步幅度，再决定是否固定做法。",
+    "t_en": "I'd run a one-semester pilot, tracking workload and progress for students at different paces before deciding whether to make it permanent.",
+    "tags": [
+     "GOV:A",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1508,
+  "domain": "移民文化",
+  "domain_en": "Immigration & Culture",
+  "scene": "一座城市为新迁入家庭开设免费的社区语言班，但名额有限，需按报名先后录取。有人建议优先安排学龄儿童家长，理由是孩子入学适应更急切；也有人认为应按居住年限长短排队，先到先得更公平。两方都希望名额用得妥当，争点在于排序标准。",
+  "scene_en": "A city offers free community language classes for newly arrived families, but places are limited and filled in order of registration. Some suggest prioritizing parents of school-age children because children adapt to school more urgently; others argue places should follow length of residence, with first-come-first-served as the fairer rule. Both want the places used well, but disagree on priority.",
+  "options": [
+   {
+    "t": "我会优先安排学龄儿童家长，因为孩子入学和家校沟通有明确时间窗口，晚几个月影响更大。",
+    "t_en": "I'd prioritize parents of school-age children, because school enrollment and parent-teacher communication have a clear time window and a few months' delay matters more.",
+    "tags": [
+     "COL:M",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会按报名先后录取，因为统一排队规则最透明，也避免按家庭身份细分引发争议。",
+    "t_en": "I'd allocate places by registration order, because a single queue is transparent and avoids disputes over sorting families by status.",
+    "tags": [
+     "GOV:A",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会保留一部分名额给学龄儿童家长，其余公开抽签，并公布每期开班频次以便后来者安排。",
+    "t_en": "I'd reserve some places for parents of school-age children and allocate the rest by public lottery, publishing class frequency so later arrivals can plan.",
+    "tags": [
+     "GOV:L",
+     "NAT:C"
+    ]
+   },
+   {
+    "t": "我会增设线上基础课程和夜间班，用扩容缓解排序压力，而不是把有限名额分出轻重。",
+    "t_en": "I'd add online basics and evening classes to expand capacity rather than ranking who deserves the limited seats.",
+    "tags": [
+     "TECH:U",
+     "NAT:C"
+    ]
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1509,
+  "domain": "监控隐私",
+  "domain_en": "Surveillance & Privacy",
+  "scene": "一栋写字楼计划把门禁刷卡记录与工位传感器数据合并，用于统计各楼层空间使用率。物业称数据只保留汇总结果，能帮助调整空调和工位数量；员工代表担心细粒度记录可反推个人作息，要求只采集匿名人数。双方都希望办公空间更高效，争点在于数据粒度。",
+  "scene_en": "An office building plans to combine access-card logs with desk-sensor data to measure floor occupancy. Property management says only aggregate results are kept and can guide cooling and desk allocation; employee representatives worry fine-grained records can reveal individual routines and ask for anonymous headcounts only. Both want more efficient space use, but disagree on data granularity.",
+  "options": [
+   {
+    "t": "我会支持合并细粒度数据，只要明确用途限于空间管理且留存期短，汇总分析确实需要底层记录。",
+    "t_en": "I'd support combining detailed data, provided use is limited to space management and retention is short, since aggregate analysis needs underlying records.",
+    "tags": [
+     "TECH:K",
+     "ENV:G"
+    ]
+   },
+   {
+    "t": "我会要求只采集匿名人数，因为工位与刷卡关联一旦形成，个人作息就很难真正不可识别。",
+    "t_en": "I'd require anonymous headcounts only, because once desk use is linked to card entries, individual routines are hard to keep unidentifiable.",
+    "tags": [
+     "TECH:U",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会允许短期保留可关联数据用于一次空间审计，审计结束后删除原始记录，此后只留匿名汇总。",
+    "t_en": "I'd allow short-term identifiable data for a single space audit, then delete raw records and keep only anonymous aggregates afterward.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会把空间使用率改为抽样观察和自愿问卷，避免为节能目标铺设持续的个人级采集系统。",
+    "t_en": "I'd use spot observations and voluntary surveys instead, avoiding a permanent individual-level collection system for energy goals.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1510,
+  "domain": "科技AI",
+  "domain_en": "Technology & AI",
+  "scene": "一家医院试用人工智能辅助阅读影像，结果显示平均判读时间下降，但少数罕见病例的漏诊争议增多。院方希望扩大使用以缓解排队，医生团体要求先把罕见病例的复核流程写清楚。双方都希望诊断更及时，争点在于推广速度与保障措施的先后。",
+  "scene_en": "A hospital is trialing AI assistance for reading medical images. Average reading time has fallen, but disputes over missed rare cases have increased. The hospital wants to expand use to ease queues; doctors ask that review procedures for rare cases be written down first. Both want timelier diagnosis, but disagree on whether to scale first or tighten safeguards first.",
+  "options": [
+   {
+    "t": "我会支持先扩大试点，因为排队本身也会延误治疗，使用中可以同步收集漏诊案例并修正规则。",
+    "t_en": "I'd support expanding the pilot first, because queues themselves delay treatment, and missed cases can be collected and addressed during use.",
+    "tags": [
+     "TECH:K",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会要求先补齐罕见病例的人工复核和申诉流程，再谈扩大范围，避免效率压过诊断安全。",
+    "t_en": "I'd require clear human review and appeal procedures for rare cases before any expansion, so efficiency does not override diagnostic safety.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会把 AI 限定在常见病例的初筛，罕见或不确定影像一律转人工，并按季度公开复核结果。",
+    "t_en": "I'd limit AI to initial screening of common cases, refer rare or uncertain images to clinicians, and publish review results quarterly.",
+    "tags": [
+     "TECH:U",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会让医院公开试用的对照数据和责任归属，再由独立临床委员会决定是否符合扩大条件。",
+    "t_en": "I'd have the hospital publish comparative data and liability arrangements, then let an independent clinical committee decide whether expansion criteria are met.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1511,
+  "domain": "司法法治",
+  "domain_en": "Justice & Rule of Law",
+  "scene": "一起小额消费纠纷中，法院试点由调解员先行线上沟通，调解不成再进入庭审。支持者说能减少排队、让当事人更快拿到结果；反对者担心压力会让弱势一方在证据未充分展开时接受不利和解。双方都希望纠纷得到公正处理，争点在于效率与程序保障的排序。",
+  "scene_en": "In a small consumer dispute, a court is piloting online mediation before a hearing, with cases proceeding to trial only if mediation fails. Supporters say it cuts backlogs and gives parties faster outcomes; critics worry pressure could lead a weaker party to accept an unfavorable settlement before evidence is fully examined. Both want fair resolution, but disagree on how to weigh speed against procedural safeguards.",
+  "options": [
+   {
+    "t": "我会支持先行调解，因为小额纠纷进入完整庭审的成本常常高于争议金额，快速解决对双方都更实际。",
+    "t_en": "I'd support mediation first, because in small disputes the cost of a full trial often exceeds the amount at stake, and a faster outcome is practical for both sides.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求调解前先完成证据交换，并允许当事人随时退出转庭审，避免信息不对称下的妥协。",
+    "t_en": "I'd require evidence exchange before mediation and let either party switch to trial at any point, avoiding settlements made under information asymmetry.",
+    "tags": [
+     "GOV:A",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会把调解限定在双方都有律师或法律援助的案件，其余直接排期开庭，以免程序保护落空。",
+    "t_en": "I'd limit mediation to cases where both sides have counsel or legal aid and schedule other cases directly for hearing, so procedural protection is not lost.",
+    "tags": [
+     "GOV:A",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会公开调解成功率与后续上诉率，让法院根据数据调整适用范围，而不是在争议中预设结论。",
+    "t_en": "I'd publish mediation success and subsequent appeal rates so courts can adjust scope based on data rather than assuming an outcome in advance.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1512,
+  "domain": "宗教与信仰",
+  "domain_en": "Religion & Belief",
+  "scene": "一座城市允许在公共图书馆内设置宗教经典阅览专架，但要求与世俗书目分区陈列、不得附设布告或传单。宗教团体认为这方便了信众查阅，也体现公共空间对不同传统的尊重；另一些读者担心公共财政支持的场所在视觉上偏向某一信仰。双方都希望图书馆保持开放，争点在于展示边界。",
+  "scene_en": "A city allows a dedicated shelf for religious classics in a public library, provided it is separated from general collections and carries no notices or leaflets. Religious groups say this helps believers consult texts and shows respect for different traditions in public space; some readers worry a publicly funded venue appears to favor a faith. Both want the library to stay open to all, but disagree on the display boundary.",
+  "options": [
+   {
+    "t": "我会支持设置专架，因为公共图书馆本就收藏各类思想文本，按主题分区便于检索，不等于官方背书。",
+    "t_en": "I'd support the dedicated shelf, because a public library collects texts across traditions and thematic shelving aids browsing without implying official endorsement.",
+    "tags": [
+     "SEC:E",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会反对在公共馆舍内单设宗教专架，因为公共财政应保持中立，相关典籍可由宗教场所自行提供。",
+    "t_en": "I'd oppose a separate religious shelf inside a public library, since public funding should remain neutral and such texts can be provided by religious venues.",
+    "tags": [
+     "SEC:E",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会允许列入总目录并按主题分类，但不设独立专区，也不由馆方筛选推荐书目。",
+    "t_en": "I'd allow the texts in the general catalog under subject classification, without a separate zone or staff-curated recommendations.",
+    "tags": [
+     "SEC:E",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求所有宗教与世俗经典采用同一陈列标牌格式，并公开馆藏遴选规则，避免隐性偏向。",
+    "t_en": "I'd require a uniform labeling format for religious and secular classics and publish collection-selection rules to avoid hidden preference.",
+    "tags": [
+     "SEC:E",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1513,
+  "domain": "住房城市",
+  "domain_en": "Housing & Urban",
+  "scene": "老城区计划对出租房设定租金年度涨幅上限，以稳定租户支出。租客组织支持，认为频繁涨租迫使长期居民搬离；房东协会反对，称维修和税费成本也在上升，上限会抑制出租房供给。双方都希望租房市场稳定，争点在于用价格管制还是供给调节。",
+  "scene_en": "An old urban district plans to cap annual rent increases for leased apartments to stabilize tenant costs. Tenant groups support it, arguing frequent hikes push long-term residents out; landlord associations oppose it, saying maintenance and tax costs also rise and caps would discourage rental supply. Both want a stable rental market, but disagree on price caps versus supply measures.",
+  "options": [
+   {
+    "t": "我会支持涨幅上限，因为住户搬迁成本高，限制年度涨幅能避免熟人社区被一次性打散。",
+    "t_en": "I'd support a cap on annual increases, because moving is costly for tenants and a cap prevents long-standing neighborhoods from being broken up all at once.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会反对租金上限，因为压低回报会让房东减少维修或退出出租，最终可租房源反而更少。",
+    "t_en": "I'd oppose rent caps, because lower returns lead owners to defer maintenance or leave the rental market, leaving fewer available units.",
+    "tags": [
+     "ECO:R",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会把涨幅上限与维修成本申诉通道配套，对完成安全改造的房东允许另行协商，避免一刀切。",
+    "t_en": "I'd pair an increase cap with an appeal channel for documented maintenance costs, allowing separate negotiation after safety upgrades rather than a blanket rule.",
+    "tags": [
+     "ECO:L",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会优先增加保障性租赁住房供给并公开空置率，用扩大供给缓解租金压力，而非直接限价。",
+    "t_en": "I'd prioritize expanding affordable rental housing and publishing vacancy rates, easing rent pressure through supply rather than direct price controls.",
+    "tags": [
+     "ECO:R",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1514,
+  "domain": "农业食品",
+  "domain_en": "Agriculture & Food",
+  "scene": "一家食品企业推出本地溯源标签，标注农场距离与采收时间，但认证费用使小农户难以负担。消费者表示愿意了解来源，却不确定是否愿为此多付钱；小农户希望由合作社统一申请，大农场则已自行完成认证。双方都希望标签可信，争点在于认证成本如何分担。",
+  "scene_en": "A food company is introducing a local-origin label showing farm distance and harvest time, but certification fees are hard for smallholders to afford. Consumers say they want to know the source but are unsure about paying more; small farmers hope cooperatives will apply jointly, while large farms have already certified on their own. Both want a trustworthy label, but disagree on how to share certification costs.",
+  "options": [
+   {
+    "t": "我会支持由地方合作社统一申请认证，把费用摊薄，让小农户也能进入同一套溯源体系。",
+    "t_en": "I'd support having local cooperatives apply jointly, spreading fees so smallholders can join the same traceability system.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会让企业按自愿原则承担认证补贴，谁推出标签谁负责成本，不把费用转嫁给农户或消费者。",
+    "t_en": "I'd have companies fund certification voluntarily under their own labels, rather than shifting costs onto farmers or consumers.",
+    "tags": [
+     "ECO:R",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会建立分级认证，小农户先用简化记录获得基础标识，再按销售规模逐步升级，避免起步门槛过高。",
+    "t_en": "I'd create tiered certification: smallholders start with simplified records for a basic mark and upgrade as sales grow, avoiding a high entry barrier.",
+    "tags": [
+     "GOV:L",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会要求公开认证机构收费与抽检结果，由市场判断标签溢价是否值得，而不预设补贴对象。",
+    "t_en": "I'd require publication of certifier fees and inspection results, letting the market judge whether any label premium is worthwhile without preset subsidies.",
+    "tags": [
+     "ECO:R",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1515,
+  "domain": "媒体信息",
+  "domain_en": "Media & Information",
+  "scene": "一家地方新闻网站打算在报道中标注作者是否使用生成式工具整理资料，但不必逐句列出使用范围。编辑认为这能提示读者核对方式，又不打断阅读；读者团体要求同时公开原始采访记录和编辑修改痕迹。双方都希望报道透明，争点在于披露到什么程度。",
+  "scene_en": "A local news site plans to label whether generative tools were used to organize material in a report, without listing every sentence affected. Editors say this alerts readers without disrupting reading; reader groups ask for original interview notes and editing trails as well. Both want transparency, but disagree on how much to disclose.",
+  "options": [
+   {
+    "t": "我会支持简化标注，因为逐句披露会占用版面，读者更需要的是知道报道经过哪些辅助环节。",
+    "t_en": "I'd support a simple label, because sentence-by-sentence disclosure clutters the page and readers mainly need to know what kind of assistance was used.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求公开原始采访记录与修改痕迹，因为只有能回溯来源，标注才不会变成形式上的免责声明。",
+    "t_en": "I'd require original interview notes and edit trails, because only traceable sources make the label more than a formal disclaimer.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会按报道类型分级披露：调查报道公开核验步骤，快讯只标工具类别，兼顾成本与可信度。",
+    "t_en": "I'd disclose by report type: investigative pieces publish verification steps, while briefs list only tool categories, balancing cost and credibility.",
+    "tags": [
+     "GOV:L",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会设立独立读者评议员抽查标注真实性，并把结果定期公开，而不把所有底稿一次性上网。",
+    "t_en": "I'd have an independent reader ombudsman audit label accuracy and publish findings periodically, rather than putting all drafts online at once.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1516,
+  "domain": "医疗健康",
+  "domain_en": "Healthcare",
+  "scene": "社区诊所推行慢病随访提醒，系统会自动给未按时复诊的患者发送短信。医护认为能减少失访，部分患者担心短信内容被家人看到，暴露病情。双方都希望随访有效，争点在于提醒方式如何兼顾隐私。",
+  "scene_en": "A community clinic is introducing automated SMS reminders for chronic-disease follow-up visits. Clinicians say it reduces missed appointments; some patients worry message content could be seen by family members and reveal their condition. Both want follow-up to work, but disagree on how to protect privacy while reminding.",
+  "options": [
+   {
+    "t": "我会支持自动短信，因为漏诊和中断用药的风险更直接，提醒及时带来的健康收益大于尴尬。",
+    "t_en": "I'd support automated SMS, because missed visits and interrupted medication pose direct risks and timely reminders yield greater health benefit than awkwardness.",
+    "tags": [
+     "GOV:A",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会要求短信只写通用提醒，不含病种和科室名称，具体信息由患者登录后才可查看。",
+    "t_en": "I'd require generic reminder text with no disease or department names, with details visible only after the patient logs in.",
+    "tags": [
+     "TECH:U",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会让患者在就诊时自选提醒渠道和措辞，默认采用中性文本，并允许随时退订。",
+    "t_en": "I'd let patients choose their reminder channel and wording at intake, defaulting to neutral text and allowing opt-out at any time.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会改用人工电话由护士确认，再为不便接听者提供匿名预约码，避免自动信息外泄。",
+    "t_en": "I'd use nurse-placed calls to confirm, with anonymous booking codes for those who cannot answer, avoiding automatic message exposure.",
+    "tags": [
+     "COL:M",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1517,
+  "domain": "性别平权",
+  "domain_en": "Gender Equality",
+  "scene": "一家企业为中层管理岗位设定内部候选名单的性别比例参考区间，不设硬性配额，但要求招聘委员会说明未达参考区间时的原因。人事认为这能让隐性偏差被讨论，部分员工担心比例一旦公开，会被当成实际门槛。双方都希望晋升标准公正，争点在于软性参考的作用。",
+  "scene_en": "A company is adopting a gender reference range for its internal shortlist for mid-level management roles, without a hard quota, but requiring the hiring panel to explain deviations. HR says this brings implicit bias into discussion; some employees worry a published range will function as an informal threshold. Both want fair promotion standards, but disagree on the role of a soft benchmark.",
+  "options": [
+   {
+    "t": "我会支持设参考区间并要求说明偏差，因为把理由写出来能促使委员会检视挑选标准，而非直接替他们决定。",
+    "t_en": "I'd support a reference range plus a duty to explain deviations, because writing down reasons prompts panels to examine their criteria without deciding for them.",
+    "tags": [
+     "ECO:L",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会反对任何比例参考，因为晋升应只看岗位能力与业绩，数字区间容易演变为变相配额。",
+    "t_en": "I'd oppose any numerical reference, because promotion should rest on role ability and performance and a range can turn into a de facto quota.",
+    "tags": [
+     "COL:I",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会把参考区间只用于内部复盘，不向候选人公开，避免被理解为对个人的预设评价。",
+    "t_en": "I'd keep the reference range for internal review only, not disclosing it to candidates so it is not read as a judgment on individuals.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会改为统一结构化面试评分表并公开晋升标准，用流程一致性替代比例目标。",
+    "t_en": "I'd replace numeric targets with structured interview scoring and published promotion criteria, using process consistency instead of ratio goals.",
+    "tags": [
+     "GOV:A",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1518,
+  "domain": "治安刑罚",
+  "domain_en": "Policing & Punishment",
+  "scene": "一座城市试点对首次轻微盗窃改用社区服务与赔偿和解，不再进入正式起诉程序。支持者说这减少轻罪标签、让受害者更快获得赔偿；反对者担心处理过轻会削弱规则威慑，尤其是反复发生时缺少记录。双方都希望治安改善，争点在于轻罪处理的尺度。",
+  "scene_en": "A city is piloting community service and restitution agreements for first-time minor theft instead of formal prosecution. Supporters say this reduces criminal labeling and gets victims compensated sooner; critics worry lenient handling weakens deterrence and leaves no record if behavior repeats. Both want public safety to improve, but disagree on how to handle minor offenses.",
+  "options": [
+   {
+    "t": "我会支持分流处理，因为首次轻微案件进入正式程序带来的标签成本，常常超过案件本身的危害。",
+    "t_en": "I'd support diversion, because the labeling cost of formal processing for a first minor offense often exceeds the harm of the offense itself.",
+    "tags": [
+     "GOV:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会要求保留内部记录而不公开，再犯时并入正式程序，兼顾受害者补偿与累计风险。",
+    "t_en": "I'd keep a non-public internal record so repeat offenses feed into formal proceedings, balancing victim compensation with cumulative risk.",
+    "tags": [
+     "GOV:A",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会反对不经起诉的和解，因为规则边界需要清晰可预期，否则公众难以判断何种行为会被追责。",
+    "t_en": "I'd oppose settlement without prosecution, because rule boundaries need to be clear and predictable so people can tell what conduct carries consequences.",
+    "tags": [
+     "GOV:A",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会把和解限定在受害者明确同意且全额赔偿的案件，并由社区矫正人员跟踪完成情况。",
+    "t_en": "I'd limit diversion to cases with explicit victim consent and full restitution, with community officers tracking completion.",
+    "tags": [
+     "COL:M",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1519,
+  "domain": "外交国际",
+  "domain_en": "Foreign Affairs & International",
+  "scene": "两个邻国就跨境河流水量分配展开谈判。上游国计划新建水库用于灌溉与发电，下游国担心枯水期水量减少影响农田。双方都承认需要合作，争点在于按历史用量分配，还是按人口与新增需求重新协商。",
+  "scene_en": "Two neighboring countries are negotiating allocation of a shared river. The upstream country plans a new reservoir for irrigation and power, while the downstream country worries reduced dry-season flow will affect farmland. Both acknowledge the need for cooperation, but disagree on allocating by historical use or renegotiating by population and new demand.",
+  "options": [
+   {
+    "t": "我会主张维持历史用量基准，因为长期形成的农田和供水设施依赖稳定预期，突然重算会冲击既有生计。",
+    "t_en": "I'd argue for keeping historical use as the baseline, since long-established farms and water infrastructure rely on stable expectations and sudden recalculation disrupts livelihoods.",
+    "tags": [
+     "NAT:N",
+     "CUL:T"
+    ]
+   },
+   {
+    "t": "我会主张按人口与实际需求重新分配，因为用水权利不应由过去谁先开发决定。",
+    "t_en": "I'd argue for reallocating by population and actual need, because water rights should not be fixed by who developed capacity first.",
+    "tags": [
+     "ECO:L",
+     "NAT:C"
+    ]
+   },
+   {
+    "t": "我会支持设立枯水期最低下泄流量和联合监测站，在上游开发的同时给下游设定可核查的保障线。",
+    "t_en": "I'd support a minimum dry-season release and joint monitoring stations, allowing upstream development while setting a verifiable floor for downstream users.",
+    "tags": [
+     "NAT:C",
+     "ENV:S"
+    ]
+   },
+   {
+    "t": "我会建议把灌溉、发电与下游补偿打包成跨期协议，用定期复核替代一次性划定永久份额。",
+    "t_en": "I'd bundle irrigation, power, and downstream compensation into a phased agreement with periodic review instead of fixing permanent shares once.",
+    "tags": [
+     "NAT:C",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1520,
+  "domain": "社会保障",
+  "domain_en": "Social Security",
+  "scene": "一个地区把失业救济的申领流程改为每月一次线上资格确认，并自动比对社保参保记录。主管部门说能减少漏发和冒领，工会担心部分年龄较大或不熟悉手机的失业者因此中断领取。双方都希望救济准确到位，争点在于核验方式与可及性。",
+  "scene_en": "A region is changing unemployment benefit claims to monthly online eligibility checks, automatically cross-checked against social-insurance records. Authorities say this reduces underpayment and fraud; unions worry older or less phone-literate claimants could lose benefits. Both want benefits delivered accurately, but disagree on verification method and accessibility.",
+  "options": [
+   {
+    "t": "我会支持自动比对，因为把参保和就业数据核对清楚，能把有限资金更可靠地发给真正符合条件的人。",
+    "t_en": "I'd support automatic cross-checking, because matching insurance and employment data directs limited funds more reliably to eligible claimants.",
+    "tags": [
+     "TECH:K",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会要求保留线下窗口和人工复核，不因未按时线上确认就自动停发，避免数字门槛变成实际断供。",
+    "t_en": "I'd require in-person counters and manual review, with no automatic suspension for missed online checks, so a digital hurdle does not become a real cutoff.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会把线上确认设为默认，但对首次申领和异常变动安排电话回访，兼顾效率与误判风险。",
+    "t_en": "I'd make online confirmation the default while adding phone follow-up for first-time claims and unusual changes, balancing efficiency and error risk.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会公开自动核验的误判率和申诉处理时长，并要求停发前先发出可查收的书面通知。",
+    "t_en": "I'd publish automatic-check error rates and appeal processing times, and require a traceable written notice before any suspension.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1521,
+  "domain": "动物伦理",
+  "domain_en": "Animal Ethics",
+  "scene": "一座城市要求宠物店在出售犬只时提供血统与繁育场所记录，并限制从无证繁育场进货。店主说追溯成本会抬高售价，也让小型合规店铺更难经营；动物保护团体认为记录能减少近亲繁殖和遗弃。双方都希望交易更规范，争点在于追溯义务的严格程度。",
+  "scene_en": "A city requires pet shops to provide lineage and breeding-facility records when selling dogs, and to avoid unlicensed breeders. Shop owners say traceability raises prices and burdens small compliant stores; animal-welfare groups say records reduce inbreeding and abandonment. Both want better-regulated trade, but disagree on how strict the traceability duty should be.",
+  "options": [
+   {
+    "t": "我会支持强制记录，因为繁育来源不透明会带来健康与福利风险，买家也需要基本信息作判断。",
+    "t_en": "I'd support mandatory records, because opaque breeding origins carry health and welfare risks and buyers need basic information to decide.",
+    "tags": [
+     "GOV:A",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会只对大型经营者强制完整追溯，小店铺采用简化登记，避免合规成本把小店挤出市场。",
+    "t_en": "I'd require full traceability only for larger operators, with simplified registration for small shops so compliance costs do not push them out.",
+    "tags": [
+     "ECO:R",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会由行业协会建立统一登记平台并公开抽检结果，让店铺按规模分担费用，而不是逐店重复填报。",
+    "t_en": "I'd have an industry association run a shared registry with published spot checks, letting shops share costs by scale instead of filing separately.",
+    "tags": [
+     "GOV:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会把要求限定在繁育端而非销售端，先给繁育场发证并定期核查，减少对零售环节的价格冲击。",
+    "t_en": "I'd place the duty on breeders rather than retailers, licensing and inspecting breeding facilities first to limit price pressure at the point of sale.",
+    "tags": [
+     "GOV:A",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1522,
+  "domain": "数字平台",
+  "domain_en": "Digital Platforms",
+  "scene": "一个二手交易平台打算按卖家信用分决定商品在搜索结果中的排序，信用分包含退货率与响应时长。平台称这能帮买家识别可靠卖家；部分卖家担心新账号缺少历史记录，即便商品合适也难以被看到。双方都希望交易更顺畅，争点在于排序信号的权重。",
+  "scene_en": "A second-hand marketplace plans to rank listings partly by seller credit scores covering return rates and response times. The platform says this helps buyers identify reliable sellers; some sellers worry new accounts lack history and become invisible even when their goods are suitable. Both want smoother transactions, but disagree on how much weight ranking signals should carry.",
+  "options": [
+   {
+    "t": "我会支持提高信用分权重，因为二手交易的信息不对称明显，过往履约记录是买家最可用的参考。",
+    "t_en": "I'd support giving credit scores more weight, because second-hand trades involve clear information asymmetry and past fulfillment is the most usable signal for buyers.",
+    "tags": [
+     "TECH:K",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求给新卖家保留一定比例的曝光名额，并允许通过保证金或验货服务建立初始信任。",
+    "t_en": "I'd reserve a share of visibility for new sellers and let them build initial trust through deposits or inspection services.",
+    "tags": [
+     "ECO:L",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会把信用分作为筛选标签而非主导排序，让用户自行选择按价格、距离或信用排序。",
+    "t_en": "I'd make credit scores a filter rather than the main ranking driver, letting users sort by price, distance, or credit themselves.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会公开排序因子的构成与申诉方式，并定期检测是否对特定卖家群体产生系统性偏差。",
+    "t_en": "I'd publish the ranking factors and an appeal route, and regularly test for systematic bias against particular seller groups.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1523,
+  "domain": "家庭婚姻",
+  "domain_en": "Family & Marriage",
+  "scene": "一对夫妻在婚前讨论是否签订财产协议。一方认为书面约定能把双方家庭赠与和共同投入说清楚，减少未来争议；另一方担心提前谈划分会显得不信任，冲淡共同经营婚姻的意愿。双方都希望关系稳固，争点在于规则与信任如何摆放。",
+  "scene_en": "A couple is discussing whether to sign a premarital property agreement. One thinks a written arrangement clarifies family gifts and joint contributions and reduces future disputes; the other worries that discussing divisions in advance signals distrust and weakens the willingness to build a shared life. Both want a stable relationship, but disagree on the place of rules versus trust.",
+  "options": [
+   {
+    "t": "我会支持签订协议，因为把各自家庭赠与和出资写清楚，反而能减少日后因账目不明产生的怨气。",
+    "t_en": "I'd support signing an agreement, because writing down family gifts and contributions clearly can reduce resentment caused by unclear accounts later.",
+    "tags": [
+     "GOV:A",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会反对婚前划分，因为婚姻不是合伙合同，过早谈条件会让双方把注意力放在防守而不是共同生活。",
+    "t_en": "I'd oppose dividing property beforehand, because marriage is not a partnership contract and early conditions shift attention toward defense rather than shared life.",
+    "tags": [
+     "CUL:T",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会只把双方父母明确指定的赠与和债务列成清单，其余婚后所得仍按共同财产处理。",
+    "t_en": "I'd list only gifts and debts specifically designated by parents, treating other post-marriage income as shared property.",
+    "tags": [
+     "GOV:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会先请第三方做一次透明财务盘点，再决定是否需要协议，避免在信息不清时仓促表态。",
+    "t_en": "I'd start with a neutral financial inventory before deciding whether an agreement is needed, rather than taking a position with unclear information.",
+    "tags": [
+     "COL:I",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1524,
+  "domain": "老龄化养老",
+  "domain_en": "Aging & Elderly Care",
+  "scene": "一家养老机构计划为每位入住老人佩戴带定位功能的腕带，以便走失时快速查找。院方说能缩短搜寻时间，部分老人和家属觉得持续定位让人像被看管，希望只在出门时启用。双方都希望安全，争点在于定位的使用时段。",
+  "scene_en": "A care home plans to give each resident a wristband with location tracking to speed up searches if someone goes missing. Staff say it shortens search time; some residents and families feel constant tracking makes them feel supervised and want it active only outside the building. Both want safety, but disagree on when tracking should operate.",
+  "options": [
+   {
+    "t": "我会支持全天定位，因为认知障碍老人一旦走失，风险随小时数快速上升，腕带是低成本的兜底措施。",
+    "t_en": "I'd support round-the-clock tracking, because once a resident with cognitive impairment goes missing, risk rises quickly with each hour and a wristband is a low-cost safeguard.",
+    "tags": [
+     "TECH:K",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会要求仅在离开院区或老人本人同意时启用，室内活动不应默认持续记录位置。",
+    "t_en": "I'd require tracking only outside the premises or with the resident's consent, with no default continuous indoor location logging.",
+    "tags": [
+     "TECH:U",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会把腕带做成可自行摘取的呼叫按钮，走失报警由老人主动触发，院区门禁另设无需定位的防走失设计。",
+    "t_en": "I'd make the wristband a removable call button triggered by the resident, with exit-design safeguards that do not require location logging.",
+    "tags": [
+     "TECH:U",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会先由家属、老人和院方共同签署使用范围与查看权限，并定期复核是否仍有佩戴必要。",
+    "t_en": "I'd have families, residents, and staff jointly sign off on scope and access permissions, then review periodically whether continued wearing is needed.",
+    "tags": [
+     "GOV:L",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1525,
+  "domain": "消费债务",
+  "domain_en": "Consumption & Debt",
+  "scene": "一家电商平台推出先收货后付款的分期服务，无需首付，但逾期手续费高于普通信用卡。平台说能缓解短期现金流压力，消费者组织担心没有首付会让年轻用户低估累计负担。双方都希望消费便利，争点在于是否设置首付或额度冷静期。",
+  "scene_en": "An e-commerce platform is offering buy-now-pay-later instalments with no down payment, but higher late fees than ordinary credit cards. The platform says it eases short-term cash-flow pressure; consumer groups worry zero down payment leads young users to underestimate cumulative costs. Both want convenient purchasing, but disagree on requiring a deposit or cooling-off period.",
+  "options": [
+   {
+    "t": "我会支持免首付分期，因为临时周转困难并不等于缺乏还款能力，把门槛抬高会把需要的人挡在门外。",
+    "t_en": "I'd support zero-down instalments, because temporary cash-flow strain does not mean an inability to repay and a higher barrier excludes people who need it.",
+    "tags": [
+     "ECO:L",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会要求设置单笔额度上限和二十四小时冷静期，并把逾期费率降到与常规信贷可比的区间。",
+    "t_en": "I'd require a per-order cap and a 24-hour cooling-off period, and bring late fees into a range comparable with standard credit.",
+    "tags": [
+     "ECO:L",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会规定首期至少支付一定比例，让使用者先有真金白银的投入，再决定是否分期。",
+    "t_en": "I'd require a minimum first instalment so users have real money at stake before choosing to spread payments.",
+    "tags": [
+     "COL:I",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会让平台在结算页用同一格式展示总价、手续费和逾期成本，由用户在清楚代价后自行选择。",
+    "t_en": "I'd require the checkout page to show total price, fees, and late costs in one consistent format, leaving the choice to users once costs are clear.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1526,
+  "domain": "能源基建",
+  "domain_en": "Energy & Infrastructure",
+  "scene": "一个地区计划建设高压输电线路把远端风电送入负荷中心，以替代部分煤电。线路沿途居民担心占地与景观影响，支持者说如果不建新线，清洁电力无法消纳，减排目标会落空。双方都希望能源可靠，争点在于线路选线与补偿。",
+  "scene_en": "A region plans a high-voltage transmission line to bring distant wind power to demand centers and replace some coal generation. Residents along the route worry about land use and visual impact; supporters say without the new line clean power cannot be delivered and emissions targets will be missed. Both want reliable energy, but disagree on routing and compensation.",
+  "options": [
+   {
+    "t": "我会支持尽快建设，因为弃风与继续依赖煤电的代价由全体居民承担，线路影响集中在较短一段路径上。",
+    "t_en": "I'd support building it promptly, because curtailed wind and continued coal reliance impose costs on everyone while the line's impact is concentrated along a narrow corridor.",
+    "tags": [
+     "ENV:S",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会要求先论证沿既有道路和已有走廊铺设的可能性，尽量避开村庄和耕地再批准新线。",
+    "t_en": "I'd require studying routes along existing roads and utility corridors first, avoiding villages and farmland before approving a new alignment.",
+    "tags": [
+     "ENV:S",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会支持建设并提高沿线补偿标准，同时设立维修和景观恢复基金，让承担成本的家庭得到持续回应。",
+    "t_en": "I'd support construction with higher compensation for affected households plus a maintenance and landscape-restoration fund.",
+    "tags": [
+     "ENV:G",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会把输电线路与本地分摊的清洁电力优惠配套，让沿线居民在承受影响的同时获得可见收益。",
+    "t_en": "I'd pair the line with locally shared clean-power benefits so residents bearing the impact also see a concrete return.",
+    "tags": [
+     "ENV:S",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1527,
+  "domain": "气候灾害",
+  "domain_en": "Climate & Disasters",
+  "scene": "沿海城市讨论是否对易涝街区的低层住宅提供自愿搬迁补助。市政府认为搬迁能降低极端降雨时的人员风险，部分居民则不愿离开熟悉的邻里与生计，希望先改善排水和堤防。双方都希望减少灾害损失，争点在于迁走还是就地防护。",
+  "scene_en": "A coastal city is considering voluntary relocation subsidies for ground-floor homes in flood-prone blocks. The city argues relocation reduces risk during extreme rainfall; some residents do not want to leave familiar neighbors and livelihoods and prefer better drainage and defenses first. Both want to reduce disaster losses, but disagree on relocating versus protecting in place.",
+  "options": [
+   {
+    "t": "我会支持自愿搬迁补助，因为排水工程有上限，而极端降雨强度仍在上升，降低暴露人数是最直接的办法。",
+    "t_en": "I'd support voluntary relocation subsidies, because drainage has limits while extreme rainfall intensifies, and reducing exposure is the most direct measure.",
+    "tags": [
+     "ENV:S",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会优先升级排水泵站和挡水设施，因为多数居民愿意留在原地，就地防护能保住社区和生计。",
+    "t_en": "I'd prioritize upgrading drainage pumps and flood barriers, since most residents want to stay and in-place protection preserves community and livelihoods.",
+    "tags": [
+     "ENV:G",
+     "CUL:T"
+    ]
+   },
+   {
+    "t": "我会把补助与就地改造同时提供，让每户按自身情况选择，并公开两类方案的成本与风险测算。",
+    "t_en": "I'd offer both relocation subsidies and in-place upgrades, letting each household choose after publishing cost and risk estimates for both.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求先完成分街区风险图并逐户告知，再决定补助优先级，避免按行政区一刀切。",
+    "t_en": "I'd require block-level risk maps and household-level notice before setting subsidy priorities, avoiding blanket district-wide rules.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1528,
+  "domain": "少数群体",
+  "domain_en": "Minority Groups",
+  "scene": "一家服务残障人士的机构计划在招聘时保留一定比例岗位给残障候选人，并在办公区完成无障碍改造。管理层认为这能扩大就业机会，部分员工担心改造期间工位紧张、同时担心比例目标被误解为降低标准。双方都希望机构有效运作，争点在于目标与标准的表达。",
+  "scene_en": "An organization serving people with disabilities plans to reserve a share of positions for disabled candidates and make workplace accessibility upgrades. Management says this expands employment; some staff worry about workspace shortages during renovation and that ratio targets could be misread as lowering standards. Both want the organization to work well, but disagree on how to frame targets and standards.",
+  "options": [
+   {
+    "t": "我会支持保留岗位比例，因为无障碍岗位少，若没有明确目标，招聘惯性会持续把残障候选人排除在外。",
+    "t_en": "I'd support reserved positions, because accessible roles are scarce and without an explicit target hiring habits keep excluding disabled candidates.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会把重点放在统一岗位能力标准和无障碍改造上，不为任一群体设数字保留，避免引发标准争议。",
+    "t_en": "I'd focus on uniform job criteria and accessibility upgrades rather than numeric reservations for any group, avoiding disputes over standards.",
+    "tags": [
+     "COL:I",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会先公布改造时间表与临时工位安排，再设阶段性招聘目标，让员工看到配套而不是只看到指标。",
+    "t_en": "I'd publish a renovation timetable and temporary workspace plan before setting phased hiring targets, so staff see support rather than only a quota.",
+    "tags": [
+     "GOV:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会要求所有岗位先做职责清单复核，确认哪些环节可通过调整流程完成，再按公开标准录用。",
+    "t_en": "I'd review job descriptions to see which tasks can be adapted through process changes, then hire against published criteria.",
+    "tags": [
+     "GOV:A",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1529,
+  "domain": "艺术文化",
+  "domain_en": "Art & Culture",
+  "scene": "一座美术馆计划把馆藏中来源存疑的文物单独展出，并附调查说明，而不是直接撤下或继续按常规陈列。策展人认为公开信息能让观众参与讨论，部分捐赠者担心标注会影响机构声誉和后续捐赠。双方都希望馆藏管理负责，争点在于公开与保留的平衡。",
+  "scene_en": "An art museum plans to display objects with uncertain provenance in a separate gallery accompanied by research notes, rather than removing them or showing them as ordinary holdings. Curators say opening the information invites public discussion; some donors worry labels could harm the institution's reputation and future gifts. Both want responsible stewardship, but disagree on how to balance disclosure and retention.",
+  "options": [
+   {
+    "t": "我会支持单独展出并附调查说明，因为把来源问题摆到台面上，比悄悄撤下或照常陈列都更经得起检验。",
+    "t_en": "I'd support a separate display with research notes, because putting provenance questions in the open is more accountable than quiet removal or unchanged display.",
+    "tags": [
+     "GOV:A",
+     "CUL:P"
+    ]
+   },
+   {
+    "t": "我会主张先撤下争议藏品，待来源查清后再决定是否展出，避免展览本身被当作默认背书。",
+    "t_en": "I'd remove contested objects pending investigation, so displaying them does not implicitly endorse an unclear provenance.",
+    "tags": [
+     "CUL:T",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会把说明放在展签和官网可查位置，藏品仍按主题陈列，兼顾学术可读性与机构声誉。",
+    "t_en": "I'd place provenance notes on labels and the website while keeping objects in thematic displays, balancing scholarly access and institutional standing.",
+    "tags": [
+     "GOV:L",
+     "CUL:T"
+    ]
+   },
+   {
+    "t": "我会委托独立来源研究小组复核并公开报告，再由理事会按统一规则决定每件的处置方式。",
+    "t_en": "I'd commission an independent provenance panel to publish findings, then let the board decide each case under a uniform rule.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1530,
+  "domain": "体育竞技",
+  "domain_en": "Sports & Competition",
+  "scene": "一项业余联赛考虑引入自动越位判罚系统，减少人工误判。裁判组担心设备延迟和细线判罚会打断比赛节奏，球队希望关键场次至少保留人工复核通道。双方都希望判罚准确，争点在于技术裁决与现场判断的分工。",
+  "scene_en": "An amateur sports league is considering automated offside calls to reduce human error. Referees worry equipment delays and millimeter-level decisions will disrupt the flow of play; teams want a human review channel at least in key matches. Both want accurate calls, but disagree on how to divide authority between technology and on-field judgment.",
+  "options": [
+   {
+    "t": "我会支持自动判罚，因为清晰一致的规则执行比个别回合的流畅度更能维护比赛公信力。",
+    "t_en": "I'd support automated calls, because consistent rule enforcement sustains the credibility of the competition better than smoothness in a single passage of play.",
+    "tags": [
+     "TECH:K",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会保留人工主裁的最终决定权，技术只提供辅助画面，避免比赛变成逐帧争议。",
+    "t_en": "I'd keep the referee's final authority with technology as an aid, so matches do not turn into frame-by-frame disputes.",
+    "tags": [
+     "CUL:T",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会按赛事级别区分：常规轮次由人工执裁，升级和决赛启用自动判罚并设一次人工申诉。",
+    "t_en": "I'd differentiate by stage: human officiating in regular rounds, automated calls in promotion and final matches with one human appeal.",
+    "tags": [
+     "GOV:L",
+     "TECH:K"
+    ]
+   },
+   {
+    "t": "我会先公开系统误差率和平均判罚耗时，试运行一季后再决定是否扩大使用范围。",
+    "t_en": "I'd publish error rates and average decision time, then decide on wider use after a one-season trial.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1531,
+  "domain": "社区邻里",
+  "domain_en": "Community & Neighborhood",
+  "scene": "一个老旧小区电梯老化，需业主分摊更换费用。低楼层住户认为使用少、不愿按同等比例出资；高楼层住户认为电梯是整栋楼的公共设施，应按户均摊。两方都希望电梯尽快修好，争点在于费用分摊规则。",
+  "scene_en": "An old apartment building needs to replace an aging elevator, with costs shared among owners. Lower-floor residents use it less and resist paying the same share; upper-floor residents see the elevator as a building-wide facility and favor equal per-household contributions. Both want the replacement done, but disagree on how to split costs.",
+  "options": [
+   {
+    "t": "我会支持按户均摊，因为电梯属于整栋公共资产，楼层使用频率差异不应把维护责任拆成不同等级。",
+    "t_en": "I'd support equal per-household shares, because the elevator is a shared building asset and usage differences should not turn maintenance into tiered obligations.",
+    "tags": [
+     "COL:M",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会按楼层系数分摊，让使用更多的高层多承担一些，同时保障低层仍参与共同决策。",
+    "t_en": "I'd apportion costs by a floor-based factor so higher floors pay more while lower floors still take part in shared decisions.",
+    "tags": [
+     "COL:I",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会把更换费用与公共维修基金、广告收益先用足，不足部分再按户均摊，减少当期现金压力。",
+    "t_en": "I'd use the building maintenance fund and common-area advertising income first, then split any remaining gap equally to reduce immediate cash pressure.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会要求物业公开三家报价和维保年限，再由业主大会表决方案与分摊方式，避免先定比例后谈价格。",
+    "t_en": "I'd require management to publish three quotes and maintenance terms before an owners' meeting votes on both the plan and the cost split.",
+    "tags": [
+     "GOV:L",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1532,
+  "domain": "职场雇佣",
+  "domain_en": "Workplace & Employment",
+  "scene": "一家公司允许员工每周选择两天居家办公，但要求核心协作时段在线。团队负责人担心新人缺少当面带教，员工认为通勤时间减少后产出更稳定。双方都希望工作有效，争点在于混合办公的边界。",
+  "scene_en": "A company lets employees work from home two days a week while requiring overlap during core collaboration hours. Team leads worry newcomers miss face-to-face mentoring; employees say output is steadier with less commuting. Both want effective work, but disagree on the boundaries of hybrid arrangements.",
+  "options": [
+   {
+    "t": "我会支持固定两天居家，因为通勤时间转为可用工时，在线协作时段也能保证基本沟通。",
+    "t_en": "I'd support two fixed home days, because commuting time becomes usable work time and core online hours preserve basic communication.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求新人入职前三个月到岗，熟悉流程后再进入混合安排，减少带教断层。",
+    "t_en": "I'd require new hires to work on site for their first three months before moving to hybrid schedules, reducing gaps in mentoring.",
+    "tags": [
+     "CUL:T",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会按岗位任务设居家天数，涉及设备操作或现场协作的岗位保持到岗，其余以产出约定为准。",
+    "t_en": "I'd set home days by role: hands-on or site-dependent roles stay on site, while others are governed by agreed deliverables.",
+    "tags": [
+     "GOV:L",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会让团队按季度评估交付进度与新人反馈，再决定是否调整居家天数，而不是全公司统一规定。",
+    "t_en": "I'd have teams review delivery and newcomer feedback quarterly before adjusting home-day rules, rather than applying one company-wide formula.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1533,
+  "domain": "言论表达",
+  "domain_en": "Speech & Expression",
+  "scene": "一所大学为公开活动制定发言规则，要求邀请校外讲者时提前报备主题与资助来源，但不审查讲稿内容。学生会认为报备能让人了解潜在利益关系，教师代表担心报备制度会产生寒蝉效应。双方都希望校园讨论开放，争点在于事前披露的范围。",
+  "scene_en": "A university is setting rules for public events, requiring organizers to register the topic and funding source of invited external speakers without reviewing their scripts. Student groups say disclosure clarifies potential conflicts of interest; faculty representatives worry advance filing creates a chilling effect. Both want open campus discussion, but disagree on the scope of prior disclosure.",
+  "options": [
+   {
+    "t": "我会支持报备主题和资助来源，因为听众有权知道谁在出资，内容本身仍由讲者自由表达。",
+    "t_en": "I'd support registering topics and funding sources, because listeners have a right to know who is paying while speakers keep freedom over content.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会反对事前报备，因为没有审批权却要求登记，仍可能让组织者回避有争议但合法的邀请。",
+    "t_en": "I'd oppose advance filing, because even without approval power a registration requirement can make organizers avoid controversial but lawful invitations.",
+    "tags": [
+     "GOV:L",
+     "CUL:P"
+    ]
+   },
+   {
+    "t": "我会只在活动结束后公开资助来源，不设事前登记，让讨论先发生、信息再补齐。",
+    "t_en": "I'd disclose funding sources only after the event, with no prior filing, so discussion happens first and information follows.",
+    "tags": [
+     "GOV:L",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会由学生与教师代表组成独立小组处理报备，仅核对资助事实并限时回复，不介入主题选择。",
+    "t_en": "I'd have a joint student-faculty panel process filings, checking funding facts only with a fixed response deadline and no role in topic selection.",
+    "tags": [
+     "GOV:L",
+     "CUL:P"
+    ]
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1534,
+  "domain": "经济分配",
+  "domain_en": "Economic Distribution",
+  "scene": "一个地区对小型个体户实行定额税费减免，替代按营业额阶梯征收。税务部门认为定额简化申报、减轻记账负担；商户协会担心营业额增长后定额反而形成隐性累退，让做大的人吃亏。双方都希望减负，争点在于简化与公平如何取舍。",
+  "scene_en": "A region is replacing turnover-based tiered taxes for small sole proprietors with a flat reduced levy. The tax authority says a flat amount simplifies filing and reduces bookkeeping burdens; a merchants' association worries that as revenue grows the flat levy becomes regressive and penalizes expansion. Both want relief, but disagree on simplicity versus fairness.",
+  "options": [
+   {
+    "t": "我会支持定额减免，因为小商户的记账与合规成本往往高于税额本身，简化申报比细算档次更实在。",
+    "t_en": "I'd support a flat reduced levy, because bookkeeping and compliance costs for small traders often exceed the tax itself and simpler filing is more practical.",
+    "tags": [
+     "GOV:L",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会按营业额保留温和阶梯，只对免征额以下的小额经营免申报，避免规模扩大后税负比例下降。",
+    "t_en": "I'd keep gentle brackets by turnover and exempt only very small operations from filing, avoiding a falling effective rate as businesses grow.",
+    "tags": [
+     "ECO:L",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会设置定额与阶梯二选一，由商户按年度自行申报选择，并公开两种方式的适用条件。",
+    "t_en": "I'd let merchants choose annually between a flat levy and tiered taxation, with clear published conditions for each option.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会把减免重点放在前台申报简化和免费记账服务，税率结构保持不变，减少制度带来的扭曲。",
+    "t_en": "I'd focus relief on simpler filing and free bookkeeping support while leaving the rate structure unchanged to avoid distortion.",
+    "tags": [
+     "ECO:R",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1535,
+  "domain": "贸易产业",
+  "domain_en": "Trade & Industry",
+  "scene": "两国签署互认协议，允许符合一方检测标准的工业零件直接进入另一方市场，不必重复送检。出口商认为能缩短交付周期，本地检测机构担心业务量下降，也担心标准差异被掩盖。双方都希望贸易便利，争点在于互认的覆盖范围。",
+  "scene_en": "Two countries signed a mutual-recognition agreement allowing industrial parts certified under one side's testing standards to enter the other market without repeat inspection. Exporters say it shortens delivery; domestic testing agencies worry about lost volume and hidden standard differences. Both want easier trade, but disagree on the scope of recognition.",
+  "options": [
+   {
+    "t": "我会支持扩大互认，因为重复检测增加的成本最终反映在价格和交付周期上，对下游制造业不利。",
+    "t_en": "I'd support broad mutual recognition, because duplicate testing costs show up in prices and lead times and hurt downstream manufacturers.",
+    "tags": [
+     "NAT:C",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会先从风险较低的品类试点互认，高风险零件仍保留本地抽检，避免差异被一刀切掩盖。",
+    "t_en": "I'd start with lower-risk categories and keep local spot checks for high-risk parts, so differences are not glossed over by a blanket rule.",
+    "tags": [
+     "NAT:C",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会要求公开双方检测机构的比对结果和抽查记录，让互认建立在可核查的等效性上。",
+    "t_en": "I'd require publication of cross-lab comparisons and spot-check records so recognition rests on verifiable equivalence.",
+    "tags": [
+     "TECH:U",
+     "NAT:C"
+    ]
+   },
+   {
+    "t": "我会反对互认，因为本国检测标准与产业安全要求不同，放弃独立验证会把风险留给本土用户。",
+    "t_en": "I'd oppose mutual recognition, because national testing standards reflect different safety requirements and dropping independent checks shifts risk onto local users.",
+    "tags": [
+     "NAT:N",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1536,
+  "domain": "环境生态",
+  "domain_en": "Environment & Ecology",
+  "scene": "一座湖畔城市计划清理湖岸硬质护坡，改回植被缓冲带以改善水质和栖息地。水利部门担心汛期行洪能力下降，生态团队认为硬质岸线加剧径流污染且缺少生物廊道。双方都希望降低灾害风险，争点在于岸线改造方式。",
+  "scene_en": "A lakeside city plans to replace hard concrete embankments with vegetated buffer strips to improve water quality and habitat. The water authority worries flood conveyance could decline; ecology teams say hard shorelines worsen runoff pollution and break habitat corridors. Both want lower disaster risk, but disagree on how to reshape the shoreline.",
+  "options": [
+   {
+    "t": "我会支持改为植被缓冲带，因为岸线生态恢复能长期过滤径流，也给物种留出连续栖息空间。",
+    "t_en": "I'd support vegetated buffers, because restoring shoreline ecology filters runoff over the long term and leaves continuous habitat for species.",
+    "tags": [
+     "ENV:S",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会保留重点行洪段的硬质护坡，只在流速较缓的岸段做植被改造，兼顾排涝与生态。",
+    "t_en": "I'd keep hard embankments on key flood-conveyance stretches and restore vegetation only along slower-flow sections, balancing drainage and ecology.",
+    "tags": [
+     "ENV:G",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求改造前做分段水文模拟并公开结果，再按风险等级确定每段的岸线形式。",
+    "t_en": "I'd require segment-level hydraulic modeling with published results before deciding the shoreline form for each stretch by risk level.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会采用植被与透水护砌组合的工程做法，既保留一定行洪断面，又恢复岸边的渗透与植被。",
+    "t_en": "I'd use a hybrid of vegetation and permeable revetment, preserving flood capacity while restoring infiltration and plant cover.",
+    "tags": [
+     "ENV:S",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1537,
+  "domain": "学校教育",
+  "domain_en": "School & Education",
+  "scene": "一所学校打算取消按总分排名的班级榜单，改为向家长提供各科掌握情况与进步曲线。部分教师认为减少排名能降低焦虑、让家长关注具体短板；另一些家长担心没有横向位置，难以判断孩子是否达到升学要求。双方都希望孩子进步，争点在于反馈方式。",
+  "scene_en": "A school plans to replace class rankings by total score with subject-level mastery reports and progress curves for parents. Some teachers say reducing rankings lowers anxiety and focuses attention on specific gaps; some parents worry that without a comparative position it is harder to judge whether a child is ready for entrance exams. Both want children to improve, but disagree on how feedback should be given.",
+  "options": [
+   {
+    "t": "我会支持取消总排名，因为名次只反映相对位置，掌握情况和进步曲线更能指引下一步学习。",
+    "t_en": "I'd support ending total-score rankings, because rank shows only relative position while mastery and progress point to what to work on next.",
+    "tags": [
+     "COL:I",
+     "CUL:P"
+    ]
+   },
+   {
+    "t": "我会保留校内排名但只向本人和家长单独发送，不公开张贴，兼顾参照信息与心理压力。",
+    "t_en": "I'd keep rankings but send them privately to each student and family rather than posting them, balancing reference value and stress.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会提供掌握情况报告并附历年录取分数区间作参照，让家长既有具体诊断也有外部坐标。",
+    "t_en": "I'd provide mastery reports alongside historical admission score ranges, giving families both specific diagnosis and an external benchmark.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会反对取消排名，因为升学竞争客观存在，提前了解相对位置有助于家庭制定实际目标。",
+    "t_en": "I'd oppose removing rankings, because admission competition is real and knowing relative standing early helps families set realistic goals.",
+    "tags": [
+     "CUL:T",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1538,
+  "domain": "移民文化",
+  "domain_en": "Immigration & Culture",
+  "scene": "一个城市为新居民设立一站式服务窗口，统一办理居留、医保和子女入学咨询，但只提供主要几种语言的人工翻译。有人建议把预算用于更多语种，也有人建议先把高频语种办深、提高办理准确率。双方都希望服务可及，争点在于语种覆盖面与深度。",
+  "scene_en": "A city is opening a one-stop service desk for new residents covering residence, health insurance, and school enrollment advice, with human interpreters in only a few major languages. Some suggest spreading budget across more languages; others argue for deepening the high-demand languages first to improve accuracy. Both want accessible services, but disagree on breadth versus depth.",
+  "options": [
+   {
+    "t": "我会优先扩大语种覆盖，因为小语种使用者若完全听不懂，连基本咨询都无法完成，服务门槛最直接。",
+    "t_en": "I'd prioritize broader language coverage, because speakers of less common languages cannot complete even basic inquiries without understanding.",
+    "tags": [
+     "ECO:L",
+     "NAT:C"
+    ]
+   },
+   {
+    "t": "我会先把高频语种做准，配备专业术语译员和复核流程，再按需求数据逐步增加语种。",
+    "t_en": "I'd make high-demand languages accurate first with trained interpreters and review procedures, then add languages based on demand data.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会采用多语种标准表单与图示加重点窗口口译，用低成本方式覆盖更多语种，同时保留复杂事项的人工翻译。",
+    "t_en": "I'd use multilingual standard forms and visuals plus targeted interpretation, covering more languages at low cost while keeping human interpreters for complex cases.",
+    "tags": [
+     "GOV:L",
+     "NAT:C"
+    ]
+   },
+   {
+    "t": "我会要求窗口按月统计各语种咨询量与差错率，再据此调整预算，而不是凭印象分配。",
+    "t_en": "I'd require monthly logs of inquiries and error rates by language, then allocate budget from that evidence rather than impressions.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1539,
+  "domain": "监控隐私",
+  "domain_en": "Surveillance & Privacy",
+  "scene": "一家共享单车企业打算在车辆锁内加入定位模块，用于规范停放和找车，但也会记录骑行起止点。企业称只用于运营调度，用户团体担心行程数据组合后可推断居住与工作地址。双方都希望停放有序，争点在于数据留存与访问边界。",
+  "scene_en": "A bike-sharing company plans to add location modules to locks for parking enforcement and vehicle retrieval, which also records trip origins and destinations. The company says data is used only for operations; user groups worry combined trip data can reveal home and workplace addresses. Both want orderly parking, but disagree on retention and access boundaries.",
+  "options": [
+   {
+    "t": "我会支持完整定位，因为乱停放占用人行道，车辆调度也需要知道真实停放点，运营数据应被允许使用。",
+    "t_en": "I'd support full location tracking, because careless parking blocks sidewalks and dispatch needs real parking locations to rebalance vehicles.",
+    "tags": [
+     "TECH:K",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会要求行程起点和终点在订单完成后立即脱敏，只保留停车是否合规的判定结果。",
+    "t_en": "I'd require trip origins and destinations to be stripped right after each ride, keeping only a compliance flag for parking.",
+    "tags": [
+     "TECH:U",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会允许定位用于调度与违停判定，但设最短留存期、独立审计和禁止向第三方共享的约束。",
+    "t_en": "I'd allow location use for dispatch and parking checks, with a short retention period, independent audit, and a ban on third-party sharing.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会用电子围栏与用户上传停车照片替代持续轨迹记录，只在违规时调取必要位置。",
+    "t_en": "I'd use geofencing and user-submitted parking photos instead of continuous trajectory logging, accessing location only when a violation occurs.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1540,
+  "domain": "科技AI",
+  "domain_en": "Technology & AI",
+  "scene": "一家招聘平台推出简历筛选模型，可按岗位要求给候选人打分并排序。平台说能加快初筛，求职者担心训练数据中的历史偏好会延续，让某些背景的人长期被压低分数。双方都希望筛选更匹配，争点在于模型透明与纠偏责任。",
+  "scene_en": "A recruitment platform is launching a resume-screening model that scores and ranks candidates against job requirements. The platform says it speeds up initial screening; applicants worry historical preferences in training data could persist and keep certain backgrounds ranked lower. Both want better matching, but disagree on transparency and correction duties.",
+  "options": [
+   {
+    "t": "我会支持使用模型初筛，因为人工浏览大量简历同样带有主观偏差，统一打分至少可复核和校准。",
+    "t_en": "I'd support model-based initial screening, because manual review of large applicant pools also carries subjective bias while a uniform score can be audited and calibrated.",
+    "tags": [
+     "TECH:K",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会要求定期用盲测样本检验不同背景群体的得分分布，并公开纠偏结果，再决定是否继续使用。",
+    "t_en": "I'd require regular blind-sample checks of score distributions across backgrounds and publication of correction results before continued use.",
+    "tags": [
+     "TECH:U",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会把模型仅用于信息归类，不自动淘汰候选人，由招聘人员结合面试与履历作最终判断。",
+    "t_en": "I'd limit the model to organizing information, with no automatic rejection and final judgment made by recruiters using interviews and records.",
+    "tags": [
+     "TECH:U",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求向被拒候选人提供可申诉的评分说明，并允许人工重新审阅，避免算法结论不可追问。",
+    "t_en": "I'd require an appealable score explanation for rejected applicants and allow human re-review so algorithmic outcomes remain contestable.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1541,
+  "domain": "司法法治",
+  "domain_en": "Justice & Rule of Law",
+  "scene": "一起邻里噪音纠纷中，社区法庭尝试让双方共同拟定一份可执行的安静时段约定，并由调解员随访三个月，而非直接判处罚款。支持者认为约定更贴合实际作息，反对者担心缺少强制力会让它沦为一纸空文。双方都希望纠纷平息，争点在于协议与判决的约束方式。",
+  "scene_en": "In a neighborhood noise dispute, a community court is trying to have both sides draft an enforceable quiet-hours agreement with three months of mediator follow-up instead of imposing a fine. Supporters say an agreement fits actual schedules better; critics worry that without enforcement it becomes a piece of paper. Both want the dispute settled, but disagree on how to make it binding.",
+  "options": [
+   {
+    "t": "我会支持共同约定加随访，因为邻里关系要长期维持，双方自己认可的时段更容易被自觉遵守。",
+    "t_en": "I'd support a jointly drafted agreement with follow-up, because neighbors must keep living side by side and hours they accept themselves are more likely to be followed.",
+    "tags": [
+     "GOV:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会要求把约定写入可申请执行的调解书，违约时直接进入处罚程序，确保条款有实际后果。",
+    "t_en": "I'd require the agreement to be recorded as an enforceable mediation order, with penalties available on breach so terms carry real consequences.",
+    "tags": [
+     "GOV:A",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会先由社区测量分贝并保留记录，再据此谈约定，避免双方只凭感受争执。",
+    "t_en": "I'd have the community measure and log decibel levels before negotiating terms, so the discussion does not rest on impressions alone.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会反对以调解替代裁判，因为明确的责任认定能给其他住户清晰边界，避免同类纠纷反复出现。",
+    "t_en": "I'd oppose replacing a ruling with mediation, because a clear finding of responsibility sets a visible boundary for other residents and prevents repeat disputes.",
+    "tags": [
+     "GOV:A",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1542,
+  "domain": "宗教与信仰",
+  "domain_en": "Religion & Belief",
+  "scene": "一所公立学校在考试周为有宗教饮食要求的学生设置单独用餐区，并允许在课前静默时段自行阅读，不组织集体宗教活动。校方认为这照顾了学生实际需要，部分家长担心公共学校按信仰分桌会强化差异。双方都希望学生被平等对待，争点在于这些便利安排应如何呈现。",
+  "scene_en": "A public school is setting up a separate dining area for students with religious dietary requirements during exam week and allowing personal reading during a quiet pre-class period, without organizing group religious activity. The school says it meets practical needs; some parents worry separating tables by faith in a public school highlights differences. Both want students treated equally, but disagree on how accommodations are presented.",
+  "options": [
+   {
+    "t": "我会支持单独用餐安排，因为饮食禁忌关系到能否安心在校吃饭，具体照顾不等于宣扬信仰。",
+    "t_en": "I'd support separate dining arrangements, because dietary rules affect whether students can eat comfortably at school and practical accommodation is not promotion of a faith.",
+    "tags": [
+     "SEC:F",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会反对按信仰分桌，因为公共学校应让学生混合就餐，饮食需要可通过菜单标注解决。",
+    "t_en": "I'd oppose separate tables by faith, because a public school should have students eat together and dietary needs can be handled through menu labeling.",
+    "tags": [
+     "SEC:E",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会把特殊餐食统一标注过敏原与成分，由学生按需自取，不设独立区域，也不点名身份。",
+    "t_en": "I'd label ingredients and allergens on all meals so students choose as needed, without a separate zone or identifying anyone by faith.",
+    "tags": [
+     "SEC:E",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会允许静默阅读但由学生自行选择内容、不按宗教分组，餐食则与过敏和素食需求合并登记。",
+    "t_en": "I'd allow silent personal reading without faith-based grouping, and handle religious meals alongside allergy and vegetarian requests in one register.",
+    "tags": [
+     "SEC:E",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1543,
+  "domain": "住房城市",
+  "domain_en": "Housing & Urban",
+  "scene": "一座城市计划把闲置办公楼改造为租赁住房，但需放宽部分层高与采光标准才能满足户型需求。住建部门认为能快速补充中心区房源，周边居民担心改造后人口密度上升、停车和学校名额承压。双方都希望盘活存量，争点在于标准放宽与配套同步。",
+  "scene_en": "A city plans to convert vacant office buildings into rental housing, which requires relaxing some ceiling-height and daylight standards to make usable units. The housing authority says it can quickly add central-area homes; nearby residents worry higher density will strain parking and school places. Both want to reuse existing buildings, but disagree on relaxing standards alongside infrastructure.",
+  "options": [
+   {
+    "t": "我会支持放宽部分标准，因为空置楼宇闲置越久越难盘活，先增加住房供给比等待完美条件更实际。",
+    "t_en": "I'd support relaxing some standards, because the longer vacant buildings sit unused the harder they are to reuse, and adding housing sooner is more practical than waiting for ideal conditions.",
+    "tags": [
+     "ENV:G",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会要求先核算学位和停车承载，配套补齐后再批准改造，避免住房增加却挤压既有公共服务。",
+    "t_en": "I'd require an assessment of school and parking capacity, approving conversions only after supporting services are addressed.",
+    "tags": [
+     "COL:M",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会按楼栋逐项评估采光与通风，只放宽非安全类指标，并同步规定每栋的户数上限。",
+    "t_en": "I'd assess daylight and ventilation building by building, relaxing only non-safety metrics while setting a cap on units per building.",
+    "tags": [
+     "GOV:A",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会反对放宽标准，因为居住的最低采光和空间条件关系到长期健康，不能为赶进度降低底线。",
+    "t_en": "I'd oppose relaxing standards, because minimum daylight and space affect long-term health and should not be lowered to speed up conversion.",
+    "tags": [
+     "ENV:S",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1544,
+  "domain": "农业食品",
+  "domain_en": "Agriculture & Food",
+  "scene": "一个地区计划对农田施用有机肥设定补贴，并限制部分合成氮肥用量，以降低水体硝酸盐污染。农户担心肥效不稳定、短期产量波动，环保部门认为土壤与水质改善会在数年后显现。双方都希望土地持续产出，争点在于补贴力度与过渡节奏。",
+  "scene_en": "A region plans to subsidize organic fertilizer while limiting some synthetic nitrogen use to reduce nitrate pollution in waterways. Farmers worry about less predictable yields and short-term output swings; the environmental agency says soil and water improvements appear after several years. Both want land to stay productive, but disagree on subsidy levels and transition pace.",
+  "options": [
+   {
+    "t": "我会支持提高有机肥补贴并分三年递减氮肥上限，给农户试错和土壤适应的时间。",
+    "t_en": "I'd support higher organic-fertilizer subsidies alongside a three-year phased cap on nitrogen, giving farmers time to test and soil to adjust.",
+    "tags": [
+     "ENV:S",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会只设自愿示范田和免费检测，不强制减量，让农户根据实测肥效自行决定。",
+    "t_en": "I'd rely on voluntary demonstration plots and free soil testing rather than mandatory cuts, letting farmers decide from measured results.",
+    "tags": [
+     "GOV:L",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会把补贴与水质监测挂钩，按田块实际减排效果发放，避免只领补贴不改变做法。",
+    "t_en": "I'd tie subsidies to water-quality monitoring and pay according to measured reductions per plot, so support reflects actual practice change.",
+    "tags": [
+     "ENV:S",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会反对强制限肥，因为产量波动会直接影响农户收入，在替代肥效未稳定前应先扩大试验。",
+    "t_en": "I'd oppose mandatory fertilizer limits, because yield swings directly affect farm income and trials should come first while alternatives remain unproven.",
+    "tags": [
+     "ENV:G",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1545,
+  "domain": "媒体信息",
+  "domain_en": "Media & Information",
+  "scene": "一家公共广播机构计划在晚间时段增加一档由听众投稿参与的事实核查节目，核查人员会公开数据来源和结论，但不对投稿人作身份背书。编辑认为能扩大公众参与，记者担心未经核实的线索会占用调查资源甚至被误读为定论。双方都希望信息可靠，争点在于开放投稿的边界。",
+  "scene_en": "A public broadcaster plans an evening fact-checking segment with listener submissions, where verifiers publish sources and conclusions without endorsing contributors. Editors say it broadens public participation; journalists worry unverified leads consume investigative resources or get read as settled conclusions. Both want reliable information, but disagree on the boundary of open submissions.",
+  "options": [
+   {
+    "t": "我会支持开放投稿，因为把核查过程和来源摊开，能让公众看到判断依据，也扩大可核查的议题范围。",
+    "t_en": "I'd support open submissions, because publishing sources and reasoning lets the public see how conclusions are reached and widens the range of checkable claims.",
+    "tags": [
+     "GOV:L",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会要求先由编辑筛选再进入核查，并在节目中明确区分「待核查线索」与「核查结论」。",
+    "t_en": "I'd require editorial screening before a lead enters verification and clearly distinguish 'unverified leads' from 'verified conclusions' on air.",
+    "tags": [
+     "GOV:A",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会反对听众投稿核查，因为专业核查需要固定流程，开放征集容易把争议变成立场表演。",
+    "t_en": "I'd oppose listener-submitted fact-checks, because professional verification needs a steady process and open calls can turn disputes into performance.",
+    "tags": [
+     "GOV:A",
+     "CUL:T"
+    ]
+   },
+   {
+    "t": "我会把投稿限定为提出核查请求，不预设立场，由独立核查组按公开标准决定是否立项并公布理由。",
+    "t_en": "I'd limit submissions to requests for checks without preset conclusions, with an independent team deciding under published criteria and explaining its choices.",
+    "tags": [
+     "GOV:L",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1546,
+  "domain": "医疗健康",
+  "domain_en": "Healthcare",
+  "scene": "一家医院计划把部分常规化验结果通过手机应用直接推送给患者，不再统一安排复诊取单。院方说能减少往返和等待，部分医生担心患者自行看到异常数值后焦虑，缺乏及时解释。双方都希望诊疗高效，争点在于结果送达与解读的衔接。",
+  "scene_en": "A hospital plans to push routine lab results directly to a phone app instead of requiring a follow-up visit to collect printed reports. The hospital says it cuts trips and waiting; some doctors worry patients seeing abnormal values without context will become anxious. Both want efficient care, but disagree on how delivery connects to interpretation.",
+  "options": [
+   {
+    "t": "我会支持直接推送，因为患者尽早拿到自己的检查数据，有助于及时咨询和复诊，减少无谓往返。",
+    "t_en": "I'd support direct delivery, because patients getting their own results sooner helps them seek advice and follow-up while cutting needless trips.",
+    "tags": [
+     "TECH:U",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会对明显异常的结果设置医生先审阅再推送，并附简短说明与预约咨询入口。",
+    "t_en": "I'd have clinicians review clearly abnormal results before release, adding a short note and a link to book a consultation.",
+    "tags": [
+     "COL:M",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会同时保留纸质取单和电话咨询，让不习惯手机或需要当面解释的患者不被新流程排除。",
+    "t_en": "I'd keep printed reports and phone consultation as options so patients uncomfortable with apps or needing face-to-face explanation are not excluded.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会要求应用只显示原始数值和参考区间，不作自动诊断提示，把解读统一交给医生。",
+    "t_en": "I'd have the app show only raw values and reference ranges with no automated diagnosis, leaving interpretation to clinicians.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1547,
+  "domain": "性别平权",
+  "domain_en": "Gender Equality",
+  "scene": "一家企业为哺乳期员工设置弹性下班和独立休息室，但车位数量有限，无法为每位员工提供专属安排。管理层提出按申请先后分配，员工代表建议优先照顾通勤距离远或岗位无法调整的人。双方都希望支持到位，争点在于有限资源的排序。",
+  "scene_en": "A company offers flexible departure times and a private rest room for breastfeeding employees, but limited space prevents guaranteed individual arrangements. Management proposes first-come-first-served allocation; employee representatives suggest prioritizing those with long commutes or roles that cannot be adjusted. Both want the support to work, but disagree on how to prioritize limited resources.",
+  "options": [
+   {
+    "t": "我会按申请先后分配，因为规则公开统一、易核查，避免每次都由管理者主观判断谁更需要。",
+    "t_en": "I'd allocate by application order, because a published uniform rule is verifiable and avoids managers subjectively deciding who needs it more each time.",
+    "tags": [
+     "GOV:A",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会优先照顾通勤距离远且岗位无法调整的员工，把有限名额给替代方案最少的人。",
+    "t_en": "I'd prioritize employees with long commutes and fixed roles, directing limited places to those with the fewest alternatives.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会把弹性下班设为默认权利，独立休息室按时段预约，用错峰使用缓解名额不足。",
+    "t_en": "I'd make flexible departure a default option and book the private room by time slot, easing scarcity through staggered use.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求公开申请人数、使用情况与满意度，再由员工代表和管理层共同调整名额规则。",
+    "t_en": "I'd publish application counts, usage, and satisfaction, then let employee representatives and management revise the allocation rule together.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1548,
+  "domain": "治安刑罚",
+  "domain_en": "Policing & Punishment",
+  "scene": "一座城市试点在轻微交通违法中用人身安全警示教育替代部分罚款，违法者可选择参加课程或按原标准缴纳罚款。交警认为教育能减少再犯，部分市民担心这会让经济条件较好的人更容易「花钱免学」。双方都希望道路更安全，争点在于替代机制是否公平。",
+  "scene_en": "A city is piloting safety education in place of part of the fine for minor traffic violations, letting offenders choose between a course and paying the standard fine. Traffic police say education reduces repeat offenses; some residents worry it lets better-off individuals simply pay to skip the course. Both want safer roads, but disagree on whether the alternative is fair.",
+  "options": [
+   {
+    "t": "我会支持二选一，因为让违法者自主选择更能接受的方式，有利于真正理解规则，而不是只把罚款当成本。",
+    "t_en": "I'd support the choice, because letting offenders pick a route they accept helps them understand the rule rather than treating a fine as just a price.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会要求教育课程与原罚款并行，不能用缴费替代学习，避免经济能力决定责任轻重。",
+    "t_en": "I'd require the course in addition to the fine, with no option to pay instead of attending, so financial means do not alter the obligation.",
+    "tags": [
+     "GOV:A",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会按违法类型限定替代范围，涉及安全隐患的必须学习，纯程序性违规才可选缴费。",
+    "t_en": "I'd limit substitution by offense type: safety-related violations require the course, while purely procedural ones may be settled by payment.",
+    "tags": [
+     "GOV:A",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会公开参加课程与缴费人群的再犯率，再依据数据决定是否保留或调整二选一机制。",
+    "t_en": "I'd publish repeat-offense rates for the course and payment groups, then decide whether to keep or adjust the choice based on results.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1549,
+  "domain": "外交国际",
+  "domain_en": "Foreign Affairs & International",
+  "scene": "两个国家就跨境快递包裹的通关检验达成新安排：低值包裹可走简化申报，高风险品类仍逐件查验。物流业希望扩大简化范围，海关担心某些违禁品借低值渠道流入。双方都希望贸易便利与边境安全兼顾，争点在于风险分级的可信度。",
+  "scene_en": "Two countries agreed on a new customs arrangement for cross-border parcels: low-value shipments use simplified declarations while high-risk categories remain subject to item-by-item inspection. Logistics firms want broader simplification; customs agencies worry prohibited goods could slip through low-value channels. Both want easier trade and secure borders, but disagree on how reliable risk tiering is.",
+  "options": [
+   {
+    "t": "我会支持扩大简化申报，因为低值包裹逐件查验的行政成本常高于税款，便利普通用户更重要。",
+    "t_en": "I'd support broader simplified declarations, because inspecting every low-value parcel often costs more than the duty and convenience for ordinary users matters more.",
+    "tags": [
+     "NAT:C",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会要求先公开风险分级模型和抽检误差，再按实测结果逐步扩大简化范围，不一次放开。",
+    "t_en": "I'd require publication of the risk-tiering model and inspection error rates, expanding simplification gradually based on measured results.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会保留低值简化但设年度抽检配额与追责条款，发现违规即上调该品类的风险等级。",
+    "t_en": "I'd keep simplified low-value entry with annual random inspection quotas and liability rules, raising a category's risk tier once violations appear.",
+    "tags": [
+     "NAT:C",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会反对简化申报，因为跨境违禁品一旦流入，事后追查成本远高于通关环节多花的时间。",
+    "t_en": "I'd oppose simplified declarations, because tracing prohibited goods after entry costs far more than the time saved at the border.",
+    "tags": [
+     "NAT:N",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1550,
+  "domain": "社会保障",
+  "domain_en": "Social Security",
+  "scene": "一个地区把最低生活保障的资格复核周期从一年缩短为半年，并引入跨部门收入数据比对。民政部门说能更快反映家庭收入变化，申领者担心频繁复核带来材料负担，也可能因临时波动被误停。双方都希望救助准确，争点在于复核频率与容错。",
+  "scene_en": "A region is shortening eligibility review for minimum living allowances from annual to semiannual, adding cross-agency income data checks. Civil affairs officials say it reflects household changes faster; claimants worry frequent reviews add paperwork and temporary income swings could cause wrongful suspension. Both want accurate support, but disagree on review frequency and tolerance for error.",
+  "options": [
+   {
+    "t": "我会支持半年复核，因为家庭就业和收入变化可能很快，及时更新能让救助真正跟上实际情况。",
+    "t_en": "I'd support semiannual review, because employment and income can change quickly and updating eligibility keeps support aligned with real circumstances.",
+    "tags": [
+     "GOV:A",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会保留一年复核，只在主动申报或数据出现明显异常时启动临时核查，避免频繁打扰困难家庭。",
+    "t_en": "I'd keep annual review, triggering ad hoc checks only on reported changes or clear data anomalies so households are not repeatedly burdened.",
+    "tags": [
+     "GOV:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会采用数据自动比对加一次人工确认，复核期间不先停发，确认变化后再调整金额。",
+    "t_en": "I'd combine automatic data checks with one human confirmation, maintaining payments during review and adjusting only after verification.",
+    "tags": [
+     "TECH:U",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会要求公开误停率和补发时长，并设快速恢复通道，让复核频率不以牺牲基本生活为代价。",
+    "t_en": "I'd require publication of wrongful-suspension rates and back-payment times, plus a fast reinstatement channel so reviews do not jeopardize basic living.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1551,
+  "domain": "动物伦理",
+  "domain_en": "Animal Ethics",
+  "scene": "一座城市计划限制在住宅区开设宠物美容与寄养店，理由是噪音和异味投诉集中；行业协会认为规范经营比一刀切限制更可行，建议设定营业时段与隔音标准。双方都希望邻里安宁，争点在于准入限制还是过程监管。",
+  "scene_en": "A city plans to restrict pet grooming and boarding shops in residential areas, citing concentrated noise and odor complaints. The industry association argues that regulated operation is more workable than blanket limits and proposes operating hours and soundproofing standards. Both want neighborhood peace, but disagree on entry restrictions versus process regulation.",
+  "options": [
+   {
+    "t": "我会支持住宅区限制准入，因为宠物寄养的噪音和气味难以完全靠店家自觉消除，居民休息应优先保障。",
+    "t_en": "I'd support limiting entry in residential areas, because boarding noise and odors are hard to eliminate through goodwill alone and residents' rest deserves priority.",
+    "tags": [
+     "COL:M",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会反对准入限制，改用营业时段、隔音和排泄物处理标准执法，让合规店铺有生存空间。",
+    "t_en": "I'd oppose entry limits and instead enforce hours, soundproofing, and waste-handling standards so compliant shops can operate.",
+    "tags": [
+     "ECO:R",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会按楼宇类型分层：纯住宅楼禁止寄养，临街商住楼允许美容但须满足隔音与投诉响应要求。",
+    "t_en": "I'd differentiate by building type: no boarding in purely residential blocks, grooming allowed in street-facing mixed-use buildings subject to soundproofing and complaint response.",
+    "tags": [
+     "GOV:A",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会要求先公开近三年投诉分布并试点标准整改，再评估是否需要限制新店开设。",
+    "t_en": "I'd require publishing three years of complaint data and a pilot of standards-based fixes before deciding whether to restrict new shops.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "说实话这几个说法都不代表我，这题我宁愿跳过。",
+    "t_en": "Honestly, none of these speaks for me on this one — I'd rather just skip it.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1552,
+  "domain": "数字平台",
+  "domain_en": "Digital Platforms",
+  "scene": "一款地图应用计划根据用户实时位置推送附近商家优惠，但位置只在本地设备匹配、不上传服务器。用户欢迎更相关的推荐，隐私研究者担心即便不上传，应用权限和屏幕信息仍可能被其他方式读取。双方都希望服务精准，争点在于端侧处理的信任边界。",
+  "scene_en": "A map app plans to push nearby offers based on real-time location, with matching done on the device and no upload to servers. Users welcome more relevant suggestions; privacy researchers warn that even without upload, app permissions and screen content could still be read by other means. Both want relevant service, but disagree on the trust boundary of on-device processing.",
+  "options": [
+   {
+    "t": "我会支持端侧匹配，因为位置不离开设备就大幅降低了数据汇集风险，推荐精准度也能保留。",
+    "t_en": "I'd support on-device matching, because keeping location off servers sharply reduces aggregation risk while preserving relevant suggestions.",
+    "tags": [
+     "TECH:U",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会要求公开第三方SDK权限清单并接受独立审计，否则端侧处理的承诺难以核验。",
+    "t_en": "I'd require a published list of third-party SDK permissions and independent audits, since an on-device claim is hard to verify otherwise.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会反对基于实时位置的推送，改为用户主动搜索或订阅固定区域，从源头减少持续定位。",
+    "t_en": "I'd oppose real-time location pushes and shift to active searches or subscriptions to fixed areas, removing continuous location use at the source.",
+    "tags": [
+     "TECH:U",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会允许端侧推荐但提供一次性授权和明显关闭入口，并默认不读取其他应用信息。",
+    "t_en": "I'd allow on-device recommendations with one-time permission and a clearly visible off switch, defaulting to no access to other apps' data.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "这事我没啥代入感，哪种结果我都能接受。",
+    "t_en": "I don't feel personally involved in this issue; any of these outcomes would be fine with me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1553,
+  "domain": "家庭婚姻",
+  "domain_en": "Family & Marriage",
+  "scene": "一对伴侣在共同购房时讨论产权登记方式：按出资比例登记，能反映各自投入；按共同共有登记，则在法律和心理上更强调两人一体。双方都希望安排稳妥，争点在于精确计量与共同身份如何平衡。",
+  "scene_en": "A couple buying a home together is discussing how to register ownership: recording shares by contribution reflects each person's input, while joint ownership emphasizes shared identity legally and emotionally. Both want a secure arrangement, but disagree on balancing precise accounting with a shared status.",
+  "options": [
+   {
+    "t": "我会按出资比例登记，因为把各自投入写明清楚，未来若发生变动也更容易核算，减少争议。",
+    "t_en": "I'd register shares by contribution, because writing down each input clearly makes future calculations easier and reduces disputes.",
+    "tags": [
+     "COL:I",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会选择共同共有，因为婚姻中的共同经营很难按金额逐笔折算，产权形式也承载相互承诺。",
+    "t_en": "I'd choose joint ownership, because shared effort in a marriage is hard to price item by item and the form of title also carries mutual commitment.",
+    "tags": [
+     "COL:M",
+     "CUL:T"
+    ]
+   },
+   {
+    "t": "我会按首付与贷款偿还分别记录，产权共同共有，另附一份不对外公开的出资备忘。",
+    "t_en": "I'd record down payments and loan repayments separately while holding title jointly, with a private contribution memo between the two.",
+    "tags": [
+     "GOV:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会先请独立法律咨询说明两种登记在债务和继承上的差别，再按共同理解决定，不急于当场定案。",
+    "t_en": "I'd first get independent legal advice on debt and inheritance differences under each form, then decide together rather than settling on the spot.",
+    "tags": [
+     "COL:I",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "这题我站不了边，了解得不够，判断不了。",
+    "t_en": "I can't really take a side here — I don't know enough about this to judge.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1554,
+  "domain": "老龄化养老",
+  "domain_en": "Aging & Elderly Care",
+  "scene": "一家社区食堂为高龄老人提供低价助餐，但预算只覆盖每日一餐。管理者建议统一提供午餐，志愿组织建议按老人营养评估分配餐次和菜单。双方都希望补助用得有效，争点在于统一发放还是按需求差异化。",
+  "scene_en": "A community canteen offers subsidized meals for older residents, but the budget covers only one meal per day. Managers propose a standardized lunch; volunteer groups suggest allocating meal frequency and menus by nutritional assessment. Both want the subsidy used well, but disagree on uniform provision versus needs-based differentiation.",
+  "options": [
+   {
+    "t": "我会支持统一午餐，因为标准清晰、发放简便，能让所有高龄老人稳定获得一顿热饭，减少排队争议。",
+    "t_en": "I'd support a uniform lunch, because a clear standard is simple to administer and gives every older resident a reliable hot meal with fewer disputes.",
+    "tags": [
+     "GOV:A",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会按营养评估分配餐次，把有限预算优先给独居、咀嚼或慢性病负担更重的老人。",
+    "t_en": "I'd allocate meals by nutritional assessment, directing limited funds first to residents living alone or with chewing and chronic-condition burdens.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会统一提供基础午餐，同时对评估需要加餐者开放低成本加购或配送，兼顾公平与弹性。",
+    "t_en": "I'd provide a basic lunch for everyone while offering low-cost add-ons or delivery for those assessed as needing more, balancing fairness and flexibility.",
+    "tags": [
+     "ECO:L",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会公开预算、单餐成本和覆盖人数，让居民参与讨论下一年度的餐次标准，而不是由单一方决定。",
+    "t_en": "I'd publish the budget, per-meal cost, and coverage so residents can join the discussion on next year's meal standard.",
+    "tags": [
+     "GOV:L",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我觉得这题是个伪选择，真到那一步我会用别的方式处理。",
+    "t_en": "This feels like a false choice to me; if it actually came up, I'd handle it some other way entirely.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1555,
+  "domain": "消费债务",
+  "domain_en": "Consumption & Debt",
+  "scene": "一家电信运营商把默认套餐改为自动续约合约，用户若未在水到期前主动取消，将自动延长十二个月并收取违约金。公司称能锁定优惠价，消费者组织认为默认续约利用了用户的疏忽。双方都希望价格与服务稳定，争点在于默认选项的设置。",
+  "scene_en": "A telecom operator is switching default plans to auto-renewing contracts: unless users actively cancel before the term ends, the contract extends another twelve months with an early-exit fee. The company says it locks in discounted pricing; consumer groups say auto-renewal exploits inattention. Both want stable prices and service, but disagree on the default setting.",
+  "options": [
+   {
+    "t": "我会支持默认自动续约，因为锁定的价格让运营商敢投入网络，用户也省去反复办理的麻烦。",
+    "t_en": "I'd support default auto-renewal, because locked-in pricing lets the operator invest in the network and saves users from repeated paperwork.",
+    "tags": [
+     "ECO:R",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会要求改为默认到期不续约，由用户主动确认再延长，并取消不合理的违约金。",
+    "t_en": "I'd require contracts to end by default unless the user actively confirms renewal, and remove disproportionate exit fees.",
+    "tags": [
+     "COL:I",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会保留自动续约但强制到期前三十天醒目提醒，并允许无违约金宽松退订窗口。",
+    "t_en": "I'd allow auto-renewal with a prominent reminder 30 days before expiry and a penalty-free cancellation window.",
+    "tags": [
+     "GOV:A",
+     "TECH:U"
+    ]
+   },
+   {
+    "t": "我会要求续约条款与原签约页同等醒目展示，把原价、优惠期和违约成本并列，让用户自己权衡。",
+    "t_en": "I'd require renewal terms to be shown as prominently as the original signup, listing base price, discount period, and exit cost side by side.",
+    "tags": [
+     "TECH:U",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我确实无所谓，这事对生活影响不大。",
+    "t_en": "I'm genuinely indifferent — this barely affects my life either way.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1556,
+  "domain": "能源基建",
+  "domain_en": "Energy & Infrastructure",
+  "scene": "一个工业园区计划建设分布式屋顶光伏和储能，白天供电、夜间削峰，但初期投资需由园区企业共同出资。大企业认为回报稳定愿意参与，小企业担心资金占用和设备维护责任。双方都希望降低用电成本，争点在于投资分摊与收益归属。",
+  "scene_en": "An industrial park plans rooftop solar plus storage to supply daytime power and shave evening peaks, requiring joint upfront investment from tenant firms. Large companies see stable returns and are willing to join; small firms worry about tied-up capital and maintenance liability. Both want lower electricity costs, but disagree on cost sharing and returns.",
+  "options": [
+   {
+    "t": "我会按用电量比例出资并分配收益，因为用得多的企业获得更多节电收益，分摊逻辑最直观。",
+    "t_en": "I'd allocate investment and returns in proportion to electricity use, since heavier users capture more savings and the logic is straightforward.",
+    "tags": [
+     "ECO:R",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会由园区统一投资，企业按约定电价购电，不要求小企业承担设备和运维风险。",
+    "t_en": "I'd have the park fund the build and sell power at an agreed tariff, sparing small firms from equipment and maintenance risk.",
+    "tags": [
+     "COL:M",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会设立共同投资平台，允许企业自愿认购份额，并规定设备维护和保险由平台统一承担。",
+    "t_en": "I'd set up a shared investment vehicle where firms subscribe voluntarily, with maintenance and insurance handled centrally by the vehicle.",
+    "tags": [
+     "ECO:R",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会优先由外部能源服务公司投资，园区只提供屋顶和协调，企业按实际用电节省分成。",
+    "t_en": "I'd have an external energy-service company finance the build, with the park supplying roofs and coordination and firms sharing measured savings.",
+    "tags": [
+     "ECO:R",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1557,
+  "domain": "气候灾害",
+  "domain_en": "Climate & Disasters",
+  "scene": "一个山区县在经历滑坡后考虑为高危坡脚住户提供加固补助或易地安置。部分家庭希望留在原址并加固房屋，因为土地和生计都在附近；另一部分家庭希望搬至镇上，方便就医和上学。双方都希望远离风险，争点在于安全与生计的结合方式。",
+  "scene_en": "After a landslide, a mountain county is considering either home-strengthening subsidies or relocation for households at the foot of high-risk slopes. Some families want to stay and reinforce their homes because land and livelihoods are nearby; others want to move to town for access to healthcare and schools. Both want to leave danger behind, but disagree on how safety and livelihoods combine.",
+  "options": [
+   {
+    "t": "我会支持易地安置为主，因为高危坡体在极端降雨下仍有不确定性，搬离是最稳妥的风险削减。",
+    "t_en": "I'd prioritize relocation, because unstable slopes remain uncertain under extreme rainfall and moving is the surest way to cut risk.",
+    "tags": [
+     "ENV:S",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会支持原址加固加监测预警，因为保住土地与生计能避免家庭在搬迁后失去收入来源。",
+    "t_en": "I'd support in-place reinforcement with monitoring and warnings, because keeping land and livelihoods avoids losing income after moving.",
+    "tags": [
+     "ENV:G",
+     "CUL:T"
+    ]
+   },
+   {
+    "t": "我会让每户在加固与搬迁补助中二选一，并公开地质评估和两类方案的全周期成本。",
+    "t_en": "I'd let each household choose between reinforcement and relocation subsidies after publishing geological assessments and full lifecycle costs.",
+    "tags": [
+     "GOV:L",
+     "COL:I"
+    ]
+   },
+   {
+    "t": "我会先对坡体做工程治理并设避险临时安置点，再按治理后的风险等级决定是否强制搬迁。",
+    "t_en": "I'd first stabilize the slope and set up temporary shelters, then decide whether relocation is mandatory based on post-treatment risk levels.",
+    "tags": [
+     "ENV:S",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1558,
+  "domain": "少数群体",
+  "domain_en": "Minority Groups",
+  "scene": "一家公共服务机构计划在服务大厅增设安静等候区，供感官敏感人士使用，同时保留普通等候区。部分访客认为这是必要的无障碍支持，另一些人担心特殊区域会造成隔离感、减少不同群体接触。双方都希望大厅好用，争点在于专门空间与融合安排。",
+  "scene_en": "A public service hall plans a quiet waiting area for people with sensory sensitivities alongside the standard waiting area. Some visitors see it as necessary accessibility support; others worry a separate space could feel isolating and reduce contact between groups. Both want the hall to work well, but disagree on dedicated space versus integration.",
+  "options": [
+   {
+    "t": "我会支持增设安静区，因为嘈杂灯光和人流对部分人士构成实际障碍，提供选择比强制适应更包容。",
+    "t_en": "I'd support adding a quiet area, because noise, lighting, and crowds are real barriers for some people and offering a choice is more inclusive than forcing adaptation.",
+    "tags": [
+     "COL:M",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会反对单独分区，改为整体降低大厅音量、提供耳塞和柔和照明，让所有人共享同一空间。",
+    "t_en": "I'd oppose a separate zone and instead lower overall noise, offer earplugs, and soften lighting so everyone shares one space.",
+    "tags": [
+     "COL:M",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会把安静区设为开放可选、不设身份门槛，任何需要安静的人都可进入，避免形成标签。",
+    "t_en": "I'd make the quiet area open and optional with no eligibility check, so anyone needing calm can use it without being labeled.",
+    "tags": [
+     "COL:I",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "我会先请不同访客群体参与大厅动线和照明测试，再按实测反馈决定分区范围与标识方式。",
+    "t_en": "I'd invite visitor groups to test layout and lighting first, then decide zone size and signage from measured feedback.",
+    "tags": [
+     "TECH:U",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1559,
+  "domain": "艺术文化",
+  "domain_en": "Art & Culture",
+  "scene": "一座城市计划把旧厂房改造成艺术家工作室，租金低于市场价，但要求创作者每年向公众开放两次。艺术家认为低价空间需要有公共回报，管理机构担心开放日频次影响创作与安全管理。双方都希望旧厂房活化，争点在于公共开放的义务强度。",
+  "scene_en": "A city plans to convert old factory buildings into artist studios at below-market rent, requiring creators to open to the public twice a year. Artists accept a public return for affordable space; the managing body worries open days disrupt work and complicate safety management. Both want the old buildings revived, but disagree on how strong the public-access obligation should be.",
+  "options": [
+   {
+    "t": "我会支持每年开放两次，因为公共财政或低价空间换来的应是公众可进入的机会，而不只是外观改造。",
+    "t_en": "I'd support two open days a year, because public support or below-market space should yield real public access rather than only a facade upgrade.",
+    "tags": [
+     "COL:M",
+     "CUL:P"
+    ]
+   },
+   {
+    "t": "我会要求开放次数由创作者按项目自定，管理方只负责安全与预约，避免把创作空间变成展演场地。",
+    "t_en": "I'd let creators set open days by project while management handles safety and booking, so studios do not turn into performance venues.",
+    "tags": [
+     "GOV:L",
+     "CUL:P"
+    ]
+   },
+   {
+    "t": "我会把开放日与工作室使用面积挂钩，大面积单元承担更多开放频次，小单元按自愿参与。",
+    "t_en": "I'd tie open-day frequency to studio size, with larger units taking on more public days and smaller ones participating voluntarily.",
+    "tags": [
+     "ECO:L",
+     "GOV:A"
+    ]
+   },
+   {
+    "t": "我会先试行一年开放一次加线上作品介绍，再根据访客量和安全记录决定是否增加频次。",
+    "t_en": "I'd try one open day a year plus online introductions first, then decide on frequency from visitor numbers and safety records.",
+    "tags": [
+     "TECH:U",
+     "GOV:L"
+    ]
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold.",
+    "tags": []
+   }
+  ]
+ },
+ {
+  "id": 1560,
+  "domain": "体育竞技",
+  "domain_en": "Sports & Competition",
+  "scene": "一项社区赛事考虑把报名费改为按收入分档，低收入选手减免，同时设置名额上限以保证场地质量。组织者认为能扩大参与，部分付费选手担心分档核查增加流程、也可能引起对申报真实性的争议。双方都希望赛事公平运行，争点在于普惠与执行成本。",
+  "scene_en": "A community sports event is considering income-tiered entry fees with waivers for lower-income participants, while keeping a cap on entries to protect venue quality. Organizers say it broadens participation; some paying entrants worry income checks add paperwork and invite disputes over truthful disclosure. Both want a fair event, but disagree on inclusion versus administrative cost.",
+  "options": [
+   {
+    "t": "我会支持按收入分档减免，因为场地和赛事属于公共资源，费用不应把经济条件作为参与门槛。",
+    "t_en": "I'd support income-tiered waivers, because venues and events are shared resources and cost should not become a barrier based on income.",
+    "tags": [
+     "ECO:L",
+     "COL:M"
+    ]
+   },
+   {
+    "t": "我会保留统一报名费，另设少量由赞助覆盖的公益名额，避免逐人核查收入带来的争议。",
+    "t_en": "I'd keep a single entry fee with a small number of sponsored free places, avoiding per-person income checks and the disputes they invite.",
+    "tags": [
+     "GOV:L",
+     "ECO:R"
+    ]
+   },
+   {
+    "t": "我会采用自愿申报加抽查核验，减免名单仅由财务核对后使用，不向其他选手公开身份。",
+    "t_en": "I'd use self-declaration with spot checks, with waiver lists verified by finance only and not disclosed to other entrants.",
+    "tags": [
+     "TECH:U",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我会把减免名额与公开报名同步抽签，不核查收入，用随机方式降低门槛并控制执行成本。",
+    "t_en": "I'd allocate waiver places by lottery during open registration without income checks, lowering barriers while keeping administration simple.",
+    "tags": [
+     "GOV:L",
+     "ECO:L"
+    ]
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next.",
+    "tags": []
+   }
+  ]
  }
 ]
