@@ -41,6 +41,7 @@ git worktree add "$WT" origin/gh-pages >/dev/null
 echo "[4/6] 覆盖产物并暂存"
 cp deploy/index.html "$WT/index.html"
 cp question_bank.json "$WT/question_bank.json"
+cp changelog.json "$WT/changelog.json"
 cd "$WT"
 git checkout -B deploy-auto >/dev/null 2>&1
 git add -A
