@@ -1,0 +1,279 @@
+[
+ {
+  "id": 709,
+  "scene": "L'école a introduit une IA pour corriger les compositions : les enseignants affirment qu'elle attribue en quelques secondes une note et des suggestions de reformulation, tandis que les élèves répondent que « la machine ne comprend pas ce que je dis vraiment ». Lors de la réunion des parents, deux positions s'opposent : faut-il confier à un algorithme la notation des textes des enfants ? En tant que parent, quelle position prenez-vous ? Entre la note attribuée par la machine et la sincérité de l'enfant, de quel côté vous rangez-vous ? Cette prise de position ne risque-t-elle pas de nuire à l'enfant ?",
+  "opts": [
+   "J'y suis favorable : la correction par IA est efficace et le retour est immédiat, ce qui libère les enseignants pour des tâches pédagogiques plus complexes ; confier les tâches répétitives aux machines constitue en soi un progrès.",
+   "Je m'y oppose : un texte porte des émotions et une réflexion singulière, la notation par machine appauvrirait les critères académiques, le droit des enfants à s'exprimer ne devrait pas être remis à un algorithme, et derrière une note il devrait y avoir la chaleur d'une personne qui regarde l'élève.",
+   "Je l'admets comme outil d'aide, mais la note finale doit être fixée par l'enseignant : l'IA ne fournit qu'une référence, et les conditions d'utilisation doivent être définies collectivement par la classe, afin que la machine ne devienne pas silencieusement la maîtresse de la correction.",
+   "Je laisse mon enfant se familiariser avec l'outil : il travaillera de toute façon avec l'IA plus tard, et s'y adapter tôt est plus utile que d'y résister ; le refus des nouveautés finira par le désavantager dans la vie professionnelle.",
+   "Je m'abstiendrais si c'était possible : la formulation de cette question semble vouloir me faire exprimer un avis que je n'ai pas."
+  ]
+ },
+ {
+  "id": 710,
+  "scene": "La ville a ouvert un guichet de « déclaration des algorithmes », exigeant des plateformes de livraison de repas, de course en taxi et autres qu'elles rendent publique leur logique d'attribution des commandes afin de prévenir les prix différenciés fondés sur les données personnelles. Certaines entreprises se plaignent d'une atteinte à leurs secrets d'affaires. En tant qu'utilisateur quotidien de ces plateformes qui s'estime calculé par elles, soutenez-vous une publication obligatoire ? Entre le secret des plateformes et votre portefeuille, de quel côté vous placez-vous ? Votre vie privée, finalement, est-elle encore protégeable ?",
+  "opts": [
+   "Je suis pour : les algorithmes influencent les prix et les opportunités de millions de personnes, le public a le droit de connaître les règles, la transparence vaut mieux que l'arbitraire d'une boîte noire, et le secret ne peut servir de bouclier aux plateformes pour exploiter leurs clients.",
+   "Je suis contre : le modèle d'attribution des commandes est un actif essentiel de l'entreprise, en imposer la publication reviendrait à chasser l'innovation, la régulation pourrait se limiter à des contrôles par sondage plutôt qu'à une transparence totale, et livrer la recette aux concurrents serait trop coûteux.",
+   "Je penche pour un compromis : ne rendre publics que les règles contraignantes interdisant les prix différenciés et les voies de réclamation, et laisser les détails techniques au contrôle confidentiel des autorités, afin de rendre des comptes aux utilisateurs tout en protégeant la viabilité des entreprises.",
+   "Peu m'importe qu'elles publient ou non : je continue de profiter des bons de réduction offerts par la plateforme, le caractère opaque des règles n'a pas d'incidence sur mes économies quotidiennes, et si les prix deviennent trop élevés, je change simplement de prestataire.",
+   "Je n'ai pas de position arrêtée sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 822,
+  "scene": "Une entreprise de taille moyenne utilise un modèle de notation pour traiter les entretiens vidéo de courte durée enregistrés par les candidats et établit un classement avant que quiconque n'ait lu un curriculum vitæ. Une association de défense des droits des demandeurs d'emploi a obtenu un audit par échantillonnage : il ressort que le modèle sous-estime systématiquement les candidats ayant un accent régional et ceux ayant interrompu leur carrière pour s'occuper d'un proche. L'entreprise répond que le modèle a réduit considérablement les délais de recrutement dans des usines manquant de personnel et invoque des données internes selon lesquelles les employés mieux classés restent en moyenne plus longtemps. Vous conseillez un organisme de régulation chargé d'élaborer les règles applicables à ce type de système.",
+  "opts": [
+   "J'interdirais l'utilisation de classements non explicables dans les décisions en matière de personnel : lorsqu'un système ne peut dire quels facteurs ont motivé un refus, la personne recalée n'a même pas de point de départ pour demander une révision.",
+   "J'exigerais un audit indépendant annuel des biais, avec conservation des documents, tout en autorisant la poursuite de l'usage : une interdiction totale renverrait la sélection vers des réseaux informels de connaissances, bien plus difficiles à contrôler de l'extérieur.",
+   "J'imposerais l'information plutôt qu'un examen préalable : informer chaque candidat qu'un modèle participe à la décision, publier les facteurs pris en compte et prévoir une voie de révision humaine avec un délai précis.",
+   "Je m'en remettrais à la pression du marché : les employeurs qui cherchent à recruter ont intérêt à abandonner un outil qui écarte des candidats compétents, tandis que les audits obligatoires dégénèrent souvent en exercice administratif ne consignant que les indicateurs choisis par le fournisseur.",
+   "Cela ne me concerne pas vraiment ; je peux accepter n'importe quelle issue."
+  ]
+ },
+ {
+  "id": 846,
+  "scene": "Un service municipal des transports souhaite relier les données de cartes de transport, de localisation téléphonique et d'images de caméras au sein d'une même plateforme opérationnelle, afin de prévoir les affluences et de repérer les fraudes. Son service de protection de la vie privée rapporte qu'une telle corrélation permettrait aux agents de reconstituer les déplacements d'une personne sur plusieurs mois, alors que les caméras ont été installées à l'origine pour la sécurité et non pour l'application de la loi. Les options envisagées : faire fonctionner la plateforme en effaçant les identifiants au bout de vingt-quatre heures ; la faire fonctionner uniquement à partir de comptages agrégés, sans conserver de données individuelles ; la faire fonctionner intégralement en permettant à ceux qui paient un tarif plus élevé de s'en exclure ; ou renoncer à la plateforme et renforcer les effectifs aux portillons.",
+  "opts": [
+   "Je ferais fonctionner la plateforme en effaçant les identifiants au bout de vingt-quatre heures : la prévision des affluences requiert des données de déplacement sur une journée, et c'est précisément ce que cet usage nécessite.",
+   "Je la ferais fonctionner uniquement à partir de comptages agrégés, sans conserver de données individuelles : pouvoir reconstituer les déplacements d'une personne sur plusieurs mois est une capacité, et une capacité finit toujours par être utilisée.",
+   "Je la ferais fonctionner intégralement, en permettant à ceux qui paient un tarif plus élevé de s'en exclure : l'écart de prix montre combien ces données valent pour l'administration, et les passagers voient ce chiffre.",
+   "Je renoncerais à la plateforme et renforcerais les effectifs aux portillons : la fraude est une perte que l'administration peut chiffrer, alors que plusieurs mois de suivi des déplacements sont une chose qu'elle ne peut pas restituer.",
+   "Je balance sans cesse sur cette question ; aucune des orientations ne me paraît tout à fait juste."
+  ]
+ },
+ {
+  "id": 913,
+  "scene": "Le service client de votre entreprise s'apprête à passer intégralement à des réponses par IA : cela permettrait d'économiser une grande partie des coûts de personnel, mais les clients âgés signalent souvent qu'ils ne comprennent pas la machine et n'arrivent pas à faire aboutir leur demande.",
+  "opts": [
+   "Je suis favorable au déploiement de l'IA : le gain d'efficacité est évident, mais il faut maintenir une voie humaine pour les personnes âgées qui n'arrivent pas à s'en sortir.",
+   "Je m'oppose au remplacement intégral : le ressenti des personnes auxquelles le service s'adresse est une limite infranchissable, et les économies ne doivent pas se faire au prix de l'abandon des aînés.",
+   "Je préconise que l'IA traite les demandes courantes et que les humains prennent en charge les cas complexes, avec un bouton « parler à un conseiller » en un clic : la répartition selon la difficulté est la solution la plus solide.",
+   "Je commence par apprendre aux personnes âgées de ma famille à utiliser la touche de transfert vers un conseiller : la vague technologique est inarrêtable, et il vaut mieux protéger d'abord les siens.",
+   "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 914,
+  "scene": "Votre outil d'écriture habituel commence à insérer par défaut du contenu généré par IA dans les brouillons, en le signalant comme « suggestion » ; vous craignez de ne plus distinguer quelles phrases sont les vôtres.",
+  "opts": [
+   "Je désactive l'insertion automatique et ne l'utilise que lorsque je clique moi-même sur « m'aider à écrire » : la maîtrise du texte doit rester entre mes mains.",
+   "Je trouve l'astuce utile : quand je suis bloqué, elle donne une piste et fait gagner du temps, et c'est moi qui arrête la version définitive.",
+   "J'exige que l'outil signale clairement les passages générés par IA par une couleur de fond et permette de les supprimer tous en un clic : la transparence vaut mieux que l'insertion discrète.",
+   "Je signale collectivement le problème au fournisseur avec mes collègues, en demandant une désactivation par défaut et une activation explicite, afin de rendre le choix aux auteurs.",
+   "Franchement, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 955,
+  "scene": "Votre hôpital envisage d'introduire un système IA de triage : sa précision au premier diagnostic est légèrement supérieure à celle des médecins de garde, mais le système est une boîte noire et, en cas d'erreur, le médecin doit consacrer du temps supplémentaire à la vérification et porte la responsabilité de la signature.",
+  "opts": [
+   "Je suis favorable à sa mise en service : une précision globale plus élevée signifie moins de personnes mal évaluées, et le caractère opaque du système n'est pas une raison suffisante.",
+   "J'exige une version explicable ou une phase préalable de fonctionnement en parallèle sans incidence : puisque la responsabilité de la signature repose sur moi, je dois pouvoir comprendre pourquoi le système a conclu cela.",
+   "Je propose que le système et les médecins fonctionnent en double voie pendant un an, puis que l'on décide qui garde la main après avoir confronté les résultats à des cas réels.",
+   "Je crains que l'hôpital ne profite de l'occasion pour réduire les effectifs de médecins et j'exige que le contrat précise que l'IA ne fait qu'assister sans jamais remplacer.",
+   "Celui qui signe se préoccupe du problème ; pour ma part, j'utilise le système s'il est pratique et je continue d'appliquer l'ancienne méthode s'il ne l'est pas.",
+   "Cela m'est vraiment indifférent : cela n'a guère d'incidence sur ma vie."
+  ]
+ },
+ {
+  "id": 988,
+  "scene": "Vous travaillez dans un cabinet de design de vingt personnes. Depuis l'adoption d'outils génératifs, les clients demandent « d'abord dix versions par IA, puis d'en approfondir une ». La directrice artistique envisage de baisser les tarifs de trente pour cent pour conserver les commandes, expliquant que les concurrents le font déjà. Plusieurs collègues craignent que cela ne tire durablement les prix du secteur vers le bas, et aussi que les documents de marque des clients ne soient injectés dans un modèle.",
+  "opts": [
+   "Je soutiens la baisse des prix pour remporter les commandes : l'outil accélère la production, et au tarif précédent les clients iraient ailleurs ; mieux vaut d'abord décrocher le contrat. Les clients considèrent déjà les dix versions comme des maquettes gratuites et, sans baisse, iraient interroger deux autres cabinets.",
+   "Je défends le maintien des tarifs, avec une clause contractuelle précisant la titularité des droits d'auteur et le périmètre d'utilisation des livrables générés par IA, afin d'éviter toute ambiguïté ultérieure. Le mois dernier, un client a fait imprimer un emballage à partir d'une version générée par IA alors que le contrat ne contenait aucune clause sur les droits.",
+   "Je souhaite publier avec plusieurs confrères un guide de tarifs minimaux afin d'éviter que la concurrence par les prix ne tarisse les revenus de toute la profession. Après une baisse de trente pour cent, les salaires des vingt employés ne pourraient plus être versés : il faut d'abord tenir les tarifs avant de discuter du reste.",
+   "Je penche pour proposer les versions générées par IA comme premier jet gratuit et facturer séparément l'étape d'approfondissement, afin que le prix suive le travail réellement effectué. Ce que voit le client, ce sont dix images ; ce qui prend vraiment du temps, ce sont les vingt retouches de la phase d'approfondissement.",
+   "Je crains que les documents des clients ne soient transmis pour entraîner un modèle et j'exige le recours à une version déployée localement, avec désactivation de la remontée des données. Le manuel de marque d'un client interdit toute diffusion extérieure, et le mois dernier quelqu'un l'a involontairement envoyé à la version hébergée par défaut.",
+   "Cela ne me concerne pas vraiment ; je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 1006,
+  "scene": "Le centre de gestion du trafic de votre ville régule encore les feux manuellement. Un fournisseur propose un système d'intelligence artificielle qui, selon lui, réduirait le temps de trajet moyen de dix-huit pour cent en ajustant les feux à partir de prévisions de congestion ; mais c'est une boîte noire et le fournisseur refuse de publier le code source. Une alternative à code ouvert, légèrement moins précise dans ses prévisions, permet à quiconque d'examiner le code ligne par ligne. Le conseil municipal doit choisir l'une des deux dans le cadre du budget ; les deux systèmes sont équipés d'un interrupteur de reprise manuelle en cas d'urgence.",
+  "opts": [
+   "Je choisirais le système du fournisseur, pour obtenir ces dix-huit pour cent. Les embouteillages consomment chaque jour les ressources de la ville et génèrent des émissions ; l'interrupteur de reprise manuelle et une clause de responsabilité inscrite au contrat couvrent les principaux scénarios de défaillance. Le réseau routier existe pour assurer la fluidité du passage.",
+   "Je choisirais le système à code ouvert. Lorsque la voirie publique est commandée par un code que personne n'a le droit de consulter, les habitants ne peuvent plus demander pourquoi la rue devant chez eux a été réduite en priorité de passage ; un gain moindre en échange d'un système que la ville maîtrise réellement et peut vérifier, j'accepte ce prix.",
+   "Je ne signerais que si la ville détient l'ensemble des données, conserve le droit de reprise manuelle et obtient au contrat un droit d'audit des décisions du modèle. Tant que les résultats peuvent être vérifiés de manière indépendante, le code du fournisseur peut rester confidentiel.",
+   "Je maintiendrais la régulation manuelle. La gestion du trafic est un service public : plus l'automatisation s'approfondit, plus il devient difficile d'attribuer la responsabilité en cas de problème ; et ce chiffre de dix-huit pour cent provient du vendeur, il n'a pas été mesuré sur les rues de cette ville.",
+   "Je balance sans cesse sur cette question ; aucune des orientations ne me paraît tout à fait juste."
+  ]
+ },
+ {
+  "id": 1032,
+  "scene": "Votre ville a remplacé sa ligne téléphonique d'assistance administrative par un service client IA : le volume traité par jour a doublé, mais les plaintes des personnes âgées portent sur la méconnaissance des dialectes, la mauvaise clarté des listes de pièces justificatives et une attente de quarante minutes pour parler à un conseiller humain. L'audience budgétaire de l'année prochaine approche.",
+  "opts": [
+   "J'augmenterais le budget d'entraînement de l'IA : les problèmes de dialectes et de listes de pièces sont des questions de volume de données. Revenir au tout-humain reviendrait à renoncer au doublement d'efficacité ; les conseillers dont les personnes âgées ont besoin sont également nécessaires aux plus jeunes.",
+   "Je ferais du guichet humain l'option par défaut, l'IA se limitant à orienter en amont et à préremplir les formulaires. Les usagers des services publics n'ont pas à subir d'abord un entretien avec une machine avant d'atteindre une personne, surtout lorsqu'ils paient les impôts de cette ville depuis des décennies.",
+   "Je pousserais pour une loi imposant le maintien permanent d'un accès physique et humain pour toute démarche administrative, l'IA ne pouvant être qu'un complément. L'efficacité est un indicateur de la plateforme, pas une obligation du citoyen.",
+   "Je réorienterais le budget vers des formations numériques de proximité pour les aînés, confiées à des bénévoles qui leur apprendraient à utiliser la ligne IA. Les barrières de l'outil s'estompent avec la pratique ; ce qui exclut souvent le citoyen, ce n'est pas la technologie, c'est l'absence d'enseignement.",
+   "Cela ne me concerne pas vraiment ; je peux accepter n'importe quelle issue."
+  ]
+ },
+ {
+  "id": 1062,
+  "scene": "Une entreprise nationale d'IA générative est poursuivie par vingt mille auteurs et illustrateurs : le modèle aurait utilisé leurs œuvres pour s'entraîner sans autorisation. Le tribunal demande au législateur de prendre position ; quatre voies sont sur la table.",
+  "opts": [
+   "J'exigerais une autorisation préalable et le versement de redevances. Un jeu d'entraînement est bâti sur le travail de millions de personnes ; le modèle vaut des milliards alors que les auteurs ne perçoivent pas un centime : ce n'est pas de l'innovation, c'est une appropriation sans contrepartie.",
+   "Je confirmerais l'exception d'usage raisonnable. Le principe de l'apprentissage ne devrait pas s'appliquer à deux poids deux mesures entre machines et humains : un auteur qui étudie les œuvres des maîtres ne paie pas de redevance, une machine qui apprend à partir d'œuvres publiques ne devrait pas en payer non plus.",
+   "J'imposerais la publication de la liste des sources d'entraînement, les litiges de titularité étant tranchés au cas par cas devant les tribunaux. Que la lumière se fasse d'abord ; à qui revient une indemnisation et de quel montant, chaque donnée viendra le dire devant le juge.",
+   "Je légiférerais pour permettre aux auteurs de négocier collectivement avec les plateformes les tarifs de licence. Vingt mille auteurs isolés ne font pas le poids face à une seule entreprise de modèles ; vingt mille auteurs réunis constituent une table de négociation.",
+   "Cela ne me concerne pas vraiment ; je peux accepter n'importe quelle issue."
+  ]
+ },
+ {
+  "id": 1085,
+  "scene": "Un service municipal du logement souhaite déployer un système IA de triage qui lit les demandes de réparation et affecte les équipes selon l'urgence estimée, avec une promesse de réduire les délais d'intervention d'un tiers. Une association de défense des locataires fait observer que le modèle a été entraîné sur dix ans de journaux d'affectation, où les quartiers aisés signalent plus souvent les pannes et sont servis plus vite, et que le fournisseur refuse de communiquer les pondérations pour motif de secret d'affaires. Le conseil municipal doit voter sur les options suivantes : adoption directe ; adoption assortie d'une obligation d'audit public ; ou rejet et recrutement d'agents d'affectation humains supplémentaires.",
+  "opts": [
+   "Je n'adopterais le système qu'avec un audit public obligatoire : on vérifierait chaque année les écarts de délai d'intervention par quartier, et l'on changerait de modèle si l'écart s'aggrave. La rapidité permet aux locataires d'échapper plus tôt à la moisissure et au froid ; la clause d'audit transforme l'argument du « secret d'affaires » en une condition que le fournisseur doit accepter ou abandonner.",
+   "Je le rejetterais et recruterais des agents d'affectation. Un modèle entraîné sur dix ans de service inégal a précisément appris l'inégalité, tandis qu'un agent qui entend un locataire sangloter au téléphone capte des choses qu'un journal ne consigne pas ; cette voie qui paraît bon marché vend une capacité de reddition de comptes que la ville ne pourra plus racheter.",
+   "J'exigerais que le fournisseur ouvre les pondérations aux ingénieurs du service dans le cadre d'un accord de confidentialité, puis j'adopterais le système avec publication trimestrielle des résultats. Les auditeurs voient tout ce qui compte, le secret d'affaires reste protégé, et les locataires obtiennent à la fois la rapidité et une supervision écrite.",
+   "Je ferais d'abord fonctionner le système pendant un an dans trois quartiers, en parallèle avec des zones à régulation humaine, et je rendrais publiques les données des deux dispositifs. Une fois les équipes adaptées au nouveau rythme, le déploiement devient une porte à sens unique ; avant de parier sur les files de réparation de tous les locataires, douze mois de preuve comparative sont un prix raisonnable.",
+   "Je n'ai pas de position arrêtée sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 1125,
+  "scene": "Le ministère de la Santé propose de créer une base nationale unifiée d'images diagnostiques : toute image réalisée dans un hôpital public devrait être transmise sous quarante-huit heures, avec un identifiant unique du patient, pour entraîner et auditer des outils IA de lecture d'images. Des responsables affirment qu'aucun fabricant national ne peut entraîner un modèle fiable avec les données d'un seul hôpital, et qu'une base partagée permettrait aux cliniques de district d'emprunter la précision des hôpitaux universitaires. La société des radiologues et des associations de patients soulèvent deux objections : la base elle-même deviendrait une cible d'attaque, et personne n'a jamais demandé aux patients — le consentement signé à l'admission couvre les soins, pas l'entraînement d'un produit commercial. Les hôpitaux répondent que, si une sortie véritable était autorisée, ce seraient précisément les images les moins utiles qui resteraient dans la base.",
+  "opts": [
+   "Je ferais de la transmission une condition de l'octroi de financements publics et construirais ainsi cette base. Un modèle entraîné uniquement sur les machines d'un seul hôpital perd en fiabilité ailleurs, et les patients qui ont le plus à y gagner sont précisément ceux des districts qui ne pourront jamais accumuler assez d'images.",
+   "J'exigerais un consentement explicite pour chaque image, renouvelé lorsque le patient change d'établissement. Le formulaire signé en allant au bloc opératoire ne peut être lu comme une autorisation d'entraîner un produit qu'un fabricant vendra plus tard ; quelle que soit la taille de la base, cela ne dispense pas de poser la question.",
+   "Je soutiendrais la création de la base, mais j'exigerais que l'identifiant soit retiré dès l'hôpital et que l'option de sortie soit proposée en face au guichet, et non glissée dans les documents d'admission. Le modèle conserve ainsi une échelle suffisante, et le patient garde une commande en main.",
+   "Je limiterais cette base à l'audit : comparer les résultats de lecture d'un hôpital à la répartition nationale ; pour l'entraînement, une autorisation serait demandée cas par cas, en excluant les images des patients ayant expressément refusé.",
+   "Cela m'est vraiment indifférent : cela n'a guère d'incidence sur ma vie."
+  ]
+ },
+ {
+  "id": 1152,
+  "scene": "Après une vague d'escroqueries par clonage de voix ayant vidé l'épargne de plusieurs retraités, le gouvernement propose de créer un registre national d'authenticité des contenus : toute image, vidéo ou séquence audio générée par IA devrait porter un filigrane enregistré auprès d'une autorité centrale, et le public pourrait consulter ce registre pour vérifier l'origine d'un document. Des associations de défense de la vie privée s'y opposent : le registre deviendrait un fichier interrogeable — qui a créé quoi et quand, à découvert — et préconisent des outils de détection à code ouvert assortis de signatures cryptographiques effectuées uniquement sur l'appareil, sans passage par une base centrale. Les organes de presse répondent qu'ils ont besoin d'une réponse faisant autorité et citable, non de dizaines de détecteurs aux conclusions contradictoires.",
+  "opts": [
+   "Je soutiendrais la création d'un registre central. Ce type d'escroquerie évolue plus vite que tout outil entretenu par des bénévoles, et une autorité que chacun peut interroger permettrait aux tribunaux, aux rédactions et aux banques d'obtenir la même réponse ; le coût en vie privée existe, mais il est maîtrisable si le registre ne conserve que des empreintes et non les fichiers originaux.",
+   "Je refuserais directement le projet de base centrale. Dès que chaque création est enregistrée et consultable, une infrastructure capable de suivre les habitudes de lecture, de visionnage et de publication de chacun existe — quelles que soient les promesses de ceux qui la détiennent aujourd'hui ; une signature au niveau de l'appareil offre la même garantie d'authenticité sans avoir à assembler un tel fichier.",
+   "Je restreindrais le périmètre : pas de registre général, mais un système de filigrane obligatoire pour les publicités politiques et les documents de campagne, car l'usurpation d'identité dans une élection cause des dommages irréparables après coup. Les créateurs ordinaires continueraient avec une chaîne d'outils ouverte, et l'on observerait deux ans de données de fonctionnement avant de décider d'un élargissement.",
+   "J'organiserais d'abord un test comparatif public plutôt que de légiférer d'emblée : des fonds publics financeraient plusieurs détecteurs à code ouvert indépendants, sans en imposer un seul, afin que rédactions, banques et plateformes adoptent en concurrence le plus précis. Une norme qui l'emporte dans une compétition ouverte résiste généralement mieux aux épreuves qu'une norme installée par décret.",
+   "Je balance sans cesse sur cette question ; aucune des orientations ne me paraît tout à fait juste."
+  ]
+ },
+ {
+  "id": 1192,
+  "scene": "Le service de l'éducation d'un district reculé a utilisé une enveloppe budgétaire dédiée pour remplacer le soutien scolaire après les cours dans douze écoles de village par un système d'apprentissage IA : une tablette par élève, le système proposant des exercices selon les réponses, et les enseignants voyant le taux d'erreur de chaque question. Après un semestre, la moyenne aux épreuves de mathématiques a progressé de onze points et les enseignants disent avoir divisé par deux le temps de préparation des cours. Mais un inspecteur a consigné une remarque dans son compte rendu de visite : face à une question difficile, le premier réflexe des élèves est de cliquer sur « indice », et rares sont ceux qui lèvent encore la main pour demander à un camarade ; dans une classe de dernière année du primaire, le nombre de questions posées est passé de plus de quarante par semaine à sept.",
+  "opts": [
+   "J'étendrais l'usage du système. Dans ce district, un enseignant devait auparavant prendre en charge les mathématiques de trois niveaux, et le soutien après les cours consistait en fait pour moi à corriger des cahiers au tableau ; le système permet au moins à chaque élève d'avancer à partir de ses propres erreurs, et les onze points gagnés ne doivent rien au hasard.",
+   "Je conserverais le système, mais j'instituerais chaque jour une heure de discussion sans appareil au cours de laquelle les élèves devraient expliquer eux-mêmes leur démarche de résolution. La hausse des notes montre que le système apprend à répondre, alors que le geste de lever la main pour demander à un voisin est précisément ce qu'il ne peut pas enseigner par sa structure.",
+   "Je retirerais le système et consacrerais le budget au recrutement de trois enseignants supplémentaires et à l'organisation de travaux pédagogiques inter-écoles. Un gain de onze points en un semestre, mais une chute du nombre de questions à sept : ces deux chiffres, mis côte à côte, racontent la même chose — les enfants apprennent à satisfaire la machine plutôt qu'à formuler ce qu'ils ne comprennent pas.",
+   "Je continuerais à l'utiliser, mais j'exigerais que le district obtienne la maîtrise locale du modèle et des données : la banque d'exercices et les données de taux d'erreur seraient hébergées sur les serveurs du service de l'éducation du district, toute modification du modèle nécessiterait l'accord du conseil pédagogique, et une évaluation des résultats serait publiée chaque année. On peut emprunter un outil, mais une école de village ne doit pas confier ce qu'elle enseigne à un fournisseur invisible.",
+   "Cela m'est vraiment indifférent : cela n'a guère d'incidence sur ma vie."
+  ]
+ },
+ {
+  "id": 1223,
+  "scene": "Un laboratoire de recherche a mis au point un modèle de langage dont les pondérations tiennent sur une carte graphique haut de gamme grand public. L'équipe de sécurité estime qu'il faudrait environ quarante heures de processeur graphique avec des outils publics pour lever ses refus, et recommande donc de n'ouvrir qu'une interface sans publier les pondérations. Un projet de loi exige que, pour tout modèle dont la puissance de calcul d'entraînement dépasse un seuil, la publication des pondérations soit soumise à une autorisation que le régulateur peut refuser. Le camp du code ouvert fait valoir que ces mêmes pondérations permettraient à des cliniques et à des établissements d'enseignement locaux de faire tourner des outils qu'ils n'auraient jamais les moyens de louer.",
+  "opts": [
+   "Je publierais les pondérations. Une porte d'autorisation revient à creuser, au nom de la sécurité, un fossé protecteur autour de trois entreprises en place : des réglages fins pour lever les refus ont déjà été réalisés sur de petits modèles, si bien que le risque supplémentaire de cette publication est limité, alors que le gain d'accessibilité est considérable.",
+   "Je n'ouvrirais qu'une interface et je soutiendrais le régime d'autorisation. Quarante heures de processeur graphique, c'est une personne qui loue une carte pendant deux jours ; une fois qu'une capacité s'échappe dans un fichier de pondérations sans restriction, elle ne peut plus être reprise, et un point de contrôle capable de dire « non » est la dernière barrière où il est encore temps de revenir en arrière.",
+   "Je publierais les pondérations, mais avec une licence assortie d'obligations : les utilisateurs en aval devraient déclarer les résultats de leurs réglages fins, signaler tout abus dans les sept jours, et le laboratoire financerait un audit indépendant des dix modèles dérivés les plus téléchargés. L'argument de ceux qui veulent fermer l'accès tient à l'absence de responsable ; des obligations comblent précisément cette lacune.",
+   "Je garderais les pondérations sur le territoire national : publication réservée aux universités et entreprises enregistrées dans le pays, l'étranger n'ayant accès qu'à l'interface. L'avance en puissance de calcul est un actif national, et une argumentation de sécurité qui se termine par « le plus rapide à télécharger l'emporte » revient, dans les faits, à céder cet actif.",
+   "Cela dépend de détails que le scénario ne précise pas ; je ne peux m'engager sur aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 1253,
+  "scene": "Un groupe hospitalier a déployé un modèle de triage dans quatre services d'urgence : à l'arrivée du patient, il attribue un score de priorité et signale une suspicion de sepsis. Une évaluation de six mois montre que le délai médian d'administration des antibiotiques a été réduit de quarante-et-une minutes et que le taux de détection du sepsis a augmenté de neuf points de pourcentage ; en revanche, six pour cent des douleurs thoraciques à faible risque ont été classées à tort comme urgentes, et un cas de sepsis non détecté a donné lieu à une réclamation. Le contrat du fournisseur attribue la responsabilité diagnostique au médecin de garde ; l'ordre des médecins répond qu'un score qui arrive avant le médecin est difficile à contredire à trois heures du matin.",
+  "opts": [
+   "Je déploierais le modèle, mais la décision finale reviendrait au médecin, avec consignation du motif de chaque dérogation et publication mensuelle des cas manqués. Dans une maladie comme le sepsis où chaque heure compte, quarante-et-une minutes gagnées sur les antibiotiques sont un bénéfice réel ; le registre des dérogations maintient le score au rang de recommandation et l'empêche de devenir un verdict.",
+   "Je l'emploierais d'abord pendant six mois comme « second lecteur » sans affichage : le score serait enregistré mais non montré, puis comparé aux jugements effectifs des médecins. Un modèle qui a manqué un cas de sepsis en six mois n'a pas encore affronté les gardes de nuit de février ; cette comparaison ne coûte rien de plus.",
+   "Je suspendrais le déploiement jusqu'à ce que le fournisseur assume la responsabilité des signalements manqués et que l'hôpital publie ses propres données d'exactitude par service. Un contrat qui place la responsabilité sur le médecin alors que le score parvient avant lui organise le transfert du risque vers la partie qui dispose de le moins d'information.",
+   "Je supprimerais le signalement du sepsis et ne conserverais que le classement par priorité des douleurs thoraciques. Les six pour cent de sur-triage sont un problème de file d'attente que l'infirmier corrige en deux minutes ; manquer un signalement de sepsis, c'est une vie, et ces deux types d'erreur ne devraient pas être logés dans le même produit.",
+   "Cela ne me concerne pas vraiment ; je laisse les parties concernées décider elles-mêmes."
+  ]
+ },
+ {
+  "id": 1282,
+  "scene": "Un organisme d'examen propose de faire corriger mécaniquement huit cent mille copies de composition, avec une révision humaine par sondage sur dix pour cent d'entre elles. Un essai réalisé sur les copies de l'année précédente montre que quatre-vingt-huit pour cent des copies s'écartent de la note humaine d'au plus une catégorie, et un virgule quatre pour cent de deux catégories ; au cours de l'essai, les copies rédigées en langue seconde ont eu un taux de recours nettement plus élevé.",
+  "opts": [
+   "J'adopterais la correction automatique, en conservant un contrôle humain sur dix pour cent des copies et en publiant les taux de divergence par matière et par langue maternelle. Corrigées par des humains, huit cent mille copies présenteraient déjà des écarts entre correcteurs ; la question est de savoir si les écarts de la machine sont plus graves, et cela se mesure.",
+   "Je maintiendrais une correction humaine pour tout résultat influant sur l'orientation scolaire. Une composition est une argumentation ; un système de notation qui n'a jamais été convaincu par une argumentation mesure autre chose que ce que l'examen prétend mesurer.",
+   "Je limiterais l'usage aux exercices et aux examens blancs, en rendant le modèle accessible aux enseignants. Les élèves bénéficieraient d'un retour immédiat que la correction humaine ne peut offrir, et le risque resterait cantonné à un cadre où une erreur de un virgule quatre pour cent n'a pas de conséquence définitive.",
+   "J'adopterais le système, mais j'organiserais une révision humaine pour chaque recours et je publierais chaque année les taux d'erreur par groupe. Un virgule quatre pour cent est faible à l'échelle de l'ensemble, mais se concentre précisément chez ceux qui recourent déjà davantage ; la publication par groupe empêche que cette concentration reste invisible.",
+   "Cela dépend de détails que le scénario ne donne pas ; je ne peux souscrire à aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 1302,
+  "scene": "Les appels à la ligne d'urgence municipale sont tous enregistrés et archivés. Un fournisseur propose d'exécuter un logiciel de reconnaissance vocale sur ces archives pour répartir plus rapidement les interventions de police et alerter un superviseur lorsqu'une voix monte en volume. Les archives contiennent cinq années complètes d'enregistrements, et les appelants n'ont jamais été informés qu'un modèle les lirait. Une contre-proposition demande de ramener la durée de conservation à quatre-vingt-dix jours et de permettre à tout appelant de demander la suppression de son enregistrement dans la semaine.",
+  "opts": [
+   "J'adopterais la contre-proposition : quatre-vingt-dix jours de conservation et un droit de suppression exercable dans la semaine par l'appelant. Le gain de rapidité dans la répartition existe bien, mais cinq ans d'enregistrements sans consentement sont autre chose : c'est un fichier interrogeable consignant qui a demandé de l'aide, quand et dans quels termes.",
+   "Je conserverais l'archivage intégral. Il faut cinq ans de données pour que le modèle apprenne les accents locaux et les noms de rues ; avec quatre-vingt-dix jours, il se tromperait précisément sur les appels les plus critiques, et une erreur de répartition lors d'un appel d'urgence coûte plus cher que la vie privée économisée.",
+   "Je n'appliquerais le modèle qu'aux nouveaux appels précédés d'un message vocal d'information, les anciennes archives restant scellées et consultables uniquement pour une révision de dossier auditable. Une personne qui passe un appel d'urgence n'a pas la possibilité de changer de prestataire : seule cette information rend son consentement réel.",
+   "Je renoncerais au modèle et consacrerais ce budget aux agents de répartition. Deux personnes supplémentaires par service lisent le ton et le contexte mieux que n'importe quel classifieur, et peuvent poser une question de plus ; et après coup, personne n'a à se demander qui a écouté tel enregistrement.",
+   "Cela ne me concerne pas vraiment ; je peux accepter n'importe quelle issue."
+  ]
+ },
+ {
+  "id": 1334,
+  "scene": "Une région envisage d'instaurer un régime d'autorisation pour les grands modèles d'IA : la première option soumet à un agrément préalable les applications à haut risque — santé, finance, aide à la décision judiciaire — avec un délai d'instruction d'environ quatre-vingt-dix jours ; la deuxième ne prévoit aucun contrôle a priori et s'appuie uniquement sur la responsabilité a posteriori et l'élimination par le marché ; la troisième mobilise huit milliards de financements publics pour construire un modèle de base à code ouvert dont les pondérations seraient offertes gratuitement ; la quatrième fixe des plafonds de puissance de calcul et de volume de données par entreprise afin d'éviter une concentration excessive du marché. Les entreprises de recherche mettent en garde : un agrément strict retarderait le secteur local d'environ deux générations technologiques.",
+  "opts": [
+   "J'exigerais la procédure d'agrément de quatre-vingt-dix jours avant la mise en service des applications à haut risque : le coût des erreurs est supporté par le public, et un filtre préalable coûte moins cher et produit moins de victimes qu'une responsabilité exercée après coup.",
+   "Je refuserais l'agrément préalable : prendre deux générations de retard est trop coûteux, et une responsabilité claire a posteriori associée à la concurrence pour écarter les produits médiocres est plus fiable que des fonctionnaires tentant d'anticiper les risques technologiques.",
+   "J'investirais huit milliards dans un modèle public à code ouvert : une capacité fondamentale ne doit pas être monopolisée ni tarifée par quelques entreprises, et l'ouverture des pondérations permet aux petits organismes, aux étudiants et aux chercheurs d'y accéder à égalité.",
+   "Je fixerais des plafonds de calcul et de données par entreprise : lorsque la concurrence est étouffée, l'innovation l'est aussi, et une concentration excessive constitue en elle-même un risque social.",
+   "Je trouve que ce dilemme est un faux choix ; le cas échéant, je procéderais autrement."
+  ]
+ },
+ {
+  "id": 1364,
+  "scene": "Une entreprise utilise un système d'IA pour filtrer les candidatures, entraîné sur les données d'embauche des cinq dernières années. Le service des ressources humaines indique que la sélection est trois fois plus rapide et que certains biais humains ont disparu. Un audit externe relève que le système note systématiquement plus bas les diplômés d'établissements non prioritaires, car les données historiques d'embauche privilégiaient déjà ces écoles. Les candidats écartés ne connaissent jamais la raison ; l'entreprise doit décider de maintenir, de modifier ou d'abandonner la sélection automatisée au profit d'un examen humain.",
+  "opts": [
+   "Je maintiendrais le système, en exigeant des audits périodiques et la publication des critères de notation sur lesquels il repose : ainsi, dès qu'un écart apparaît dans cet outil centralisé, il peut être repéré et corrigé rapidement, au lieu de perdurer dans une boîte noire.",
+   "Je mettrais le système hors service et reviendrais à un premier tri humain : s'entraîner sur des données biaisées revient à figer les préférences de la dernière décennie dans les décisions futures, sans laisser aux personnes écartées aucun moyen de contester.",
+   "Je laisserais chaque candidat choisir s'il accepte un filtrage par IA, et je maintiendrais pour ceux qui le refusent une voie d'examen humain effectivement accessible, en rendant le choix à l'intéressé.",
+   "Je maintiendrais le système : l'entreprise a le droit de choisir ses outils de recrutement, et un tri plus rapide profite autant à l'entreprise qu'aux candidats sérieux ; les problèmes doivent être réglés en interne.",
+   "Je trouve que ce dilemme est un faux choix ; le cas échéant, je procéderais autrement."
+  ]
+ },
+ {
+  "id": 1384,
+  "scene": "Un établissement d'hébergement pour personnes âgées a introduit des robots compagnons dotés d'IA, capables de discuter avec les résidents, de rappeler les prises de médicaments et de surveiller les constantes vitales. La direction indique que cela pallie le manque de personnel et permet une alerte plus rapide en cas de changement de l'état de santé. Certaines familles craignent une diminution des interactions avec des personnes réelles et une collecte continue des données de santé. Une observation montre que les résidents souvent visités par leur famille utilisent rarement le robot, tandis que ceux qui vivent seuls en dépendent fortement.",
+  "opts": [
+   "J'introduirais les robots : ils compensent le manque de personnel de soin et assurent une surveillance continue difficile à garantir par des soignants humains, ce qui aide particulièrement les personnes qui reçoivent peu de visites.",
+   "J'en limiterais le rôle : les personnes âgées ont besoin d'interactions avec des humains, la collecte de données de santé doit rester minimale, et le robot ne devrait être qu'un complément et non un remplacement.",
+   "J'autoriserais son usage, avec des règles strictes limitant le périmètre de collecte et une information ouverte aux familles, afin de protéger la vie privée des résidents et d'empêcher que leurs données servent à des fins sans rapport avec les soins.",
+   "Je laisserais la décision à chaque établissement, qui pourrait s'équiper selon les conditions du marché, sans impulsion publique uniforme, afin d'éviter d'imposer une même solution à toutes les maisons de retraite.",
+   "Je trouve que ce dilemme est un faux choix ; le cas échéant, je procéderais autrement."
+  ]
+ },
+ {
+  "id": 1423,
+  "scene": "Une ville souhaite confier à un système automatisé la décision d'attribuer les aides au logement, en remplacement des agents traitant les dossiers individuellement. Le système est plus rapide et applique les mêmes règles à tous, mais il a été entraîné à partir de décisions passées comportant des incohérences, et les responsables ont du mal à expliquer tel ou tel refus précis. La commission d'examen doit décider de l'adopter, d'exiger le maintien d'une voie de recours humaine, ou de le rejeter.",
+  "opts": [
+   "J'adopterais ce système : appliquer les mêmes règles écrites à chaque demandeur offre plus de cohérence qu'un examen individuel par des agents, dont le jugement varie selon l'humeur et la charge de travail.",
+   "Je confierais le premier tri au système, mais j'exigerais une vérification humaine avant que tout refus ne prenne effet : une personne peut expliquer une décision et corriger les erreurs que le modèle entraîné répète silencieusement, et c'est sur cette considération que je préfère fonder la décision.",
+   "Je rejetterais le système automatisé et maintiendrais des agents chargés des dossiers : lorsque l'aide conditionne le fait d'avoir un toit, la personne refusée doit recevoir une explication sincère donnée par un humain, non par un modèle.",
+   "Je ferais fonctionner le système en parallèle avec les humains pendant une période d'essai, en publiant la comparaison des résultats : ni la rapidité ni l'équité ne doivent être présupposées, et cette comparaison montrerait quel dispositif profite réellement le plus aux demandeurs.",
+   "Je ne peux pas prendre parti sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 1424,
+  "scene": "Une entreprise utilise un logiciel qui analyse les habitudes de frappe et de mouvement de la souris des salariés afin de signaler ceux qui pourraient manquer d'efficacité. Certains responsables y voient un moyen de détecter les problèmes plus tôt et d'allouer du soutien. Les salariés y voient une surveillance permanente qui récompense l'activité visible plutôt que les résultats réels. L'entreprise doit décider de déployer l'outil dans toutes les équipes ou de laisser l'encadrement assurer le suivi.",
+  "opts": [
+   "Je déploierais l'outil dans toutes les équipes : des données homogènes permettent aux responsables d'identifier qui a besoin d'aide avant que la situation ne s'aggrave, et une mesure uniforme est plus facile à justifier que l'impression subjective d'un responsable.",
+   "Je ne le déploierais pas : suivre chaque frappe transforme le lieu de travail en espace surveillé et mesure des gestes plutôt que la qualité réelle de ce que les gens produisent ; au fond, c'est cette conséquence qui me préoccupe le plus ici.",
+   "Je ne l'utiliserais que pour dégager des tendances à l'échelle de l'équipe, jamais pour évaluer une personne : l'évolution collective peut orienter le soutien, tandis que les données individuelles n'entrent dans aucune décision concernant leur auteur.",
+   "Je laisserais le choix à chaque équipe : certains groupes peuvent trouver ces données utiles, d'autres y voir une érosion de la confiance, et un outil accepté localement est plus efficace qu'une imposition venue d'en haut.",
+   "Je trouve que ce dilemme est un faux choix ; le cas échéant, je procéderais autrement."
+  ]
+ },
+ {
+  "id": 1484,
+  "scene": "Une entreprise utilise un outil IA pour filtrer les candidatures, entraîné à partir des décisions d'embauche passées. Il accélère l'examen des dossiers, mais l'entreprise constate qu'il attribue une note basse aux curriculum vitæ qui s'écartent des schémas historiques, même lorsque les candidats sont très bons. Certains responsables veulent continuer à l'utiliser après correction, d'autres veulent l'abandonner. Les deux camps souhaitent un recrutement efficace et équitable ; le point de désaccord porte sur le fait de savoir s'il est plus réaliste de réparer un outil biaisé que d'y renoncer.",
+  "opts": [
+   "Je conserverais l'outil en corrigeant ses biais : il traite rapidement un grand volume de candidatures, et le problème vient des données d'entraînement, qui peuvent être corrigées. Si je devais choisir un seul camp, ce serait celui-ci.",
+   "Je l'abandonnerais : un candidat ne doit pas être noté par un modèle qui a appris à partir de discriminations passées, et il ne peut contester le fondement de son jugement. Je ne cherche pas à tout couvrir ; je retiens d'abord ce point essentiel.",
+   "Je l'utiliserais comme outil de classement, la décision finale revenant à un humain : la machine peut organiser les dossiers, mais elle ne doit pas décider qui obtient un entretien. Je place cette conséquence au premier rang de mon jugement.",
+   "J'exigerais que le fournisseur publie les données d'entraînement et les résultats de validation : un outil de filtrage ne mérite d'être utilisé que si son comportement peut être examiné de façon indépendante. J'agirais dans ce sens, même si le coût n'est pas négligeable.",
+   "Je trouve que ce dilemme est un faux choix ; le cas échéant, je procéderais autrement."
+  ]
+ }
+]

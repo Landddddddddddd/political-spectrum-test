@@ -1239,5 +1239,86 @@
     "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
    }
   ]
+ },
+ {
+  "id": 1427,
+  "scene": "一座租金高涨的城市正在考虑租金管制：把房东每年涨租的幅度与通胀挂钩设上限。支持者说它保护租客免于突然涨价，让家庭能留在自己的社区。房东说上限会打消维护和新建的积极性，长期减少住房供应。市议会必须决定是否引入上限以及持续多久。",
+  "scene_en": "A city facing high rents is considering rent control: a cap on how much landlords can raise rent each year, tied to inflation. Supporters say it protects tenants from sudden increases and lets families stay in their neighbourhoods. Landlords say a cap discourages maintenance and new construction, reducing housing supply over time. The city council must decide whether to introduce the cap and how long it should last.",
+  "options": [
+   {
+    "t": "我会引入与通胀挂钩的租金上限，因为租客围绕住所安排生活，突然的涨价能让一个并无过错的家庭被迫搬走，我愿意为这个选择承担相应的代价。",
+    "t_en": "I would introduce a rent cap tied to inflation, because tenants plan their lives around a home and a sudden rent rise can uproot a family that has done nothing wrong."
+   },
+   {
+    "t": "我不会设上限，因为房东若收不回成本就会少维护、少建设，而更少的住房供应会把下一位租客的租金推得更高，我不会因为这个选择而觉得自己亏欠谁。",
+    "t_en": "I would not impose a cap, because if landlords cannot cover costs they will maintain less and build less, and a smaller housing supply pushes rents up for the next tenant."
+   },
+   {
+    "t": "我只对小型楼宇的长期租客设涨幅上限、新建住房不限，因为稳定对已安顿的人最重要，而新增供应仍需激励，算来算去我还是倾向这里说的一边。",
+    "t_en": "I would cap increases only for long-term tenants in smaller buildings and let new builds be free, because stability matters most for people already settled while new supply still needs an incentive."
+   },
+   {
+    "t": "我会把适度上限与公共维修资金配套，因为只限租金不解决维护，等于把成本转嫁到住房状况上，两者需要一并处理，权衡下来我愿意接受这个选择带来的取舍。",
+    "t_en": "I would pair a moderate cap with public funds for repairs, because limiting rent without addressing maintenance shifts the cost to the condition of the housing, and both need attention together."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
+ },
+ {
+  "id": 1470,
+  "scene": "一座租金快速上涨的城市正在考虑限制房东每年对现有租户的涨幅。房东说上限会打击房屋维护和新建住房的积极性；租户说没有上限，长期居民会被市场压力挤走。市议会必须决定。双方都希望城市住房充足，争点在于保护现有租户会不会让未来的房源变少。",
+  "scene_en": "A city with fast-rising rents is considering a cap on how much landlords can raise rent each year for existing tenants. Landlords say a cap discourages maintenance and new building. Tenants say without it, long-term residents are pushed out by market pressure. The council must decide.",
+  "options": [
+   {
+    "t": "我会支持涨幅上限，因为长期居民不该仅仅因为市场变化就失去住所，而居住稳定对一个社区很重要。如果只能选一个，我会守住这一边。",
+    "t_en": "I would support the cap, because long-term residents should not lose their homes simply because the market has shifted, and stability matters to a community. If I had to pick one, I would hold this side."
+   },
+   {
+    "t": "我会反对上限，因为限制回报会削弱维护和新建住房的动力，时间一长会让所有人的房源都变少。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose the cap, because limiting returns reduces the incentive to maintain buildings and build new ones, which over time makes housing scarcer for everyone. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会限制涨幅，但允许把经核实的翻新成本转嫁出去，因为这样既保护租户，也让房东有理由把房子维护好。我把这个后果放在自己判断的前面。",
+    "t_en": "I would cap increases but allow verified renovation costs to be passed through, because that protects tenants while still giving landlords a reason to keep buildings in good shape. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会用住房券帮助低收入租房者，而不是全面限涨，因为直接补助能到达真正需要的人，又不必扭曲整个租赁市场。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would use housing vouchers for low-income renters instead of a general cap, because direct help reaches the people who need it without distorting the whole rental market. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "我对这事没有固定立场，换个日子答案可能就不一样。",
+    "t_en": "I don't hold a fixed view on this; my answer would probably change from one day to the next."
+   }
+  ]
+ },
+ {
+  "id": 1491,
+  "scene": "一座城市正在考虑对内城老区进行大规模改造。那里的许多房屋缺乏基本的卫生设施和保温层，改造方案承诺带来更安全、更节能的住所。但施工期间，数千名长期居民不得不搬离，几十年来形成的紧密邻里网络也会被打散。市议会必须决定是否推进。支持者强调居住条件的改善，反对者则强调改造会瓦解的社会关系。两方都想让居民过得更好，争点在于改善物质条件是否值得以社区网络为代价。",
+  "scene_en": "A city is considering a large-scale redevelopment of an old inner district. Many houses there lack basic sanitation and insulation, and the plan promises safer, more efficient homes. But thousands of long-term residents would have to move away during construction, and the tight-knit neighbourhood networks formed over decades would be scattered. The council must decide whether to proceed. Supporters point to living conditions; opponents point to the social fabric that redevelopment would undo.",
+  "options": [
+   {
+    "t": "我会支持整体改造，因为现有房屋连基本卫生和保温都达不到，重建能在长期显著改善居民的生活条件。这一点在我做取舍时分量很重。",
+    "t_en": "I would support the full redevelopment, because the current houses fail basic sanitation and insulation standards, and rebuilding would substantially improve residents' living conditions over the long term. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会反对搬迁式改造，因为几十年的邻里互助关系一旦打散就难以重建，原地逐栋修缮才保得住居民真正依赖的东西。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would oppose relocation-based redevelopment, because neighbourhood ties built over decades are hard to rebuild once scattered, and repairing buildings in place preserves what residents actually rely on. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我会选择渐进式原地修缮，并为临时搬离的住户提供回迁保障，这样既改善房屋，也尽量不让社区因此散开。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would choose gradual in-place repairs with guaranteed return for those temporarily displaced, improving the buildings without letting the community break apart. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "我会让业主和住户共同协商方案，因为最后是他们在那里生活，外部规划不该替他们决定怎样的改变可以接受。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would let owners and residents negotiate the plan together, because they are the ones who live there and an outside plan should not decide for them what changes are acceptable. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "这取决于情景里没交代的细节，我没法锁定任何一项。",
+    "t_en": "It would depend on details this scenario doesn't give, so I can't commit to any of these."
+   }
+  ]
  }
 ]

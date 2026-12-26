@@ -1235,5 +1235,86 @@
     "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
    }
   ]
+ },
+ {
+  "id": 1426,
+  "scene": "一所公立学校正在决定是否允许学生在考试前组织一场自愿的祈祷聚会，在课余时间于教室举行。支持者说它反映了许多学生的信仰，而且是自愿的。另一些人认为国家开办的学校不该举办宗教活动，即便是自愿的，因为学生可能感到加入的压力。校长必须决定是否准许。",
+  "scene_en": "A public school is deciding whether to allow a brief voluntary prayer meeting before exams, organised by students and held in a classroom outside lesson time. Supporters say it reflects the faith of many pupils and is voluntary. Others say a school run by the state should not host religious activity, even voluntarily, because students may feel pressure to join. The principal must decide whether to permit it.",
+  "options": [
+   {
+    "t": "我会允许这场聚会，因为它由学生组织、出于自愿，拒绝它会告诉学生，他们生活的一部分必须留在校门外，这也是我在这个情景里比较看重的一点。",
+    "t_en": "I would allow the meeting, because it is student-organised and voluntary, and refusing it tells pupils that a part of their life must be left at the school gate."
+   },
+   {
+    "t": "我不会允许在校内举行，因为公立学校对学生握有权威，即便是自愿的宗教活动，对想拒绝的学生也可能像一种期待，我把这一点放在自己决定的最前面考虑。",
+    "t_en": "I would not allow it on school premises, because a state school holds authority over students, and even a voluntary religious activity can feel like an expectation to those who want to decline."
+   },
+   {
+    "t": "我会允许，但要求明确自愿、在课外时间举行并提供另一个安静房间，因为关键在于没有学生觉得自己的处境取决于是否参加。",
+    "t_en": "I would allow it but require it to be clearly optional and held outside teaching hours with an alternative quiet room available, because the key is that no student feels their standing depends on attending."
+   },
+   {
+    "t": "我会把这类聚会留给家庭和宗教场所而非学校，因为学校的职责是教育，把宗教实践置于校外既保护信徒，也保护不持该信仰的人。",
+    "t_en": "I would leave such meetings to families and places of worship rather than the school, because the school's role is education, and keeping religious practice outside it protects both believers and those who do not share the faith."
+   },
+   {
+    "t": "这题我反复摇摆，哪个方向都觉得不太对。",
+    "t_en": "I keep going back and forth on this; neither direction feels quite right to me."
+   }
+  ]
+ },
+ {
+  "id": 1468,
+  "scene": "一所公立学校正在决定是否允许在上课前举行由学生组织、面向所有信仰的简短自愿祷告会。支持者说这反映了许多家庭的信仰；批评者说学校认可的祷告会给孩子施加参与压力，也模糊了公共教育与宗教之间的界限。两方都尊重信仰自由，争点在于学校该保持中立还是容纳多数信仰。",
+  "scene_en": "A public school is deciding whether to allow a brief voluntary prayer meeting before classes, organized by students and open to all faiths. Supporters say it reflects the beliefs of many families. Critics say school-endorsed prayer pressures children to join and blurs the line between public education and religion.",
+  "options": [
+   {
+    "t": "我会允许这样的聚会，因为学生自由选择聚在一起祷告是信仰的表达，排除它等于传递一个宗教在学校不受欢迎的信号。",
+    "t_en": "I would allow the meeting, because students freely choosing to gather for prayer is an expression of faith, and excluding it sends a message that religion is unwelcome at school."
+   },
+   {
+    "t": "我不会允许在校内举行，因为学校一旦主办祷告，即便名义上自愿，孩子也会感到必须参加的压力。我不追求面面俱到，先抓住最要紧的这一条。",
+    "t_en": "I would not allow it on school premises, because when a school hosts prayer, children can feel pressure to take part even when attendance is formally voluntary. I do not aim to cover everything; I seize the most urgent point first."
+   },
+   {
+    "t": "我只会允许在教学时间之外、且没有教职员工参与的情况下举行，因为这能保护其自愿性质，也让教学保持中立。我把这个后果放在自己判断的前面。",
+    "t_en": "I would allow it only outside instructional hours and without staff involvement, because that protects the voluntary nature and keeps the school's teaching neutral. I put this consequence first when forming my judgment."
+   },
+   {
+    "t": "我会让一个中立的社团按与其他社团相同的规则申请场地，因为平等对待比专门禁止某一种聚会更公平。我会按这个方向去处理，哪怕代价并不小。",
+    "t_en": "I would let a neutral student group reserve the space under the same rules as any other club, because equal treatment is fairer than a special ban on one kind of gathering. I would act in this direction even if the cost is not small."
+   },
+   {
+    "t": "这说不上和我有关，让当事各方自己去定就好。",
+    "t_en": "It's really none of my business — I'd let the people involved sort it out themselves."
+   }
+  ]
+ },
+ {
+  "id": 1469,
+  "scene": "一个国家正在辩论公职人员履职时是否可以佩戴可见的宗教标志。支持者说一个人的信仰不妨碍他公平地为公众服务；批评者说国家代表佩戴的标志会模糊国家的中立立场，让部分公民感到被排斥。两方都承认信仰自由，争点在于公职身份是否要求隐藏个人信仰的标志。",
+  "scene_en": "A country is debating whether public officials may wear visible religious symbols while performing their duties. Supporters say a person's faith does not stop them from serving the public fairly. Critics say symbols worn by state representatives can blur the state's neutrality and make some citizens feel excluded.",
+  "options": [
+   {
+    "t": "我会允许佩戴，因为官员服务公众的能力并不取决于隐藏自己的信仰，而一刀切的禁令会把有信仰的人排除在外。这一点在我做取舍时分量很重。",
+    "t_en": "I would allow the symbols, because an official's ability to serve the public does not depend on hiding their faith, and a blanket ban excludes people of conviction. This weighs heavily on me when I make the choice."
+   },
+   {
+    "t": "我会要求官员履职时保持中立，因为公民看到的应当是一个不被任何特定信仰标记的国家代表。我更在意的是它会怎样影响日常的生活。",
+    "t_en": "I would require officials to appear neutral while on duty, because citizens should see the state represented by someone unmarked by any particular faith. What matters more to me is how it affects everyday life."
+   },
+   {
+    "t": "我会允许佩戴小的个人标志但不许大面积展示，因为这种区分让人保留可见的信仰，又不把公职变成一种表态。这不是轻松的选择，但我更认可这个方向。",
+    "t_en": "I would allow small personal symbols but not large displays, because the distinction lets individuals keep their faith visible without turning the office into a statement. It is not an easy choice, but I favour this direction."
+   },
+   {
+    "t": "我会让各部门自行定规则，因为法庭和外勤办公室面对公众的方式不同，可能需要不同的处理方式。这个判断也许不完美，但它贴合我在意的东西。",
+    "t_en": "I would leave it to each department to set its own rules, because a courtroom and a field office involve different kinds of public contact and may warrant different treatment. This judgment may not be perfect, but it fits what I care about."
+   },
+   {
+    "t": "可以弃权的话我就弃权，这题的问法有点替我表态的意思。",
+    "t_en": "I'd abstain if I could — the way this is framed forces a stance I don't actually hold."
+   }
+  ]
  }
 ]
