@@ -1,0 +1,177 @@
+[
+ {
+  "id": 1033,
+  "scene": "La dispersion des peines pour une même infraction dans votre pays suscite l'attention : pour un montant de vol identique, les condamnations vont, selon les villes, du sursis à trois ans de prison. Le ministère de la Justice prépare un projet introduisant un algorithme d'aide à la décision qui proposerait une fourchette de référence aux juges, lesquels conserveraient le pouvoir de décision final.",
+  "opts": [
+   "J'adopterais l'algorithme. L'écart entre le sursis et trois ans ne relève pas de la personnalité du juge, c'est la même faute tarifée différemment ; une fourchette de référence permet de revenir dans une plage raisonnable, en laissant la liberté d'appréciation à l'intérieur de cette plage.",
+   "Je refuserais son introduction. La peine doit lire la personne présente au banc des accusés, non un vecteur de caractéristiques ; déléguer le jugement individuel à un modèle ne tarderait pas à faire des juges des adjudicateurs devenus simples signataires.",
+   "Je l'adopterais, mais imposerais la publication de la logique de l'algorithme et des sources des données d'entraînement, avec le droit pour la défense de les contester. Une référence est acceptable à condition que les deux parties puissent voir cette « troisième main » dans la pièce.",
+   "Je ferais d'abord un essai de deux ans pour les délits mineurs, en maintenant une décision entièrement humaine pour les crimes graves. Que l'algorithme constitue d'abord son dossier là où l'erreur coûte le moins cher ; un bilan propre justifierait ensuite d'aller plus loin.",
+   "Je ne peux prendre parti sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 1063,
+  "scene": "Dans votre pays, 41 % des détenus des centres de rétention attendent encore leur procès ; six sur dix sont incarcérés faute de pouvoir verser une caution, et ils sont libérés en moyenne après 187 jours de détention, la plupart étant finalement condamnés à une peine légère ou relaxés. Quatre orientations de réforme sont sur la table.",
+  "opts": [
+   "Je remplacerais la caution en espèces par des outils d'évaluation du risque. 187 jours de détention sont, dans les faits, une peine purgée par des personnes non condamnées ; l'argent ne doit pas être le taux de change de la liberté.",
+   "J'instaurerais une présomption de libération, assortie d'un bracelet électronique et d'une obligation de comparaître. La détention provisoire n'a jamais eu d'autre finalité que la comparution ; le bracelet la garantit, les murs ne garantissent rien quant à l'innocence.",
+   "Je conserverais la caution, mais la calculerai selon les revenus. Multiplier le montant par dix est une erreur d'arrondi pour un riche et une perte de liberté pour un pauvre ; le fixer en proportion des revenus pose la même barrière pour tous.",
+   "Je développerais une procédure accélérée pour ramener la phase avant procès à soixante jours. Inutile de choisir entre caution et détention : si le procès est assez rapide pour que la détention ne fonctionne plus comme une punition, le problème disparaît.",
+   "Je ne peux prendre parti sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 1098,
+  "scene": "À la suite d'une série de cambriolages, le conseil municipal débat de deux réponses à apporter aux délits de mineurs. Une proposition vise à étendre un programme pilote de justice restaurative : de jeunes auteurs rencontrent les victimes, conviennent d'un dédommagement et d'un travail d'intérêt général, et les poursuites sont abandonnées à l'issue du parcours ; les données sur deux ans montrent une récidive moindre que pour un traitement judiciaire classique. L'autre proposition instaure une peine minimale obligatoire de détention dès la troisième infraction, quel que soit l'âge. L'association de victimes est elle-même partagée entre les deux positions.",
+  "opts": [
+   "Je soutiens l'extension du programme pilote de justice restaurative. Les chiffres de deux ans sont là : les jeunes qui mènent à bien la rencontre et le dédommagement récidivent moins ; incarcérer systématiquement à la troisième infraction ne règle que l'incommodité du moment, et la facture revient quelques années plus tard sous forme d'un taux de récidive plus élevé.",
+   "Je soutiens la peine minimale obligatoire. Les chiffres du pilote sont flatteurs, mais ils portent sur des affaires légères sélectionnées ; pour un cambrioleur à la troisième infraction, la voie communautaire a déjà offert deux chances. Les habitants ont besoin d'un seuil clair : franchir la ligne entraîne une conséquence certaine, et cette certitude est elle-même dissuasive.",
+   "Je demanderais d'abord une revue indépendante du biais de sélection dans les données du pilote, puis je reviendrais au vote. Les deux projets reposent sur le même chiffre ; si les critères de choix des affaires sont biaisés, autant l'extension du pilote que la détention obligatoire risquent de renchérir sur une prémisse erronée. Un mois supplémentaire pour disposer d'une base saine en vaut la peine.",
+   "Cela ne me concerne pas vraiment ; je laisse les parties concernées trancher elles-mêmes."
+  ]
+ },
+ {
+  "id": 1126,
+  "scene": "Une série d'effractions dans des pharmacies rurales a conduit le législateur vers une loi sur les peines minimales obligatoires : toute personne condamnée pour une troisième infraction contre les biens purge au moins trois ans, et les directives de fixation de la peine sont réécrites de sorte qu'aucun juge ne puisse descendre sous ce plancher, quel qu'en soit le motif, y compris un traitement de la dépendance ou des enfants à charge. Les promoteurs du texte font valoir qu'un récidiviste comparaît en moyenne onze fois avant que l'on prononce une vraie peine privative de liberté, et que, dans un même ressort, des juges prononcent des peines très différentes pour des faits rigoureusement identiques. Les associations de juges et les avocats de l'aide juridictionnelle répondent que ce plancher écarte la personne qui connaît le mieux le dossier, et que la même disposition enverrait en prison pour trois ans un jeune de dix-neuf ans qui vole pour financer sa dépendance, à un coût annuel équivalent au salaire d'une infirmière.",
+  "opts": [
+   "Je voterais pour le plancher. Onze comparutions avant qu'une seule peine ne soit effectivement purgée signifient qu'on répète au même délinquant que rien n'a de conséquence ; un plancher inscrit dans la loi donne à chaque prévenu la même réponse, au lieu de faire dépendre celle-ci du juge tiré au sort.",
+   "Je m'y opposerais. Deux personnes qui ont commis les mêmes actes peuvent différer sur tout ce qui compte au moment de la peine : le traitement qu'elles suivent, les personnes qui dépendent d'elles ; une loi qui interdit au juge de peser ces éléments est une règle écrite pour un « cas moyen » auquel aucun prévenu réel ne correspond.",
+   "Je conserverais le plancher de trois ans, avec une clause de dérogation très étroite pour les personnes inscrites dans un programme de soins documenté, et une obligation de publier les motifs. Dès lors que l'exception doit être motivée par écrit et publiée, la cohérence des peines et la prise en compte du dossier individuel peuvent coexister, et la victime peut consulter les raisons.",
+   "Je n'instaurerais pas de plancher ; je chargerais plutôt une commission des peines de publier, ressort par ressort, les fourchettes prononcées, afin que l'écart soit mesuré et débattu publiquement plutôt que lissé par la loi ; un ressort qui s'écarte de la norme se verrait immédiatement dans les chiffres.",
+   "Je n'arrête pas d'hésiter sur cette question ; aucune des deux directions ne me semble tout à fait juste."
+  ]
+ },
+ {
+  "id": 1161,
+  "scene": "Dans une ville de deux cent mille habitants, la cour provinciale a commencé à publier intégralement chaque jugement de première instance — motivation, résumé des preuves et nom du président de la formation — dans une base de données publique consultable. Six mois plus tard, une juge ayant prononcé un sursis contre un jeune impliqué dans une bagarre de rue a été identifiée en ligne, et une pétition la visant a recueilli quarante mille signatures. Ses collègues rédigent désormais des motivations plus courtes et plus prudentes. Une évaluation du ministère de la Justice propose trois orientations : maintenir la publication intégrale, publier la motivation sans les noms, ou réserver l'accès de la base aux avocats et aux chercheurs.",
+  "opts": [
+   "Je maintiendrais la publication intégrale. Des motivations plus courtes et plus prudentes sont le premier prix de la publicité, mais un jugement qu'un inconnu peut décomposer ligne à ligne est la seule chose que les parties puissent vérifier elles-mêmes ; quelques mois d'injures pour une juge pèsent moins que le retour de jugements à une circulation exclusivement interne aux tribunaux.",
+   "Je publierais la motivation en retirant le nom du juge. Ce qui doit être soumis au contrôle, c'est le raisonnement, pas l'adresse de quelqu'un ni l'école de ses enfants ; le texte reste en ligne, l'identité en est retirée, le contrôle se poursuit et la porte des attaques personnelles se ferme.",
+   "Je réserverais l'accès aux avocats, aux chercheurs et aux parties. La valeur d'un jugement vérifiable tient à ce qu'il soit lu avec compétence, non à ce qu'il devienne un matériau de capture d'écran accompagnée d'un commentaire ; avec un accès plus restreint, les écarts de peine entre affaires comparables continueront d'apparaître dans les comparaisons d'ensemble.",
+   "Je publierais plutôt des rapports statistiques périodiques : chaque trimestre, la distribution et l'écart des peines par catégorie d'infraction, les textes intégraux restant ouverts aux seules parties. Ce dont la société a besoin de savoir, c'est si le système dans son ensemble est biaisé, non ce qu'un juge a pensé d'une personne un après-midi et pourquoi.",
+   "Cela dépend de détails que le scénario ne précise pas ; je ne peux m'engager pour aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 1171,
+  "scene": "Dans le centre de rétention d'une ville, six personnes sur dix n'ont pas encore été condamnées, et un tiers d'entre elles sont détenues depuis plus de huit mois. L'une des causes est le barème des cautions : le montant est souvent fixé par référence à la somme en jeu, et celui qui ne peut le réunir reste incarcéré. Le tribunal local propose deux réformes : supprimer la caution en espèces et décider de la libération selon une évaluation du risque, les personnes jugées à haut risque restant détenues ; ou conserver la caution tout en autorisant le paiement par versements et les cautionnements communautaires. Les données de l'administration pénitentiaire montrent que, parmi les personnes détenues plus de six mois, la part de celles qui sont finalement relaxées n'est pas négligeable.",
+  "opts": [
+   "Je supprimerais la caution en espèces. Que quelqu'un puisse rentrer chez lui avant le procès dépend du solde de son compte : cette règle transforme la liberté en une chose qui s'achète ; décider selon le risque de fuite et de récidive mesure au moins un comportement plutôt qu'un relevé bancaire.",
+   "Je conserverais la caution, en autorisant les paiements échelonnés et les garanties communautaires. Tout confier à un modèle de notation revient à laisser un tableau dont les pondérations ne sont jamais publiées décider qui passera les fêtes en prison ; un montant en espèces est au moins visible, susceptible de recours, négociable et discutable par un avocat.",
+   "J'adopterais l'évaluation du risque, avec des délais impératifs : audience ou libération automatique à six mois, publication intégrale du modèle et de ses données d'entraînement, et droit à une révision pour toute personne détenue. Une notation du risque sans horloge transforme la détention provisoire en une peine qui n'a pas besoin de verdict.",
+   "Je laisserais au juge son pouvoir d'appréciation tout en rendant visible le coût de la détention : toute décision de maintien en détention devrait exposer par écrit pourquoi la surveillance électronique, une caution ou une assignation à résidence ne suffisent pas, et cette motivation entrerait dans des statistiques publiques. Le jugement peut garder une dimension humaine, mais ses raisons doivent pouvoir être comparées d'une affaire à l'autre.",
+   "Cela dépend de détails que le scénario ne précise pas ; je ne peux m'engager pour aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 1210,
+  "scene": "Un examen de la fixation des peines révèle que, pour des vols identiques, les juges prononcent des peines d'emprisonnement plus longues de 40 % en moyenne lorsque le prévenu n'est pas assisté d'un avocat, et que les taux d'octroi de la liberté sous caution varient de 25 points entre ressorts. Le ministère de la Justice propose des directives contraignantes : une grille obligatoire dont le juge ne pourrait s'écarter de plus de 20 % sans motivation écrite. L'association des juges s'y oppose, estimant que la grille aplatit mécaniquement des différences que la loi ne voit pas — contrainte, réparation effectuée avant le procès, charge exclusive de soins à autrui ; les associations de défense des victimes relèvent quant à elles que des crimes identiques entraînent aujourd'hui des peines triples selon le code postal du tribunal.",
+  "opts": [
+   "J'adopterais la grille contraignante. Une peine qui triple selon le ressort du tribunal ne relève pas de l'art du juge, mais de la chance géographique ; la clause d'écart de 20 % laisse place aux affaires que la loi ne peut voir, tout en supprimant la loterie du code postal.",
+   "Je garderais les directives à valeur consultative et imposerais simplement une motivation écrite au-delà de 20 % d'écart. La discipline de l'explication suffit à freiner l'arbitraire tout en préservant une justice individualisée ; une grille rigide incite au contraire les juges à faire entrer les faits dans des cases.",
+   "Je financerais d'abord une défense pour chaque prévenu dans les affaires de vol, puis réexaminerais les données de peine après deux ans. L'écart de 40 % sans avocat est un problème d'accès à la justice ; imposer une grille à des prévenus non assistés ne ferait que rendre l'inégalité plus ordonnée.",
+   "Je n'instaurerais que des planchers contraignants — des peines minimales pour les délits violents répétés — et laisserais le reste à l'appréciation. Ce qui préoccupe le public, c'est la répétition d'une clémence sans fondement, non l'alignement statistique des peines ; la grille répond au second point et laisse le premier intact.",
+   "Je n'ai pas de position fixe sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 1240,
+  "scene": "91 % des affaires pénales se terminent par un accord sur la peine. Une revue établit que les prévenus qui plaident coupables dès la première occasion reçoivent des peines plus courtes d'environ 40 % que ceux qui vont au procès et sont condamnés, et que 12 % de ces derniers ont ensuite vu leur condamnation annulée grâce à de nouveaux éléments. Les avocats de la défense affirment que cette remise permet au système de faire face au volume des affaires ; les procureurs estiment que sa suppression triplerait le nombre de procès et les délais d'attente.",
+  "opts": [
+   "Je plafonnerais la remise à 15 % et exigerais du juge qu'il indique la peine qui aurait été prononcée après un procès. Un écart de 40 % transforme le droit à être jugé en un prix, et les 12 % qui ont ensuite été innocentés ont payé ce prix pour une affaire que l'État n'a pas réussi à prouver.",
+   "Je conserverais la remise et consacrerais les moyens à l'étape qui la rend sûre : la communication des preuves. Accès complet au dossier pour la défense dans les quatorze jours suivant la mise en accusation, et obligation pour le parquet de transmettre les éléments qui affaiblissent ses propres accusations. La remise n'est un problème que lorsque le prévenu doit deviner dans le noir.",
+   "Je supprimerais la peine négociée pour les infractions passibles de plus de cinq ans et la maintiendrais pour les autres, avec un compte rendu écrit des conditions et un contrôle indépendant du juge. Les affaires graves sont celles où une erreur de plaidoirie coûte dix ans de vie ; pour le vol à l'étalage, le coût d'un procès dépasse celui de l'infraction.",
+   "Je conserverais le dispositif en ajoutant un droit légal de rétractation dans les trente jours suivant le plaider-coupable, ainsi qu'une révision automatique en cas de nouveaux éléments. La remise est un marché conclu entre deux parties qui connaissent toutes deux le dossier ; il manque un chemin de retour lorsque l'une d'elles s'est trompée.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 1283,
+  "scene": "Le port d'un couteau dans un lieu public entraîne une peine minimale obligatoire de deux ans, sans possibilité pour le juge de la réduire. L'an dernier, 1 900 personnes ont été condamnées en vertu de cette disposition ; 31 % avaient moins de dix-huit ans, et 40 % d'entre eux n'avaient aucun antécédent. Plusieurs juges ont publiquement demandé le rétablissement de leur pouvoir d'appréciation ; le ministère de l'Intérieur indique que, depuis l'entrée en vigueur de la loi il y a trois ans, les infractions liées aux couteaux ont reculé de 12 %.",
+  "opts": [
+   "Je conserverais le plancher. Une baisse de 12 % en trois ans est précisément le résultat que cette loi visait ; et le seuil de deux ans est ce qui donne du poids à l'argument du procureur face à un adolescent de dix-sept ans qui porte un couteau pour le compte d'un autre.",
+   "J'abolirais cette peine minimale et rétablirais le pouvoir d'appréciation du juge. Sur les 1 900 personnes condamnées, 1 180 n'avaient aucun antécédent ; un juge qui a lu le dossier complet est mieux placé qu'une disposition figée pour dire ce que vaut une première infraction.",
+   "Je la conserverais avec une exception légale pour les moins de dix-huit ans, qui relèveraient d'une formation spécialisée pour mineurs. La baisse des infractions liées aux couteaux concerne surtout les adultes ; appliquer le seuil des adultes à un adolescent de seize ans, c'est obtenir la même statistique à un prix plus élevé.",
+   "Pour une première infraction, je la remplacerais par une orientation vers des mesures alternatives sous surveillance, en maintenant les deux ans pour les récidivistes. La première condamnation est l'unique moment où le tribunal peut encore infléchir la suite ; une peine obligatoire dépense ce moment en incarcération.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 1303,
+  "scene": "Un outil d'aide à la fixation de la peine propose une fourchette à partir de quarante variables relatives à l'infraction et à la personne du prévenu. Les pondérations de chaque variable sont publiques, mais la manière dont elles interagissent ne l'est pas : le fournisseur invoque le secret industriel. Les juges suivent la recommandation dans 91 % des affaires. Une proposition exige que, lorsqu'un juge s'écarte de la fourchette de plus de 20 %, il motive par écrit dans le jugement public.",
+  "opts": [
+   "J'exigerais cette motivation écrite. Un taux de concordance de 91 % ne signifie pas que les juges approuvent l'outil, mais qu'ils ne veulent pas rédiger ce paragraphe ; ce n'est qu'en inscrivant la raison dans le jugement public qu'un écart cesse d'être trop coûteux pour être jamais envisagé.",
+   "Je supprimerais l'outil et publierais à la place des directives de fixation des peines ouvertes. Une fourchette que personne ne peut expliquer, appliquée dans neuf affaires sur dix, a déplacé le pouvoir de décision dans un document que nul prévenu ne peut interroger : c'est ce point que je conteste, non l'arithmétique.",
+   "Je le conserverais en obligeant le fournisseur à communiquer à la défense, sur sa demande, les termes d'interaction entre variables. Cet outil accomplit un travail d'harmonisation que les tribunaux n'ont pas réussi à faire depuis des décennies ; ce qu'il faut compléter, c'est l'obligation de transparence, et non revenir à quarante variables à peser dans la tête d'un juge.",
+   "Je n'ajouterais aucune exigence. Un écart peut déjà faire l'objet d'un recours, et un contrôle en appel est bien plus rigoureux qu'un paragraphe rédigé le même après-midi ; imposer un formulaire reviendrait surtout à apprendre aux juges à reformuler avec leurs mots la fourchette de l'outil.",
+   "Je ne peux prendre parti sur cette question : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 1335,
+  "scene": "Dans une région, le taux de détention provisoire dans les centres de rétention atteint 62 %, avec une durée moyenne de 148 jours, et environ 30 % des prévenus sont finalement relaxés ou exemptés de peine. La commission de réforme judiciaire envisage plusieurs voies : élargir la mise en liberté sous caution et les mesures non privatives de liberté, ce qui devrait abaisser le taux de détention à 40 %, mais pourrait faire monter le risque de récidive d'environ deux points de pourcentage ; détenir par principe toute personne soupçonnée d'une infraction violente ; ou instaurer un jury tiré au sort pour la fixation de la peine dans les crimes graves, pour un coût de fonctionnement supplémentaire d'environ 170 millions par an. La commission doit fixer les priorités de la réforme.",
+  "opts": [
+   "J'élargirais la mise en liberté sous caution pour ramener le taux de détention à 40 % : 30 % des prévenus sont finalement innocentés après avoir passé en moyenne 148 jours en détention, un coût qui ne doit pas peser sur des personnes non condamnées ; la hausse de deux points du risque de récidive peut être compensée par un suivi adapté.",
+   "Je détainerais par principe toute personne soupçonnée d'une infraction violente : la sécurité publique est un seuil infranchissable, et lorsque le drame a eu lieu, invoquer l'équité de la procédure ne répare pas ce que la victime a perdu.",
+   "J'instaurerais un jury tiré au sort pour la fixation de la peine dans les crimes graves : consacrer quelque 170 millions de plus par an pour faire entrer le sens commun des citoyens ordinaires dans la salle d'audience rapprocherait les décisions de la compréhension réelle que la société a de la justice.",
+   "Je maintiendrais d'abord le dispositif de détention tel quel et consacrerais le budget judiciaire supplémentaire à l'amélioration de la rémunération et de la formation professionnelle des juges : les changements fréquents du cadre ont eux-mêmes un coût ; il faut d'abord consolider la qualité du jugement avant de parler de réforme structurelle.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 1365,
+  "scene": "Un tribunal régional expérimente un système d'aide à la fixation de la peine qui suggère une durée selon l'infraction et les antécédents. Le juge peut s'écarter de la suggestion, mais doit en expliquer la raison. Après un an, les juges se sont écartés de la suggestion dans 15 % des affaires. Les partisans affirment que l'outil réduit les peines inégales pour des affaires comparables ; les critiques craignent qu'il ne restreigne le pouvoir d'appréciation du juge et que la logique de la suggestion ne soit pas visible pour la défense. Le ministère de la Justice doit décider s'il rend l'outil obligatoire, facultatif ou s'il le supprime.",
+  "opts": [
+   "Je préconiserais un usage obligatoire, car une norme de fixation uniforme réduit l'écart entre des affaires comparables, donne aux parties des attentes plus stables quant à l'issue et limite l'arbitraire lié à la personne du juge.",
+   "Je maintiendrais l'outil à titre facultatif, car le juge doit conserver le pouvoir de peser les circonstances propres à chaque personne ; un algorithme ne doit fournir qu'une référence et non devenir une contrainte rigide pour la décision du tribunal.",
+   "J'exigerais l'ouverture de la logique du système, afin que la défense puisse la consulter : si le prévenu ne peut voir comment la peine proposée a été calculée, il ne peut en contester le fondement, et l'on ne peut parler d'équité.",
+   "Je le définirais comme une simple référence, en imposant au juge de motiver tout écart : cela préserve la cohérence de la fixation tout en laissant une place à un traitement équitable des situations particulières.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 1385,
+  "scene": "Une région étend un dispositif de clémence en cas de plaider-coupable : l'accusé qui reconnaît sa culpabilité et accepte la peine proposée peut bénéficier d'une sanction atténuée. Le parquet affirme que cela résorbe l'arriéré et accélère les procédures. Les avocats de la défense craignent qu'un innocent ne plaide coupable pour éviter une peine plus lourde après un procès. Une étude a constaté que le dispositif a sensiblement raccourci les délais de traitement, mais qu'une petite proportion des condamnations ultérieurement annulées avait commencé par un plaider-coupable.",
+  "opts": [
+   "Je soutiendrais le dispositif, car il améliore nettement l'efficacité de la justice et permet à l'accusé, à la victime comme au tribunal de clore l'affaire plus vite, en réduisant l'incertitude liée à une longue attente. L'efficacité fait elle-même partie de la justice.",
+   "Je resterais prudent : un aveu doit être libre et étayé par des preuves, sinon un innocent peut être amené à plaider coupable pour échapper à une peine plus sévère ; les affaires réformées illustrent précisément ce risque.",
+   "J'exigerais que le juge vérifie le caractère réellement volontaire de l'aveu, au lieu de laisser le parquet fixer seul l'ampleur de la clémence, afin que le contrôle judiciaire joue à l'étape décisive et prévienne les aveux forcés.",
+   "Je soutiendrais le dispositif à condition d'un seuil minimal de preuves, de sorte que l'aveu lui-même ne puisse jamais être l'unique fondement d'une condamnation : efficacité et prévention des erreurs judiciaires peuvent ainsi être conciliées, les deux n'étant pas incompatibles.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 1425,
+  "scene": "Un pays envisage d'autoriser les juges à utiliser un logiciel qui suggère des peines à partir des décisions passées. Les partisans soulignent qu'il réduit l'inconsistance des sanctions, lorsque des crimes semblables reçoivent des peines très différentes. Les critiques objectent qu'un outil entraîné sur des décisions anciennes peut reproduire d'anciens biais, et qu'un juge doit pouvoir expliquer sa peine en audience publique. L'autorité judiciaire doit décider si elle adopte l'outil et quel rôle lui confier.",
+  "opts": [
+   "Je laisserais les juges consulter l'outil, car des crimes analogues reçoivent actuellement des peines très disparates, et un point de référence cohérent rend la procédure plus équitable d'un tribunal à l'autre ; j'y vois clairement mon compte et je peux l'expliquer.",
+   "Je ne l'utiliserais pas pour fixer les peines, car une peine est une décision publique que le juge doit expliquer, et un outil dont le raisonnement ne peut être présenté à l'audience ne peut faire partie de cette explication ; j'ai déjà pesé cet arbitrage à plusieurs reprises.",
+   "Je ne l'autoriserais que comme vérification des peines exceptionnellement clémentes ou sévères, en obligeant le juge à indiquer quand il ne suit pas l'outil : une vérification secondaire peut signaler une incohérence sans décider du résultat.",
+   "Je rendrais publics aussi bien les suggestions de l'outil que le raisonnement final du juge, car le contrôle ne fonctionne que si l'on peut voir de l'extérieur comment la décision s'est élaborée, que l'outil soit utilisé ou non.",
+   "Cela m'est vraiment indifférent : cela n'a que peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 1466,
+  "scene": "Un système judiciaire envisage un logiciel qui recommande des peines à partir des régularités observées dans les affaires passées. Les partisans disent qu'il réduit les écarts inexpliqués entre juges. Les critiques estiment que l'outil peut hériter de biais anciens et que les prévenus ne peuvent contester la manière dont un modèle propriétaire aboutit à tel chiffre. Le conseil judiciaire doit trancher. Les deux camps souhaitent une cohérence des peines ; le point de désaccord est de savoir si l'uniformité apportée par l'algorithme vaut la perte d'explicabilité.",
+  "opts": [
+   "J'adopterais ce logiciel, car deux prévenus dont les affaires sont semblables ne devraient pas recevoir des peines très différentes selon le juge qui leur est attribué. Si je devais choisir un seul côté, je défendrais celui-là.",
+   "Je le rejetterais, car le prévenu a le droit de comprendre et de contester le fondement de sa peine, ce qu'un modèle opaque rend impossible. Je ne cherche pas à tout couvrir : je m'attache d'abord au point le plus décisif.",
+   "Je ne l'utiliserais que comme une référence dont le juge peut s'écarter moyennant une motivation écrite : cela conserve la cohérence sans supprimer le jugement humain. Je place cette conséquence au premier plan de mon appréciation.",
+   "Je ne l'adopterais qu'après un audit indépendant de ses biais et la publication complète des variables d'entrée, car un outil utilisé pour fixer les peines doit pouvoir être examiné par le public. J'agirais dans ce sens, même si le coût n'est pas négligeable.",
+   "Je n'arrête pas d'hésiter sur cette question ; aucune des deux directions ne me semble tout à fait juste."
+  ]
+ },
+ {
+  "id": 1467,
+  "scene": "Un parquet envisage de proposer des accords sur la peine permettant au prévenu de plaider coupable d'une infraction moindre en échange d'une peine plus courte. Les partisans estiment que cela résorbe l'arriéré et épargne aux victimes un long procès. Les critiques craignent que cela pousse des innocents à plaider coupable plutôt que de risquer une issue plus sévère au procès. Les deux camps veulent une justice efficace ; le point litigieux est de savoir si l'efficacité se paie au prix de la vérité.",
+  "opts": [
+   "J'étendrais le recours aux accords sur la peine, car un système engorgé par les retards est injuste tant pour les victimes que pour les prévenus, et une peine plus courte et certaine est plus claire qu'un procès incertain.",
+   "Je le limiterais, car la menace d'une peine nettement plus lourde au procès peut pousser une personne qui n'a rien fait à plaider coupable par prudence. Ce qui me préoccupe davantage, c'est la manière dont cela affecte la vie quotidienne.",
+   "Je ne l'autoriserais que lorsque les preuves sont déjà solides et sous le contrôle d'un juge sur les conditions de l'accord : ainsi l'accord reflète le dossier et non la pression d'aller au procès. Ce n'est pas un choix facile, mais je préfère cette orientation.",
+   "Je conserverais les accords, tout en exigeant du parquet la communication intégrale des preuves avant la signature : sans voir ce que contient le dossier, le prévenu ne peut peser ce choix. Ce jugement n'est peut-être pas parfait, mais il correspond à ce qui compte pour moi.",
+   "Cela dépend de détails que le scénario ne précise pas ; je ne peux m'engager pour aucune de ces réponses."
+  ]
+ }
+]

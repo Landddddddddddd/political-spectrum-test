@@ -1,0 +1,544 @@
+[
+ {
+  "id": 121,
+  "scene": "Un estudiante universitario fue detenido por ayudar a un amigo a comprar una pequeña cantidad de artículos prohibidos; el monto era exiguo y además era su primer delito. La fiscalía dudaba entre «acusar» y «dejarlo pasar», y el caso se convirtió en un ejemplo de cómo tratar los delitos menores.",
+  "opts": [
+   "Creo que en los casos de primer delito, leves y sin víctima, conviene evitar la acusación o recurrir a la derivación; dejar un antecedente arruina la vida de un joven.",
+   "Defiendo que, siempre que se infrinja la ley, se debe acusar; la ley no puede ser flexible, o todos usarán «leve» como excusa.",
+   "Tiendo a encaminar estos delitos menores hacia la mediación o el servicio comunitario, sin necesidad de que todos pasen por un juicio formal.",
+   "Creo que hay que atender a las circunstancias concretas y al daño social: no se puede ser totalmente indulgente con todo ni acusar a todos por igual.",
+   "Esta pregunta me parece una falsa disyuntiva; si llegara el caso, lo manejaría de otra manera."
+  ]
+ },
+ {
+  "id": 122,
+  "scene": "En un lugar se ensayó la participación de ciudadanos corrientes en el enjuiciamiento de casos importantes. En el ámbito jurídico unos lo celebraron por acercar la justicia a la gente, mientras que otros temían que los legos no entendieran el expediente. Si debe o no institucionalizarse el «jurado popular» se ha convertido en un tema de debate.",
+  "opts": [
+   "Apoyo la introducción de jurados formados por ciudadanos corrientes, para que las decisiones conserven un punto de sentido común y humanidad y la justicia no quede del todo cerrada.",
+   "Creo que los jueces profesionales entienden las pruebas y la ley, por lo que sus fallos son más fiables; un jurado lego puede dejarse llevar por las emociones.",
+   "Prefiero un modelo mixto de juez y jurado: control profesional más mirada ciudadana, para aprovechar lo mejor de ambos.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 123,
+  "scene": "Un caso sin resolver permanecía abierto desde hacía mucho tiempo. Un policía empleó métodos para arrancar una confesión al sospechoso y la obtuvo, pero su veracidad es dudosa. Quien encontró la pista pregunta: ¿puede perdonarse ese método para resolver el caso?",
+  "opts": [
+   "Creo que toda prueba obtenida por tortura debe excluirse y debe investigarse a los responsables; una confesión sacada a golpes solo fabrica condenas injustas.",
+   "Entiendo que, en contadísimos casos graves, un endurecimiento moderado puede salvar vidas; prohibir todo ajuste ataría las manos de quienes investigan.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me acaba de parecer bien."
+  ]
+ },
+ {
+  "id": 124,
+  "scene": "Varios jóvenes fueron sorprendidos en una fiesta con cantidades muy pequeñas de drogas para consumo propio, sin venderlas ni dañar a nadie. La policía los detuvo y se abrió un debate sobre si el asunto debe tratarse como delito grave o como cuestión de salud.",
+  "opts": [
+   "Creo que la mera posesión para consumo propio debería atenderse con desintoxicación médica y no con cárcel; la adicción es una enfermedad y debe tratarse, no castigarse.",
+   "Defiendo mantener la disuasión de penas severas incluso con cantidades pequeñas; si se abre una rendija, aumentará el número de consumidores.",
+   "Apoyo un tratamiento graduado según la cantidad poseída: el consumo mínimo propio y la venta a gran escala no son en absoluto de la misma naturaleza.",
+   "Tiendo a despenalizar la posesión para consumo propio en adultos; el Estado no debería hacer de juez de las decisiones corporales de cada persona.",
+   "Creo que con las drogas debe haber tolerancia cero y una represión estricta; cualquier aflojamiento es indeseable.",
+   "Depende de detalles que el escenario no aporta; no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 125,
+  "scene": "Una persona estuvo encarcelada injustamente durante diez años y fue puesta en libertad solo después de detener al verdadero culpable. Pidió una indemnización, y los sistemas financiero y judicial sopesan «cuánto pagar y quién asume la responsabilidad».",
+  "opts": [
+   "Creo que el Estado debe indemnizar íntegramente el daño real; el error está en el sistema y quien debe pagar es lo público, no se puede dejar a la víctima cargar con la pérdida.",
+   "Defiendo una indemnización dentro de un límite razonable; una cuantía sin límite aumenta la carga sobre las finanzas públicas y además es difícil de delimitar.",
+   "Exijo que, además del pago, se investigue a los responsables del error judicial de entonces; si no, el mismo error volverá a cometerse.",
+   "Creo que basta con una compensación simbólica y una disculpa; pagar la totalidad resulta inasumible para las finanzas y tampoco sería necesariamente justo.",
+   "Realmente no es asunto mío; dejaría que las partes implicadas lo resolvieran entre ellas."
+  ]
+ },
+ {
+  "id": 126,
+  "scene": "En una disputa entre vecinos, un joven rayó el coche de otra persona. El propietario quería denunciar, pero el mediador comunitario propuso que quien rayó el coche pidiera disculpas en persona y reparara el daño. Las partes discrepaban sobre «si debía haber castigo o reconciliación».",
+  "opts": [
+   "Apoyo promover la justicia restaurativa: que el autor se enfrente a la víctima y repare el daño restaura mejor la relación que simplemente encarcelar.",
+   "Creo que, si corresponde una condena, debe dictarse; la función disuasoria y educativa de la pena no puede ceder ante un arreglo privado.",
+   "Tiendo a decidir según la naturaleza del delito: en los leves y con consentimiento de ambas partes, la reconciliación; en los graves, la vía penal.",
+   "Me abstendría si pudiera; la forma en que se plantea esta pregunta parece empujarme a una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 127,
+  "scene": "A la salida del metro, de madrugada, la policía detuvo al azar a varios jóvenes de aspecto «desconocido» para revisar sus documentos. Unos cooperaron y otros se sintieron ofendidos. Dónde está el límite de las identificaciones se ha convertido en una pugna entre seguridad y libertad.",
+  "opts": [
+   "Creo que las identificaciones policiales deben basarse en una sospecha razonable y concreta; no pueden hacerse al azar por la apariencia o la intuición.",
+   "Apoyo las identificaciones aleatorias en horarios y zonas concretas para disuadir la delincuencia; la seguridad pública va antes que la incomodidad de unos pocos.",
+   "Estoy a favor de limitar las identificaciones aleatorias a franjas horarias y zonas bien definidas y de anunciarlas de antemano, para evitar un poder sin límites.",
+   "Exijo que cada identificación quede registrada y que quien se considere tratado injustamente pueda reclamar y comprobarlo; así se puede contener el poder.",
+   "Si me pararan a mí, mostraría la documentación sin más; la policía también cumple su función y no hace falta llevar la contraria.",
+   "Creo que hay que limitar la facultad de identificar y devolver la libertad a la gente corriente; una sociedad en la que te paran constantemente resulta incómoda.",
+   "No tengo una postura fija sobre esto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 128,
+  "scene": "Un pequeño comerciante infringió una normativa nueva sin conocerla y fue multado; al recibir la multa exclamó: «Realmente no sabía que existía». Entre los agentes de la autoridad y el público hay discrepancias sobre «si el desconocimiento de la ley puede atenuar la responsabilidad».",
+  "opts": [
+   "Defiendo que el desconocimiento de la ley no sirve de exculpación; si no, todos podrían escudarse en «no lo sabía» y la ley perdería su fuerza.",
+   "Creo que a quien infringe sin dolo y por falta de información hay que divulgarle la ley y atenuar la responsabilidad según las circunstancias; el castigo debe atender al grado de culpa.",
+   "La verdad es que ninguna de estas afirmaciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 129,
+  "scene": "Una persona acusada de un delito leve y sin antecedentes sigue detenida a la espera del juicio por no poder pagar la fianza, mientras un coimputado con dinero salió hace tiempo. Se cuestiona si la fianza preserva la libertad o la vende.",
+  "opts": [
+   "Apoyo la libertad bajo fianza generalizada para la mayoría de los acusados no violentos; antes de una condena no debería privarse a nadie de la libertad.",
+   "Creo que la fianza debe examinar estrictamente el riesgo de fuga y no concederse con ligereza; si el acusado huye, el caso se echa a perder.",
+   "Prefiero decidir caso por caso según el riesgo de fuga y el grado de daño de cada persona, en lugar de aplicar un criterio uniforme.",
+   "No soporto que con dinero se pueda salir y sin dinero se siga detenido; eso convierte la justicia en un negocio con precio de cartel.",
+   "Realmente no me siento implicado; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 130,
+  "scene": "Se abre el juicio de un caso muy seguido; la sala de audiencia está llena, pero mucha gente no puede entrar. Que el juicio se retransmita para que todo el mundo pueda verlo genera debate.",
+  "opts": [
+   "Creo que los casos importantes deberían retransmitirse: la luz es el mejor desinfectante y la supervisión pública puede forzar la justicia.",
+   "Defiendo que los casos que afectan a la intimidad o a menores no se hagan públicos; proteger a las partes importa más que satisfacer a los curiosos.",
+   "Apoyo publicar en internet las sentencias firmes: se acepta la supervisión sin alterar el desarrollo del juicio.",
+   "No puedo tomar partido; sé demasiado poco para juzgar."
+  ]
+ },
+ {
+  "id": 345,
+  "scene": "Dos vecinos de una comunidad han entrado en conflicto por una filtración de agua; la cantidad implicada es pequeña, pero la disputa sigue estancada. El mediador te pregunta si prefieres acudir al tribunal o resolverlo mediante consulta comunitaria.",
+  "opts": [
+   "Tiendo a la mediación comunitaria; deteriorar la relación con los vecinos no conviene.",
+   "Insisto en acudir al tribunal; las normas se establecen mediante las resoluciones judiciales.",
+   "Propongo intentar primero la mediación y, si no llega a acuerdo, recurrir a la vía judicial.",
+   "Depende de detalles que el escenario no aporta; no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 346,
+  "scene": "Se debate si a quien comete hurtos menores de forma reiterada conviene aplicar detención como medida disuasoria o preferir multas y educación. A ti te preocupan tanto el desorden en la seguridad ciudadana como un castigo desproporcionado.",
+  "opts": [
+   "Apoyo ser más estricto; si no se corrige el mal menor, acaba creciendo.",
+   "Me opongo a las penas severas; en los casos leves debe primar la educación.",
+   "Realmente no es asunto mío; dejaría que las partes implicadas lo resolvieran entre ellas."
+  ]
+ },
+ {
+  "id": 347,
+  "scene": "En una disputa entre vecinos, la parte culpable está dispuesta a disculparse, indemnizar y participar en actividades de utilidad pública. Unos defienden una pena severa como advertencia y otros otorgar una oportunidad de enmienda.",
+  "opts": [
+   "Defiendo un tratamiento restaurativo: una vez indemnizado y pedido perdón, se pasa página.",
+   "Creo que debe sancionarse conforme a la ley; no puede zanjarse mediante un arreglo privado.",
+   "Apoyo combinar la sanción con el servicio comunitario: tanto exigir responsabilidad como educar.",
+   "Defiendo que sea la víctima quien decida si acepta o no.",
+   "Me abstendría si pudiera; la forma en que se plantea esta pregunta parece empujarme a una postura que en realidad no sostengo."
+  ]
+ },
+ {
+  "id": 446,
+  "scene": "Un joven sin antecedentes robó una bicicleta; el valor es reducido pero los hechos están claros. La comunidad, el propietario y el personal que atiende el caso discrepan sobre cómo proceder.",
+  "opts": [
+   "Apoyo sustituir el internamiento por servicio comunitario; meter a alguien en prisión ya en su primera falta dificulta que luego pueda rehacer su vida.",
+   "Apoyo aplicar la normativa con rigor; si se hacen demasiadas excepciones, nadie toma en serio las reglas.",
+   "Apoyo primero indemnizar íntegramente al propietario y después facilitar una mediación presencial entre ambas partes para alcanzar un acuerdo.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me acaba de parecer bien."
+  ]
+ },
+ {
+  "id": 447,
+  "scene": "Una jurisdicción estudia publicar en internet todas las resoluciones judiciales, de modo que cualquiera pueda consultarlas. Quienes lo apoyan lo consideran el mejor mecanismo de control; quienes se oponen advierten de que los nombres de las partes quedarán vinculados permanentemente al caso en los motores de búsqueda.",
+  "opts": [
+   "Apoyo la publicación íntegra; que pueda consultarse el registro de un juicio público es en sí mismo una limitación para quienes juzgan.",
+   "Me opongo a la publicación; un solo conflicto acompaña a una persona toda la vida y el coste resulta desproporcionado.",
+   "Apoyo publicarlas suprimiendo por completo los datos identificativos de las partes, dejando únicamente los hechos y la motivación.",
+   "Apoyo abrir el acceso únicamente a investigadores y abogados previamente acreditados, no al público general de internet.",
+   "Depende de detalles que el escenario no aporta; no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 448,
+  "scene": "Una jurisdicción ensaya la participación de residentes corrientes elegidos al azar en el examen de determinados casos, debatiendo el establecimiento de los hechos junto con profesionales. Unos consideran que esto impide que un círculo reducido hable solo para sí; otros temen que los legos compliquen o entorpezcan la labor.",
+  "opts": [
+   "Apoyo ampliar la experiencia; cuando la gente corriente participa de verdad, la comunidad profesional no se encierra cada vez más en sí misma.",
+   "Me opongo; las cuestiones que requieren juicio técnico deben corresponder a quienes han recibido formación para ello.",
+   "Apoyo ensayarlo primero en los tipos de caso con controversias fácticas más sencillas y ampliarlo después según los resultados.",
+   "Realmente no es asunto mío; dejaría que las partes implicadas lo resolvieran entre ellas."
+  ]
+ },
+ {
+  "id": 504,
+  "scene": "Tu región está reformando el sistema de enjuiciamiento penal y debate si incorporar jurados ciudadanos a la decisión de los delitos penales graves. Quienes los apoyan sostienen que aportan el sentido común y la sensibilidad moral de la sociedad y previenen el elitismo judicial; quienes se oponen temen que los ciudadanos corrientes carezcan de conocimientos jurídicos, se dejen arrastrar por las emociones y la opinión pública y produzcan fallos poco previsibles. Tú eres miembro de la comisión de reforma legal.",
+  "opts": [
+   "Apoyaría decididamente la introducción del jurado: la justicia no puede desvincularse de la conciencia social, y el juicio colectivo de personas corrientes resiste mejor la corrupción por el poder que el de un juez individual.",
+   "Me opondría al jurado: el enjuiciamiento es un ámbito profesional y las resoluciones deben dictarse racionalmente conforme a los preceptos legales por jueces debidamente formados.",
+   "Propondría un modelo mixto en el que jueces profesionales y jurados deliberen conjuntamente, conservando el rigor técnico e incorporando la mirada del público.",
+   "Considero que los jurados deberían recibir formación jurídica básica y firmar una declaración de responsabilidad, en lugar de ser elegidos al azar, para mejorar la calidad de los fallos.",
+   "Defendería que el jurado intervenga únicamente en el establecimiento de los hechos, dejando al juez la aplicación del derecho, de modo que cada órgano cumpla su función y se reduzcan los errores.",
+   "Realmente no me siento implicado; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 524,
+  "scene": "Eres un ciudadano corriente y ves en las redes sociales un vídeo en el que varios agentes de la autoridad reducen en el suelo a un vendedor ambulante por vender fruta en una vía donde está prohibido instalarse. El vídeo genera un intenso debate: unos condenan el uso de la fuerza y las irregularidades de procedimiento, mientras otros sostienen que el vendedor infringió la norma a sabiendas y obstruyó primero la actuación. Días más tarde, un comunicado oficial anuncia que al vendedor se le ha impuesto una detención administrativa y que al usuario que publicó el vídeo se le ha citado a declarar.",
+  "opts": [
+   "Seguiré el caso y exigiré la difusión íntegra de las grabaciones de las cámaras corporales de los agentes; la equidad procedimental y la transparencia son el mínimo del Estado de derecho, y ninguna parte debe ser condenada con información incompleta.",
+   "Creo que debe mantenerse el orden en la vía pública: tras fracasar la advertencia, las medidas coercitivas son el cumplimiento de su función. La condición de persona vulnerable no exime de infringir la ley; todos son iguales ante ella.",
+   "Cuestionaré la citación del usuario que publicó el vídeo: supervisar el poder público es un derecho fundamental y no debe tratarse como provocar disturbios, salvo que se acredite un montaje malicioso con intención de incitar.",
+   "Considero que debe haber un margen entre quienes buscan subsistir y la gestión urbana; propondría que el gobierno habilite más puestos legales y accesibles, orientando en lugar de cercar, en vez de limitarse a sancionar.",
+   "Realmente no me siento implicado; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 553,
+  "scene": "Un analista del gobierno filtró documentos confidenciales a un periodista y reveló un programa secreto de vigilancia no autorizado que venía recopilando de forma sistemática los datos de comunicaciones de los ciudadanos. La filtración confirmó lo que muchos sospechaban desde hacía tiempo, pero también comprometió operaciones de inteligencia en curso. El analista afronta una acusación de espionaje. La opinión pública está dividida: unos lo llaman héroe por denunciar el exceso del poder, y otros lo consideran un delincuente que quebrantó su juramento de confidencialidad y puso en peligro labores de seguridad nacional.",
+  "opts": [
+   "Consideraría a este denunciante un héroe: destapar una vigilancia no autorizada de ciudadanos es un servicio público, ningún acuerdo de confidencialidad debe amparar un proyecto inconstitucional, y lo que debe investigarse es el programa de vigilancia mismo.",
+   "Apoyaría la acusación: firmó un acuerdo de confidencialidad e infringió la ley; por noble que sea el motivo, no puede situarse por encima del ordenamiento, y las preocupaciones legítimas deben canalizarse por los órganos de control, no mediante filtraciones públicas.",
+   "Apoyaría incluir en la ley una cláusula de defensa del interés público que permita al denunciante justificar su actuación ante un tribunal independiente, el cual ponderaría el beneficio público frente al perjuicio para la seguridad.",
+   "Centraría la atención en corregir el programa de vigilancia y no en perseguir a quien filtró los datos: el escándalo real es la recogida no autorizada de información, y procesar al mensajero solo desvía la atención.",
+   "No tengo una postura fija sobre esto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 595,
+  "scene": "A los diecisiete años, un muchacho participó en un robo con arma y fue condenado como cómplice a dos años de internamiento en un centro de menores. El informe psicológico del centro destacó su notable arrepentimiento. Tras salir, ingresó con excelentes resultados en una escuela técnica para estudiar soldadura y calderería. Hoy tiene veintitrés años y figuraba en la lista de contratación de un astillero, hasta que la comprobación de antecedentes sacó a la luz su registro juvenil. El astillero puede legalmente rechazarlo y el juez no puede expedirle legalmente un «certificado de ausencia de antecedentes penales». En una mesa redonda sobre reforma judicial, el caso se registró como «Caso Nueve» y se debate si crear un sistema de sellado de los antecedentes penales de menores.",
+  "opts": [
+   "Apoyaría establecer el sellado: todo el fundamento de la justicia de menores es que «aún no ha terminado de crecer», y perseguir a los veintitrés años por un error cometido antes de los dieciocho equivale a declarar que la educación y la corrección fueron una mentira desde el principio. Sellar no es destruir: los órganos judiciales siguen pudiendo consultarlo, simplemente deja de acompañarlo a cada entrevista de trabajo.",
+   "Me opondría al sellado automático y defendería un régimen de solicitud caso por caso: algunos delitos juveniles son tan leves como una pelea y otros tan graves como quitar una vida, y un sellado indiscriminado sería injusto para las víctimas. Que el juez resuelva individualmente, varios años después de cumplida la condena, atendiendo a la gravedad, a las pruebas de enmienda y a la opinión de la víctima: el perdón debe argumentarse, no repartirse en serie.",
+   "Apoyaría el sellado, pero incorporando a la víctima: antes de que surta efectos, deben cumplirse íntegramente las obligaciones de indemnización y disculpa hacia ella, y su declaración debe formar parte de la resolución. La legitimidad de una institución no puede asentarse en silenciar a una de las partes: en la balanza del perdón, ambos lados necesitan peso.",
+   "Dirigiría el reclamo contra el propio sistema de comprobación de antecedentes: el problema no es que el registro exista, sino que los empleadores puedan exigirlo sin límite. Propondría una limitación legal: solo puedan consultarse los delitos directamente vinculados al puesto, quedando prohibido todo lo demás. La forma de reparar una vida es estrechar el ámbito de la intromisión.",
+   "Realmente no me siento implicado; cualquier resultado me vale."
+  ]
+ },
+ {
+  "id": 596,
+  "scene": "Un juez de un tribunal intermedio dictó una sentencia benévola en un caso de dosimetría que concentró la atención de todo internet. La motivación jurídica era sólida, pero se alejaba mucho de la expectativa popular. Tras difundirse la polémica, alguien promovió una petición para «destituir a los jueces desconectados de la realidad», que reunió más de un millón de firmas en una semana; el sector jurídico emitió comunicados sucesivos advirtiendo de que, si se sienta ese precedente, todas las resoluciones futuras se inclinarán ante la audiencia, porque esta generación de jueces aprenderá a «consultar primero los temas del momento y luego los artículos de la ley». El consejo judicial ha invitado a todos los sectores a presentar alegaciones para evaluar si se introduce un mecanismo de destitución popular de jueces por votación.",
+  "opts": [
+   "Me opondría a introducir la destitución: la función del juez es precisamente mantener firme el arrecife de la ley frente a la marea de la opinión pública. El millón de firmas de hoy es indignación legítima; el de mañana podría ser una campaña organizada, y creado el mecanismo, ambas situaciones golpearán el martillo. La independencia judicial no es un privilegio de los jueces, es la caja fuerte de las minorías.",
+   "Apoyaría la destitución, pero con un umbral alto: más de un tercio de los electores registrados, examen previo de una comisión de ética judicial y, después, consulta popular. Los jueces no pueden responder solo hacia arriba y no responder ante nadie: la permanencia en el cargo protege a una minoría íntegra, pero también puede proteger a personas soberbias y alejadas de la vida cotidiana.",
+   "Defendería no empuñar el cuchillo de la destitución y restaurar la confianza mediante procedimientos transparentes: motivación obligatoria de las sentencias con publicación de las opiniones discrepantes del tribunal, retransmisión íntegra en directo de las vistas y creación de una comisión de conducta profesional integrada por exjueces y ciudadanos elegidos al azar. Que el público comprenda cómo se dicta una sentencia resulta más fundamental que darle facultad para apartar a quien la dicta.",
+   "Apoyaría mantener el régimen actual añadiendo una salida: frente a jueces con faltas manifiestas —y no por «desagradar a la opinión pública»—, la asamblea legislativa correspondiente podría iniciar un procedimiento de destitución, limitado a corrupción, vulneraciones procesales e incumplimientos graves, sin que la severidad o benignidad de una condena sea nunca motivo. El gatillo de la responsabilidad debe existir, pero la llave ha de ser difícil de conseguir.",
+   "No puedo tomar partido; sé demasiado poco para juzgar."
+  ]
+ },
+ {
+  "id": 643,
+  "scene": "Eres el abogado de oficio de guardia y tu cliente es un hombre de setenta y ocho años. Tres meses después de diagnosticársele una fase inicial de la enfermedad de Alzheimer, empujó a una cuidadora a domicilio y le arañó la cara, causándole lesiones leves de segundo grado. Su hijo ha presentado la historia clínica y solicita una peritación sobre su capacidad de responsabilidad penal. La cuidadora lesionada acudió al centro sanitario para manifestar comprensión y desear una conciliación, además de reclamar a la empresa de cuidados una indemnización por los días de trabajo perdidos. El ministerio público propone una pena de ocho meses a un año. La memoria del anciano es tan precaria que ya no consigue relatar lo ocurrido aquel día.",
+  "opts": [
+   "Solicitaría la peritación sobre la capacidad de responsabilidad penal e impulsaría la conciliación penal. La pena presupone a alguien capaz de comprender lo que hace; encerrar a una persona que ni siquiera recuerda lo sucedido no la castiga realmente a ella. La víctima ha optado por perdonar, y la ley no necesita guardar más rencor que ella.",
+   "Defendería la exención de la pena, acompañada de una orden obligatoria de tratamiento y cuidado: exigir a la familia que organice los cuidados y los sufrague con sus bienes, con informes periódicos a la oficina judicial. Eximir de la pena no equivale a eximir de responsabilidad; la familia no puede dar por zanjado el asunto con solo sacar al enfermo de casa.",
+   "Me opondría a la indulgencia. Las heridas en el rostro de la cuidadora son reales, y borrar el registro penal con la simple mención de la enfermedad les diría a todos los cuidadores que no cuentan con protección. Una sentencia no se escribe solo para el acusado, sino también para la próxima persona que pueda ser empujada.",
+   "Pediría que parte del asunto se encauce primero por la vía civil y administrativa: ¿dispone la empresa de cuidados de un procedimiento de asignación y unas normas de seguridad para clientes con demencia? Si no es así, la carencia regulatoria vino antes. Sentar a un enfermo en el banquillo no impide que vuelva a ocurrir algo parecido.",
+   "No tengo una postura fija sobre esto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 711,
+  "scene": "Tu vecino fue detenido por propinar un puñetazo en un arrebato. Tras el perdón de la otra parte, su familia ruega: «Es primer delito, ya ha indemnizado, no le dejen un antecedente que le arruine la vida». El fiscal dice que cabe la posibilidad de no acusar discrecionalmente. ¿Debe el sistema judicial conservar ese margen de «clemencia» o aplicar siempre la ley con rigor? Entre la templanza del derecho y el rigor uniforme, ¿en qué concepción de la justicia confías más?",
+  "opts": [
+   "Debe haber clemencia: la justicia necesita calor humano, y dar una oportunidad de enmienda a quien comete una primera falta, se arrepiente de verdad y repara el daño es más humano que arruinarle la vida de golpe, además de dejar a la sociedad un camino de regreso.",
+   "Debe aplicarse la ley: todos son iguales ante ella, y el perdón o la indemnización no pueden sustituir a la condena, o los ricos comprarán su libertad y las normas se convertirán en una puerta trasera abierta al dinero.",
+   "Conviene establecer criterios públicos de apreciación, decididos conjuntamente por la valoración comunitaria y la autoridad judicial, para conservar la templanza sin dejar que los favoritismos se desborden: tanto la clemencia como su denegación deben seguir reglas y no depender de contactos.",
+   "Los asuntos entre vecinos deben resolverse entre ellos cuando sea posible, sin acudir de inmediato al poder público; arreglarlos puertas adentro preserva la convivencia, mientras que un pleito puede dejar a ambas familias enemistadas para siempre.",
+   "La verdad es que ninguna de estas afirmaciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 712,
+  "scene": "Se difunde ampliamente en internet un vídeo en el que agentes de gestión urbana retiran el triciclo a un vendedor ambulante, y los comentarios se dividen en dos bandos: unos claman «la aplicación de la ley debe ser estricta» y otros responden que «ganarse la vida cuesta y conviene flexibilidad». Como ciudadano que pasaba por allí, ¿qué opinas de esta actuación firme? Cuando el rigor choca con la necesidad de sobrevivir, ¿qué nota le das a esta retirada del vehículo? ¿Hacia qué lado se inclina discretamente la balanza en tu interior?",
+  "opts": [
+   "Apoyo la aplicación estricta: las reglas son reglas, vender ocupando la vía altera el orden y no sancionar solo perjudica a quienes sí las cumplen; alguien debe velar también por la imagen de la ciudad.",
+   "La actuación debe ser flexible y el derecho a subsistir va primero: hay que orientar al vendedor hacia puestos legales antes de hablar de control, no empujarlo a un callejón sin salida reteniéndole el vehículo; en un simple plato de comida cabe el sustento de toda una familia.",
+   "La clave está en el sistema: el gobierno debe delimitar zonas de venta asequibles y reducir los requisitos, de modo que la actuación pase de «bloquear» a «orientar» y el conflicto se resuelva de raíz, en lugar de llegar cada vez a las tendencias del momento por un altercado.",
+   "Yo grabaría un vídeo al pasar, lo compartiría en mi círculo de contactos y seguiría mi camino; aplicar o no la ley es asunto del gobierno, y como simple transeúnte no conviene meterse, porque luego uno mismo pierde tiempo yendo a la comisaría a declarar.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 713,
+  "scene": "Tu empresa ha sido difamada maliciosamente por un competidor. Las pruebas son concluyentes, pero la otra parte tiene influencias locales. Tu abogado dice que «un juicio tiene muchas probabilidades de ganarse, pero lleva mucho tiempo», y otros comentan que «presionar mediante contactos es más rápido». ¿Qué camino eliges, confías en la ley o en las personas conocidas? Ante la disyuntiva entre la ley y las influencias, ¿cómo responderías? Cuando el asunto afecta a tu propia empresa, ¿en quién confías realmente?",
+  "opts": [
+   "Seguir la vía judicial y confiar en que los tribunales dictarán una resolución justa; aunque sea lenta, hay que mantener el principio de que los conflictos se resuelven conforme a las reglas, porque si hoy cedes, mañana el perjudicado serás tú.",
+   "Ser realista: los contactos locales también son un recurso, y si se puede frenar la pérdida rápidamente por la vía extrajudicial, no hace falta desgastarse en un pleito; las oportunidades de negocio no esperan, y ganar el juicio cuando ya se ha perdido la ocasión no sirve de nada.",
+   "Unirse a la cámara de comercio del sector para defender los derechos en conjunto, usando la fuerza colectiva para exigir una actuación imparcial y evitar que cada empresa sea neutralizada por separado por un rival con influencias; solo unidos nos escuchan.",
+   "Déjalo: en los negocios los roces son inevitables y no merece la pena arrastrar a la empresa al lodo por una cuestión de orgullo; ceder en el momento aplaca las aguas, y mientras quede leña no falta con qué seguir.",
+   "No puedo tomar partido; sé demasiado poco para juzgar."
+  ]
+ },
+ {
+  "id": 714,
+  "scene": "Se ha producido un robo en tu residencia y, para resolverlo con rapidez, la policía ha difundido un «retrato del sospechoso» en el grupo de propietarios y ha pedido a los vecinos que lo identifiquen. Unos elogian la eficacia y otros temen que «condenar antes del juicio» perjudique a personas inocentes. ¿Te parece adecuado este aviso vecinal y podría atrapar también a gente honrada? Entre la eficacia y la inocencia, ¿te atreverías a respaldarlo?",
+  "opts": [
+   "Es adecuado: la colaboración entre policía y vecinos acelera la resolución y disuade el delito, y difundir pistas responde a una necesidad legítima de seguridad pública; detener al verdadero culpable importa más que la reputación de nadie.",
+   "No es adecuado: publicar un retrato para que se identifique a alguien antes de una condena facilita el linchamiento colectivo y daños injustos; el derecho al honor de un inocente pesa más que la rapidez, y si se equivocan al reconocer a alguien, esa familia no podrá limpiar su nombre.",
+   "Puede hacerse, pero con reglas: difusión única por parte de la policía, supresión de detalles identificables y un cauce de corrección, para evitar identificaciones de tipo justiciero; las pistas son pistas y la condena corresponde al tribunal.",
+   "Me limitaría a leer el grupo sin reenviar nada; si reconociera a alguien, lo comunicaría en privado a la policía, sin meterme en el lío de las identificaciones públicas, no sea que me equivoque y tenga que pedir disculpas.",
+   "Esta pregunta me parece una falsa disyuntiva; si llegara el caso, lo manejaría de otra manera."
+  ]
+ },
+ {
+  "id": 715,
+  "scene": "Tu primo menor de edad se ha peleado y causado lesiones leves a otra persona; según la nueva normativa, la «justicia de menores» permite derivarlo a un programa de corrección comunitaria en lugar de la prisión. Tu tía sostiene que «solo en un centro de disciplina aprenderá la lección». ¿Qué opción prefieres: crees que el muchacho debe ser castigado o educado? En la encrucijada entre castigo y educación, ¿qué camino debería tomar tu primo? Y tú, como hermano mayor, ¿qué le dirías?",
+  "opts": [
+   "Apoyo la corrección comunitaria: a los jóvenes conviene educarlos más que castigarlos, y corregirlos en un entorno conocido facilita su reintegración; el internamiento, en cambio, favorece el contagio de malas costumbres y puede arruinar el porvenir del muchacho.",
+   "Debe ser estricto: los menores distinguen el bien del mal y solo un centro de disciplina establece límites; un trato demasiado blando es injusto para la víctima y les transmite a otros chicos que pegar no tiene consecuencias.",
+   "La familia, los trabajadores sociales y la autoridad judicial deberían elaborar conjuntamente un plan individualizado y elegir la vía según la situación concreta del muchacho, en lugar de aplicar una regla uniforme: hay que valorar por qué golpeó y cómo es su entorno familiar.",
+   "La familia debería pagar lo suficiente para arreglarlo en privado y evitar que el muchacho quede registrado en el sistema judicial; el honor familiar pesa más que cualquier corrección, y un antecedente le dificultaría encontrar trabajo toda la vida.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 825,
+  "scene": "En un caso muy seguido, los investigadores que registraban con orden judicial documentos sobre fraude financiero excedieron el alcance de la orden y copiaron el contenido de toda una oficina, entre lo cual aparecieron pruebas de otra infracción mucho más grave. La defensa solicita que se excluya todo el material obtenido. La acusación sostiene que un error de procedimiento no debe dejar actos violentos fuera del alcance de los tribunales. El sector jurídico está dividido entre la regla estricta de exclusión, la excepción de buena fe y una vía intermedia. El tribunal del que formas parte debe fijar el criterio aplicable.",
+  "opts": [
+   "Mantendría la exclusión estricta: una norma que, tras ser vulnerada, sigue produciendo resultados utilizables deja de vincular a nadie, y la próxima orden se redactará con la misma negligencia que esta.",
+   "Admitiría la excepción de buena fe: excluir las pruebas de un daño grave porque un agente interpretó mal el alcance hace recaer todo el coste sobre las víctimas, ninguna de las cuales participó en la decisión sobre cómo practicar el registro.",
+   "Excluiría las pruebas, pero desplazaría las consecuencias: responsabilidad personal para el agente que se excedió en la orden e indemnización del Estado a la persona registrada, de modo que el coste recaiga sobre quien tomó esa decisión.",
+   "Sometería la cuestión a un jurado en lugar de resolverla yo solo en el banquillo; si un registro traspasó el límite concierne a hasta dónde acepta la gente corriente que llegue el poder del Estado, y decidirlo en solitario me incomoda.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 847,
+  "scene": "Una jurisdicción revisa una norma que permite a los fiscales ofrecer una rebaja sustancial de los cargos a los acusados que se declaran culpables de forma temprana, antes de que se haya revelado el expediente completo. Los datos del ministerio muestran que el 94 % de los casos se resuelven mediante declaración de culpabilidad y que la reducción media ronda la mitad de la pena. Los abogados defensores señalan que sus clientes se declaran culpables para evitar la prisión preventiva, no por las pruebas. Las propuestas sobre la mesa son: exigir la revelación completa de las pruebas antes de cualquier oferta, fijar un límite máximo a la reducción, suprimir la reducción y dejar la dosimetría al tribunal, o mantener el sistema y ampliar la asistencia legal.",
+  "opts": [
+   "Exigiría la revelación íntegra de las pruebas antes de cualquier oferta: decidir sin el expediente es elegir entre dos riesgos, no pronunciarse sobre los hechos.",
+   "Fijaría un techo a la reducción: cuando la rebaja roza la mitad de la pena, rechazar la oferta cuesta más de lo que vale el juicio, sea el acusado culpable o inocente.",
+   "Suprimiría la reducción y dejaría la pena al tribunal: un descuento fijado por el mismo órgano que formula la acusación equivale a que el fiscal ejerza dos veces la facultad de dosificar la pena.",
+   "Mantendría el sistema y ampliaría la asistencia legal: para que una oferta pueda valorarse, lo útil es colocar a un abogado junto a quien debe decidir, no eliminar esa opción.",
+   "Depende de detalles que el escenario no aporta; no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 915,
+  "scene": "Tu amigo está implicado en una disputa económica de escasa cuantía y la otra parte lo ha etiquetado de «deudor moroso» en una plataforma de vídeos breves, difundiendo la acusación antes de que se dicte resolución.",
+  "opts": [
+   "Considero que condenar a alguien antes de la resolución es un abuso de la opinión pública; apoyaría a mi amigo para demandar por vulneración del honor.",
+   "Le aconsejaría esperar a que pase el revuelo y obtener primero por la vía judicial un documento firme; los enfrentamientos en internet solo enredan más el asunto.",
+   "Defiendo que la plataforma limite la difusión de los contenidos que etiquetan casos pendientes y añada el aviso «a resolución judicial», para no dejar que un rumor haga las veces de sentencia.",
+   "Lo seguiría como simple espectador, sin tomar partido ni reenviar nada; que mi amigo gestione su asunto por la vía legal.",
+   "La verdad es que ninguna de estas afirmaciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 916,
+  "scene": "En tu barrio se implantó una «puntuación de confianza de los comercios»: cada infracción resta puntos y al acumular demasiados se restringe la actividad. Algún puesto teme que un descuido involuntario se desproporcione.",
+  "opts": [
+   "Apoyo la puntuación: los comerciantes que cumplen las reglas merecen reconocimiento y quienes actúan sin orden deben asumir un coste.",
+   "Me preocupa el castigo indiscriminado; la penalización debe distinguir entre primera falta y reincidencia, dejando margen para corregir: eso es lo justo.",
+   "Exijo que los criterios de penalización y el cauce de reclamación sean públicos, de modo que el comerciante pueda consultarlos y defenderse; la puntuación no puede ser una caja negra.",
+   "Mi propio puesto siempre cumple las normas; que fijen la puntuación como quieran, lo más seguro es ocuparme bien de lo mío.",
+   "La verdad es que ninguna de estas afirmaciones me representa; prefiero saltarme esta pregunta."
+  ]
+ },
+ {
+  "id": 956,
+  "scene": "Eres candidato a jurado en la selección para una causa de deuda de escasa cuantía. El juez pregunta si podrías aceptar una sentencia en rebeldía contra un demandado que ha presentado registros de transferencias realizadas en una aplicación de mensajería, pero se ha negado a recibir la citación y no ha comparecido. Otro candidato manifiesta en el acto que jamás lo aceptaría.",
+  "opts": [
+   "Podría aceptarla: las reglas procesales se aplican por igual a ambas partes, y eludir la citación no debería procurar aplazamientos indefinidos.",
+   "No podría aceptarla: resolver en rebeldía puede omitir defensas decisivas; prefiero citar varias veces antes que prescindir de la comparecencia.",
+   "Propondría requisitos previos estrictos: la sentencia en rebeldía solo surtiría efectos una vez notarizados los registros de transacciones de la plataforma.",
+   "Inclinaría a ofrecer al demandado una oportunidad de comparecer en línea; la sensación de equidad influye más que la rapidez en si la gente cumple la ley.",
+   "En un asunto de unos pocos miles de unidades monetarias me da igual el procedimiento; con tal de que no me vuelvan a llamar a formar parte del jurado.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me acaba de parecer bien."
+  ]
+ },
+ {
+  "id": 965,
+  "scene": "El tribunal intermedio de tu ciudad ensaya la «resolución sumarísima en línea de disputas de escasa cuantía»: los asuntos por debajo de cinco mil unidades monetarias se celebran íntegramente por videoconferencia, con documentos subidos en línea, y se resuelven en una media de quince días. Tras seis meses de ensayo, una inquilina perdedora se queja de no haber visto nunca al juez en persona y de que el abogado contrario la interrumpía constantemente mientras aportaba sus pruebas, mientras la oficina de registro informa de que el retraso acumulado bajó un 40 % y el número de asuntos cerrados por juez se duplicó.",
+  "opts": [
+   "Apoyo extenderlo a todos los ámbitos: resolver en quince días es una justicia tangible para las partes y el formato de la vista puede simplificarse. Un amigo hizo cuatro viajes al tribunal por una disputa de tres mil unidades monetarias y gastó ochocientas solo en desplazamientos.",
+   "Defiendo mantener la vía sumarísima en línea, pero garantizar a cada parte el derecho a solicitar una vez una vista presencial sin coste adicional. Quien haya sido interrumpido por videoconferencia debería al menos poder pedir una ocasión de sentarse frente al juez y terminar su exposición.",
+   "Impulsaría la publicación de las tasas de revocación y de las quejas en los casos resueltos por la vía sumarísima, para juzgar el procedimiento por sus resultados. Resolver rápido no equivale a resolver bien; la tasa de revocación es lo que determina si el procedimiento se sostiene.",
+   "Me preocupa más que las personas mayores no se manejen con las vistas por vídeo; propongo que a partir de los sesenta años se celebre siempre una vista presencial y que alguien les ayude a subir los documentos. En el barrio hay muchos ancianos que ni siquiera saben escanear un código, y pedirles que presenten pruebas por su cuenta en el móvil no es realista.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 1007,
+  "scene": "Un joven de 19 años sin antecedentes forzó la puerta de una tienda de noche y sustrajo efectivo y dispositivos electrónicos; el dueño no estaba presente y la pérdida equivale aproximadamente a dos meses de ingresos. La fiscalía ofrece dos opciones: un año de prisión o participar en un programa de justicia restaurativa, en el que el autor debe reunirse con el dueño, trabajar para resarcir la pérdida y seguir bajo supervisión un plan de reinserción de un año. El dueño dice que quiere recuperar lo perdido, pero no está seguro de querer sentarse cara a cara con quien forzó la puerta de su tienda. Las directrices de dosimetría admiten ambas vías.",
+  "opts": [
+   "Me inclinaría por el programa de justicia restaurativa. Un primer delito a los 19 años puede marcar el rumbo de toda una vida; la indemnización junto con la supervisión responde al daño y le permite conservar la posibilidad de un historial laboral normal; un año de prisión, en cambio, muy probablemente le cerraría esa puerta.",
+   "Impondría la pena de un año de prisión. Irromper en el negocio de alguien que vive de él debe acarrear consecuencias reales; un programa supervisado puede abandonarse a mitad de camino, mientras que una pena clara y ejecutada protege a los demás comerciantes de esa calle.",
+   "Elegiría una condena suspendida con condiciones estrictas: indemnización íntegra en un año, toque de queda y reclusión inmediata ante cualquier reincidencia. El dueño recupera lo perdido, la seguridad del barrio queda atendida y la prisión permanece como última baza que ejerce presión.",
+   "Tras explicarle al dueño ambas vías, dejaría que eligiera él. Él soportó la pérdida y tendrá que convivir con el resultado; sea cual sea su elección, el Estado cuenta con el mecanismo de ejecución correspondiente.",
+   "Depende de detalles que el escenario no aporta; no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 1033,
+  "scene": "La dispersión de penas para un mismo delito entre los tribunales de tu país ha suscitado atención: por idéntico importe robado, las condenas en distintas ciudades van desde la suspensión hasta tres años de prisión. El ministerio de justicia ha redactado una propuesta para introducir un algoritmo de apoyo a la dosimetría que ofrezca a los jueces un intervalo de referencia, conservando estos la decisión final.",
+  "opts": [
+   "Adoptaría el algoritmo. La diferencia entre tres años y la suspensión no es estilo judicial, sino el mismo hecho valorado a precios distintos; un intervalo de referencia la reduce a una franja razonable, dejando la discrecionalidad dentro de ese margen.",
+   "Rechazaría su adopción. Para dosificar una pena hay que leer a la persona en el banquillo, no un vector de variables; si se externaliza el juicio del caso a un modelo, el juez acabará degradándose de adjudicador a mero firmante.",
+   "Lo adoptaría, pero exigiendo publicar obligatoriamente la lógica del algoritmo y el origen de los datos de entrenamiento, con derecho de la defensa a impugnarlos. Que sirva de referencia está bien, siempre que acusación y defensa puedan ver esa «tercera mano».",
+   "Lo ensayaría durante dos años en delitos leves, manteniendo los graves enteramente a cargo de personas. Que el algoritmo acumule su historial donde el coste de un error es menor, y solo se plantee ampliarlo si ese historial resulta limpio.",
+   "No puedo tomar partido; sé demasiado poco para juzgar."
+  ]
+ },
+ {
+  "id": 1063,
+  "scene": "En los centros de detención de tu país, el 41 % de los internos están en prisión preventiva sin condena; seis de cada diez lo están únicamente por no poder pagar la fianza, pasan una media de 187 días detenidos antes de ser puestos en libertad y, en su mayoría, acaban recibiendo una pena leve o siendo absueltos. Hay cuatro orientaciones de reforma judicial sobre la mesa.",
+  "opts": [
+   "Sustituiría la fianza en metálico por instrumentos de valoración del riesgo. Esos 187 días de detención son, de facto, una condena cumplida por personas no condenadas, y el dinero no debería ser el tipo de cambio de la libertad.",
+   "Adoptaría la presunción de libertad, acompañada de pulsera electrónica y obligación de comparecer. La prisión preventiva solo ha existido para garantizar la comparecencia: una pulsera la asegura, y un muro no garantiza la inocencia.",
+   "Mantendría la fianza, pero calculándola según los ingresos. Multiplicar por diez la cantidad es un redondeo para un rico y la pérdida de la libertad para un pobre; fijarla como proporción de la renta devuelve a todos el mismo umbral.",
+   "Ampliaría los circuitos de juicio rápido para reducir el trámite previo a sesenta días. Sin necesidad de elegir entre fianza y detención: si el juicio es lo bastante rápido para que la espera no actúe como castigo, el problema se disuelve.",
+   "No puedo tomar partido; sé demasiado poco para juzgar."
+  ]
+ },
+ {
+  "id": 1098,
+  "scene": "Tras una serie de robos con allanamiento, el ayuntamiento debate cómo tratar a los infractores juveniles. Una propuesta amplía el ensayo de «justicia restaurativa»: el joven autor se reúne con la víctima, acuerdan una indemnización y un servicio comunitario, y al cumplirlos se retiran los cargos; los datos de dos años muestran una tasa de reincidencia menor que la de quienes pasan por el tribunal. Otra propuesta establece, sin importar la edad, una pena mínima obligatoria de internamiento para el tercer delito. La asociación de víctimas está dividida entre ambas posturas.",
+  "opts": [
+   "Apoyo ampliar el ensayo de justicia restaurativa. Los datos de dos años están ahí: los jóvenes que completan el encuentro y la indemnización reinciden menos; internar directamente a todo el que comete un tercer delito solo ahorra molestias inmediatas, y la factura vuelve años después en forma de mayor reincidencia.",
+   "Apoyo la pena mínima obligatoria. Las cifras del ensayo lucen bien, pero corresponden a casos leves preseleccionados; a quien allana por tercera vez ya se le han dado dos oportunidades mediante el programa comunitario. Los vecinos necesitan un límite claro: cruzarlo acarrea una consecuencia cierta, y esa certeza es en sí misma disuasoria.",
+   "Antes de votar, exigiría una revisión independiente de los datos del ensayo para detectar sesgos de selección. Ambas propuestas se apoyan en la misma cifra; si los criterios de elección de casos estaban sesgados, tanto ampliar el ensayo como imponer el internamiento podrían estar reforzando una premisa errónea. Dedicar un mes más a disponer de una base limpia merece la pena.",
+   "Realmente no es asunto mío; dejaría que las partes implicadas lo resolvieran entre ellas."
+  ]
+ },
+ {
+  "id": 1126,
+  "scene": "Una sucesión de robos en farmacias rurales ha llevado al legislador a aprobar una pena mínima obligatoria: quien sea condenado por un tercer delito contra el patrimonio cumplirá al menos tres años de prisión, y las directrices de dosimetría se reformulan para que el juez no pueda situarse por debajo de ese suelo en ningún caso, incluidos el tratamiento de una adicción o la existencia de hijos a su cargo. Los promotores señalan que los reincidentes pasan una media de once vistas antes de cumplir efectivamente una condena, y que jueces del mismo partido judicial imponen penas muy dispares por hechos idénticos. Las asociaciones de jueces y los abogados de oficio responden que ese suelo aparta a la persona de la sala que mejor conoce el expediente completo, y que la misma norma enviaría a prisión durante tres años a un joven de diecinueve años que robaba para sostener su adicción, con un coste anual equivalente al salario de una enfermera.",
+  "opts": [
+   "Votaría a favor. Once comparecencias antes de que el mismo reincidente empiece a cumplir condena le repiten una y otra vez que sus actos no traen consecuencias; un suelo escrito en la ley da a todo acusado la misma respuesta, en lugar de depender de qué juez le haya tocado el caso.",
+   "Me opondría. Dos acusados que cometieron los mismos hechos pueden diferir por completo en lo que de verdad importa al dosificar la pena: qué tratamiento siguen y quién depende de ellos. Una ley que prohíbe al juez ponderar eso es una regla escrita para un caso promedio, y ningún acusado real es un caso promedio.",
+   "Conservaría el suelo de tres años, pero añadiría una excepción de alcance estrecho: poder apartarse de él cuando exista constancia documentada de tratamiento en curso, con obligación de publicar los motivos. Si la excepción debe argumentarse por escrito y hacerse pública, se preservan a la vez la coherencia de las penas y el expediente individual, y la víctima puede consultar la razón.",
+   "No establecería ningún suelo: encomendaría a una comisión de dosimetría publicar los intervalos de condena de cada circunscripción, para medir y debatir públicamente las diferencias en lugar de borrarlas por ley; los datos muestran de inmediato qué territorio se aparta de la pauta.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me acaba de parecer bien."
+  ]
+ },
+ {
+  "id": 1161,
+  "scene": "En una ciudad de doscientos mil habitantes, el tribunal provincial empezó a publicar íntegramente todas las sentencias de primera instancia —motivación, resumen de las pruebas y nombre del juez ponente— en una base de datos pública y consultable. Seis meses después, una jueza que había impuesto una pena suspendida a un joven por una pelea callejera fue identificada en internet, y una petición en su contra reunió cuarenta mil firmas. Sus colegas redactan ahora motivaciones más breves y prudentes. Un informe del ministerio de justicia plantea tres orientaciones: mantener la publicación íntegra, publicar la motivación suprimiendo los nombres, o restringir el acceso a la base de datos a abogados e investigadores.",
+  "opts": [
+   "Mantendría la publicación íntegra. Que las motivaciones sean más cortas y prudentes es el primer coste de la transparencia, pero una sentencia que cualquier desconocido puede analizar línea por línea es lo único que las partes pueden comprobar por sí mismas; unos meses de críticas para una jueza pesan menos que volver a encerrar las sentencias en la circulación interna de los tribunales.",
+   "Publicaría la motivación, pero suprimiría el nombre del juez. Lo que una sentencia debe someter a examen es el razonamiento, no la dirección de una persona ni el colegio de sus hijos; el texto permanece en línea, la identidad se retira de él, el control continúa y se cierra la puerta a los ataques personales.",
+   "Restringiría el acceso a abogados, investigadores y las propias partes. El valor de una sentencia verificable está en que se lea con criterio profesional, no en que se convierta en una captura de pantalla acompañada de un comentario cualquiera; con un acceso más acotado, las desviaciones de pena entre casos semejantes siguen aflorando en los análisis comparativos.",
+   "Lo sustituiría por informes estadísticos periódicos: cada trimestre, la distribución y el grado de desviación de las penas por tipo de delito, con los textos completos abiertos solo a las partes. Lo que la sociedad necesita saber es si el conjunto del sistema presenta sesgo, no qué pensó un juez determinado sobre una persona concreta un día y por qué.",
+   "Depende de detalles que el escenario no aporta; no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 1171,
+  "scene": "En el centro de detención de una ciudad, seis de cada diez internos aún no han sido condenados, y un tercio de ellos lleva más de ocho meses detenido. Una de las causas es el régimen de fianza en metálico: el importe de la libertad provisional antes del juicio suele fijarse según la cuantía del asunto, y quien no puede pagarlo sigue dentro. El tribunal local propone dos reformas: abolir la fianza y decidir la puesta en libertad mediante una valoración del riesgo, manteniendo detenidos a quienes se consideren de alto riesgo; o conservar la fianza, permitiendo sustituirla por pagos a plazos y garantías comunitarias. Los datos del servicio penitenciario muestran que, entre quienes superan los seis meses de detención, la proporción de absueltos no es pequeña.",
+  "opts": [
+   "Aboliría la fianza en metálico. Que una persona pueda dormir en casa antes del juicio dependa del saldo de su cuenta convierte la libertad en algo comprable; valorar el riesgo de fuga y de reincidencia mide, al menos, conductas y no saldos.",
+   "Conservaría la fianza, permitiendo el pago a plazos y las garantías comunitarias. Dejarlo todo a un modelo de puntuación equivale a que una tabla cuyos pesos nunca se publican decida quién pasa el año nuevo detenido; una cantidad en metálico es, al menos, consultable, apelable, negociable y susceptible de ser discutida por el abogado.",
+   "Usaría la valoración del riesgo, pero con plazos rígidos: a los seis meses de detención, vista o puesta en libertad automáticas, publicación íntegra del modelo y de sus datos de entrenamiento, y derecho a revisión para todo detenido. Una puntuación de riesgo sin reloj convierte la prisión preventiva en una pena que no necesita sentencia.",
+   "Mantendría la discrecionalidad judicial, haciendo visible el coste de la detención: toda decisión de prorrogarla deberá explicar por escrito por qué no bastan la vigilancia electrónica, una garantía o el arresto domiciliario, y esa explicación se incorporará a estadísticas públicas. El juicio puede conservar un componente humano, pero sus razones deben poder compararse entre casos.",
+   "Depende de detalles que el escenario no aporta; no puedo decidirme por ninguna opción."
+  ]
+ },
+ {
+  "id": 1210,
+  "scene": "Una revisión de la dosimetría constata que, en casos de hurto semejantes, los jueces imponen penas un 40 % más largas de media cuando el acusado no tiene abogado presente, y que la tasa de concesión de la libertad bajo fianza varía en 25 puntos porcentuales entre distritos. El ministerio de justicia propone directrices obligatorias: una cuadrícula vinculante de penas que el juez no pueda superar ni rebajar en más de un 20 % sin explicarlo por escrito. La asociación de jueces se opone, al estimar que la cuadrícula aplana mecánicamente diferencias que la ley escrita no percibe —coacción, restitución ya realizada antes del juicio, responsabilidad exclusiva de cuidados—; las organizaciones de víctimas señalan, por su parte, que por un mismo delito la pena puede triplicarse según el código postal del tribunal.",
+  "opts": [
+   "Adoptaría la cuadrícula vinculante. Que la pena se triple por el código postal del tribunal no es pericia judicial, sino suerte geográfica; la cláusula de desviación del 20 % deja margen para los casos que la ley no alcanza a ver y, al mismo tiempo, desmonta la lotería del código postal.",
+   "Mantendría las directrices como orientativas y no vinculantes, exigiendo en cambio una motivación escrita cuando el juez se aparte más de un 20 %. La disciplina de explicar basta para frenar la arbitrariedad y conserva la individualización; una cuadrícula rígida solo induce a encajar los hechos en las casillas.",
+   "Empezaría por asignar asistencia legal a todo acusado de hurto y revisar los datos de penas dos años después. La brecha del 40 % sin abogado es un problema de acceso a la justicia; aplicar primero una cuadrícula a acusados sin defensa solo hace más ordenada la desigualdad.",
+   "Establecería únicamente suelos vinculantes —penas mínimas para delitos violentos reiterados— y dejaría el resto a la discrecionalidad. A la opinión pública le importa frenar la indulgencia que se repite, no que las penas queden ordenadas estadísticamente; la cuadrícula atiende a lo segundo y no hace nada por lo primero.",
+   "No tengo una postura fija sobre esto; mi respuesta podría cambiar de un día a otro."
+  ]
+ },
+ {
+  "id": 1240,
+  "scene": "El 91 % de los asuntos penales se cierra mediante un acuerdo de culpabilidad. Una revisión constata que quienes se declaran culpables de inmediato reciben penas aproximadamente un 40 % más cortas que quienes mantienen el juicio y son condenados, y que entre los que se declararon culpables un 12 % vio luego anulada su condena gracias a nuevas pruebas. Los abogados defensores afirman que es precisamente ese descuento de pena lo que permite al sistema soportar su volumen de casos; los fiscales sostienen que suprimirlo triplicaría el número de juicios y los tiempos de espera.",
+  "opts": [
+   "Limitaría el descuento a un máximo del 15 % y exigiría al juez hacer constar «la pena que habría correspondido de haberse dictado condena tras el juicio». Una diferencia del 40 % convierte el derecho a ser juzgado en un precio, y aquel 12 % exonerado después pagó ese precio por un caso que el Estado no logró probar.",
+   "Conservaría el descuento y destinaría los recursos a lo que evita que se equivoque: la revelación de pruebas. Acceso íntegro de la defensa al expediente en los catorce días siguientes a la acusación y obligación de la fiscalía de entregar también las pruebas que debilitan su propio caso. El descuento solo es un problema cuando el acusado tiene que adivinar a ciegas.",
+   "Suprimiría la negociación de penas para los delitos que puedan acarrear más de cinco años y la mantendría para los demás, exigiendo que los términos del acuerdo consten por escrito y sean revisados por un juez con independencia. En los delitos graves, una declaración errónea puede costar una década de vida; en casos como un hurto menor, el coste de un juicio supera el del propio delito.",
+   "Mantendría el mecanismo y añadiría un derecho legal: retractarse de la declaración en los treinta días siguientes y activar automáticamente una revisión cuando aparezcan pruebas nuevas. El descuento es un trato negociado por ambas partes con el expediente a la vista; lo que falta es una vía para volver atrás cuando una de ellas se equivocó.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 1283,
+  "scene": "Llevar un cuchillo en un lugar público conlleva una pena mínima legal de dos años, sin margen para que el juez la reduzca. El año pasado fueron condenadas 1.900 personas en aplicación de esta norma; el 31 % era menor de dieciocho años y, dentro de ese grupo, el 40 % no tenía antecedentes. Varios jueces han pedido públicamente recuperar la discrecionalidad; el ministerio del interior afirma que, en los tres años desde la entrada en vigor de la ley, los delitos con cuchillo han descendido un 12 %.",
+  "opts": [
+   "Conservaría la pena mínima. El descenso del 12 % en tres años es precisamente la cifra que esta ley pretendía lograr, y es el suelo de dos años lo que da peso al argumento del fiscal cuando se enfrenta a un joven de diecisiete años que llevaba un cuchillo para otro.",
+   "Derogaría la pena mínima y restauraría la discrecionalidad judicial. De aquellas 1.900 personas, 1.180 no tenían antecedentes; un juez que ha leído el expediente completo está mejor situado que una norma rígida para valorar qué merece una primera falta.",
+   "La mantendría, pero con una excepción legal para los menores de dieciocho años, que pasarían a una sala de menores. El descenso de los delitos con cuchillo se concentra en los adultos; aplicar a un muchacho de dieciséis años el suelo previsto para adultos compra la misma cifra estadística a un precio más alto.",
+   "Sustituiría la pena por derivación y supervisión en el caso de los primeros delitos, manteniendo los dos años para los reincidentes. La primera condena es el único momento en que el tribunal aún puede cambiar el rumbo posterior, y una pena obligatoria gasta ese momento en el internamiento.",
+   "Realmente me da igual; esto apenas afecta a mi vida, sea cual sea el resultado."
+  ]
+ },
+ {
+  "id": 1303,
+  "scene": "Una herramienta de apoyo a la dosimetría ofrece un intervalo recomendado a partir de cuarenta variables sobre el delito y el acusado. Los pesos de cada variable son públicos, pero no la forma en que interactúan entre sí, lo que el proveedor califica de secreto industrial. Los jueces siguen la recomendación en el 91 % de los casos. Una propuesta exige que, cuando un juez se aparte del intervalo recomendado en más de un 20 %, deje constancia escrita de los motivos en la sentencia pública.",
+  "opts": [
+   "Exigiría la motivación escrita. Ese 91 % de coincidencia no significa que los jueces compartan la herramienta, sino que no quieren redactar el párrafo explicativo. Solo incorporando las razones a la sentencia pública deja de resultar tan costoso apartarse que nadie se atreva.",
+   "Eliminaría la herramienta y publicaría en su lugar directrices abiertas de dosimetría. Un intervalo que nadie sabe explicar, aplicado en nueve de cada diez casos, traslada la facultad de juzgar a un documento que el acusado no puede impugnar: a eso me opongo, no a los cálculos.",
+   "La conservaría, obligando al proveedor a revelar a solicitud de la defensa los términos de interacción entre variables. La herramienta realiza esa uniformidad de criterio que los tribunales no han logrado durante décadas; lo que hace falta añadir es una obligación de transparencia, no volver a pedirle a un juez que pese cuarenta variables a la vez en su cabeza.",
+   "No añadiría ningún requisito. Las desviaciones ya pueden recurrirse, y el examen en apelación es mucho más riguroso que un párrafo redactado esa misma tarde. Añadir un trámite formal probablemente solo enseñe al juez a reproducir con sus propias palabras el intervalo que dio la herramienta.",
+   "No puedo tomar partido; sé demasiado poco para juzgar."
+  ]
+ },
+ {
+  "id": 1335,
+  "scene": "En una región, la tasa de prisión preventiva en los centros de detención alcanza el 62 %, con una duración media de 148 días, y alrededor del 30 % de los acusados acaba siendo absuelto o exento de pena. La comisión de reforma judicial baraja varias vías: ampliar la libertad provisional y las medidas no privativas de libertad, lo que reduciría la tasa de detención al 40 % aunque podría elevar el riesgo de reincidencia en unos 2 puntos porcentuales; detener por principio a todo sospechoso de delito violento; o introducir jurados elegidos al azar en la dosimetría de los delitos graves, con un coste operativo adicional de unos 170 millones de unidades monetarias al año. La comisión debe fijar las prioridades de la reforma.",
+  "opts": [
+   "Ampliaría la libertad provisional para bajar la tasa de detención al 40 %: el 30 % de los acusados resulta finalmente inocente tras haber pasado una media de 148 días encerrados, y ese coste no debe recaer sobre personas no condenadas; la subida de 2 puntos en el riesgo de reincidencia puede compensarse con mecanismos de control complementarios.",
+   "Detendría por principio a los sospechosos de delitos violentos: la seguridad pública es un mínimo innegociable, y cuando la tragedia ya ha ocurrido, hablar de garantías procesales no repara el daño irreparable de la víctima.",
+   "Introduciría jurados elegidos al azar para intervenir en la dosimetría de los delitos graves: dedicar cada año 170 millones adicionales para llevar el sentido común de la gente corriente al tribunal acerca las resoluciones a la comprensión real que la sociedad tiene de la justicia.",
+   "Mantendría por ahora el régimen de detención y destinaría el presupuesto judicial adicional a mejorar las retribuciones y la formación profesional de los jueces: cambiar las instituciones con frecuencia tiene su propio coste, así que conviene consolidar primero la calidad del juicio antes de abordar reformas estructurales.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 1365,
+  "scene": "Un tribunal regional ensaya un sistema de apoyo a la dosimetría que sugiere una pena a partir del delito y de los antecedentes. Los jueces pueden apartarse de la sugerencia, pero deben explicarlo por escrito. Tras un año de ensayo, lo hicieron en el 15 % de los casos. Sus defensores afirman que la herramienta reduce las sentencias dispares para casos semejantes; los críticos temen que merme la discrecionalidad judicial y que la defensa no pueda ver la lógica que sustenta cada sugerencia. El ministerio de justicia decide si la declara obligatoria, optativa o la retira.",
+  "opts": [
+   "Defendería su uso obligatorio, porque un criterio unificado de dosimetría reduce la diferencia entre sentencias de casos semejantes, ofrece a las partes expectativas más estables sobre el resultado y disminuye la arbitrariedad según quién juzgue.",
+   "La mantendría optativa, porque el juez debe conservar la facultad de ponderar las circunstancias de cada persona y el algoritmo solo debe servir de referencia, sin convertirse en una limitación rígida del criterio del tribunal.",
+   "Exigiría que la lógica del sistema sea abierta y consultable por la defensa, porque si el acusado no puede ver cómo se calculó la pena sugerida, no puede cuestionar sus fundamentos y la sentencia difícilmente puede considerarse justa.",
+   "La situaría como una referencia puramente orientativa, exigiendo motivación escrita cuando el juez se aparte de ella; así se conserva la coherencia en la dosimetría sin dejar de atender con equidad las particularidades de cada caso.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 1385,
+  "scene": "Una región está ampliando un régimen de atenuación por declaración de culpabilidad y aceptación de la pena: el acusado que se declara culpable y acepta la propuesta de condena puede recibir un trato más benigno. La fiscalía afirma que ha descongestionado los archivos y acelerado los procedimientos. Los abogados defensores temen que una persona inocente se declare culpable para evitar una pena más grave tras el juicio. Un estudio constata que el régimen redujo notablemente los tiempos de tramitación, pero que una pequeña parte de las condenas luego revocadas se había iniciado con una declaración de culpabilidad.",
+  "opts": [
+   "Apoyaría el régimen, porque aumenta de forma notable la eficiencia judicial y permite a acusados, víctimas y tribunales cerrar los asuntos antes, reduciendo la incertidumbre de las largas esperas. La eficiencia forma parte de la justicia.",
+   "Me mantendría cauteloso, porque una declaración de culpabilidad debe ser voluntaria y estar respaldada por pruebas; de lo contrario, un inocente puede verse empujado a declararse culpable para eludir una pena mayor, y las condenas revocadas confirman ese riesgo.",
+   "Exigiría que el juez examine si la declaración es realmente voluntaria, en lugar de dejar que la fiscalía fije por sí sola el alcance de la atenuación, para que el control judicial intervenga en el momento decisivo y se eviten declaraciones forzadas.",
+   "Lo apoyaría, pero fijando un umbral mínimo de prueba de modo que la propia declaración de culpabilidad nunca pueda ser el único fundamento de una condena; así caben a la vez la eficiencia y la prevención de errores judiciales. Ambos objetivos no son incompatibles.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 1425,
+  "scene": "Un país estudia permitir que los jueces utilicen un programa informático que sugiere penas a partir de resoluciones anteriores. Quienes lo apoyan afirman que reduce la inconsistencia de condenas muy dispares por delitos similares. Los críticos advierten de que una herramienta entrenada con fallos pasados puede reproducir sesgos antiguos, y de que el juez debe poder explicar la pena en la vista pública. El poder judicial debe decidir si adopta la herramienta y qué papel le asigna.",
+  "opts": [
+   "Permitiría a los jueces consultar la herramienta, porque las penas por delitos semejantes divergen hoy de forma marcada y un punto de referencia común hace el procedimiento más equitativo entre tribunales; tengo claro este planteamiento y puedo explicarlo.",
+   "No la emplearía para dosificar penas, porque la condena es una decisión pública que el juez debe fundamentar, y una herramienta cuyo razonamiento no puede mostrarse en la vista no puede formar parte de esa explicación; ya he sopesado esta disyuntiva en varias ocasiones.",
+   "La autorizaría únicamente como contraste de penas inusualmente benignas o severas, exigiendo al juez indicar cuándo no la sigue, porque una comprobación auxiliar puede señalar inconsistencias sin decidir el resultado.",
+   "Haría públicas tanto la sugerencia de la herramienta como el razonamiento final del juez, porque el control solo funciona cuando desde fuera puede verse cómo se alcanzó la decisión, se utilice o no la herramienta.",
+   "Realmente me da igual; esto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 1466,
+  "scene": "Un sistema judicial estudia emplear un programa informático que propone penas a partir de los patrones de casos anteriores. Sus partidarios afirman que reduce las diferencias inexplicables entre jueces; los críticos señalan que la herramienta puede heredar sesgos del pasado y que el acusado no puede cuestionar cómo un modelo no público llega a una cifra concreta. El consejo judicial debe decidir. Ambas partes desean penas coherentes, y el punto en disputa es si la uniformidad que aporta el algoritmo justifica perder la capacidad de explicación.",
+  "opts": [
+   "Adoptaría el programa, porque dos acusados en situaciones semejantes no deberían recibir penas muy distintas según el juez que les corresponda. Si tuviera que elegir un solo lado, mantendría este.",
+   "Lo rechazaría, porque el acusado tiene derecho a comprender y cuestionar el fundamento de su pena, y un modelo opaco imposibilita eso. No pretendo abarcarlo todo: me quedo primero con lo más decisivo.",
+   "Lo usaría solo como referencia de la que el juez pueda apartarse con motivación escrita, porque así se conserva la coherencia sin suprimir el juicio humano. Coloco este resultado por delante de mi propia valoración.",
+   "No lo adoptaría hasta después de una auditoría independiente de sus sesgos y de la divulgación íntegra de las variables de entrada, porque una herramienta empleada para dosificar penas debe poder someterse al escrutinio público. Actuaría en este sentido, aunque el coste no sea pequeño.",
+   "Dudo constantemente sobre esta cuestión; ninguna opción me acaba de parecer bien."
+  ]
+ },
+ {
+  "id": 1467,
+  "scene": "Una fiscalía estudia ofrecer acuerdos de culpabilidad que permitan al acusado declararse culpable de un delito menos grave a cambio de una pena más corta. Sus defensores afirman que descongestionan los asuntos pendientes y ahorran a las víctimas un juicio prolongado; los críticos sostienen que llevan a personas inocentes a declararse culpables para no arriesgarse a una consecuencia más severa en el juicio. Ambos bandos desean una justicia eficaz, y el debate se centra en si esa eficiencia se alcanza a costa de la verdad.",
+  "opts": [
+   "Ampliaría el recurso a los acuerdos de culpabilidad, porque un sistema con demoras crónicas es injusto tanto para las víctimas como para los acusados, y una pena más corta y cierta resulta más clara que un juicio de desenlace incierto.",
+   "Limitaría los acuerdos, porque la amenaza de una condena mucho más grave tras el juicio puede empujar a alguien que no hizo nada a declararse culpable por prudencia. Lo que más me importa es cómo afecta esto a la vida cotidiana.",
+   "Solo permitiría los acuerdos cuando las pruebas ya sean sólidas y un juez revise sus condiciones, porque así el acuerdo refleja el caso y no la presión de ir a juicio. No es una elección fácil, pero me parece más acertada esta orientación.",
+   "Conservaría los acuerdos, exigiendo a la acusación revelar todas las pruebas antes de firmarlos, porque un acusado no puede ponderar la oferta sin conocer el contenido del expediente. Puede que este juicio no sea perfecto, pero se ajusta a lo que me importa.",
+   "Depende de detalles que el escenario no aporta; no puedo decidirme por ninguna opción."
+  ]
+ }
+]

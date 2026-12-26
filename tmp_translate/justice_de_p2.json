@@ -1,0 +1,108 @@
+[
+ {
+  "id": 345,
+  "scene": "Zwei Haushalte in einer Wohnanlage haben wegen eines Wasserschadens Streit; der Betrag ist gering, doch die Fronten sind verhärtet. Der Schlichter fragt, ob Sie eher das Gericht oder eine Einigung in der Nachbarschaft vorziehen.",
+  "opts": [
+   "Ich neige zur Schlichtung in der Nachbarschaft; das Verhältnis zu den Nachbarn sollte man nicht belasten.",
+   "Ich bestehe auf dem Gerichtsweg; Regeln müssen durch ein Urteil etabliert werden.",
+   "Ich schlage vor, zuerst zu schlichten und erst bei Misserfolg zu klagen.",
+   "Das hängt von Einzelheiten ab, die in der Schilderung nicht genannt sind; daher kann ich mich für keine der Antworten festlegen."
+  ]
+ },
+ {
+  "id": 346,
+  "scene": "Es wird darüber diskutiert, ob bei wiederholten kleinen Diebstählen eine Inhaftierung zur Abschreckung oder vor allem eine Geldstrafe mit erziehendem Charakter angebracht ist. Einerseits stört Sie die unsaubere öffentliche Ordnung, andererseits fürchten Sie eine zu harte Bestrafung.",
+  "opts": [
+   "Ich befürworte ein strengeres Vorgehen; wer kleine Übeltaten nicht korrigiert, wird später Schwereres begehen.",
+   "Ich bin gegen harte Strafen; bei leichten Vergehen sollte die Erziehung im Vordergrund stehen.",
+   "Das betrifft mich nicht; die Beteiligten sollten das unter sich klären."
+  ]
+ },
+ {
+  "id": 347,
+  "scene": "In einem Nachbarstreit ist die schuldige Seite bereit, sich zu entschuldigen, Schadenersatz zu leisten und sich gemeinnützig zu engagieren. Manche fordern eine harte Strafe als Warnung, andere eine Chance zur Besserung.",
+  "opts": [
+   "Ich vertrete eine wiedergutmachende Lösung: nach Entschädigung und Entschuldigung ist die Sache erledigt.",
+   "Ich bin der Ansicht, dass nach Gesetz bestraft werden muss; man kann die Sache nicht privat beilegen.",
+   "Ich befürworte, Strafe und gemeinnützige Arbeit zu verbinden: Verantwortung und Erziehung zugleich.",
+   "Ich bin der Auffassung, dass die geschädigte Seite entscheiden sollte, ob sie dies annimmt.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Art, wie die Frage gestellt ist, drängt mir eine Haltung auf, die ich so nicht vertrete."
+  ]
+ },
+ {
+  "id": 446,
+  "scene": "Ein junger Mensch ohne Vorstrafen hat ein Fahrrad gestohlen; der Wert ist gering, der Sachverhalt aber klar. Die Nachbarschaft, der Eigentümer und die mit dem Fall befassten Personen sind sich uneinig, wie zu verfahren ist.",
+  "opts": [
+   "Ich befürworte gemeinnützige Arbeit statt Inhaftierung; wenn man jemanden beim ersten Vergehen einsperrt, fällt es ihm danach schwerer, wieder auf den rechten Weg zurückzukehren.",
+   "Ich befürworte eine strikte Anwendung der Vorschriften; zu viele Ausnahmen lassen die Regeln niemanden mehr ernst nehmen.",
+   "Ich befürworte zunächst den vollen Schadenersatz an den Eigentümer und danach eine persönliche Vermittlung zwischen beiden Seiten zu einer Einigung.",
+   "Bei dieser Frage schwankte ich hin und her; keine der beiden Richtungen erscheint mir ganz richtig."
+  ]
+ },
+ {
+  "id": 447,
+  "scene": "Ein Ort erwägt, sämtliche Urkunden vollständig im Internet zu veröffentlichen, sodass sie für jedermann durchsuchbar sind. Befürworter sehen darin die beste Aufsicht; Gegner weisen darauf hin, dass die Namen der Beteiligten dauerhaft mit dem Fall in Suchmaschinen verknüpft würden.",
+  "opts": [
+   "Ich befürworte die vollständige Veröffentlichung; dass das Protokoll eines öffentlichen Verfahrens eingesehen werden kann, ist bereits eine Einschränkung der urteilenden Stellen.",
+   "Ich bin gegen die Veröffentlichung; ein einziger Rechtsstreit begleitet einen Menschen sein ganzes Leben, und dieser Preis ist zu hoch.",
+   "Ich befürworte Veröffentlichung bei vollständiger Entfernung der Identitätsangaben der Beteiligten, sodass nur der Sachverhalt und die Begründung bleiben.",
+   "Ich befürworte Zugang ausschließlich für geprüfte Forscher und Anwälte, nicht für die Öffentlichkeit im Netz.",
+   "Das hängt von Einzelheiten ab, die in der Schilderung nicht genannt sind; daher kann ich mich für keine der Antworten festlegen."
+  ]
+ },
+ {
+  "id": 448,
+  "scene": "Ein Ort erprobt, dass zufällig ausgewählte gewöhnliche Anwohner bei der Prüfung bestimmter Fälle mitwirken und gemeinsam mit Fachleuten die Feststellung des Sachverhalts erörtern. Manche sehen darin einen Schutz davor, dass ein kleiner Fachkreis nur unter sich entscheidet; andere fürchten, dass Laien den Ablauf erschweren oder Fehler verursachen.",
+  "opts": [
+   "Ich befürworte eine Ausweitung: Wenn gewöhnliche Menschen tatsächlich einbezogen werden, kann sich die Fachgemeinschaft nicht immer weiter abschließen.",
+   "Ich bin dagegen; Angelegenheiten, die fachliche Beurteilung erfordern, gehören in die Hände entsprechend Ausgebildeter.",
+   "Ich befürworte zunächst eine Erprobung bei Fallarten mit vergleichsweise einfachen Sachverhaltsfragen und eine Ausweitung erst nach Vorlage der Ergebnisse.",
+   "Das betrifft mich nicht; die Beteiligten sollten das unter sich klären."
+  ]
+ },
+ {
+  "id": 504,
+  "scene": "In Ihrer Region wird das Strafverfahrenswesen reformiert und darüber beraten, ob Bürgergremien an der Entscheidung über schwere Straftaten beteiligt werden sollen. Befürworter meinen, Geschworene brächten den gesunden Menschenverstand und das sittliche Empfinden der Gesellschaft ein und verhinderten eine elitäre Justiz; Gegner befürchten, dass gewöhnliche Bürger keine Rechtskenntnisse haben, leicht von Gefühlen und öffentlicher Meinung beeinflusst werden und damit zu unbeständigen Urteilen kommen. Sie sind Mitglied der Gesetzesreformkommission.",
+  "opts": [
+   "Ich würde die Einführung von Geschworengremien nachdrücklich befürworten; die Justiz darf sich vom Gewissen der Gesellschaft nicht lösen, und das gemeinsame Urteil gewöhnlicher Menschen ist weniger anfällig für Einflüsse der Macht als das eines einzelnen Richters.",
+   "Ich würde das Geschworenensystem ablehnen; ein Verfahren ist ein Fachgebiet, und Urteile sollten von ausgebildeten Richtern rational nach den Gesetzesvorschriften gefällt werden.",
+   "Ich würde ein gemischtes Modell vorschlagen, in dem Berufsrichter und Schöffen gemeinsam beraten: Fachlichkeit bleibt erhalten, und zugleich kommt die Perspektive der Öffentlichkeit hinzu.",
+   "Meiner Ansicht nach sollten Geschworene eine Grundausbildung im Recht erhalten und eine Verantwortungserklärung unterzeichnen, statt ausgelost zu werden, um die Qualität der Urteile zu heben.",
+   "Ich würde vertreten, dass die Geschworenen nur den Sachverhalt feststellen, während die Anwendung des Rechts bei den Richtern bleibt; die Aufgabenteilung soll Fehler reduzieren.",
+   "Ich fühle mich davon kaum betroffen; jedes dieser Ergebnisse wäre für mich akzeptabel."
+  ]
+ },
+ {
+  "id": 524,
+  "scene": "Sie sind ein gewöhnlicher Anwohner und sehen in den sozialen Medien ein Video: Ein Straßenhändler wird von mehreren Vollzugsbeamten zu Boden gedrückt, weil er auf einem Abschnitt mit Verkaufsverbot Obst verkauft hat. Das Video löst eine breite Debatte aus: Manche sprechen von gewaltsamem Vorgehen und unzulänglichem Verfahren, andere sagen, der Händler habe die Regel bewusst verletzt und die Vollstreckung zuerst behindert. Einige Tage später teilt die amtliche Stelle mit, dass der Händler in Verwaltungshaft genommen und der Nutzer, der das Video veröffentlichte, zur Befragung vorgeladen wurde.",
+  "opts": [
+   "Ich würde die Angelegenheit weiter verfolgen und die Veröffentlichung der vollständigen Aufzeichnungen der Körperkameras fordern; Verfahrensgerechtigkeit und Transparenz sind die Grundlage des Rechtsstaats, und keine Seite darf bei unvollständigen Informationen verurteilt werden.",
+   "Ich bin der Meinung, dass die Ordnung auf der Straße aufrechterhalten werden muss; nach erfolgloser Ermahnung sind Zwangsmaßnahmen Teil der pflichtgemäßen Amtsführung. Benachteiligung rechtfertigt keinen Rechtsverstoß, und alle sind vor dem Gesetz gleich.",
+   "Ich würde die Vorladung der Person, die das Video veröffentlicht hat, infrage stellen; die Kontrolle öffentlicher Gewalt durch Bürger ist ein Grundrecht und darf nicht als Störung behandelt werden, es sei denn, es ließe sich nachweisen, dass das Video böswillig geschnitten wurde und zu Aufwiegelung diente.",
+   "Ich meine, zwischen dem Lebensunterhalt am unteren Rand und der Stadtverwaltung sollte es Spielraum geben; ich würde vorschlagen, mehr legale, bürgernahe Verkaufsstellen einzurichten und mit Lenkung statt Absperrung zu arbeiten, anstatt lediglich zu bestrafen.",
+   "Ich fühle mich davon kaum betroffen; jedes dieser Ergebnisse wäre für mich akzeptabel."
+  ]
+ },
+ {
+  "id": 553,
+  "scene": "Ein Regierungsanalyst hat vertrauliche Unterlagen an eine Journalistin weitergegeben und damit ein nicht genehmigtes geheimes Überwachungsprogramm aufgedeckt, das systematisch Kommunikationsdaten von Bürgern gesammelt hatte. Die Enthüllung bestätigte, was viele lange vermutet hatten, legte aber auch laufende nachrichtendienstliche Operationen offen. Dem Analytisten droht eine Anklage wegen Spionage. Die öffentliche Meinung ist gespalten: Die eine Seite nennt ihn einen Helden, der Machtüberschreitungen aufgedeckt hat, die andere einen Verbrecher, der sein Geheimhaltungsversprechen gebrochen und die nationale Sicherheit gefährdet hat.",
+  "opts": [
+   "Ich würde den Hinweisgeber als Helden ansehen: Die Aufdeckung ungenehmigter Überwachung von Bürgern ist ein Dienst an der Öffentlichkeit, keine Geheimhaltungsvereinbarung darf ein verfassungswidriges Programm decken, und zur Verantwortung gezogen werden muss das Überwachungsprogramm selbst.",
+   "Ich würde die Strafverfolgung befürworten: Er hat eine Geheimhaltungsvereinbarung unterzeichnet und das Gesetz gebrochen; so edel das Motiv auch sein mag, es darf nicht über dem Gesetz stehen, und berechtigte Anliegen müssen über Kontrollwege geltend gemacht werden statt durch öffentliche Enthüllung.",
+   "Ich würde befürworten, eine Verteidigung des öffentlichen Interesses im Gesetz zu verankern, die es Hinweisgebern erlaubt, ihr Vorgehen vor einem unabhängigen Gericht zu rechtfertigen, das den öffentlichen Nutzen gegen den Schaden für die Sicherheit abwägt.",
+   "Ich würde den Schwerpunkt auf die Korrektur des Überwachungsprogramms legen statt auf die Bestrafung des Enthüllers: Der eigentliche Skandal ist die ungenehmigte Datenerhebung; die Verfolgung des Überbringers lenkt nur ab.",
+   "Ich habe in dieser Sache keine feste Haltung; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 595,
+  "scene": "Im Alter von siebzehn Jahren nahm ein Junge an einem bewaffneten Raubüberfall teil und wurde als Mittäter zu zwei Jahren in einer Jugendkorrektionsanstalt verurteilt. Das psychologische Gutachten der Einrichtung bescheinigte ihm außergewöhnliche Reue. Nach der Entlassung bestand er mit hervorragenden Ergebnissen die Aufnahmeprüfung einer Fachschule für Metallbau und Schweißtechnik. Heute, dreiundzwanzigjährig, steht er auf der Einstellungsliste einer Werft – bis die Hintergrundprüfung seine Jugendvorstrafe zutage brachte. Die Werft darf die Einstellung rechtmäßig ablehnen, und der Richter darf ihm rechtmäßig kein Führungszeugnis ohne Eintrag ausstellen. In einem Gesprächskreis zur Justizreform trägt der Fall die Bezeichnung „Fall Neun“, und es wird über die Einführung einer Regelung zur Versiegelung von Jugendstrafregistern beraten.",
+  "opts": [
+   "Ich würde die Einführung einer Versiegelungsregelung befürworten: Die gesamte Voraussetzung der Jugendgerichtsbarkeit ist, dass „er noch nicht erwachsen ist“; einen dreiundzwanzigjährigen Menschen wegen eines Fehlers vor dem achtzehnten Lebensjahr weiter zu verfolgen, hieße zu erklären, dass Erziehung und Besserung von Anfang an eine Lüge waren. Versiegelung bedeutet nicht Vernichtung – die Justizbehörden können weiterhin Einblick nehmen, nur begleitet der Eintrag ihn nicht mehr zu jedem Vorstellungsgespräch.",
+   "Ich würde der automatischen Versiegelung widersprechen und ein Antragsverfahren im Einzelfall befürworten: Manche Jugendtaten sind so leicht wie eine Rauferei, andere so schwer wie ein Tötungsdelikt; eine pauschale Versiegelung wäre gegenüber den Opfern ungerecht. Man sollte Richter nach Ablauf einiger Zeit nach Verbüßung der Strafe fallweise entscheiden lassen, nach Schwere der Tat, nachgewiesener Besserung und der Stellungnahme des Opfers. Vergebung sollte begründet werden, nicht in Serie verteilt werden.",
+   "Ich würde die Versiegelung befürworten, jedoch mit Einbeziehung der Opfer: Bevor die Versiegelung wirksam wird, müssen sämtliche Verpflichtungen zu Schadenersatz und Entschuldigung gegenüber dem Opfer erfüllt sein, und die Erklärung des Opfers muss in die Entscheidung einfließen. Die Rechtfertigung einer Einrichtung darf nicht darauf beruhen, dass eine Seite zum Schweigen gebracht wird – auf der Waage der Vergebung müssen beide Seiten ein Gewicht haben.",
+   "Ich würde den Schwerpunkt auf das System der Hintergrundprüfungen selbst legen: Das Problem ist nicht das Vorhandensein des Eintrags, sondern dass Arbeitgeber ihn ohne Grenzen anfordern können. Ich würde eine gesetzliche Beschränkung vertreten: Nur unmittelbar für die Stelle relevante Straftaten dürfen erfragt werden, alles andere ist unzulässig. Ein Leben lässt sich reparieren, indem man den Umfang des Ausforschens verengt.",
+   "Ich fühle mich davon kaum betroffen; jedes dieser Ergebnisse wäre für mich akzeptabel."
+  ]
+ }
+]
