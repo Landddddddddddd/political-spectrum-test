@@ -1,0 +1,564 @@
+[
+ {
+  "id": 151,
+  "scene": "En las estanterías del supermercado hay alimentos con ingredientes modificados genéticamente, más baratos, pero el envase no lo indica con claridad. Los consumidores quieren su derecho a saber y los fabricantes dicen que «si es seguro no hace falta etiquetarlo».",
+  "opts": [
+   "Creo que si contiene organismos modificados genéticamente debe etiquetarse de forma obligatoria; que sea seguro o no es otra cuestión, pero el consumidor al menos debe tener derecho a elegir.",
+   "Soy partidario de que el etiquetado incluya la conclusión mayoritaria de la comunidad científica, para informar y evitar alarmas innecesarias.",
+   "Me parece que, si la evaluación de las autoridades dice que es seguro, no hay necesidad de etiquetarlo especialmente; etiquetarlo solo hace que la gente se preocupe sin motivo.",
+   "Apoyo que cada empresa decida voluntariamente si lo etiqueta o no; el mercado recompensará a las empresas dispuestas a ser transparentes.",
+   "Me parece que esta pregunta es una falsa elección; si de verdad llegara ese caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 152,
+  "scene": "Las verduras con la etiqueta «ecológico» cuestan el doble que las normales; las familias con pocos ingresos quieren dar de comer bien a sus hijos pero les duele el gasto, y algunos dudan de si «ecológico» es solo marketing.",
+  "opts": [
+   "Creo que debería subvencionarse la agricultura ecológica y bajar el precio, para que la comida saludable no sea solo un privilegio de quienes tienen dinero.",
+   "Me parece que lo ecológico es caro porque cuesta más producirlo; que el mercado fije el precio es suficiente, y quien quiera comprarlo lo comprará.",
+   "Soy partidario de perseguir con dureza lo que se hace pasar por ecológico y de controlar estrictamente el uso de la palabra «ecológico», para que los consumidores no gasten su dinero en vano.",
+   "La verdad es que me es indiferente; este asunto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 153,
+  "scene": "Una gran explotación avícola mantiene los precios de la carne muy bajos con jaulas de cría intensiva; los defensores de los animales grabaron imágenes de hacinamiento, y los comensales dudan entre lo barato y la conciencia.",
+  "opts": [
+   "Creo que la cría industrial es muy eficiente, mantiene un suministro estable y precios bajos; alimentar a tanta gente depende de ella.",
+   "Apoyo fijar unos mínimos de bienestar animal en la cría: no se debe, por abaratar, llevar a los animales a perder toda dignidad; conviene poner límites moderados.",
+   "Estoy dando vueltas a esta cuestión; en ninguna dirección me parece del todo correcta."
+  ]
+ },
+ {
+  "id": 154,
+  "scene": "Se va a repartir una subvención agrícola: ¿a los pequeños agricultores de cultivo intensivo, a las grandes explotaciones o a quienes cultivan de forma ecológica? Todas las partes hacen presión y la dirección que se tome afecta a toda la cadena.",
+  "opts": [
+   "Apoyo subvencionar a los pequeños agricultores, para mantener el sustento de miles de familias y la vida en el campo, sin que el gran capital lo acapare todo.",
+   "Creo que la subvención debe ir a los actores de mayor escala y eficiencia; si la agricultura quiere ser fuerte, tiene que hablar de producción.",
+   "Soy partidario de orientar la subvención hacia el cultivo ecológico, que protege el suelo y el agua, y de gastar ese dinero en sostenibilidad.",
+   "Me inclino por subvencionar según el volumen de producción: a quien más produce, más se le subvenciona; es sencillo y además incentiva la producción.",
+   "Creo que la agricultura también debería retirarse gradualmente de las subvenciones y avanzar hacia el mercado; con protección no se genera competitividad.",
+   "Dependería de detalles que el escenario no aporta, así que no puedo comprometerme con ninguna opción."
+  ]
+ },
+ {
+  "id": 155,
+  "scene": "Una empresa solicita autorizar un nuevo aditivo alimentario y el criterio de aprobación está en el centro del debate: si es flexible, las empresas lo celebran y los consumidores se inquietan; si es estricto, hay seguridad pero se retrasa la innovación.",
+  "opts": [
+   "Soy partidario de una aprobación estricta de los aditivos: en lo que entra en la boca, mejor ir más despacio que apostar la salud por comodidad.",
+   "Apoyo tomar como referencia las normas internacionales, en lugar de crear un sistema propio que bloquee a las empresas; también facilita el comercio.",
+   "Creo que las empresas deben responder de la seguridad de sus productos: la regulación pone el marco y la empresa asume la responsabilidad principal.",
+   "Exijo que todos los aditivos se indiquen claramente en el envase, para que el consumidor lo entienda y pueda evitarlos.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 156,
+  "scene": "En la licitación de la cantina escolar, un proveedor pregunta si conviene dar prioridad a las verduras de granjas locales. Los partidarios de lo local dicen que reduce carbono y apoya al campo; los partidarios de lo de fuera dicen que sale más barato. Hay desacuerdo sobre cómo redactar la orden de compra.",
+  "opts": [
+   "Apoyo priorizar productos locales: viajan menos, emiten menos carbono y ayudan a los agricultores de la zona.",
+   "Creo que la cantina debe mirar la relación calidad-precio y comprar donde salga más barato; el dinero de los contribuyentes tiene que rendir.",
+   "Me inclino por un equilibrio entre local y de fuera: atender la reducción de carbono sin sacrificar el coste, cuidando ambos lados.",
+   "Si pudiera abstenerme, me abstendría; la forma de plantear la pregunta me obliga a una postura que no tengo."
+  ]
+ },
+ {
+  "id": 157,
+  "scene": "La cantina de la empresa quiere promover más días vegetarianos; los ecologistas lo aplauden, los amantes de la carne fruncen el ceño, y los responsables de administración se mueven entre «fomentar» e «imponer».",
+  "opts": [
+   "Apoyo políticas que animen a comer más vegetariano: la ganadería emite mucho carbono y es algo que cualquiera puede hacer por el medioambiente.",
+   "Creo que comer vegetariano o comer carne es libertad individual; lo público no debe meterse en el plato de los demás.",
+   "Soy partidario de que la cantina abra más ventanillas vegetarianas, para que quien quiera lo tenga fácil, sin obligar a nadie.",
+   "Apoyo subvencionar la carne vegetal y bajar el precio de las proteínas alternativas, para que la opción ecológica no sea tan cara.",
+   "Me opongo a cualquier forma de vegetarianismo obligatorio: fomentar vale, forzar ya es pasarse.",
+   "No tengo fervor ni por el vegetarianismo ni por la carne; como lo que haya en la cantina.",
+   "No tengo una postura fija sobre esto; otro día mi respuesta probablemente sería distinta."
+  ]
+ },
+ {
+  "id": 158,
+  "scene": "Parte del alimento básico del país se importa, y cuando el mercado internacional fluctúa, el país se pone nervioso. Algunos quieren garantizar la autosuficiencia; otros dicen que comprar en el mundo entero es más barato. Se discute con qué fuerza hay que sujetar el cuenco de la comida.",
+  "opts": [
+   "Soy partidario de que los alimentos básicos clave se cultiven aquí; con el cuenco en la propia mano uno no teme que otro le apriete el cuello.",
+   "Creo que comprar en el mundo entero es más barato y eficiente; el comercio es parte de la cadena de suministro y no hace falta producirlo todo.",
+   "Sinceramente, ninguna de estas afirmaciones me representa en este tema; preferiría simplemente saltarme la pregunta."
+  ]
+ },
+ {
+  "id": 159,
+  "scene": "Un gran agricultor de cereales gana al año menos que yendo a trabajar a la ciudad; los jóvenes se marchan y en el campo solo quedan los mayores. Cómo hacer prosperar a quienes cultivan se ha convertido en un problema difícil.",
+  "opts": [
+   "Apoyo que el Estado suba los precios y garantice la compra de cereales, para que quien cultiva tenga unos ingresos sobre los que sostenerse.",
+   "Creo que la solución de fondo es que los agricultores vayan a empleos no agrícolas; atenerse a unas pocas parcelas no enriquece a nadie.",
+   "Soy partidario de añadir a las subvenciones agrícolas un seguro de carácter público, para que en un año de desastre no se vuelva a la pobreza y siempre haya una red.",
+   "Me inclino por impulsar la transferencia de tierras y la gestión a escala, para bajar costes y elevar los rendimientos.",
+   "Este asunto no me toca de cerca; cualquier resultado me parecería aceptable."
+  ]
+ },
+ {
+  "id": 160,
+  "scene": "Terminado el banquete de boda, se tiran platos enteros; a algunos les duele y otros piensan que «así debe ser el boato». Hace años que se promueve la iniciativa del plato limpio, pero el desperdicio en la mesa sigue ahí.",
+  "opts": [
+   "Apoyo castigar con la ley el desperdicio grave de comida: cuando las reglas existen, el desperdicio se contiene.",
+   "Creo que se trata sobre todo de concienciar y educar; actuar sin ruido cala más que una multa.",
+   "Me inclino por los ajustes de mercado: descuentos en las sobras y precio por ración; el precio hará que la gente pida menos.",
+   "No puedo tomar partido aquí; no sé lo suficiente para juzgarlo."
+  ]
+ },
+ {
+  "id": 354,
+  "scene": "En las estanterías del supermercado aparecen alimentos etiquetados según lleven o no nuevas técnicas de mejoramiento, a precios parecidos. Algunos insisten en verlo claro; otros creen que no hace falta distinguirlo.",
+  "opts": [
+   "Apoyo el etiquetado obligatorio; primero el derecho a elegir.",
+   "Me opongo al etiquetado obligatorio: aumenta los costes y se traslada al consumidor.",
+   "Estoy dando vueltas a esto; en ninguna dirección me parece del todo correcta."
+  ]
+ },
+ {
+  "id": 355,
+  "scene": "En el mercado, las verduras ecológicas locales cuestan el doble que las normales de fuera; quieres apoyar a los agricultores locales y recorrer menos distancia, pero también te duele el bolsillo.",
+  "opts": [
+   "Compro más ecológico local; vale la pena por el medioambiente y por los vecinos.",
+   "Compro verduras baratas de fuera; en el día a día hay que echar cuentas.",
+   "Llego a un término medio: compro lo caro de vez en cuando.",
+   "Dependería de detalles que el escenario no aporta, así que no puedo comprometerme con ninguna opción."
+  ]
+ },
+ {
+  "id": 356,
+  "scene": "Una explotación ganadera gana eficiencia y abarata la carne al crecer en tamaño, pero los vecinos se quejan del olor y también siguen de cerca el asunto las organizaciones de bienestar animal.",
+  "opts": [
+   "Apoyo las instalaciones grandes: la carne barata beneficia a la gente corriente.",
+   "Apoyo la cría en pequeñas granjas al aire libre; el medioambiente y los animales están mejor.",
+   "Soy partidario de limitar el tamaño y compensar a los vecinos.",
+   "Estoy dispuesto a pagar más por carne con mejor bienestar animal.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 455,
+  "scene": "Sobre si cierto cultivo obtenido mediante mejoramiento genético debe llevar una marca destacada en el envase hay dos posiciones. Una dice que el consumidor tiene derecho a saber; la otra dice que etiquetar equivale a insinuar peligro.",
+  "opts": [
+   "Apoyo el etiquetado obligatorio. El derecho a saber no depende de cuál sea la conclusión; la gente tiene derecho a saber qué come.",
+   "Me opongo al etiquetado obligatorio. Sin pruebas, añadir una etiqueta solo genera alarma y sobreprecio.",
+   "Apoyo el etiquetado voluntario junto con una explicación divulgativa homogénea, para que el mercado y la información actúen a la vez.",
+   "Sinceramente, ninguna de estas afirmaciones me representa en este tema; preferiría simplemente saltarme la pregunta."
+  ]
+ },
+ {
+  "id": 456,
+  "scene": "Una comarca agrícola se enfrenta a una elección: seguir apoyando las grandes explotaciones para contener el precio de los alimentos, o desviar las subvenciones a los muchos pequeños agricultores para conservar la diversidad de cultivos. Ambas vías exigen inversión a largo plazo.",
+  "opts": [
+   "Apoyo la escala: es eficiente y baja los precios; los mayores beneficiados son de hecho las familias que compran comida.",
+   "Apoyo a los pequeños agricultores: con más variedades y parcelas dispersas resisten mejor ante plagas y adversidades.",
+   "Apoyo que los pequeños agricultores formen cooperativas para comprar y negociar juntos.",
+   "Creo que basta con dejarlo al mercado: quien sobrevive es quien mejor se adapta a esa tierra.",
+   "La verdad es que me es indiferente; este asunto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 457,
+  "scene": "En una ciudad se tiran a diario en la basura grandes cantidades de comida de restaurantes que está por caducar. Algunos proponen normas que obliguen a entregar los restos aún comestibles a una red de recogida; los restaurantes temen que, si ocurre algo, no quede clara la responsabilidad.",
+  "opts": [
+   "Apoyo la donación obligatoria a una red común de recogida: tirar algo que todavía se puede comer es en sí desperdiciar recursos públicos.",
+   "Me opongo a la obligación: si alguien enferma no se sabe de quién es la culpa, e imponerla hará que los restaurantes destruyan la comida antes.",
+   "Apoyo incentivar la donación voluntaria con desgravaciones fiscales y establecer una regla común de exención de responsabilidad.",
+   "Este asunto no me toca de cerca; cualquier resultado me parecería aceptable."
+  ]
+ },
+ {
+  "id": 507,
+  "scene": "Tu región es tradicionalmente agrícola. En los últimos años, las grandes empresas agrarias han impulsado cultivos modificados genéticamente y la cría intensiva: los rendimientos han subido mucho, pero se discute sobre la calidad de los alimentos y el impacto ambiental. Un grupo de pequeños agricultores locales ha lanzado un movimiento de «comer tradicional» que promueve el cultivo ecológico y la venta directa local, aunque sus productos cuestan más del 30 % que los alimentos industrializados. Te han invitado a exponer tu postura en un foro de política alimentaria.",
+  "opts": [
+   "Apoyaría el movimiento ecológico de los pequeños agricultores: la comida no es solo nutrición, también es cultura y medioambiente, y deberíamos pagar por calidad, no por cantidad.",
+   "Apoyaría la agricultura industrial: el progreso técnico y las economías de escala son la única vía realista para alimentar a una población creciente; no hay que idealizar la tradición.",
+   "Defendería el etiquetado obligatorio de los alimentos modificados genéticamente para que el consumidor elija por sí mismo; el mercado debe dar transparencia, no decidir por la gente.",
+   "Creo que el Estado debería subvencionar la investigación en agricultura ecológica y abaratar los alimentos respetuosos con el medioambiente, para que la buena opción no sea un privilegio de quienes tienen dinero.",
+   "Apoyaría la coexistencia de ambos sistemas: la comida industrial garantiza el abastecimiento básico y la ecológica cubre una demanda diferenciada; no tienen por qué excluirse.",
+   "La verdad es que me es indiferente; este asunto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 527,
+  "scene": "En tu ciudad ha estallado un caso de seguridad alimentaria: se detectaron conservantes por encima del límite en platos preparados que vendía una gran cadena de supermercados, con varios proveedores implicados. La investigación apunta a que la mayoría de los productos problemáticos procedían de una planta que usaba materias primas importadas de bajo coste. El caso ha generado una amplia inquietud pública sobre los platos preparados y la industrialización alimentaria. El ayuntamiento ha reaccionado rápido con normas más estrictas de etiquetado y límites a los aditivos, pero eso dispara los costes de muchas pequeñas y medianas empresas del sector, algunas al borde del cierre.",
+  "opts": [
+   "Apoyaría una regulación estricta: la seguridad alimentaria es un suelo que no se negocia; aunque algunas pymes quiebren, es la depuración del mercado, la salud del consumidor importa más que la supervivencia de una empresa y el coste de una regulación laxa lo paga toda la población.",
+   "Creo que la regulación debe avanzar por etapas, con un periodo de transición y apoyo a la reconversión de las pymes: aplicarlo de golpe provocaría mucho desempleo y rupturas en la cadena de suministro; el Estado no debe solo cerrar puertas sin abrir caminos.",
+   "Me inclino por dejar decidir al consumidor: sustituir las prohibiciones tajantes por etiquetado y trazabilidad más transparentes; confío en el mercado, el consumidor votará con los pies y eliminará a los malos productores.",
+   "Creo que habría que limitar las materias primas importadas baratas para proteger la agricultura y la industria alimentaria locales: detrás del problema de seguridad está una cadena global descontrolada, y una protección comercial moderada ayuda a reconstruir un sistema alimentario que se pueda controlar.",
+   "La verdad es que me es indiferente; este asunto apenas afecta a mi vida."
+  ]
+ },
+ {
+  "id": 556,
+  "scene": "El organismo de seguridad alimentaria estudia si autoriza la venta de carne cultivada en laboratorio. Los productores dicen que ocupa mucha menos tierra y agua que la ganadería convencional, no genera purines y no requiere sacrificio, un gran avance en la producción de alimentos. Los ganaderos tradicionales temen quedar desplazados y dudan de si la carne criada en un tanque es segura, o incluso si cuenta como «alimento». Los grupos de consumidores también están divididos.",
+  "opts": [
+   "Apoyaría la autorización completa: la carne cultivada es un gran avance en bienestar animal y medioambiente; retrasarla solo protege intereses establecidos, a costa del planeta.",
+   "Me opondría a la autorización hasta que se completen estudios independientes de seguridad a largo plazo: aún no sabemos el efecto de comer carne cultivada durante décadas y precipitarla al mercado es imprudente.",
+   "Apoyaría la autorización con un etiquetado claro, para que el consumidor elija: con transparencia, el mercado distinguirá por sí mismo los buenos productos de los malos.",
+   "Apoyaría la autorización, acompañada de ayudas a la transición para los ganaderos tradicionales que queden desplazados: el progreso no debe hacerse a costa del sustento rural.",
+   "No puedo tomar partido aquí; no sé lo suficiente para juzgarlo."
+  ]
+ },
+ {
+  "id": 601,
+  "scene": "Una academia de ciencias agrarias ha obtenido una variedad de trigo resistente a enfermedades mediante edición genética que, en ensayos de campo, reduce a la mitad el uso de fungicidas y aumenta el rendimiento alrededor de un 10 %, justo cuando llega una temporada lluviosa con fuerte presión de enfermedades. La aprobación entra en su recta final: sus partidarios dicen que menos pesticidas y rendimientos estables son un doble beneficio para el medioambiente y la seguridad alimentaria; la asociación de agricultura ecológica exige la evaluación ambiental y de seguridad alimentaria de diez años que se pide a los cultivos transgénicos antiguos. La siega es inminente, las cooperativas de las principales zonas productoras han pedido conjuntamente una aprobación rápida, y tu opinión se incluirá en el expediente de evaluación final.",
+  "opts": [
+   "Defendería acelerar la aprobación: una nueva técnica de mejoramiento con un objetivo definido y cambios rastreables no es lo mismo que los transgénicos antiguos; aplicar de nuevo el viejo procedimiento durante diez años equivale a diez años más de pérdidas en años de enfermedad y de abuso de pesticidas. La intensidad de la regulación debe ser proporcional al riesgo: medir la ciencia de hoy con la vara de hace veinte años es en sí un incumplimiento del deber.",
+   "Apoyaría evaluar con el estándar más estricto: el argumento de que la edición genética es distinta de los transgénicos ha sido, cada vez en la historia, la industria pidiendo un billete de entrada más laxo. El impacto ecológico es una variable lenta; una evaluación de diez años no es burocracia, es el último margen de seguridad; el dinero ahorrado por ir un año más rápido no paga un error irreversible.",
+   "Defendería aprobar con dos condiciones: primera, la patente de la semilla no debe impedir a los agricultores guardar su propia semilla, y la técnica de edición que implique financiación pública de investigación debe abrirse a los mejoradores de pequeña escala; segunda, los productos pueden etiquetarse voluntariamente al salir al mercado. La tecnología puede ir rápido, pero la distribución de sus beneficios debe fijarse en el momento de la aprobación.",
+   "Defendería repartir la decisión en niveles: si la evaluación científica de seguridad se aprueba, saldría al mercado, pero cada saco de semilla y cada saco de harina llevaría la indicación «de origen editado genéticamente», dejando la decisión final en la estantería del supermercado. Los reguladores se ocupan de la seguridad, el mercado de las preferencias, y el consumidor ecológico y el agricultor que quiere ahorrar quedan cada uno satisfechos.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 602,
+  "scene": "En un condado agrícola de llanura, en los últimos cinco años las tierras de cultivo se han concentrado en manos de grandes productores de cereal y empresas agrarias, con una tasa de transferencia superior al sesenta por ciento: la escala ha reducido el coste por unidad de superficie, se han generalizado la maquinaria grande y el seguimiento digital, y la producción de grano marca un récord. Pero las familias jóvenes de más de trescientas aldeas han dejado de cultivar, algunas aldeas solo conservan a los mayores, y a algunas empresas se les acusa de pactar precios a la baja, hacer acuerdos verbales y cambiar condiciones unilateralmente en sus contratos de «gestión». La provincia prepara un reglamento sobre transferencia de tierras y gestión a escala, y tu grupo de política rural se encarga de redactar las cláusulas en disputa.",
+  "opts": [
+   "Defendería la eficiencia primero y seguir con la concentración: la pequeña economía campesina no puede sostener el futuro, la escala es la vía para la seguridad alimentaria y más ingresos para los agricultores. Lo que debe hacer el reglamento es normalizar modelos de contrato, fijar orientaciones de precio para la transferencia y crear arbitraje de conflictos: corregir los peores defectos del proceso de concentración, no la concentración en sí.",
+   "Defendería poner un límite a la escala y proteger al pequeño productor: limitar la superficie que puede transferirse a un solo sujeto, restablecer el procedimiento de decisión democrática de la colectividad aldeana sobre la transferencia de tierras, y dar a los pequeños agricultores subvenciones y canales técnicos propios. El campo no es solo una fábrica de grano, es el hogar de decenas de millones de personas: las cuentas no pueden hacerse solo en unidades de superficie.",
+   "Defendería un tercer tipo de sujeto: priorizar cooperativas agrícolas y empresas colectivas de la aldea para asumir la gestión a escala, de modo que los beneficios de la transferencia queden en manos de los agricultores en forma de dividendos. Las ventajas de la escala son reales; el problema es que hoy casi todas van a parar al capital externo.",
+   "Defendería reglas neutras con aplicación estricta: no limitar quién cultiva ni cuánto, pero vigilar con rigor el fraude contractual y la coerción encubierta, abrir vías de demanda y asistencia jurídica a los agricultores, y que los precios de transferencia se formen en una plataforma pública de subasta. Que cultive quien sea más eficiente, siempre que las reglas garanticen que cada entrada y cada salida son voluntarias e informadas.",
+   "Si pudiera abstenerme, me abstendría; la forma de plantear la pregunta me obliga a una postura que no tengo."
+  ]
+ },
+ {
+  "id": 646,
+  "scene": "Tu condado es gran productor ganadero. La autoridad superior exige elevar en diez años la tasa de aprovechamiento de los purines por encima del noventa por ciento e implantar una nueva norma de entorno ganadero y reducción de antibióticos. Las explotaciones grandes han echado cuentas: la adaptación se amortiza en menos del dos por ciento del coste por cerdo; las pequeñas y medianas, que son el sesenta por ciento, no pueden asumirlo en absoluto: sus naves tendrían que reformarse a fondo o salir del sector, y la subvención disponible solo cubre un sistema de suelo emparrillado. Tú eres la persona de la consejería de agricultura del condado responsable de la política de transición y tienes sesenta días para presentar una propuesta.",
+  "opts": [
+   "Defendería avanzar por tramos: las explotaciones grandes cumplen en cinco años y las pequeñas y medianas en diez, con préstamos a interés bajo y técnicos que visiten sobre el terreno. El coste de la transición no debe pagarlo primero quien menos puede asumir el riesgo; si no, una norma en el papel se convierte en la eliminación de una categoría de gente.",
+   "Defendería cumplir el calendario sin rebajas. La factura de los residuos de antibióticos y de los purines vertidos sin tratar siempre se paga veinte años después; y precisamente conseguir que salgan los pequeños con menor rentabilidad marginal, concentrando la tierra y los contratos en los actores más eficientes, ha sido siempre el camino de la modernización del sector.",
+   "Defendería crear centros de tratamiento colectivo por aldea: los purines los recoge y transforma en abono una empresa especializada, y las explotaciones pagan según el volumen, de modo que se cumple la norma de vertido sin reformar las naves. Antes que obligar a seis mil hogares a construir cada uno su depuradora, que los profesionales hagan lo suyo.",
+   "Repartiría la elección entre los propios ganaderos: quien quiera adaptarse recibe préstamos y servicio técnico de reforma; quien quiera salir recibe una compensación superior al precio de mercado y formación para otro empleo; pero nadie puede quedarse sin reformar ni salir. Lo peor de una política es meter a todos en un mismo molde y dejarlos atascados dentro.",
+   "No puedo tomar partido aquí; no sé lo suficiente para juzgarlo."
+  ]
+ },
+ {
+  "id": 726,
+  "scene": "La colectividad de tu pueblo natal quiere arrendar mil unidades de buenas tierras de cultivo a una empresa agraria para gestionar invernaderos modernos, con promesa de renta y empleo. Los agricultores mayores temen que «la tierra se la lleven y los hijos no sepan cultivar». Como joven que ha vuelto, ¿apoyas la transferencia y qué pesa más para ti, la eficiencia o las raíces? ¿Qué significa realmente tu asentimiento?",
+  "opts": [
+   "Apoyo la transferencia; la gestión a escala y la agricultura tecnificada aumentan la producción en beneficio de todo el pueblo, y aferrarse al modelo de pequeños productores es el verdadero callejón sin salida: saber cultivar vale menos que una cabeza que sepa hacer cuentas.",
+   "Me opongo; la tierra cultivable es la base de la vida, y arrendarla corta el vínculo del pueblo con la tierra: hay que preservar el derecho de los agricultores a cultivar por sí mismos; si se pierde la tierra, el pueblo pierde su alma.",
+   "Debería ser una cooperativa por acciones: los vecinos aportan la tierra como capital, cobran dividendos y participan en la gestión, de modo que empresa y agricultores forman una comunidad de intereses y no una relación de arrendamiento; así ni se renuncia al beneficio ni al control.",
+   "Se arrienda a quien pague más renta; los mayores de casa ya no pueden cultivar, y convertir la tierra en dinero es mejor que dejarla baldía; sin sentimentalismos, el dinero en mano para pagar la escuela del nieto es lo más real.",
+   "Estoy dando vueltas a esto; en ninguna dirección me parece del todo correcta."
+  ]
+ },
+ {
+  "id": 727,
+  "scene": "En el supermercado, la misma verdura cuesta tres veces más si es ecológica, mientras la normal se cultivó con pesticidas dentro de los límites legales. Vas a preparar la comida de tu hijo: ¿cómo eliges entre caro pero con menos residuos y barato pero convencional, y vale la pena gastar ese dinero extra?",
+  "opts": [
+   "Elijo la verdura normal: los residuos de pesticidas dentro del límite son seguros, y gastar lo ahorrado en una dieta más equilibrada compensa más; la nutrición del niño viene de la variedad de alimentos, no de esa etiqueta ecológica.",
+   "Elijo la ecológica: el cuerpo del niño es delicado y prefiero gastar más para evitar residuos en lo posible; el sobreprecio por salud lo pago de buena gana, más vale prevenir que probar el hígado del niño con pesticidas.",
+   "Debería impulsarse una subvención para que lo ecológico sea asequible y reforzar los análisis y la publicación de resultados de residuos, para que «comer seguro» no sea un privilegio de quien tiene dinero; las familias normales también merecen un bocado limpio para sus hijos.",
+   "Compro de las dos mezcladas, según lo que pida el precio; no me obsesiono con la etiqueta: lavada y cocida, todo es igual; gastar donde importa es más listo que gastar en la marca.",
+   "Dependería de detalles que el escenario no aporta, así que no puedo comprometerme con ninguna opción."
+  ]
+ },
+ {
+  "id": 728,
+  "scene": "Una fábrica de alimentos cercana a tus estanques arrendados vierte aguas residuales de forma clandestina; los peces mueren en masa y las pérdidas son cuantiosas. La empresa quiere arreglarlo con una compensación privada; el organismo de medioambiente dice que se ha abierto expediente y habrá una multa fuerte. ¿Aceptas el acuerdo privado o esperas la vía pública: el dinero inmediato o la justicia?",
+  "opts": [
+   "Espero la vía pública: hay que hacer responsable al contaminador y obligarle a corregir; un acuerdo privado le ayuda a eludir la vigilancia y perjudicará a otros más adelante; mi estanque arruinado no puede haber sido en vano.",
+   "Cojo la indemnización y paso página: no puedo costear un pleito, y dinero contante que cubra la pérdida es más real que una «justicia» intangible; para volver a comprar alevines y seguir necesito ese dinero.",
+   "Me uno a los productores de la ribera para reclamar colectivamente y exigir la corrección del vertido: la unión da dientes a la aplicación ambiental y protege el agua común; uno solo demandando no es lo mismo que toda la ribera demandando junta.",
+   "Pediré en privado una suma mayor y guardaré pruebas en reserva: cubrir las dos vías es lo más seguro; si la negociación falla, llevaré las pruebas a los medios y a la autoridad ambiental.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 729,
+  "scene": "El condado promueve semilla de algodón transgénico resistente a plagas: más rendimiento y menos fumigaciones, pero algunos agricultores temen que «no se puede guardar semilla y hay que comprarla cada año». Como técnico de la estación de extensión agraria, ¿cómo lo orientarías y cómo sitúas los beneficios técnicos frente a la soberanía de la semilla?",
+  "opts": [
+   "Promocionaría con fuerza: menos pesticidas y más rendimiento benefician tanto a la ecología como a los ingresos; hay que aprovechar el beneficio técnico; las dudas vienen sobre todo de falta de información, así que les haría las cuentas claras en el campo.",
+   "Prudencia: si el agricultor pierde el derecho a guardar semilla queda atado a la empresa; conviene conservar semillas tradicionales para evitar quedar atenazado por una única cadena de suministro; la semilla en manos ajenas no deja comer tranquilo.",
+   "Crear cooperativas agrícolas para negociar juntos y mantener reservas de semilla, aprovechando la fuerza colectiva para equilibrar la dependencia tecnológica y preservar el poder de negociación; una sola familia no se sienta en la misma mesa que una gran empresa.",
+   "Reparto lo que me mandan; cumplido el objetivo de rendimiento, asunto resuelto, y el agricultor se acostumbra poco a poco; si la tarea de promoción recae en mi estación, ¿quién va delante si no voy yo?",
+   "Si pudiera abstenerme, me abstendría; la forma de plantear la pregunta me obliga a una postura que no tengo."
+  ]
+ },
+ {
+  "id": 730,
+  "scene": "En las comunidades urbanas se ha puesto de moda cultivar hortalizas en el balcón, y la administración de la finca quiere prohibir los maceteros de todos argumentando «construcción ilegal y mosquitos». Los propietarios aficionados al cultivo entran en conflicto con la administración. Como miembro del comité de propietarios, ¿cómo resuelves esta guerra provocada por unos tallos de cebolleta y ajos?",
+  "opts": [
+   "Apoyo a la administración: la limpieza del espacio común y la prevención de mosquitos benefician a todos, y el gusto personal no puede perjudicar a los vecinos; donde haga falta regular, se regula; ninguna cosecha huele tan bien como una comunidad sin picaduras.",
+   "Apoyo a los propietarios: cultivar unas cebolletas en el propio balcón es autonomía de la vida privada; el derecho de los urbanitas a reconectar con la tierra no debe prohibirse, y contra los mosquitos hay formas en vez de prohibirlo todo.",
+   "Fijar una normativa común: limitar el material de los recipientes, su ubicación y las medidas antimosquitos, para que cultivo y limpieza convivan, con vigilancia vecinal del cumplimiento; las reglas que todos fijan son las que todos acatan.",
+   "Yo no cultivo y no me opongo a que otros lo hagan, siempre que no haya agua estancada que traiga mosquitos a mi casa; cumpliré con lo que decida la administración; la buena vecindad vale más que unas cuantas plantas.",
+   "No tengo una postura fija sobre esto; otro día mi respuesta probablemente sería distinta."
+  ]
+ },
+ {
+  "id": 834,
+  "scene": "Un valle abastece la mayor parte de las hortalizas de una región y lleva treinta años extrayendo agua de su acuífero más rápido de lo que se recarga. La autoridad de cuenca tiene ante sí cuatro propuestas: pagar a los cultivadores por dejar una parte de la tierra en barbecho; subastar permisos de extracción, cada año menos y comerciables; subvencionar riego por goteo y semillas resistentes a la sequía; o abrir nuevas fuentes para mantener la producción actual. Los cultivadores de almendro y los de hoja verde resultan afectados de forma muy distinta, y las plantas envasadoras del valle emplean a la mayoría del pueblo.",
+  "opts": [
+   "Pagaría a los cultivadores por dejar parte de la tierra en barbecho: pagar por el agua que queda bajo tierra se carga directamente al presupuesto público y la tierra sigue siendo cultivable después.",
+   "Subastaría permisos de extracción, cada año menos y comerciables: un techo que baja según un calendario permite que quien produce más por litro compre cuota a quien no puede.",
+   "Subvencionaría riego por goteo y semillas resistentes a la sequía: cada tonelada de cultivo consume así menos agua y ninguna parcela sale de producción.",
+   "Abriría nuevas fuentes para mantener la producción actual: las plantas envasadoras emplean a la mayoría del pueblo; si no, esas hortalizas vendrían de lugares con normas más laxas.",
+   "Me parece que esta pregunta es una falsa elección; si de verdad llegara ese caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 859,
+  "scene": "El ministerio de agricultura debe rediseñar su subvención principal. Las ayudas actuales por hectárea van sobre todo a las grandes explotaciones cerealistas mecanizadas, que producen a bajo coste. La propuesta de reforma trasladaría la mitad del presupuesto a las pequeñas explotaciones familiares y a quienes pasen a métodos de bajo insumo, y aceptaría una caída medible de la producción total. Las industrias de transformación advierten de la dependencia de las importaciones, y los pueblos piden que sobrevivan las explotaciones familiares.",
+  "opts": [
+   "Trasladaría el dinero a las pequeñas explotaciones: mantener a las familias en la tierra es lo que sostiene a las propias aldeas; el grano barato no es lo único que produce el campo.",
+   "Mantendría los pagos ligados a la producción y la eficiencia: la dependencia de las importaciones de alimentos básicos es una vulnerabilidad estratégica, y las grandes explotaciones la resuelven a escala.",
+   "Financiaría específicamente las conversiones a bajo insumo, porque el suelo y el agua son capital a largo plazo que las ayudas por hectárea no tienen en cuenta.",
+   "Convertiría la subvención en un pago uniforme por persona sin condiciones de producción, para que cada explotación elija su propio modelo.",
+   "Si pudiera abstenerme, me abstendría; la forma de plantear la pregunta me obliga a una postura que no tengo."
+  ]
+ },
+ {
+  "id": 879,
+  "scene": "El organismo de bioseguridad evalúa la primera variedad de trigo de alta eficiencia en nitrógeno, editada genéticamente para necesitar un 30 % menos de fertilizante, lo que reduce costes agrícolas y zonas muertas en las aguas. Los grupos ecologistas están divididos: algunos lo consideran una herramienta real de reducción de emisiones; otros exigen diez años de ensayos de campo a los organismos editados genéticamente antes de aprobar nada y citan un antiguo fracaso transgénico. Los cultivadores quieren el derecho a sembrar esta temporada. Tú redactas la decisión del regulador.",
+  "opts": [
+   "Lo aprobaría esta temporada: un recorte del 30 % de fertilizante es un beneficio medible para las aguas y el clima, y esta edición no deja genes externos rastreables.",
+   "Exigiría el periodo completo de ensayos: una sorpresa en un ecosistema basta para superar las ganancias de una temporada, y la reversibilidad en la biología del suelo no está demostrada.",
+   "Lo aprobaría de forma limitada por zonas, con franjas de amortiguación obligatorias y monitoreo independiente, ampliando cada temporada según los resultados medidos.",
+   "Dejaría la decisión en manos de las normas de bioseguridad de cada provincia, porque las condiciones ecológicas y la actitud del público varían según la región.",
+   "Si pudiera abstenerme, me abstendría; la forma de plantear la pregunta me obliga a una postura que no tengo."
+  ]
+ },
+ {
+  "id": 921,
+  "scene": "La fruta del huerto de tu pueblo natal se ha quedado sin vender este año a precios bajísimos. Una empresa de comercio electrónico propone comprarla toda pero exige exclusividad y un precio aún más bajo.",
+  "opts": [
+   "Me opongo a firmar una exclusividad que ata; prefiero vender por varios canales aunque vaya más despacio, lo más importante es conservar el poder de negociación.",
+   "Apoyo que la cooperativa negocie el precio en común, sin exclusividad; unidos es como no nos dejan sin salida.",
+   "Acepto el acuerdo de compra total a cambio de liquidez, pero exijo un precio mínimo y pago fraccionado; primero sobrevivir este año.",
+   "Empiezo por vender yo mismo por transmisión en directo, sin depender de las grandes plataformas; tener el canal en mis manos da más tranquilidad.",
+   "Sinceramente, ninguna de estas afirmaciones me representa en este tema; preferiría simplemente saltarme la pregunta."
+  ]
+ },
+ {
+  "id": 922,
+  "scene": "La ciudad impulsa la «compra directa local en cantinas escolares»: más fresco y en apoyo de los agricultores locales. Pero algunos padres temen que falte el sistema de control de calidad de los grandes proveedores y que la seguridad no esté garantizada.",
+  "opts": [
+   "Apoyo la compra directa: las verduras locales viajan menos y están más frescas, y los agricultores ganan algo más; todos salen ganando.",
+   "Me preocupa el control de calidad: apoyo la compra directa pero hay que crear puntos de análisis rápido locales y un sistema de conservación de muestras; la seguridad no se puede ahorrar.",
+   "Confío más en el sistema de los proveedores consolidados: los pequeños agricultores locales deben estar certificados antes de entrar en la escuela; el umbral no se puede bajar.",
+   "A mi hijo le llevo yo la comida aparte; compre lo que compre la escuela, yo añado una ración y me encargo de la nutrición.",
+   "Sinceramente, ninguna de estas afirmaciones me representa en este tema; preferiría simplemente saltarme la pregunta."
+  ]
+ },
+ {
+  "id": 982,
+  "scene": "Tu cooperativa cultiva trescientas unidades de superficie de arroz; este año las plagas son más fuertes que otros años y ya aparecen manchas de brotes secos en el arrozal. La estación de extensión recomienda un pesticida nuevo, con periodo de residuos corto pero un precio tres veces el del producto habitual; varios socios mayores proponen seguir el método de siempre con dosis mayores, diciendo que en treinta años de cultivo nunca ha pasado nada. El comprador advierte con claridad que, si el análisis de residuos no pasa, devuelve el camión entero y el flete corre a cuenta de la cooperativa.",
+  "opts": [
+   "Apoyo usar el producto nuevo: la pérdida de un camión entero cuesta mucho más que el gasto extra en pesticida, y un rechazo queda registrado e influye en el precio de compra del año siguiente. El año pasado, en una aldea vecina devolvieron un camión por exceso de residuos y el comprador les apretó el precio toda la campaña.",
+   "Defiendo seguir con el método de siempre, pero con análisis por lotes desde ya, para que solo se devuelva el lote defectuoso y no se deseche el camión entero. Mil cien yuanes por unidad de superficie en pesticidas equivalen al beneficio neto de tres unidades de superficie; no es poca cosa.",
+   "Quiero impulsar que la cooperativa compre el producto nuevo en común para repartir el coste: la diferencia la cubre a medias un fondo común y el resto se reparte por superficie. Negociando juntos, el bidón se rebaja cerca del cuarenta por ciento, mucho más ventajoso que comprar cada uno por su cuenta.",
+   "Quiero que la estación de extensión ofrezca datos comparativos de residuos de ambos productos en el clima y el suelo locales, y luego votar en asamblea de socios. Los insectos no esperan datos; tres días de retraso en fumigar y los brotes secos se extienden por toda la parcela.",
+   "Este asunto no me toca de cerca; cualquier resultado me parecería aceptable."
+  ]
+ },
+ {
+  "id": 1010,
+  "scene": "El ministerio de agricultura evalúa si autoriza una variedad de trigo transgénico tolerante a la sequía. Los ensayos de campo muestran un 20 % más de rendimiento en años secos y un 30 % menos de agua de riego; los opositores señalan dos inquietudes: el posible flujo de genes a las granjas ecológicas vecinas y un modelo de licencia de semilla que ata a los agricultores a un único proveedor. Los países vecinos ya han aprobado variedades similares; los organismos de certificación ecológica advierten de que, si hay polinización cruzada, las granjas vecinas perderían la certificación. El ministerio recibirá observaciones por escrito hasta final de mes.",
+  "opts": [
+   "Aprobaría la variedad con etiquetado obligatorio. En esta década cada vez más cálida, un rendimiento mayor en sequía y el ahorro de agua son beneficios reales; los consumidores con otras preferencias pueden mirar la etiqueta, y las granjas ecológicas pueden protegerse con normas de franjas de amortiguación.",
+   "Rechazaría la aprobación. Los genes, una vez que llegan a los campos vecinos, no se pueden recuperar, y un suministro de semilla atado a un único licenciatario concentra en una mano el poder sobre un alimento básico; esa ganancia de rendimiento no compensa que los agricultores pierdan independencia.",
+   "Solo lo aprobaría con franjas de amortiguación obligatorias y un fondo de responsabilidad financiado por la empresa semillera, para que cualquier granja ecológica que pierda la certificación reciba una compensación íntegra. La innovación merece seguir avanzando cuando el coste de sus efectos secundarios recae en quien se beneficia, no en los vecinos.",
+   "Dejaría que cada agricultor lo decidiera: etiquetado en la semilla y sin franjas de amortiguación obligatorias. Los agricultores conocen a sus compradores y a sus vecinos mejor que un ministerio, y los contratos entre granjas vecinas ya resuelven servidumbres de todo tipo.",
+   "No tengo una postura fija sobre esto; otro día mi respuesta probablemente sería distinta."
+  ]
+ },
+ {
+  "id": 1036,
+  "scene": "El ministerio de agricultura de tu país ha recibido una solicitud de autorización para cultivar una variedad de maíz tolerante a la sequía: en las parcelas piloto el rendimiento sube un 22 % con la mitad de pesticida; una contrapetición de trescientos agricultores y cinco grupos ecologistas alega que el polen no se puede recuperar una vez dispersado.",
+  "opts": [
+   "Aprobaría el cultivo. Un 22 % más de rendimiento es alimento real en un año de sequía, y la mitad de pesticida también es un beneficio ecológico; el miedo a una técnica no debe pesar más que lo medido en una parcela.",
+   "Lo rechazaría. El polen no conoce linderos y, una vez que se dispersa, no se recupera; si la semilla de un agricultor convencional queda contaminada, ¿quién paga esa pérdida? La solicitud, por bien redactada que esté, no dice nada de eso.",
+   "Lo aprobaría con dos condiciones: franja de amortiguación obligatoria de trescientos metros y etiquetado trazable de toda la cosecha. Que el mercado vote en la estantería y el productor responda en el lindero, así ambos conservan la elección.",
+   "Aprobaría ampliar el ensayo durante tres años: superficie duplicada, monitoreo independiente durante todo el proceso y revisión pública al vencer antes de decidir. Veintidós puntos merecen seriedad, y seriedad significa mirar tres años más, no firmar.",
+   "Estoy dando vueltas a esto; en ninguna dirección me parece del todo correcta."
+  ]
+ },
+ {
+  "id": 1066,
+  "scene": "El sistema alimentario de tu país genera el 26 % de las emisiones de gases de efecto invernadero. La comisión de bienes de consumo debate si hace obligatorias las etiquetas de carbono: los comerciantes dicen que no hay espacio en la estantería, las organizaciones agrarias que los métodos de cálculo no están unificados, y una encuesta de organizaciones de consumidores muestra que el 61 % no entiende una cifra de huella de carbono.",
+  "opts": [
+   "Haría obligatorias las etiquetas de carbono, con un método de cálculo único fijado por el organismo nacional de normalización. El 26 % de las emisiones no debe seguir invisible; lo que no se entiende se puede enseñar, lo invisible nunca se aprende.",
+   "Iría por etiquetas voluntarias con un sobreprecio certificado. Que los consumidores dispuestos a pagar voten en la estantería, y las marcas que empiecen primero arrastrarán al sector; es más gradual que un coste de cumplimiento impuesto de golpe.",
+   "Sustituiría las etiquetas de estantería por códigos escaneables de trazabilidad, dejando un solo código QR en el envase. Las disputas sobre el método irían a una base de datos que se actualiza constantemente; lo que no cabe en la estantería cabe en el teléfono.",
+   "Me saltaría las etiquetas y subvencionaría directamente a los agricultores y a las prácticas de bajas emisiones. El consumidor decide ante la caja en unos siete segundos, y cambiar el 26 % de las emisiones en siete segundos es una ilusión; la subvención cambia la forma de cultivar misma.",
+   "Estoy dando vueltas a esto; en ninguna dirección me parece del todo correcta."
+  ]
+ },
+ {
+  "id": 1100,
+  "scene": "Una enfermedad fúngica se extiende por los trigales del país, con pérdidas de cosecha previstas de hasta una quinta parte la próxima campaña. Existe una variedad resistente editada genéticamente, desarrollada por un instituto público y no por un titular de patente extranjero, y el ministerio de agricultura debe decidir: aprobación acelerada para esta campaña, dos campañas completas de ensayos de campo abiertos primero, o aprobar el cultivo con franjas de amortiguación y etiquetado obligatorios y monitoreo continuo. Cooperativas agrícolas y grupos de consumidores han presentado observaciones opuestas.",
+  "opts": [
+   "Iría por la aprobación acelerada. El veinte por ciento de la cosecha no es una cifra abstracta: es el flujo de caja de todo un año para muchos pequeños agricultores. La variedad procede de un instituto público y no lleva patente que ate; cada campaña que la enfermedad avanza, el coste de esperar recae en quienes menos pueden pagarlo.",
+   "Insistiría en dos campañas completas de ensayos de campo. Incluso una variedad de un instituto público debe responder a preguntas sobre flujo de genes y efectos a largo plazo en el suelo; la pérdida de un año se puede amortiguar con reservas e importaciones, pero una variedad sin verificar, una vez extendida a gran escala, no se puede retirar.",
+   "Elegiría una aprobación condicionada: franjas de amortiguación, etiquetado obligatorio, monitoreo por campañas publicado en un informe anual. La enfermedad no espera dos años y el derecho a saber del consumidor tampoco debe saltarse; el cultivo empieza en condiciones controladas, los datos hablan y las reglas se pueden endurecer o relajar en cualquier momento.",
+   "No tengo una postura fija sobre esto; otro día mi respuesta probablemente sería distinta."
+  ]
+ },
+ {
+  "id": 1119,
+  "scene": "El ministerio de sanidad propone etiquetas obligatorias en la parte frontal del envase de alimentos envasados, con puntuación de nutrición y huella de carbono en forma de letra con color. Investigadores de salud pública citan datos experimentales según los cuales esas etiquetas llevan al consumidor a elegir productos mejor puntuados. Los pequeños productores —los queseros de leche cruda de la región, los molinos de aceite familiares— se oponen arguyendo que las tasas de certificación y una fórmula de puntuación sesgada hacia la fortificación industrial penalizarán los productos tradicionales y los sacarán de la estantería. Las cadenas de supermercados dicen que, si es obligatorio para todos, cualquier sistema puede implantarse en un año y los costes se reparten.",
+  "opts": [
+   "Apoyaría las etiquetas obligatorias. Hoy el consumidor se enfrenta a envases diseñados con cuidado por los departamentos de marketing; dar una calificación estandarizada única en el frontal de cada producto es la forma más barata de nivelar esa asimetría. La puntuación de huella de carbono debería mantenerse: la huella del sistema alimentario es demasiado grande para omitirla en la etiqueta.",
+   "Me opondría a hacerlo obligatorio. Una fórmula decidida una vez en un despacho pondrá un queso con siglos de historia por debajo de un aperitivo enriquecido, y los costes de certificación recaerán más en quienes menos pueden asumirlos. El etiquetado voluntario permite que la norma se gane su adopción en lugar de imponerla por ley.",
+   "Apoyaría las etiquetas para los grandes productores, con exención y declaración simplificada para los productores por debajo de un umbral de tamaño, para que una quesería familiar no tenga que rellenar los mismos formularios que una multinacional.",
+   "No tengo una postura fija sobre esto; otro día mi respuesta probablemente sería distinta."
+  ]
+ },
+ {
+  "id": 1154,
+  "scene": "La carne cultivada en laboratorio, obtenida de células animales en biorreactores, ha pasado la evaluación de seguridad y se ha autorizado su venta, a un precio unas tres veces el de la carne convencional. La asociación de ganaderos impulsa dos normas: que la palabra «carne» no aparezca en la etiqueta de los productos cultivados y que las tiendas los expongan en un frigorífico separado. Las empresas responden que los consumidores ya saben qué compran; los grupos ecologistas señalan que este producto usa solo una fracción de la tierra y el agua de la ganadería convencional.",
+  "opts": [
+   "Rechazaría ambas normas y dejaría que la legislación alimentaria ordinaria haga su trabajo. El etiquetado de ingredientes y seguridad ya es obligatorio; un frigorífico aparte y una palabra prohibida van más allá de informar al comprador: marcan el producto como sospechoso, y eso es proteger a los operadores establecidos, no a quienes compran.",
+   "Apoyaría ambas normas. Palabras como «carne» llevan detrás un siglo de recetas familiares y de sustento ganadero, y quien compara precios ante el mostrador merece ver de un vistazo que los dos productos se hicieron de forma completamente distinta. Una separación clara es honestidad, no hostilidad.",
+   "No me quedaría solo en el etiquetado: suspendería la venta cinco años hasta contar con estudios de largo plazo sobre la producción a escala de biorreactor. La comida entra dos veces al día en el cuerpo de cualquiera; un precio tres veces mayor también significa que el primer mercado es solo para los ricos, y la carga de ese experimento no debe recaer en quien come primero.",
+   "Permitiría la venta con las normas ordinarias de etiquetado y añadiría dos cosas: financiación pública de investigación para auditar la huella de tierra y agua de este producto, y un fondo de transición para las zonas ganaderas calculado por cabeza de ganado reconvertida. Si la tecnología es lo que dicen sus partidarios, los ganaderos merecen un puente, no un muro.",
+   "Este asunto no me toca de cerca; cualquier resultado me parecería aceptable."
+  ]
+ },
+ {
+  "id": 1194,
+  "scene": "El patio de una escuela rural linda con un huerto que fumiga de abril a julio con un insecticida de amplio espectro; la escuela tiene ochenta alumnos. La pasada primavera, seis niños presentaron mareos y vómitos el mismo día y los padres exigieron una investigación; los análisis de aire mostraron concentraciones del producto por encima del límite de exposición a corto plazo recomendado durante las dos horas posteriores a la fumigación. El dueño del huerto es un agricultor de sesenta y dos años y esa tierra es el sustento de tres generaciones de su familia; dice que pasarse al control biológico costaría un cuarenta por ciento más por hectárea, y el precio que le pagan no ha subido en diez años.",
+  "opts": [
+   "Prohibiría esta clase de insecticida en un radio de quinientos metros alrededor de las escuelas. El patio de ochenta niños no es un lugar para probar límites de exposición; el dueño puede cambiar a otros productos con la diferencia de coste subvencionada por la consejería de agricultura, para que la prohibición no se convierta en la factura de su casa.",
+   "Fijaría franjas de amortiguación y aviso previo en lugar de prohibir: aviso a la escuela con un día de antelación, fumigación solo después del horario escolar, cultivos de bajo insumo en la franja y un monitor en tiempo real con datos abiertos a los padres. Hacer medible el riesgo es más práctico que hacer desaparecer un producto químico.",
+   "Financiaría una reconversión de tres años: ayudaría al dueño a pasar la tierra a certificación ecológica y cosecha propia para visitantes. El agricultor no ignora el riesgo; lo que le falta es cubrir la diferencia de coste que exige el cambio; con la ayuda, esa parcela junto a la escuela puede ser un huerto educativo en vez de una fuente de exposición.",
+   "Exigiría etiquetado y transparencia, dejando la elección al mercado: los productos agrícolas tratados con estos productos llevarían indicación del ciclo de aplicación, y las escuelas podrían comprar a proveedores de fuera de las franjas de amortiguación. Si los compradores están dispuestos a pagar más por productos sin fumigar, lo que se hace en el campo cambiará en consecuencia.",
+   "Este asunto no me toca de cerca; cualquier resultado me parecería aceptable."
+  ]
+ },
+ {
+  "id": 1225,
+  "scene": "El ministerio de agricultura de un país propone regular los cultivos editados genéticamente que no contienen genes externos como variedades convencionales, reduciendo el plazo de aprobación de seis años a uno. La técnica ya ha producido un trigo resistente a una enfermedad fúngica sin fungicidas y un tomate que no se ablanda en el transporte. Los organismos de certificación ecológica dicen que el flujo de polen hace imposible la coexistencia y que sus contratos de exportación exigen «presencia cero». Las empresas de mejoramiento señalan que el canal de seis años cuesta unos cuatro millones por rasgo, una cifra que solo tres empresas pueden asumir.",
+  "opts": [
+   "Mantendría el canal de seis años y añadiría reglas de coexistencia: franjas de amortiguación y una tasa al comercio de semillas para financiar su aplicación. La «presencia cero» es una cláusula de un contrato de exportación, no una preferencia de sabor; si un mercado pierde la certificación ecológica, pierde la prima que sostiene ese modo de cultivo.",
+   "Lo pasaría a regulación convencional. Un trigo que no necesita fungicida elimina varias fumigaciones por campaña en cada parcela que lo cultiva, y un coste de aprobación de cuatro millones por rasgo significa que ese canal de mejoramiento solo escucha a tres balances.",
+   "Lo pasaría a regulación convencional con condiciones: etiquetado obligatorio, un registro público de cada liberación con su ubicación y responsabilidad objetiva por daños de contaminación. Acceder a la tecnología y saber dónde se cultiva pueden lograrse a la vez, y la responsabilidad es lo que da peso a lo segundo.",
+   "Financiaría a los institutos públicos de mejoramiento para desarrollar los mismos rasgos y liberarlos sin regalías, manteniendo el canal estricto para los solicitantes privados. Si la objeción es que solo tres empresas pueden pagar la aprobación, la solución es un canal público, no bajar el umbral a todos.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 1255,
+  "scene": "Una autoridad de seguridad alimentaria redacta las normas para la carne cultivada a partir de células animales en tanques. El coste de producción ha bajado hasta aproximadamente el doble del de la carne picada de vacuno. El borrador exige que el frontal del envase indique «cultivado a partir de células animales», una autorización de nuevo alimento por cada línea de producción y excluye la palabra «carne» del nombre del producto. Los productores de carne tradicional apoyan estas exigencias de etiquetado; la empresa emergente dice que autorizar línea por línea cuesta cuatrocientos mil por cada una, y que su producto no usa antibióticos y consume menos agua que cualquier rebaño.",
+  "opts": [
+   "Mantendría la indicación en el frontal y eliminaría la restricción del nombre. El consumidor tiene derecho a saber qué compra ante la estantería; la disputa no debe librarse en una palabra del envase, la barrera está sobre todo en el coste de autorización.",
+   "Eliminaría la autorización por línea y la sustituiría por una autorización de proceso y auditorías por planta. Cuatrocientos mil por línea no es la misma carga para una empresa con tres líneas que para una con treinta; y el riesgo está en el proceso, no en el plano de la nave.",
+   "Mantendría ambas exigencias. La palabra «carne» en el envase es una declaración sobre el contenido; un producto que nunca formó parte de un animal no debería tomar prestada esa categoría, menos aún cuando los productores de esa categoría deben cumplir normas de bienestar que el nuevo no afronta.",
+   "Lo aprobaría con una sola etiqueta y dejaría el resto al precio, destinando fondos públicos de investigación a aplicaciones de la misma tecnología para mercados de bajos ingresos. Si el producto realmente usa menos agua y no lleva antibióticos, la vía más rápida para que ese resultado llegue es que se produzca más, no que la aprobación sea más lenta.",
+   "Estoy dando vueltas a esto; en ninguna dirección me parece del todo correcta."
+  ]
+ },
+ {
+  "id": 1286,
+  "scene": "Un objetivo obligatorio exige reducir el uso de pesticidas un 50 % para 2030. Los ensayos muestran una pérdida de rendimiento del 10-15 % en dos cultivos principales y ninguna pérdida en otros tres. Las importaciones no quedan cubiertas y representan el 40 % de las hortalizas que se venden. Las asociaciones agrarias piden que el ritmo de aplicación se ligue a la disponibilidad de alternativas; el organismo de medioambiente señala que tres de los ingredientes activos más usados ya están prohibidos en otros lugares.",
+  "opts": [
+   "Mantendría la cifra del 50 % en la ley. Tres de estos ingredientes ya están retirados en otros países; un objetivo que se renegocia cada vez que un cultivo pierde un diez por ciento acaba quedándose en la cifra de la última negociación.",
+   "Abandonaría la obligación y financiaría investigación y asesoría técnica. Un diez a un quince por ciento en dos cultivos es el ingreso familiar en esas dos regiones; y una norma que recorta la cosecha mientras el 40 % de las hortalizas llega de explotaciones no sujetas a esa norma desplaza el lugar de cultivo, no la fumigación.",
+   "Mantendría el objetivo obligatorio y añadiría una norma de residuos en frontera para las importaciones. Una norma que solo se aplica a las explotaciones nacionales hace que los agricultores del país carguen con un coste que sus competidores extranjeros no tienen, y el consumidor acaba comprando igualmente la caja importada.",
+   "La aplicaría cultivo por cultivo, empezando por los tres en que los ensayos no mostraron pérdida y publicando el coste de sustitución de cada uno de los demás. Una fecha límite única trata a los dos cultivos más difíciles como si fueran los tres más fáciles, y los cultivadores conocen la diferencia.",
+   "No puedo tomar partido aquí; no sé lo suficiente para juzgarlo."
+  ]
+ },
+ {
+  "id": 1306,
+  "scene": "Un trigo tolerante a la sequía obtenido por edición genética rinde un 12 % más en años secos y necesita un tercio menos de riego. Según las reglas vigentes se considera mejoramiento convencional, por lo que no requiere etiqueta. Los molineros dicen que una etiqueta obligatoria partiría el mercado en dos cadenas de suministro; los cultivadores del sur seco dicen que esta semilla decide si cosechan dos veces o ninguna.",
+  "opts": [
+   "Lo aprobaría y mantendría la regla vigente, sin exigir etiqueta. La planta no incorpora genes externos; el cambio es en una secuencia que la especie ya tiene, y exigir etiqueta para eso enseñaría al comprador que esa distinción marca un riesgo que no marca.",
+   "Lo aprobaría pero exigiría etiqueta. La etiqueta no es una advertencia, es la respuesta a una pregunta que el comprador ya se hace ante la estantería; una regla que quita la respuesta del envase supone que no se les puede confiar esa respuesta.",
+   "Frenaría la comercialización y haría diez años de monitoreo de campo. Un 12 % más en año seco es una ventaja real, pero los años secos son precisamente cuando la red de monitoreo voluntario y el inventario de suelos son más escasos; la variedad seguirá ahí en diez años, los datos de referencia no.",
+   "Por ahora solo lo permitiría en parcelas experimentales cerradas. La tolerancia a la sequía que viene de una secuencia editada acabará en la semilla con la que se crucen los parientes silvestres, y una vez fuera de la parcela no hay forma de devolverla a un estado controlado.",
+   "Estoy dando vueltas a esto; cada dirección me parece un poco insuficiente."
+  ]
+ },
+ {
+  "id": 1338,
+  "scene": "El departamento de agricultura de una región evalúa una variedad de cultivo básico modificado genéticamente: datos de ensayos en varios sitios muestran un 15 % más de rendimiento y alrededor de un 30 % menos de pesticida, pero una encuesta de consumidores muestra que el 55 % de los encuestados se opone a su entrada en el mercado de alimentos básicos. Las vías alternativas incluyen: aprobar la comercialización con etiquetado obligatorio y protección del derecho de los agricultores a guardar semilla; mantener la prohibición y añadir cada año 1.200 millones en subvenciones a la transición a la agricultura ecológica; o delegar la decisión en los condados, para que las comunidades locales voten si se cultiva. El departamento debe presentar una propuesta preferida.",
+  "opts": [
+   "Aprobaría la comercialización del cultivo básico transgénico con etiquetado obligatorio: un 15 % más de rendimiento y un 30 % menos de pesticida son beneficios palpables, y el sistema de etiquetado mantiene el derecho a saber en manos del consumidor.",
+   "Mantendría la prohibición y subvencionaría la transición ecológica: los genes y el suelo de los cultivos básicos no resisten riesgos irreversibles; 1.200 millones al año por seguridad son más baratos que remediar después.",
+   "Delegaría la decisión en los condados, para que vote la comunidad local: qué cultivar es un asunto comunitario que afecta a la tierra y a la mesa, y no debe resolverse con una instrucción provincial de un solo trazo.",
+   "Dejaría de momento la variedad en disputa y concentraría el presupuesto en riego, estaciones de semilla y cadena de frío: sea o no modificada genéticamente, los cuellos de botella del rendimiento están más en el agua, los caminos y el almacenamiento.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 1368,
+  "scene": "En una región se está probando un trigo resistente a la sequía editado genéticamente, desarrollado por un instituto público y sin patente. El departamento de agricultura quiere ampliar el cultivo tras una estación seca con pérdidas; los grupos ecologistas exigen primero una evaluación ecológica de largo plazo, temiendo que los rasgos editados se dispersen a parientes silvestres cercanos. La evaluación muestra rendimientos estables en las parcelas experimentales, pero las gramíneas silvestres cercanas no se monitorearon para flujo de genes. El departamento debe decidir entre ampliar, esperar o una solución intermedia con monitoreo.",
+  "opts": [
+   "Apoyaría ampliar el cultivo, porque una variedad resistente a la sequía estabiliza la producción y reduce la dependencia de importaciones en años secos, lo que afecta directamente a la seguridad alimentaria, y los datos de las parcelas experimentales ya muestran resultados.",
+   "Esperaría a que termine la evaluación de largo plazo, porque un gen una vez dispersado a parientes silvestres no se puede retirar; la cosecha de una campaña más no vale ese riesgo irreversible.",
+   "Ampliaría solo en zonas delimitadas, con franjas de amortiguación y monitoreo continuo del flujo de genes, y serían los datos acumulados durante varias campañas los que decidieran si se sigue ampliando o se detiene.",
+   "En su lugar, financiaría sistemas de riego para pequeños agricultores que no impliquen edición genética, para que no se vean obligados a depender de una sola variedad y puedan salvar la cosecha y el margen de elección en la sequía.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 1388,
+  "scene": "Un país estudia exigir un aviso en el frontal del envase de los alimentos que contengan ciertos aditivos. Las empresas alimentarias dicen que un aviso sobre aditivos ya declarados seguros causaría alarma innecesaria. Los grupos de consumidores dicen que el comprador tiene derecho a saber qué come. La revisión constató que los aditivos en cuestión fueron aprobados por la autoridad alimentaria nacional, pero que el público conoce muy poco del proceso de aprobación. La disputa es si el aviso ayuda a elegir o solo asusta.",
+  "opts": [
+   "Exigiría el etiquetado, porque el consumidor tiene derecho a conocer los ingredientes y a decidir qué come; poner la información en el frontal del envase es más útil que esconderla en letra pequeña.",
+   "Me opondría, porque los aditivos ya pasaron la evaluación de seguridad y un aviso podría inducir a la gente a temer productos aprobados, creando una percepción errónea de la seguridad alimentaria. Debe respetarse la conclusión de la aprobación existente.",
+   "Usaría un panel de información neutro en lugar de un aviso para los aditivos aprobados, para que la gente tenga la información necesaria sin crear alarma innecesaria, transparente y contenido a la vez.",
+   "Dejaría el etiquetado como voluntario, para que las empresas decidan según la demanda real de los consumidores en vez de por obligación legal; el mercado responde por sí mismo a las preferencias. La obligación no es necesariamente más eficaz que lo espontáneo.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 1428,
+  "scene": "Un país decide si exigir que los alimentos indiquen el agua que se empleó en producirlos. Los partidarios dicen que la huella hídrica permite al comprador elegir alimentos que presionen menos unos recursos escasos. Los agricultores y transformadores dicen que calcular esas etiquetas es caro, confuso y que apenas cambiará los hábitos de compra. El ministerio de agricultura debe decidir si la norma de etiquetado merece el gasto.",
+  "opts": [
+   "Exigiría las etiquetas, porque cuando el agua escasea, dar información al comprador sobre lo que compra le permite tenerla en cuenta; ocultarla elimina una forma de responder.",
+   "No las exigiría, porque calcular la huella hídrica de cada producto es caro y el coste llegará al consumidor, y la evidencia de que las etiquetas cambian hábitos es escasa; esta es la decisión que mantengo tras sopesarlo.",
+   "Exigiría etiquetas solo para los cultivos que más agua consumen, porque centrarse en unos pocos productos con mayor huella ofrece la mayor parte del beneficio sin cargar a todos los productores; por eso esta vez iría en esa dirección.",
+   "Haría primero una prueba piloto de etiquetado voluntario para ver si los compradores responden, porque una norma que nadie atiende logra poco y un ensayo mostraría si la información realmente cambia la conducta; así lo tendría claro y sabría explicarlo.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 1471,
+  "scene": "Un país decide si exigir etiquetas en los alimentos que contengan ingredientes modificados genéticamente. Los productores dicen que una etiqueta obligatoria insinúa un riesgo que los reguladores no ven y encarece los costes para los agricultores; los grupos de consumidores dicen que la gente tiene derecho a saber qué hay en su comida para poder elegir. Ambas partes aceptan la regulación de seguridad alimentaria; la disputa es si la etiqueta informa o crea alarma innecesaria.",
+  "opts": [
+   "Exigiría un etiquetado claro, porque el comprador debe poder elegir según su propio criterio sin depender por completo de una conclusión oficial sobre la seguridad. Esto pesa mucho en mi decisión.",
+   "No exigiría un etiquetado especial, porque una etiqueta en un producto ya aprobado puede leerse como advertencia y llevar a creer que es menos seguro de lo que es. Me importa más cómo afecta a la vida cotidiana.",
+   "Usaría una etiqueta neutra y factual que indique el ingrediente sin ninguna declaración de salud, porque informa sin empujar al comprador hacia una conclusión. No es una elección fácil, pero me inclino por esta dirección.",
+   "Dejaría el etiquetado como voluntario y exigiría publicar la evaluación de seguridad, porque una evidencia abierta ayuda más que una etiqueta que por sí sola dice poco. Este juicio quizá no es perfecto, pero encaja con lo que me importa.",
+   "Sinceramente, ninguna de estas afirmaciones me representa en este tema; preferiría simplemente saltarme la pregunta."
+  ]
+ },
+ {
+  "id": 1492,
+  "scene": "Una región decide si autoriza un cultivo editado genéticamente resistente a enfermedades y que necesita menos pesticidas. Los partidarios dicen que aumentará el rendimiento y reducirá el uso de químicos en explotaciones ya bajo presión. Los opositores se preocupan por los efectos a largo plazo en la seguridad alimentaria y por la diversidad de variedades locales que los pequeños agricultores han guardado durante generaciones. La junta de agricultura debe decidir. Ambas partes quieren que la agricultura siga siendo viable, pero la disputa es si la promesa de más producción justifica riesgos que solo se verán claros años después.",
+  "opts": [
+   "Aprobaría el cultivo, porque una variedad resistente reduce el uso de pesticidas y estabiliza el rendimiento, una ayuda concreta para agricultores que dependen del clima. Esto pesa mucho en mi decisión.",
+   "Me opondría a la aprobación, porque la diversidad de semillas locales es difícil de recuperar una vez perdida y aún no hay evidencia suficiente sobre los efectos a largo plazo en la seguridad alimentaria. No pretendo abarcarlo todo; primero atiendo lo más urgente.",
+   "Exigiría primero años de evaluación en campo y etiquetado obligatorio, para que el consumidor elija antes de cualquier difusión a gran escala. Este juicio quizá no es perfecto, pero encaja con lo que me importa.",
+   "Dejaría que cada agricultor decidiera si lo cultiva, porque ellos conocen su tierra y su tolerancia al riesgo mejor que una junta. Me importa más cómo afecta a la vida cotidiana.",
+   "Esto no me afecta realmente; que lo decidan las partes implicadas."
+  ]
+ },
+ {
+  "id": 1514,
+  "scene": "Una empresa alimentaria lanza una etiqueta de origen local que indica la distancia de la granja y el momento de la cosecha, pero las tasas de certificación resultan difíciles de asumir para los pequeños agricultores. Los consumidores dicen que quieren conocer la procedencia, aunque no están seguros de pagar más por ello; los pequeños agricultores esperan que la cooperativa solicite la certificación en conjunto, mientras las grandes explotaciones ya se han certificado por su cuenta. Ambos quieren una etiqueta creíble, y la disputa es cómo repartir el coste de la certificación.",
+  "opts": [
+   "Apoyaría que la cooperativa local solicitara la certificación en conjunto para repartir los gastos y que los pequeños agricultores puedan entrar en el mismo sistema de trazabilidad.",
+   "Haría que la empresa asumiera voluntariamente una subvención de certificación: quien lanza la etiqueta asume el coste, sin trasladarlo a agricultores ni consumidores.",
+   "Crearía una certificación por niveles: los pequeños agricultores empiezan con registros simplificados para una marca básica y van subiendo según el volumen de ventas, evitando un umbral de entrada demasiado alto.",
+   "Exigiría publicar las tarifas de los organismos certificadores y los resultados de inspección, para que el mercado juzgue si el sobreprecio de la etiqueta vale la pena, sin subsidios predefinidos.",
+   "Me parece que esta pregunta es una falsa elección; si de verdad llegara ese caso, lo resolvería de otra manera."
+  ]
+ },
+ {
+  "id": 1544,
+  "scene": "Una región planea subvencionar el uso de abono orgánico en las tierras de cultivo y limitar parte del uso de fertilizante nitrogenado sintético para reducir la contaminación por nitratos de las aguas. Los agricultores temen que el efecto fertilizante sea inestable y que la producción fluctúe a corto plazo; el organismo de medioambiente considera que la mejora del suelo y del agua se verá tras varios años. Ambas partes quieren que la tierra siga produciendo, y la disputa está en el nivel de la subvención y el ritmo de la transición.",
+  "opts": [
+   "Apoyaría aumentar la subvención al abono orgánico y fijar un límite al nitrógeno que baje a lo largo de tres años, para dar a los agricultores tiempo a probar y al suelo a adaptarse.",
+   "Me limitaría a parcelas demostrativas voluntarias y análisis gratuitos, sin obligar a reducir, para que el agricultor decida según los resultados medidos en su terreno.",
+   "Vincularía la subvención al monitoreo de la calidad del agua y pagaría según la reducción real lograda por parcela, para evitar que se cobre la ayuda sin cambiar la práctica.",
+   "Me opondría a limitar el fertilizante de forma obligatoria, porque la fluctuación de la producción afecta directamente a los ingresos del agricultor; antes de que la alternativa sea estable habría que ampliar los ensayos.",
+   "Me parece que esta pregunta es una falsa elección; si de verdad llegara ese caso, lo resolvería de otra manera."
+  ]
+ }
+]

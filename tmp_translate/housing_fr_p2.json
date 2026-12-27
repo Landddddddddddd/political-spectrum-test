@@ -1,0 +1,99 @@
+[
+ {
+  "id": 150,
+  "scene": "Un terrain en bord de fleuve doit être aménagé ; le projet est affiché, mais la plupart des habitants ne savent pas lire les plans et certains voudraient donner leur avis sans savoir par où commencer. Qui doit avoir le dernier mot en matière d'urbanisme ? Le débat est ouvert.",
+  "opts": [
+   "Je préconise des audiences publiques pour les grands projets d'urbanisme : que les habitants du lieu aient leur mot à dire, au lieu de simplement consulter l'affichage.",
+   "Je pense que la ville est une affaire de spécialistes : confier le parti aux urbanistes est le plus scientifique, la participation des profanes étant facilement passionnelle.",
+   "Je préfère que la décision soit coordonnée par la municipalité : c'est efficace, cela équilibre les intérêts et facilite la mise en œuvre.",
+   "Je ne peux pas prendre position ici : je ne connais pas assez le sujet pour en juger."
+  ]
+ },
+ {
+  "id": 351,
+  "scene": "Votre ville envisage un loyer de référence ; les propriétaires annoncent qu'ils retireront des logements, ce qui réduira l'offre, tandis que les locataires disent enfin pouvoir respirer. Vous êtes locataire et vous comprenez aussi les comptes du bailleur.",
+  "opts": [
+   "Je suis favorable à l'encadrement : le loyer ne peut pas être fixé n'importe comment.",
+   "Je suis opposé à l'encadrement : le propriétaire a le droit de fixer son prix.",
+   "Je suis favorable à encadrer seulement la hausse, pas le niveau absolu du loyer.",
+   "Je ne peux pas prendre position ici : je ne connais pas assez le sujet pour en juger."
+  ]
+ },
+ {
+  "id": 352,
+  "scene": "Vote sur l'installation d'un ascenseur dans un vieil immeuble : les habitants des étages élevés la poussent de toutes leurs forces, ceux du premier et du deuxième étage s'y opposent fermement par crainte pour la lumière, le bruit et la valeur de leur logement. Vous habitez un étage intermédiaire et devez ménager les deux camps.",
+  "opts": [
+   "Je vote pour : monter et descendre les escaliers est trop pénible pour les personnes âgées.",
+   "Je vote contre : les droits des étages bas ne doivent pas être sacrifiés.",
+   "Je propose que les étages élevés indemnisent les étages bas avant l'installation.",
+   "Je préconise que la puissance publique prenne en charge le préjudice des étages bas.",
+   "Je suggère d'installer d'abord un ascenseur extérieur et de le faire fonctionner à l'essai.",
+   "Je m'abstiens et laisse décider les parties directement concernées.",
+   "J'ai le sentiment que cette question est un faux choix ; si le cas se présentait réellement, je m'y prendrais tout à fait autrement."
+  ]
+ },
+ {
+  "id": 353,
+  "scene": "Le quartier doit réaménager une rue commerçante ; le projet est établi par un cabinet d'études et les habitants ne peuvent s'exprimer que pendant la période de consultation publique. Vous souhaiteriez être associé plus tôt.",
+  "opts": [
+   "Je demande que des réunions avec les habitants aient lieu dès la phase de conception.",
+   "Je fais confiance à la conception professionnelle : la consultation publique suffit.",
+   "Je propose une consultation en ligne pour que davantage de voix s'expriment.",
+   "Je préconise que le projet soit adopté au vote majoritaire des occupants.",
+   "Cela m'est vraiment indifférent : cette affaire a peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 452,
+  "scene": "Dans un quartier ancien, les bâtiments sont structurellement dégradés et les réseaux vétustes. Première option : réparer et consolider l'existant, ce qui coûte cher et laisse des plans peu pratiques. Seconde option : démolir et reconstruire entièrement, les habitants pouvant alors obtenir des logements plus grands et plus sûrs. Les ruelles du quartier ne survivraient pas à la seconde option, et ceux qui y vivent depuis le plus longtemps sont les moins sûrs de vouloir échanger des rues qu'ils connaissent contre quelques mètres carrés de plus.",
+  "opts": [
+   "Je soutiens une rénovation patrimoniale : une fois l'aspect des ruelles et leur mémoire rasés, ils ne repoussent plus jamais.",
+   "Je soutiens la démolition-reconstruction : commençons par donner aux gens des logements sûrs et spacieux, la nostalgie ne fait pas un mur.",
+   "Je soutiens que les habitants d'origine tranchent par vote, avec un pourcentage de retour sur place et un délai inscrits noir sur blanc.",
+   "Cette affaire ne me touche pas personnellement ; n'importe laquelle de ces issues me conviendrait."
+  ]
+ },
+ {
+  "id": 453,
+  "scene": "De plus en plus d'appartements de l'immeuble sont transformés en meublés touristiques loués à la nuit ; les visiteurs entrent et sortent sans arrêt. Les propriétaires rappellent que c'est leur bien ; les résidents de longue durée se plaignent que le contrôle d'accès ne sert plus à rien et que les loyers ont été tirés vers le haut.",
+  "opts": [
+   "Je suis favorable à l'autorisation : un logement est une propriété privée, son propriétaire décide de son usage et du locataire.",
+   "Je suis favorable à une interdiction totale : la location de courte durée fait monter les loyers et transforme l'immeuble d'habitation en demi-hôtel.",
+   "Je suis favorable à l'autorisation, mais sous condition d'un accord écrit des voisins du même étage et d'un plafond annuel de jours de location.",
+   "Je suis favorable à l'autorisation moyennant une taxe additionnelle élevée, destinée à financer l'offre locative de longue durée.",
+   "Je ne peux pas prendre position ici : je ne connais pas assez le sujet pour en juger."
+  ]
+ },
+ {
+  "id": 454,
+  "scene": "La ville envisage de classer plusieurs rues du centre en zone sans voitures en permanence, réservée aux piétons et aux vélos. Les commerçants alentour craignent une baisse de la clientèle ; les habitants, eux, espèrent des rues plus calmes.",
+  "opts": [
+   "Je soutiens la création de la zone sans voitures : la rue appartient d'abord à ceux qui y marchent.",
+   "J'y suis opposé : les trajets domicile-travail et les livraisons des petits commerces deviendraient plus difficiles, et le coût retomberait sur ceux qui peuvent le moins l'assumer.",
+   "J'ai le sentiment que cette question est un faux choix ; si le cas se présentait réellement, je m'y prendrais tout à fait autrement."
+  ]
+ },
+ {
+  "id": 506,
+  "scene": "Dans le quartier ancien où vous vivez se trouve un ensemble de petits immeubles construits dans les années 1950 : les bâtiments vieillissent, mais la vie de voisinage y est forte et de nombreuses familles y vivent sur trois générations. Le service de l'urbanisme propose une démolition complète, pour édifier un complexe commercial et des logements modernes à forte densité, ce qui, selon lui, améliorerait l'image de la ville et l'efficacité foncière. Les habitants d'origine seraient relogés dans des ensembles neufs en grande périphérie. Une réunion des habitants est convoquée et vous êtes désigné pour les représenter.",
+  "opts": [
+   "Je m'opposerais à la démolition : les liens sociaux et la mémoire collective d'un quartier ne se mesurent pas en argent, et une ville ne devrait pas sacrifier la vie des gens au nom de l'efficacité.",
+   "Je soutiendrais la restructuration : les bâtiments anciens présentent de vrais risques, et le renouvellement urbain peut apporter de meilleures infrastructures et des opportunités économiques.",
+   "J'exigerais une rénovation fine sur place plutôt qu'une démolition totale : conserver les façades et le tracé des ruelles, tout en améliorant les intérieurs.",
+   "J'estime que l'indemnisation doit couvrir l'écart de valeur future des logements et le coût du déménagement : les habitants ne doivent pas payer le prix de la montée en gamme de la ville.",
+   "Je proposerais d'associer des urbanistes de quartier et les habitants pour concevoir ensemble le projet, afin que les personnes touchées participent à la décision au lieu de la subir.",
+   "J'ai le sentiment que cette question est un faux choix ; si le cas se présentait réellement, je m'y prendrais tout à fait autrement."
+  ]
+ },
+ {
+  "id": 526,
+  "scene": "Vous habitez un immeuble des années 1980, de six étages sans ascenseur. La moitié des ménages sont des personnes âgées à mobilité réduite, pour qui l'escalier devient chaque année plus difficile. L'installation d'un ascenseur est débattue depuis des années, mais les occupants du premier et du deuxième étage s'y opposent fermement : l'ascenseur leur masquerait la lumière, produirait du bruit, et ils devraient partager une dépense dont ils ne profiteraient pas. Les étages élevés estiment que les étages bas bloquent une amélioration nécessaire ; les deux camps restent campés sur leurs positions.",
+  "opts": [
+   "Je prendrais le parti des personnes âgées des étages élevés : installer un ascenseur est une adaptation de base au vieillissement, les étages bas doivent penser à l'intérêt général, les effets sur la lumière et le bruit peuvent être atténués par des solutions techniques, et l'intérêt d'une minorité ne doit pas bloquer une amélioration d'ensemble.",
+   "Je respecte les droits de propriété et les intérêts des occupants des étages bas : l'ascenseur modifie en effet ce qu'ils avaient prévu à l'achat, il faut donc une indemnisation raisonnable, ou faire supporter une part plus élevée aux étages élevés ; on ne peut pas l'imposer.",
+   "Je pense qu'il faut des subventions publiques et un plan d'ensemble : la rénovation des ensembles anciens ne peut pas reposer sur les querelles entre copropriétaires, la puissance publique doit intervenir pour coordonner et apporter un soutien financier, faisant de l'ascenseur un ouvrage public plutôt qu'un litige privé.",
+   "Je proposerais un petit ascenseur extérieur desservant seulement les étages impairs ou un étage sur deux, pour réduire l'impact sur les étages bas et rendre la répartition des coûts plus souple, en cherchant autant que possible un compromis.",
+   "J'ai le sentiment que cette question est un faux choix ; si le cas se présentait réellement, je m'y prendrais tout à fait autrement."
+  ]
+ }
+]

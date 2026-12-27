@@ -1,0 +1,98 @@
+[
+ {
+  "id": 141,
+  "scene": "L'appartement que vous louez doit être renouvelé l'an prochain ; le propriétaire annonce une hausse de trente pour cent, au motif que tout le quartier augmente. Votre salaire n'a pas bougé, déménager est une corvée, et tous les locataires de l'immeuble s'inquiètent.",
+  "opts": [
+   "Je pense que l'État devrait plafonner la hausse : on ne peut pas laisser le propriétaire augmenter autant qu'il veut, il faut préserver le logement de base des locataires.",
+   "Je considère que le loyer est déterminé par l'offre et la demande : il suffit que le propriétaire veuille louer et que le locataire veuille louer ; un plafond ne fera que réduire le nombre de logements disponibles.",
+   "Je soutiens qu'on aide les locataires aux revenus modestes à absorber la hausse par des subventions, plutôt que de comprimer directement le prix demandé par le propriétaire.",
+   "Pour moi, la solution de fond est de construire davantage de logements sociaux et locatifs : quand l'offre augmente, les loyers se stabilisent naturellement.",
+   "J'ai le sentiment que cette question est un faux choix ; si le cas se présentait réellement, je m'y prendrais tout à fait autrement."
+  ]
+ },
+ {
+  "id": 142,
+  "scene": "Dès l'annonce du plan d'un nouveau quartier, des investisseurs venus d'ailleurs ont fait la queue toute la nuit pour acheter des logements, tandis que les familles locales ont de plus en plus de mal à se payer un toit. Faut-il instaurer des conditions à l'achat ? Le débat s'intensifie.",
+  "opts": [
+   "Je soutiens les restrictions à l'achat : elles réservent les logements à ceux qui ont vraiment besoin d'y habiter, sans laisser les spéculateurs gonfler le coût du logement pour tous.",
+   "Pour moi, l'achat et la vente relèvent du marché ; à force d'interdire, on déforme les prix. Il suffit que vendeurs et acheteurs soient libres.",
+   "Je préconise de taxer les logements achetés pour rester vides : le coût de détention ferait sortir le stock existant, ce qui est plus ciblé que les restrictions à l'achat.",
+   "Cela m'est vraiment indifférent : cette affaire a peu d'effet sur ma vie."
+  ]
+ },
+ {
+  "id": 143,
+  "scene": "Un jeune couple n'a pas réuni la somme nécessaire pour acheter comptant, mais a un vrai besoin de se loger ; la municipalité lance un programme de propriété partagée : vous payez une part, la ville en détient une autre. Certains y voient un secours opportun, d'autres une mesure superflue.",
+  "opts": [
+   "Je pense qu'il faut développer ces logements en propriété partagée : ceux qui ne peuvent pas payer la totalité peuvent d'abord avoir un foyer stable, et le droit d'habiter compte davantage que la propriété pleine et entière.",
+   "Je trouve inutile que la puissance publique intervienne là où le marché peut résoudre : en cas de vrai besoin, l'immobilier privé et la location suffisent à y répondre.",
+   "Je n'arrive pas à me décider sur cette question : aucune des deux directions ne me paraît vraiment juste."
+  ]
+ },
+ {
+  "id": 144,
+  "scene": "Un village urbain doit être rénové. Les habitants redoutent d'être relogés en lointaine périphérie et de ne plus pouvoir tenir leur petit commerce ; le promoteur, lui, calcule la valeur du terrain et sa marge. À l'heure des bulldozers, chacun fait ses comptes.",
+  "opts": [
+   "Je préconise qu'après la rénovation, les habitants d'origine soient prioritaires pour revenir sur place : on ne peut pas faire payer aux gens leur marginalisation au nom de l'amélioration urbaine.",
+   "Je pense qu'un aménagement global de qualité, avec des commerces et des équipements, valorise le quartier et profite à tous à long terme.",
+   "Je soutiens qu'on réserve dans la rénovation une part de logements à bas loyer, pour laisser un espace de respiration aux ménages modestes.",
+   "J'aurais tendance à confier le développement commercial au marché : c'est le plus efficace, l'État n'a pas à tout prendre en charge.",
+   "Je pense que le projet de rénovation devrait être soumis au vote des habitants : ce qui touche aux moyens d'existence ne se décide pas entre quelques personnes.",
+   "Cela dépend de détails que le scénario ne précise pas ; je ne peux en choisir aucun."
+  ]
+ },
+ {
+  "id": 145,
+  "scene": "Plusieurs personnes sans domicile dorment à l'entrée du métro ; les passants changent de trottoir, les riverains se plaignent de la nuisance, et les travailleurs sociaux rappellent qu'elles n'ont nulle part où aller. Le quartier se divise sur la façon de les traiter.",
+  "opts": [
+   "Je pense que la puissance publique devrait ouvrir des hébergements, pour offrir un lieu où se laver et dormir, plutôt que de laisser ces personnes survivre dans la rue.",
+   "Je préconise d'interdire le sommeil sur l'espace public et d'organiser des évacuations régulières, pour préserver le cadre de vie et le passage des autres.",
+   "Je soutiens l'offre de logements sociaux à loyer bas, voire gratuits, pour donner en amont un lieu où aller aux personnes sans abri.",
+   "Je considère que dormir dehors relève surtout d'un choix et d'une responsabilité individuels : la collectivité n'a pas à tout assumer sans limite, chacun doit se relever.",
+   "Cela ne me concerne pas vraiment ; je laisse les personnes directement concernées en décider entre elles."
+  ]
+ },
+ {
+  "id": 146,
+  "scene": "Un vieux quartier doit être reconfiguré ; les habitants s'opposent sur la possibilité d'ouvrir un café au rez-de-chaussée tout en logeant aux étages : certains veulent de l'animation, d'autres du calme.",
+  "opts": [
+   "Je suis favorable à la mixité entre logement et commerces : on achète à manger en bas, on dort en haut, le quartier y gagne en vie et en commodité.",
+   "Pour moi, une zone résidentielle doit rester purement habitée, avec les commerces reportés ailleurs : ce que l'on cherche, c'est le calme et ne pas être dérangé.",
+   "Je préfère que tout soit fixé par le plan d'urbanisme : il suffit de suivre les usages définis par les services compétents, cela évite le plus de controverses.",
+   "Je m'abstiendrais si je le pouvais : la façon dont la question est posée tend à me faire prendre position."
+  ]
+ },
+ {
+  "id": 147,
+  "scene": "La ville dispose d'un budget de transport : faut-il construire plus de bus et de métro, élargir les routes, ou tracer des pistes cyclables ? Les avis sont très partagés, et usagers des transports en commun et automobilistes défendent chacun leur point de vue.",
+  "opts": [
+   "Je soutiens de concentrer les crédits sur les bus et le métro : cela transporte plus de monde, émet moins et bénéficie à la majorité des navetteurs.",
+   "Je pense qu'élargir les routes et garantir la fluidité est le plus concret : les automobilistes paient aussi des impôts, et les embouteillages agacent tout le monde.",
+   "J'aurais tendance à multiplier les pistes cyclables sécurisées : pour les trajets courts, c'est plus sain et moins carboné, la ville doit faire de la place aux cyclistes.",
+   "J'estime que confier le transport au marché et faire payer l'usager est le plus efficace : l'État n'a pas à tout prendre en charge.",
+   "Je préconise de prolonger les lignes vers la périphérie, pour tirer le développement des nouveaux quartiers et désengorger le centre.",
+   "Pour moi, il faut choisir la ligne à financer selon les données réelles de fréquentation : l'argent doit aller là où le plus de gens l'utilisent.",
+   "Je n'ai pas de position arrêtée sur cette question ; ma réponse pourrait changer d'un jour à l'autre."
+  ]
+ },
+ {
+  "id": 148,
+  "scene": "Dans la résidence, plusieurs appartements ont été transformés en locations touristiques à la journée : les voyageurs vont et viennent et font du bruit au milieu de la nuit. Les résidents permanents n'en peuvent plus, mais la copropriété rappelle que chaque propriétaire a le droit de disposer de son logement.",
+  "opts": [
+   "Je soutiens que l'on limite la location de courte durée dans les zones d'habitation, pour préserver la vocation résidentielle et éviter que les meublés touristiques ne transforment la résidence en hôtel.",
+   "Je considère que le logement appartient à son propriétaire : à qui le louer, et sous quelle forme, est son affaire ; aux voisins de faire preuve d'un peu de patience.",
+   "Honnêtement, aucune de ces formulations ne me représente sur ce point ; je préférerais passer la question."
+  ]
+ },
+ {
+  "id": 149,
+  "scene": "Un vieil immeuble sans ascenseur doit en être équipé. Les personnes âgées des étages élevés l'attendent depuis des années, mais les occupants des étages bas redoutent la perte de lumière, le bruit et l'effet sur la valeur des logements. Chaque ligne du plan de répartition des charges touche les voisins au vif.",
+  "opts": [
+   "Je pense que l'ascenseur profite à tout l'immeuble et que le partage égal des frais est le plus équitable, puisque les étages bas bénéficient aussi de la plus-value.",
+   "Je soutiens que les étages élevés contribuent davantage et que les étages bas en soient exonérés : celui qui en profite le plus paie le plus, et chacun l'accepte.",
+   "Je préconise qu'une partie du coût soit subventionnée par la puissance publique pour alléger la charge des habitants : faciliter la vie des personnes âgées est un bien commun.",
+   "Je considère que le droit d'opposition des occupants des étages bas doit être respecté : on ne peut pas écraser à la majorité les inquiétudes légitimes d'une minorité.",
+   "Cette affaire ne me touche pas personnellement ; n'importe laquelle de ces issues me conviendrait."
+  ]
+ }
+]
