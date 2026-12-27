@@ -1,0 +1,564 @@
+[
+ {
+  "id": 151,
+  "scene": "Auf Supermarktregeln stehen Lebensmittel mit gentechnisch veränderten Zutaten, die preisgünstiger sind, auf der Verpackung jedoch nicht eindeutig ausgewiesen. Verbraucherinnen und Verbraucher wünschen sich das Recht auf Information, Hersteller sagen: „Wenn es sicher ist, muss es nicht gekennzeichnet werden.“",
+  "opts": [
+   "Ich bin der Ansicht, dass bei gentechnisch veränderten Zutaten eine Kennzeichnungspflicht bestehen muss, unabhängig von der Frage der Sicherheit; Verbraucherinnen und Verbraucher sollten zumindest ein Wahlrecht haben.",
+   "Ich befürworte, bei der Kennzeichnung die mehrheitliche Einschätzung der Wissenschaft anzufügen: So informiert man, ohne unnötige Panik auszulösen.",
+   "Meiner Ansicht nach ist eine gesonderte Kennzeichnung nicht nötig, da die Bewertung durch die zuständigen Stellen Sicherheit bescheinigt; sie würde eher zu unbegründeter Sorge führen.",
+   "Ich bin dafür, dass Unternehmen selbst entscheiden, ob sie kennzeichnen; der Markt wird transparente Anbieter belohnen.",
+   "Für mich ist das eine Scheinwahl; wenn es tatsächlich dazu käme, würde ich auf anderem Wege damit umgehen."
+  ]
+ },
+ {
+  "id": 152,
+  "scene": "Als „ökologisch“ bezeichnetes Gemüse kostet doppelt so viel wie herkömmliches Gemüse. Haushalte mit geringem Einkommen möchten ihren Kindern gute Lebensmittel geben, scheuen aber die Ausgaben; manche bezweifeln, ob „ökologisch“ nicht bloß eine Marktbehauptung ist.",
+  "opts": [
+   "Ich meine, der ökologische Landbau sollte subventioniert und die Preise gesenkt werden, damit gesunde Lebensmittel nicht nur ein Vorrecht wohlhabender Haushalte sind.",
+   "Ich finde, ökologische Produkte sind teurer, weil die Kosten höher sind; der Preis sollte sich am Markt bilden, und wer kaufen möchte, kauft sie.",
+   "Ich befürworte ein entschiedenes Vorgehen gegen falsche ökologische Auszeichnungen und eine strenge Kontrolle der Bezeichnung „ökologisch“, damit Verbraucherinnen und Verbraucher nicht unnötig Geld ausgeben.",
+   "Es ist mir tatsächlich gleichgültig; die Angelegenheit hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 153,
+  "scene": "Ein großer Tierhaltungsbetrieb hält die Fleischpreise durch dichte Käfighaltung niedrig. Tierschützer haben Aufnahmen der beengten Verhältnisse gemacht, Verbraucherinnen und Verbraucher schwanken zwischen günstigem Preis und Gewissen.",
+  "opts": [
+   "Ich bin der Ansicht, dass die industrielle Tierhaltung effizient ist, eine stabile Versorgung und niedrige Preise bietet; ohne sie ließen sich so viele Menschen nicht versorgen.",
+   "Ich befürworte verbindliche Mindeststandards für das Tierwohl: Tiere sollten nicht allein wegen niedriger Preise in unwürdigen Bedingungen gehalten werden; eine maßvolle Begrenzung ist angebracht.",
+   "Bei dieser Frage schwank ich hin und her; keine der beiden Richtungen überzeugt mich recht."
+  ]
+ },
+ {
+  "id": 154,
+  "scene": "Eine Agrarsubvention soll vergeben werden: an kleinbäuerliche Betriebe mit intensiver Bewirtschaftung, an große landwirtschaftliche Betriebe oder an ökologisch wirtschaftende Höfe. Alle Seiten werben für sich, und die Entscheidung berührt die gesamte Wertschöpfungskette.",
+  "opts": [
+   "Ich befürworte Subventionen für Kleinbäuerinnen und Kleinbauern, um den Lebensunterhalt vieler Familien und das ländliche Gemeinwesen zu erhalten; großes Kapital sollte nicht alles an sich reißen.",
+   "Meiner Ansicht nach sollten Subventionen an großflächige, effiziente Betriebe fließen; eine starke Landwirtschaft muss sich an der Ertragsleistung messen lassen.",
+   "Ich bin dafür, Subventionen verstärkt an den ökologischen Anbau zu lenken, um Boden und Wasser zu schützen und das Geld in nachhaltige Bewirtschaftung zu investieren.",
+   "Ich neige dazu, Subventionen nach der Erntemenge auszuzahlen: mehr Ertrag, mehr Förderung — einfach und ein Anreiz für die Produktion.",
+   "Ich finde, die Landwirtschaft sollte sich schrittweise von Subventionen lösen und sich am Markt bewähren; Schutz allein schafft keine Wettbewerbsfähigkeit.",
+   "Das hängt von Einzelheiten ab, die in der Schilderung nicht genannt werden; daher kann ich mich für keine der Optionen festlegen."
+  ]
+ },
+ {
+  "id": 155,
+  "scene": "Ein neuer Lebensmittelzusatzstoff beantragt die Zulassung. Die Frage, wie streng die Prüfung sein soll, steht im Mittelpunkt: Lockere Regeln kommen Unternehmen entgegen und beunruhigen Verbraucher, strenge Regeln erhöhen die Sicherheit, bremsen aber Innovationen.",
+  "opts": [
+   "Ich befürworte eine strenge Zulassung von Zusatzstoffen: Bei Lebensmitteln sollte man lieber etwas langsamer vorgehen, als Gesundheit gegen Bequemlichkeit aufs Spiel zu setzen.",
+   "Ich bin dafür, sich an international üblichen Standards zu orientieren statt eigene Hürden aufzubauen, die Unternehmen blockieren; das erleichtert auch den Handel.",
+   "Meiner Ansicht nach tragen Unternehmen die Verantwortung für die Sicherheit ihrer Produkte: Die Aufsicht gibt den Rahmen, die Unternehmen tragen die Hauptverantwortung.",
+   "Ich verlange, dass alle Zusatzstoffe verständlich auf der Verpackung ausgewiesen werden, damit Verbraucherinnen und Verbraucher sie erkennen und meiden können.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 156,
+  "scene": "Bei der Ausschreibung der Kantine einer Schule fragt ein Anbieter, ob Gemüse von örtlichen Höfen bevorzugt werden solle. Befürworter aus der Region verweisen auf geringere CO₂-Emissionen und Unterstützung der Landwirte, andere auf das bessere Preis-Leistungs-Verhältnis. Die Ausschreibungsbedingungen sind umstritten.",
+  "opts": [
+   "Ich befürworte den Vorrang regionaler Lebensmittel: kurze Transportwege, weniger Emissionen, und nahe gelegene Höfe werden unterstützt.",
+   "Meiner Ansicht nach sollte die Kantine nach dem Preis-Leistungs-Verhältnis entscheiden und dort kaufen, wo es günstig und gut ist; Steuermittel sollten sinnvoll ausgegeben werden.",
+   "Ich neige zu einer ausgewogenen Mischung aus regionalen und überregionalen Bezügen, um Emissionen zu senken, ohne die Kosten aus dem Blick zu verlieren.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung legt mir eine Haltung nahe, die ich so nicht vertrete."
+  ]
+ },
+ {
+  "id": 157,
+  "scene": "Die Kantine eines Unternehmens möchte mehr vegetarische Tage anbieten. Umweltschützer begrüßen das, Kolleginnen und Kollegen, die nicht auf Fleisch verzichten möchten, sind skeptisch, und die Verwaltung sucht zwischen „Empfehlung“ und „Verpflichtung“ einen Mittelweg.",
+  "opts": [
+   "Ich befürworte politische Anreize, mehr vegetarisch zu essen; die Viehhaltung verursacht hohe Emissionen, und hier kann jede Person einen Beitrag zum Umweltschutz leisten.",
+   "Meiner Ansicht nach ist die Wahl zwischen Fleisch und vegetarischer Kost eine persönliche Freiheit; der Staat sollte sich nicht in den Speiseteller anderer einmischen.",
+   "Ich bin dafür, in der Kantine zusätzliche vegetarische Angebote einzurichten, damit Interessierte eine bequeme Wahl haben, ohne jemanden zu verpflichten.",
+   "Ich unterstütze Subventionen für pflanzliche Fleischersatzprodukte, um die Preise alternativer Proteine zu senken und umweltfreundliche Entscheidungen weniger teuer zu machen.",
+   "Ich lehne jede Form von Zwangsvegetarismus ab: Empfehlungen sind in Ordnung, Druck auf Personen geht jedoch zu weit.",
+   "Ich habe keine besondere Präferenz für vegetarische oder fleischhaltige Kost; ich esse, was die Kantine anbietet.",
+   "Ich vertrete in dieser Sache keine feste Position; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 158,
+  "scene": "Ein Teil der Grundnahrungsmittel im Inland wird eingeführt; bei Schwankungen auf den Weltmärkten entsteht rasch Versorgungsdruck. Manche fordern mehr Selbstversorgung, andere halten den weltweiten Einkauf für günstiger. Wie eng die Versorgung an die eigene Erzeugung gebunden sein sollte, ist umstritten.",
+  "opts": [
+   "Ich bin der Ansicht, dass wesentliche Grundnahrungsmittel im eigenen Land angebaut werden müssen; nur so bleibt die Versorgung nicht von anderen abhängig.",
+   "Meiner Ansicht nach ist der Einkauf auf dem Weltmarkt günstiger und effizienter; Handel ist Teil der Lieferkette, und nicht alles muss selbst erzeugt werden.",
+   "Ehrlich gesagt entspricht keine dieser Aussagen meiner Haltung; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 159,
+  "scene": "Große Getreidebetriebe verdienen übers Jahr weniger als bei einer Erwerbsarbeit in der Stadt. Junge Menschen verlassen das Dorf, es bleiben vor allem ältere Menschen. Wie man die Erwerbstätigen in der Landwirtschaft finanziell besserstellen kann, gilt als schwieriges Problem.",
+  "opts": [
+   "Ich befürworte staatliche Preiserhöhungen und garantierte Ankäufe von Getreide, damit Landwirtinnen und Landwirte mit einem verlässlichen Einkommen rechnen können.",
+   "Meiner Ansicht nach geht es vor allem darum, Landwirtinnen und Landwirten Zugang zu nichtlandwirtschaftlichen Erwerbsmöglichkeiten zu eröffnen; an einem kleinen Stück Land allein lässt sich kein Wohlstand aufbauen.",
+   "Ich bin dafür, die Agrarsubventionen um eine staatlich gestützte Versicherung zu ergänzen, damit Ernteausfälle nicht in Armut führen und im Normalfall eine Absicherung besteht.",
+   "Ich neige zur Förderung von Flächenverpachtung und großflächiger Bewirtschaftung, um Kosten zu senken und die Ertragsleistung zu steigern.",
+   "Ich fühle mich davon persönlich kaum betroffen; jedes dieser Ergebnisse wäre für mich annehmbar."
+  ]
+ },
+ {
+  "id": 160,
+  "scene": "Nach einer Hochzeitsfeier werden ganze Teller Speisen weggeworfen. Manche bedauern das, andere finden, „ein solcher Anlass verlange nun einmal Aufwand“. Trotz jahrelanger Kampagnen gegen Lebensmittelverschwendung bleibt der Abfall auf dem Tisch bestehen.",
+  "opts": [
+   "Ich befürworte gesetzliche Strafen für erhebliche Lebensmittelverschwendung; erst klare Regeln dürften zu weniger Abfall führen.",
+   "Meiner Ansicht nach kommt es vor allem auf Aufklärung und Erziehung an; langsames, nachhaltiges Umdenken wirkt dauerhafter als Bußgelder.",
+   "Ich neige zu marktlichen Anreizen: Rabatte auf Reste und Preise nach Portionsgröße würden naturgemäß dazu führen, dass weniger bestellt wird.",
+   "Ich kann mich hier nicht festlegen; ich weiß zu wenig, um ein Urteil zu fällen."
+  ]
+ },
+ {
+  "id": 354,
+  "scene": "Auf Supermarktregeln finden sich Lebensmittel mit einer Kennzeichnung, ob sie mit neuen Züchtungstechnologien hergestellt wurden; die Preise sind ähnlich. Manche bestehen darauf, genau informiert zu werden, andere sehen keine Notwendigkeit zu unterscheiden.",
+  "opts": [
+   "Ich befürworte eine Kennzeichnungspflicht; das Wahlrecht der Verbraucherinnen und Verbraucher hat Vorrang.",
+   "Ich bin gegen eine Kennzeichnungspflicht, da sie die Kosten erhöht und diese an die Verbraucherinnen und Verbraucher weitergegeben werden.",
+   "Bei dieser Frage schwank ich hin und her; keine der beiden Richtungen überzeugt mich recht."
+  ]
+ },
+ {
+  "id": 355,
+  "scene": "Auf dem Wochenmarkt kosten ökologisch erzeugte Gemüse aus der Region doppelt so viel wie herkömmliche Ware von außerhalb. Man möchte nahe gelegene Landwirte unterstützen und Transportwege verkürzen, achtet aber auch auf das Portemonnaie.",
+  "opts": [
+   "Ich kaufe häufiger regionale ökologische Produkte; Umwelt und Nachbarschaft sind mir den Aufpreis wert.",
+   "Ich kaufe die günstigeren Produkte von außerhalb; im Alltag muss man die Ausgaben im Blick behalten.",
+   "Ich entscheide mich für die Mitte und kaufe die teurere Ware gelegentlich.",
+   "Das hängt von Einzelheiten ab, die in der Schilderung nicht genannt werden; daher kann ich mich für keine der Optionen festlegen."
+  ]
+ },
+ {
+  "id": 356,
+  "scene": "Ein Tierhaltungsbetrieb ist gewachsen und arbeitet nun effizienter, das Fleisch ist günstiger. Die Nachbarn stören sich jedoch am Geruch, und Tierwohlorganisationen befassen sich ebenfalls mit dem Betrieb.",
+  "opts": [
+   "Ich befürworte große Betriebe; günstiges Fleisch kommt auch Normalverdienern zugute.",
+   "Ich befürworte kleine Höfe mit Freilandhaltung; das ist besser für Umwelt und Tiere.",
+   "Ich bin dafür, die Betriebsgröße zu begrenzen und die Anwohnerinnen und Anwohner zu entschädigen.",
+   "Ich wäre bereit, für Fleisch aus tiergerechter Haltung mehr zu zahlen.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 455,
+  "scene": "Ob eine bestimmte Art gentechnisch veränderter Pflanzen auf der Verpackung deutlich gekennzeichnet werden muss, wird kontrovers diskutiert. Die eine Seite verweist auf das Recht der Verbraucherinnen und Verbraucher auf Information, die andere darauf, dass eine Kennzeichnung Gefahr suggeriere.",
+  "opts": [
+   "Ich befürworte eine Kennzeichnungspflicht: Das Recht auf Information hängt nicht von der Sicherheitsbewertung ab; Menschen haben das Recht zu wissen, was sie essen.",
+   "Ich bin gegen eine Kennzeichnungspflicht: Ohne entsprechenden Nachweis erzeugt ein Label lediglich Angst und einen Preisaufschlag.",
+   "Ich befürworte freiwillige Kennzeichnung zusammen mit einer einheitlichen sachlichen Erläuterung, damit Markt und Information gemeinsam wirken.",
+   "Ehrlich gesagt entspricht keine dieser Aussagen meiner Haltung; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 456,
+  "scene": "Eine landwirtschaftliche Region steht vor der Wahl: große, flächenintensive Betriebe weiter unterstützen, um die Lebensmittelpreise niedrig zu halten, oder die Subventionen an die zahlreichen Kleinbäuerinnen und Kleinbauern umlenken, um die Vielfalt der Anbaupflanzen zu bewahren. Beide Wege erfordern langfristige Investitionen.",
+  "opts": [
+   "Ich befürworte die großflächige Bewirtschaftung: Sie ist effizient und hält die Preise niedrig; am meisten profitieren davon gewöhnliche Haushalte beim Lebensmitteleinkauf.",
+   "Ich befürworte die Unterstützung von Kleinbäuerinnen und Kleinbauern: Mit mehr Sorten und verstreuten Parzellen halten sie Krankheiten und Witterungsschäden besser stand.",
+   "Ich bin dafür, Kleinbäuerinnen und Kleinbauern beim Aufbau von Genossenschaften zu unterstützen, damit sie gemeinsam einkaufen und Preise verhandeln können.",
+   "Meiner Ansicht nach sollte man es dem Markt überlassen; wer sich behauptet, ist für diese Flächen offenbar besser geeignet.",
+   "Es ist mir tatsächlich gleichgültig; die Angelegenheit hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 457,
+  "scene": "In einer Stadt werden täglich große Mengen Lebensmittel weggeworfen, die Restaurants nicht mehr verkaufen können, aber noch einwandfrei essbar wären. Manche fordern eine Regel, die Restaurants verpflichtet, solche Reste an ein Sammelnetz zur Weiterverteilung abzugeben. Betreiber befürchten, bei Zwischenfällen sei die Verantwortung ungeklärt, und eine Pflichtregelung werde dazu führen, dass Speisen früher entsorgt werden, um nichts mehr abgeben zu müssen.",
+  "opts": [
+   "Ich befürworte eine Pflicht zur Abgabe an ein gemeinsames Sammelnetz: Noch essbare Lebensmittel wegzuwerfen ist bereits eine Verschwendung gemeinsamer Ressourcen.",
+   "Ich bin gegen eine Pflicht: Wenn jemand erkrankt, ist unklar, wer die Verantwortung trägt, und Zwang wird Restaurantbetreiber eher dazu bringen, Lebensmittel früher zu entsorgen.",
+   "Ich befürworte steuerliche Erleichterungen zur Förderung freiwilliger Spenden sowie einheitliche, klare Haftungsausschlüsse.",
+   "Ich fühle mich davon persönlich kaum betroffen; jedes dieser Ergebnisse wäre für mich annehmbar."
+  ]
+ },
+ {
+  "id": 507,
+  "scene": "Ihre Region ist traditionell landwirtschaftlich geprägt. In den letzten Jahren haben große Agrarunternehmen gentechnisch veränderte Pflanzen und intensive Tierhaltung eingeführt: Die Erträge sind deutlich gestiegen, doch Qualität der Lebensmittel und Umweltauswirkungen sind umstritten. Eine Gruppe örtlicher Kleinbäuerinnen und Kleinbauern hat eine Bewegung „Traditionell essen“ ins Leben gerufen, die ökologischen Anbau und direkten Verkauf vor Ort fördert; ihre Erzeugnisse kosten jedoch mehr als dreißig Prozent mehr als industrielle Lebensmittel. Sie sind eingeladen, auf einem Lebensmittelpolitik-Forum Ihre Position darzulegen.",
+  "opts": [
+   "Ich würde die Bewegung der Kleinbäuerinnen und Kleinbauern für ökologische Erzeugnisse unterstützen. Lebensmittel sind nicht nur Nährstoffe, sondern auch Kultur und Umwelt; wir sollten für Qualität statt für Menge bezahlen.",
+   "Ich würde die industrielle Landwirtschaft unterstützen. Technischer Fortschritt und Skaleneffekte sind der einzige realistische Weg, eine wachsende Bevölkerung zu versorgen; man sollte die Tradition nicht romantisieren.",
+   "Ich würde eine Kennzeichnungspflicht für gentechnisch veränderte Lebensmittel befürworten, damit die Verbraucherinnen und Verbraucher selbst wählen können. Der Markt sollte Transparenz schaffen, nicht an Stelle der Menschen entscheiden.",
+   "Meiner Ansicht nach sollte der Staat Forschung und Entwicklung im ökologischen Landbau fördern und die Kosten umweltfreundlicher Lebensmittel senken, damit die gute Wahl kein Vorrecht Wohlhabender bleibt.",
+   "Ich würde das Nebeneinander beider Systeme befürworten: industrielle Lebensmittel sichern die Grundversorgung, ökologische Produkte decken unterschiedliche Bedürfnisse ab; sie müssen sich nicht gegenseitig ausschließen.",
+   "Es ist mir tatsächlich gleichgültig; die Angelegenheit hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 527,
+  "scene": "In Ihrer Stadt ist ein Lebensmittelskandal ausgebrochen: In vorgefertigten Gerichten einer großen Supermarktkette wurden Konservierungsstoffe über dem zulässigen Höchstwert festgestellt, mehrere Zulieferer sind betroffen. Die Ermittlungen führen den Großteil der beanstandeten Erzeugnisse auf einen Verarbeitungsbetrieb zurück, der preisgünstige eingeführte Rohstoffe verwendet. Die Öffentlichkeit sorgt sich nun weithin über Fertiggerichte und die industrielle Lebensmittelherstellung insgesamt. Die Stadtverwaltung erlässt rasch strengere Vorschriften für Kennzeichnung und Zusatzstoffe; dadurch steigen die Kosten vieler kleiner und mittlerer Hersteller jedoch sprunghaft, und manche sehen sich mit der Schließung konfrontiert.",
+  "opts": [
+   "Ich würde strenge Regeln unterstützen. Lebensmittelsicherheit ist eine untere Grenze, und selbst wenn kleine Betriebe deshalb schließen, ist das eine Marktbereinigung. Die Gesundheit der Verbraucherinnen und Verbraucher wiegt schwerer als das Überleben einzelner Unternehmen; die Kosten mangelnder Kontrolle tragen alle.",
+   "Meiner Ansicht nach sollten Regeln schrittweise eingeführt werden, mit Übergangsfristen und Unterstützung für kleine und mittlere Betriebe. Eine pauschale Regelung kostet viele Arbeitsplätze und reißt Lieferketten ab; der Staat sollte nicht nur versperren, sondern auch Wege eröffnen.",
+   "Ich neige dazu, die Entscheidung den Verbraucherinnen und Verbrauchern zu überlassen und harte Verbote durch transparente Kennzeichnung und Rückverfolgbarkeit zu ersetzen. Ich vertraue dem Markt: Kundinnen und Kunden werden minderwertige Anbieter durch ihr Kaufverhalten aus dem Markt drängen.",
+   "Ich finde, preisgünstige eingeführte Rohstoffe sollten eingeschränkt werden, um die einheimische Landwirtschaft und Lebensmittelverarbeitung zu schützen. Hinter dem Sicherheitsproblem steht eine unkontrollierte globale Lieferkette; maßvoller Handelsschutz hilft, ein überschaubares Lebensmittelsystem wieder aufzubauen.",
+   "Es ist mir tatsächlich gleichgültig; die Angelegenheit hat auf mein Leben kaum Auswirkungen."
+  ]
+ },
+ {
+  "id": 556,
+  "scene": "Die Lebensmittelaufsicht prüft, ob im Labor gezüchtetes Fleisch zum Verkauf zugelassen wird. Die Hersteller geben an, es benötige deutlich weniger Land und Wasser als herkömmliche Viehhaltung, verursache keinen Dung und komme ohne Schlachtung aus — ein bedeutender Fortschritt in der Lebensmittelherstellung. Herkömmliche Viehzüchter befürchten Verdrängung und bezweifeln, ob Fleisch aus einem Behälter sicher ist oder überhaupt als „Lebensmittel“ gilt. Auch unter Verbrauchergruppen gehen die Meinungen auseinander.",
+  "opts": [
+   "Ich würde die uneingeschränkte Zulassung unterstützen: Züchtungsfleisch bedeutet einen großen Fortschritt für Tierwohl und Umwelt; Verzögerungen schützen lediglich etablierte Interessen, während die Erde die Kosten trägt.",
+   "Ich würde die Zulassung ablehnen, bis langfristige unabhängige Sicherheitsstudien vorliegen: Wir wissen nicht, wie sich der Verzehr von Züchtungsfleisch über Jahrzehnte auf die Gesundheit auswirkt; es unbedacht auf den Markt zu bringen wäre fahrlässig.",
+   "Ich würde die Zulassung mit einer klaren Kennzeichnung unterstützen, damit Verbraucherinnen und Verbraucher selbst wählen können. Bei Transparenz wird der Markt zwischen guten und schlechten Produkten unterscheiden.",
+   "Ich würde die Zulassung unterstützen, verbunden mit Übergangshilfen für Viehzüchterinnen und Viehzüchter, die verdrängt werden: Fortschritt sollte nicht auf Kosten ländlicher Lebensgrundlagen gehen.",
+   "Ich kann mich hier nicht festlegen; ich weiß zu wenig, um ein Urteil zu fällen."
+  ]
+ },
+ {
+  "id": 601,
+  "scene": "Ein landwirtschaftliches Forschungsinstitut hat eine genom-editierte, krankheitsresistente Weizensorte gezüchtet, die im Feldversuch die Fungizidmenge halbiert und den Ertrag um rund zehn Prozent steigert — gerade rechtzeitig für eine regenreiche Saison mit starkem Krankheitsdruck. Das Zulassungsverfahren geht in die Schlussphase: Befürworter verweisen auf weniger Pestizide und stabile Erträge als doppelten Gewinn für Umwelt und Ernährungssicherheit. Der Verband des ökologischen Landbaus fordert dagegen die zehnjährige Umwelt- und Lebensmittelsicherheitsprüfung, wie sie für ältere gentechnisch veränderte Pflanzen gilt. Die Ernte steht bevor, Genossenschaften aus den Hauptanbaugebieten haben gemeinsam eine beschleunigte Zulassung erbeten, und meine Stellungnahme geht in die abschließende Bewertungsakte ein.",
+  "opts": [
+   "Ich würde eine beschleunigte Zulassung befürworten: Eine neue Züchtungstechnik mit klar definiertem Ziel und nachvollziehbaren Editierungen ist nicht mit älteren Transgenpflanzen gleichzusetzen. Zehn weitere Jahre nach altem Verfahren bedeuten zehn weitere Jahre Ernteverluste in Krankheitsjahren und übermäßigen Pestizideinsatz. Die Strenge der Regelung sollte dem Risiko angemessen sein; mit dem Maßstab von vor zwanzig Jahren heutige Wissenschaft zu messen ist selbst ein Versäumnis.",
+   "Ich würde eine Bewertung nach den strengsten Maßstäben befürworten: Das Argument, Genom-Editierung von gentechnischer Veränderung abzugrenzen, war in der Geschichte stets der Versuch der Industrie, eine laxere Zulassung zu erhalten. Ökologische Wirkungen verändern sich langsam; eine zehnjährige Prüfung ist keine Bürokratie, sondern die letzte Sicherheitsreserve. Ein Jahr früher gespartes Geld kann einen einzigen unumkehrbaren Schaden nicht aufwiegen.",
+   "Ich würde die Zulassung mit zwei Bedingungen befürworten: Erstens darf das Saatgutpatent Landwirtinnen und Landwirte nicht an der eigenen Saatgutgewinnung hindern, und jede Editierung auf Grundlage öffentlicher Forschung muss kleinen Züchtern offenstehen; zweitens darf die Kennzeichnung der Erzeugnisse beim Verkauf freiwillig erfolgen. Die Technik darf schnell voranschreiten, doch die Verteilung ihrer Erträge muss bereits bei der Zulassung festgelegt werden.",
+   "Ich würde eine gestufte Entscheidung befürworten: Besteht die wissenschaftliche Sicherheitsbewertung, wird die Sorte zugelassen, jedoch werden jede Saatguttüte und jedes Mehlpaket als „genom-editierter Ursprung“ gekennzeichnet, sodass die endgültige Wahl am Supermarktregal liegt. Die Aufsicht regelt die Sicherheit, der Markt die Präferenzen — ökologisch orientierte Verbraucherinnen und Verbraucher und sparsame Landwirte kommen jeweils auf ihre Kosten.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 602,
+  "scene": "In einem flachen Agrarkreis hat sich die Ackerfläche in den letzten fünf Jahren auf große Getreidebetriebe und Agrarunternehmen konzentriert, die Verpachtungsquote liegt über sechzig Prozent: Die Größe senkt die Kosten je Flächeneinheit, und Großmaschinen sowie digitale Überwachung haben sich verbreitet, die Getreideernte erreicht einen Höchststand. Doch in mehr als dreihundert Dörfern haben junge Familien die Bewirtschaftung aufgegeben, manche Orte werden nur noch von älteren Menschen bewohnt, und bei einigen „Treuhand“-Verträgen von Unternehmen werden gedrückte Preise, mündliche Absprachen und einseitige Änderungen beanstandet. Die Provinz plant eine Verordnung über Flächenverpachtung und großflächige Bewirtschaftung; Ihre ländliche Arbeitsgruppe soll die strittigen Bestimmungen erarbeiten.",
+  "opts": [
+   "Ich würde Effizienz Vorrang geben und die Konzentration fortsetzen: Die kleinbäuerliche Wirtschaft kann die Zukunft nicht tragen; Größe ist der Weg zu Ernährungssicherheit und höheren landwirtschaftlichen Einkommen. Die Verordnung sollte vor allem Vertragsmuster vereinheitlichen, eine Orientierung für Pachtpreise vorgeben und Streitbeilegung schaffen — sie sollte die schlimmsten Begleiterscheinungen der Konzentration abstellen, nicht die Konzentration selbst.",
+   "Ich würde Obergrenzen für die Betriebsgröße und Schutz für Kleinbäuerinnen und Kleinbauern befürworten: die Fläche begrenzen, die ein einzelner Anbieter übernehmen darf, der Dorfgemeinschaft das demokratische Entscheidungsverfahren über Flächenverpachtung zurückgeben und Kleinbetrieben eigene Förder- und Beratungskanäle einräumen. Der ländliche Raum ist nicht bloß eine Werkstatt für Getreide, sondern die Heimat von zehn Millionen Menschen — die Rechnung darf nicht allein in Ertrag je Flächeneinheit geführt werden.",
+   "Ich würde eine dritte Art von Trägerschaft befürworten: vorrangig landwirtschaftliche Genossenschaften und dörfliche Genossenschaftsgesellschaften mit der großflächigen Bewirtschaftung betrauen, sodass die Erträge aus der Flächenverpachtung als Dividenden bei den bäuerlichen Haushalten bleiben. Die Vorteile der Größe sind real; das Problem ist, dass sie derzeit fast vollständig an externes Kapital fließen.",
+   "Ich würde neutrale Regeln mit konsequenter Durchsetzung befürworten: keine Einschränkung, wer wie viel Land bewirtschaftet, aber strenge Prüfung von Vertragsbetrug und verdecktem Zwang, offene Klagewege und Rechtsberatung für Bäuerinnen und Bauern sowie Pachtpreise, die sich auf einer öffentlichen Bietungsplattform bilden. Wer effizienter ist, bewirtschaftet das Land; die Regeln müssen lediglich sicherstellen, dass jeder Ein- und Austritt freiwillig und informiert erfolgt.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung legt mir eine Haltung nahe, die ich so nicht vertrete."
+  ]
+ },
+ {
+  "id": 646,
+  "scene": "Ihr Kreis ist ein bedeutendes Tierhaltungsgebiet. Die übergeordnete Stelle verlangt, die Verwertungsquote von Tierdung und Gülle innerhalb von zehn Jahren auf über neunzig Prozent zu heben, und führt neue Standards für die Haltungsbedingungen und die Reduktion von Antibiotika ein. Großbetriebe haben gerechnet: Die Umrüstung beläuft sich auf weniger als zwei Prozent der Kosten je Schwein; die kleinen und mittleren Betriebe, die sechzig Prozent ausmachen, können das jedoch nicht tragen — ihre Ställe müssten für die Einhaltung grundlegend umgebaut werden, sonst müssten sie aufgeben, und die erhältliche Förderung reicht gerade für ein Spaltenbodensystem. Sie sind bei der Kreisverwaltung für die Übergangspolitik zuständig und haben sechzig Tage Zeit für einen Plan.",
+  "opts": [
+   "Ich würde ein gestuftes Vorgehen befürworten: Großbetriebe erreichen den Standard innerhalb von fünf Jahren, kleine und mittlere Betriebe erhalten zehn Jahre, begleitet von zinsgünstigen Krediten und Beratung vor Ort. Die Kosten des Übergangs dürfen nicht zuerst von denen getragen werden, die am wenigsten Risiko tragen können; sonst wird eine Norm auf Papier zur Abschaffung einer ganzen Gruppe.",
+   "Ich würde die Einhaltung des Zeitplans ohne Abstriche befürworten. Die Rechnung für Antibiotikarückstände und ungeklärte Gülle wird stets erst zwanzig Jahre später beglichen; und dass gerade die Betriebe mit dem geringsten Grenzertrag aufgeben, sodass Flächen und Aufträge an effizientere Anbieter wandern, ist von jeher der Weg des industriellen Wandels.",
+   "Ich würde zentrale Verarbeitungsstellen auf Dorfebene befürworten: Tierdung wird von einem Fachbetrieb gesammelt und zu Dünger verarbeitet, die Halter zahlen nach Menge, sodass die Emissionsvorgaben auch ohne Stallumbau eingehalten werden. Statt sechstausend Haushalte je eine eigene Kläranlage bauen zu lassen, sollte man die Fachleute die Facharbeit machen lassen.",
+   "Ich würde die Wahl den Betrieben selbst überlassen: Wer umrüsten möchte, erhält Kredite und technische Beratung; wer aufgeben möchte, erhält eine über dem Marktwert liegende Abfindung und Umschulung; doch keiner darf weder umrüsten noch ausscheiden. Das Schlimmste an einer Politik ist, alle in dieselbe Form zu pressen und sie dann alle darin stecken zu lassen.",
+   "Ich kann mich hier nicht festlegen; ich weiß zu wenig, um ein Urteil zu fällen."
+  ]
+ },
+ {
+  "id": 726,
+  "scene": "Die Dorfgemeinschaft Ihres Heimatorts möchte tausend Morgen gutes Ackerland an ein Agrarunternehmen verpachten, das moderne Gewächshäuser betreiben soll, und verspricht Pachtzins und Arbeitsplätze. Ältere Landwirte sorgen sich, dass „das Land den Menschen genommen wird und die Enkel nicht mehr ackern können“. Als zurückgekehrte junge Person: Befürworten Sie die Verpachtung, was wiegt schwerer, Effizienz oder Verbundenheit mit der Heimat — Effizienz und Wurzeln ziehen am selben Seil; wenn dieses Land verpachtet wird, nicken Sie zu?, und was bedeutet dieses Ja Ihrerseits eigentlich?",
+  "opts": [
+   "Ich befürworte die Verpachtung; großflächige Bewirtschaftung und moderne Technik steigern den Ertrag zugunsten des ganzen Dorfes, am kleinbäuerlichen Modell festzuhalten ist der eigentliche Sackgassenweg, und die Fähigkeit zu ackern ist weniger wert als ein Kopf, der rechnen kann.",
+   "Ich bin dagegen; Ackerland ist unsere Lebensgrundlage, die Verpachtung trennt das Dorf vom Boden, das Recht der Landwirte auf eigenständige Bewirtschaftung muss erhalten bleiben — verliert man das Land, verliert das Dorf seine Seele.",
+   "Es sollte eine Genossenschaftslösung mit Anteilen geben: Die Dorfbewohnerinnen und Dorfbewohner bringen das Land als Anlage ein, erhalten Dividenden und wirken mit, sodass Unternehmen und Landwirte eine Interessengemeinschaft statt eines Pachtverhältnisses bilden — Gewinn und Mitbestimmung schließen sich nicht aus.",
+   "Wer mehr Pacht zahlt, bekommt das Land; die Alten im Elternhaus können nicht mehr ackern, und Verwertung ist besser als Brachliegen. Keine sentimentalen Reden: Bargeld in der Hand für das Schulgeld der Enkel ist das Greifbarste.",
+   "Bei dieser Frage schwank ich hin und her; keine der beiden Richtungen überzeugt mich recht."
+  ]
+ },
+ {
+  "id": 727,
+  "scene": "Im Supermarkt kostet dasselbe Gemüse in ökologischer Qualität dreimal so viel, die herkömmliche Ware wurde mit zugelassenen Pestiziden angebaut. Sie bereiten einem Kind Beikost zu: Wie wählen Sie zwischen „teurer, aber weniger Rückstände“ und „günstig, aber herkömmlich“, und lohnt sich das zusätzliche Geld? Zwischen ökologischer Ware zum dreifachen Preis und der günstigen herkömmlichen Ware — was füllen Sie in den Teller des Kindes? Und ist Ihnen bei diesem Bissen wohl zumute?",
+  "opts": [
+   "Ich wähle die herkömmliche Ware; zugelassene Pestizidrückstände sind sicher kontrolliert, und das gesparte Geld in eine ausgewogenere Ernährung zu investieren ist sinnvoller — die Ernährung eines Kindes beruht auf Vielfalt, nicht auf dem ökologischen Siegel.",
+   "Ich wähle die ökologische Ware; der Körper eines Kindes ist empfindlich, lieber gebe ich mehr aus, um Rückstände möglichst zu vermeiden, den Aufpreis für Gesundheit zahle ich gern — lieber einmal vorsichtig sein, als die Leber des Kindes zum Prüffeld machen.",
+   "Man sollte Subventionen für bezahlbare ökologische Produkte einsetzen und Rückstandskontrollen sowie deren Veröffentlichung ausbauen, damit „sicher essen“ kein Vorrecht Wohlhabender wird — auch gewöhnliche Familien verdienen einen sauberen Bissen für ihre Kinder.",
+   "Ich kaufe beide Sorten gemischt, je nach Laune und Preis-Leistung, ohne mich an Siegeln aufzuhängen; gewaschen und gar gekocht ist es für mich dasselbe, das Geld lieber dort ausgeben, wo es wirklich zählt, statt am Schild.",
+   "Das hängt von Einzelheiten ab, die in der Schilderung nicht genannt werden; daher kann ich mich für keine der Optionen festlegen."
+  ]
+ },
+ {
+  "id": 728,
+  "scene": "In der Nähe des von Ihnen gepachteten Fischteichs leitet eine Lebensmittelfabrik heimlich Abwasser ein, große Mengen Fische sterben, der Schaden ist erheblich. Die Fabrik möchte mit einer Zahlung privat beilegen, die Umweltbehörde hat ein Verfahren eröffnet und kündigt hohe Strafen an. Nehmen Sie den außergerichtlichen Vergleich oder warten Sie auf das öffentliche Verfahren, rasches Geld oder Gerechtigkeit? Zwischen sofortiger Entschädigung und langfristiger Gerechtigkeit — wollen Sie den Verlust an Ihrem Teich hinnehmen oder nicht? Und können Sie diesen Ärger überhaupt hinunterschlucken?",
+  "opts": [
+   "Ich warte auf das öffentliche Verfahren; der Verursacher muss zur Verantwortung gezogen und zur Abstellung verpflichtet werden, ein privater Vergleich hilft ihm, sich der Aufsicht zu entziehen, und er wird später andere schädigen; mein ruinierter Teich soll nicht umsonst ruiniert sein.",
+   "Ich nehme die Entschädigung und gehe weiter; einen Prozess kann ich mir nicht leisten, bares Geld zum Ausgleich des Schadens ist greifbarer als eine vage „Gerechtigkeit“, und ich brauche dieses Geld, um den Teich neu zu besetzen und weiterzuwirtschaften.",
+   "Ich würde mich mit anderen Teichwirten am Fluss zusammenschließen, gemeinsam Schadenersatz fordern und auf Abhilfe drängen, um der Umweltkontrolle durch Geschlossenheit Zähne zu geben und das gemeinsame Wasser zu schützen — einer allein klagt schlechter als alle am Fluss zusammen.",
+   "Ich würde privat einen höheren Betrag verlangen und zugleich Beweise zurückhalten, keine Seite aus der Hand geben; vorstoßen und zurückweichen bleibt am sichersten, und wenn die Verhandlungen scheitern, gehe ich mit den Beweisen zu den Medien und zur Umweltbehörde.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 729,
+  "scene": "Der Kreis fördert gentechnisch veränderte, insektenresistente Baumwollsaat: höhere Erträge, weniger Spritzmittel. Manche Landwirte sorgen sich jedoch, dass „Saatgut nicht nachgebaut werden darf und jedes Jahr neu gekauft werden muss“. Als Mitarbeiterin oder Mitarbeiter der landwirtschaftlichen Beratungsstelle: Wie würden Sie die Landwirte begleiten, und wie ordnen Sie den Nutzen der Technik gegenüber der Souveränität über das Saatgut ein? Zwischen technischem Gewinn und Saatgutsouveränität — wie eröffnen Sie das Gespräch als Berater für die neue Sorte? Und ist Ihnen bei der Empfehlung wirklich wohl zumute?",
+  "opts": [
+   "Ich würde entschieden dafür werben: Weniger Pestizide und höhere Erträge nützen sowohl der Umwelt als auch dem Einkommen, den technischen Gewinn sollte man nutzen, und die Sorgen beruhen meist auf fehlenden Informationen — wenn ich den Landwirten auf dem Feld die Rechnung klar vorlege, klärt sich das.",
+   "Ich würde Zurückhaltung üben: Wer das Recht auf eigene Saatgutgewinnung verliert, bindet sich an das Saatgutunternehmen, und traditionelle Sorten sollten erhalten bleiben, damit man nicht von einer einzigen Lieferkette abhängig ist; Saatgut in fremder Hand nimmt dem Essen den Geschmack.",
+   "Ich würde Landwirtschaftsgenossenschaften aufbauen, die gemeinsam verhandeln und Saatgutreserven anlegen, um mit gemeinsamer Kraft die technische Abhängigkeit auszugleichen und die Verhandlungsmacht zu wahren — ein einzelner Haushalt sitzt mit einem Großunternehmen nicht einmal am selben Tisch.",
+   "Ich verteile, was von oben angebaut werden soll, und wenn die Ertragsvorgabe erfüllt ist, ist die Aufgabe abgeschlossen; die Landwirte gewöhnen sich mit der Zeit daran — wenn die Förderaufgabe an mich herangetragen wird, wer sollte sonst die Führung übernehmen.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung legt mir eine Haltung nahe, die ich so nicht vertrete."
+  ]
+ },
+ {
+  "id": 730,
+  "scene": "In städtischen Wohnanlagen ist „Gemüse auf dem Balkon“ in Mode gekommen, die Hausverwaltung will die Pflanzkästen wegen „unzulässiger Bauten und Mücken“ abschaffen. Gemüse liebende Eigentümerinnen und Eigentümer und die Verwaltung liegen im Streit. Als Mitglied der Eigentümergemeinschaft: Wie schlichten Sie diesen Krieg um ein paar Töpfe Frühlingszwiebeln und Knoblauch? In einem Krieg um ein paar Töpfe Frühlingszwiebeln und Knoblauch — auf welcher Seite steht Ihre Gemeinschaft? Und können Sie diese Töpfe tatsächlich verteidigen?",
+  "opts": [
+   "Ich stehe auf Seiten der Verwaltung; Sauberkeit im Gemeinschaftsbereich und Mückenschutz dienen allen, persönliche Freude darf die Nachbarschaft nicht beeinträchtigen, und wo nötig sollte geregelt werden — so duftend das Gemüse ist, ein mückenfreies Haus ist wichtiger.",
+   "Ich stehe auf Seiten der Eigentümerinnen und Eigentümer; auf dem eigenen Balkon ein paar Frühlingszwiebeln und Knoblauch zu ziehen ist Ausdruck persönlicher Selbstbestimmung, und das Recht von Stadtbewohnerinnen und Stadtbewohnern, wieder mit dem Boden in Berührung zu kommen, sollte nicht verboten werden; gegen Mücken gibt es Mittel statt eines pauschalen Verbots.",
+   "Man sollte eine Hausordnung vereinbaren: Material, Aufstellort und Mückenschutzmaßnahmen der Gefäße festlegen, damit Gärtnern und Sauberkeit nebeneinander bestehen, und die Eigentümerinnen und Eigentümer gemeinsam die Einhaltung überwachen — Regeln, die alle gemeinsam beschließen, werden von allen akzeptiert.",
+   "Ich gärtnere nicht selbst, habe aber nichts gegen andere, solange kein stehendes Wasser Mücken in meine Wohnung lockt; was die Verwaltung beschließt, richte ich mich danach — Nachbarschaftsfrieden ist weit wichtiger als ein paar Töpfe Grünzeug.",
+   "Ich vertrete in dieser Sache keine feste Position; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 834,
+  "scene": "Ein Tal, in dem ein Großteil des Gemüses einer Region angebaut wird, entnimmt seinem Grundwasserleiter seit dreißig Jahren mehr Wasser, als sich neu bildet. Der Flussgebietsbehörde liegen vier Vorschläge vor: Anbauern für die Brachlegung eines Teils der Flächen zu zahlen; eine jährlich sinkende Zahl übertragbarer Entnahmebewilligungen zu versteigern; Tropfbewässerung und trockenheitsresistente Saatgüter zu subventionieren; oder neue Wasserquellen zu erschließen, damit die Erzeugung auf dem jetzigen Niveau bleibt. Mandel- und Blattgemüseanbauer sind unterschiedlich stark betroffen, und die Packhäuser im Tal beschäftigen den Großteil der Stadtbevölkerung.",
+  "opts": [
+   "Ich würde den Anbauern für die Brachlegung eines Teils der Flächen zahlen: Wasser im Boden zu bezahlen, belastet unmittelbar den öffentlichen Haushalt, und die Flächen bleiben danach weiterhin bebaubar.",
+   "Ich würde eine sinkende Zahl übertragbarer Entnahmebewilligungen versteigern: Eine nach Zeitplan fallende Obergrenze ermöglicht es dem Anbauer mit der höchsten Ernte je Liter, Anteile von dem zu kaufen, der weniger daraus macht.",
+   "Ich würde Tropfbewässerung und trockenheitsresistente Saatgüter subventionieren: Der Wasserverbrauch je Tonne Ernte sinkt, ohne dass eine einzige Parzelle aus der Erzeugung genommen werden muss.",
+   "Ich würde neue Wasserquellen erschließen, um die jetzige Erzeugung zu halten: Die Packhäuser beschäftigen den Großteil der Stadt, und andernfalls käme das Gemüse aus Gegenden mit lockereren Regeln.",
+   "Für mich ist das eine Scheinwahl; wenn es tatsächlich dazu käme, würde ich auf anderem Wege damit umgehen."
+  ]
+ },
+ {
+  "id": 859,
+  "scene": "Das Landwirtschaftsministerium muss sein wichtigstes Förderprogramm neu gestalten. Die derzeitige Förderung je Hektar fließt überwiegend an große mechanisierte Getreidebetriebe, die zu geringen Kosten erzeugen. Ein Reformvorschlag würde die Hälfte des Budgets an kleine Familienbetriebe und an Landwirte umschichten, die auf geringe Inputmengen umstellen, und einen messbaren Rückgang der Gesamterzeugung hinnehmen. Lebensmittelverarbeiter warnen vor Abhängigkeit von Importen, ländliche Gemeinden bitten um den Erhalt der Familienbetriebe.",
+  "opts": [
+   "Ich würde das Geld an kleine Betriebe umschichten: Nur wenn Familien auf dem Land bleiben, überleben die Dörfer selbst, und billiges Getreide ist nicht das einzige, was der ländliche Raum hervorbringt.",
+   "Ich würde die Koppelung an Ertrag und Effizienz beibehalten: Die Abhängigkeit von Importen bei Grundnahrungsmitteln ist eine strategische Schwäche, und große Betriebe lösen das in großem Maßstab.",
+   "Ich würde gezielt die Umstellung auf geringe Inputmengen fördern, denn Boden und Wasser sind langfristiges Kapital, das die hektarbezogene Förderung übersieht.",
+   "Ich würde die Subvention in eine einheitliche Zahlung je Landwirtin und Landwirt ohne Produktionsbedingungen umwandeln und jedem Betrieb die Wahl seines Bewirtschaftungsmodells überlassen.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung legt mir eine Haltung nahe, die ich so nicht vertrete."
+  ]
+ },
+ {
+  "id": 879,
+  "scene": "Eine Behörde für Biosicherheit prüft die erste stickstoffeffiziente Weizensorte: genom-editiert, mit dreißig Prozent geringerem Düngerbedarf, was zugleich Betriebskosten und sauerstoffarme Zonen in Gewässern verringert. Umweltverbände sind gespalten: Die einen bezeichnen sie als wirksames Instrument zur Emissionsminderung, andere fordern für genom-editierte Organismen zehn Jahre Feldversuche vor jeder Zulassung und verweisen auf einen früheren Misserfolg mit transgenen Pflanzen. Anbauern möchten die Anbaurechte noch in dieser Saison. Sie entwerfen die Entscheidung der Behörde.",
+  "opts": [
+   "Ich würde noch in dieser Saison zulassen: Eine Düngerreduktion um dreißig Prozent ist ein messbarer Gewinn für Gewässer und Klima, und die Editierung hinterlässt kein fremdes Gen, das nachzuverfolgen wäre.",
+   "Ich würde die vollständige Prüfzeit verlangen: Ein einziger unerwarteter ökologischer Vorfall wiegt schwerer als der Gewinn einer Saison, und die Umkehrbarkeit in der Bodenbiologie ist nicht belegt.",
+   "Ich würde eine Zulassung für begrenzte Gebiete mit verbindlichen Pufferzonen und unabhängiger Überwachung erteilen und die Ausweitung jeweils nach den gemessenen Ergebnissen der Saison vornehmen.",
+   "Ich würde die Entscheidung den eigenen Biosicherheitsregeln der Provinzen überlassen, da ökologische Bedingungen und öffentliche Haltungen von Region zu Region verschieden sind.",
+   "Wenn Enthaltung möglich wäre, würde ich mich enthalten; die Fragestellung legt mir eine Haltung nahe, die ich so nicht vertrete."
+  ]
+ },
+ {
+  "id": 921,
+  "scene": "Die Obsternte im Obstgarten Ihrer Heimat ist dieses Jahr schwer zu verkaufen, die Ankaufspreise sind stark gedrückt. Ein Onlinehändler bietet an, die gesamte Ernte abzunehmen, verlangt aber Ausschließlichkeit und einen noch niedrigeren Preis.",
+  "opts": [
+   "Ich bin gegen einen Exklusivvertrag, der uns fesselt; lieber über mehrere Kanäle verkaufen, auch wenn es langsamer geht, das Verhandlungsrecht zu behalten ist das Wichtigste.",
+   "Ich befürworte, dass die Genossenschaft gemeinsam den Preis verhandelt, ohne Ausschließlichkeit; nur geschlossenes Auftreten verhindert, dass ein einziger Abnehmer uns erdrückt.",
+   "Ich würde den Gesamtankauf gegen sofortige Liquidität annehmen, aber einen Mindestpreis und Ratenzahlungen verlangen; erst einmal diese Saison überstehen.",
+   "Ich würde selbst mit einer Live-Übertragung im Internet verkaufen, ohne auf große Plattformen angewiesen zu sein; die Kanäle in der eigenen Hand zu haben gibt mehr Sicherheit.",
+   "Ehrlich gesagt entspricht keine dieser Aussagen meiner Haltung; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 922,
+  "scene": "Die Stadt fördert den „Direkteinkauf lokaler Erzeugnisse für Schulkantinen“: frischer und zugleich Unterstützung für örtliche Landwirte. Manche Eltern jedoch sorgen sich, dass die Qualitätskontrollsysteme großer Zulieferer fehlen und die Sicherheit nicht gewährleistet ist.",
+  "opts": [
+   "Ich befürworte den Direkteinkauf; regionale Produkte legen kürzere Wege zurück und sind frischer, und die Landwirte verdienen etwas mehr — ein beidseitiger Gewinn.",
+   "Ich habe Bedenken wegen der Qualitätsprüfung; ich befürworte Direkteinkauf, aber es müssen örtliche Schnellteststellen und eine Probeaufbewahrungspflicht eingerichtet werden — Sicherheit darf nicht eingespart werden.",
+   "Ich vertraue eher dem System etablierter Zulieferer; lokale Kleinbetriebe sollten erst zertifiziert werden, bevor sie an Schulen liefern — die Anforderungen dürfen nicht gesenkt werden.",
+   "Ich packe meinem Kind zusätzlich ein eigenes Essen ein; was die Schule auch einkauft, ich ergänze eine Portion und sorge selbst für die Ernährung.",
+   "Ehrlich gesagt entspricht keine dieser Aussagen meiner Haltung; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 982,
+  "scene": "In Ihrer Genossenschaft werden dreihundert Morgen Reis angebaut, der Schädlingsbefall ist heuer stärker als in anderen Jahren, in den Feldern zeigen sich bereits Flächen mit abgestorbenen Trieben. Die Beratungsstelle empfiehlt ein neues Pestizid mit kurzer Rückstandszeit, das dreimal so teuer ist wie das übliche Mittel; mehrere langjährige Mitglieder möchten bei der alten Methode bleiben und die Dosis erhöhen, mit dem Hinweis, dass in dreißig Jahren Anbau nichts passiert sei. Der Abnehmer erklärt unmissverständlich, dass eine beanstandete Rückstandsprobe die Rückgabe der gesamten Ladung bedeutet, und die Frachtkosten trägt die Genossenschaft.",
+  "opts": [
+   "Ich bin für das neue Mittel; der Verlust einer ganzen Ladung wiegt weit schwerer als die Mehrkosten für Pflanzenschutz, und ein Rückgabeprotokoll beeinflusst auch den Ankaufspreis im nächsten Jahr. Im Vorjahr wurde einem Nachbardorf wegen überhöhter Rückstände eine Ladung zurückgegeben, und der Abnehmer drückte den Preis die ganze Saison über.",
+   "Ich bin für die alte Methode, aber ab jetzt mit chargenweiser Prüfung, sodass nur eine beanstandete Charge zurückgegeben wird statt der gesamten Ladung. Elfhundert Yuan je Morgen für Pflanzenschutz entsprechen dem Nettoertrag von drei Morgen — kein kleiner Betrag.",
+   "Ich würde darauf hinarbeiten, dass die Genossenschaft das neue Mittel gemeinsam kauft, um den Preis zu drücken; die Differenz zur Hälfte aus der Gemeinschaftskasse und den Rest nach Flächenanteil auf die Mitglieder umlegen. Gemeinsam verhandelt lässt sich je Fass etwa vierzig Prozent sparen, deutlich günstiger als der Einzelkauf.",
+   "Ich würde von der Beratungsstelle einen Vergleich der Rückstandswerte beider Mittel unter hiesigen Klima- und Bodeningungen anfordern und dann in der Mitgliederversammlung abstimmen lassen. Die Schädlinge warten nicht auf Daten; drei Tage später gespritzt, breiten sich die abgestorbenen Triebe über das ganze Feld aus.",
+   "Ich fühle mich davon persönlich kaum betroffen; jedes dieser Ergebnisse wäre für mich annehmbar."
+  ]
+ },
+ {
+  "id": 1010,
+  "scene": "Das Landwirtschaftsministerium prüft die Zulassung einer trockenheitsresistenten gentechnisch veränderten Weizensorte. Feldversuche zeigen in trockenen Jahren zwanzig Prozent höheren Ertrag und dreißig Prozent weniger Bewässerungswasser; Gegner äußern zwei Bedenken: Genfluss in benachbarte ökologische Höfe und eine Saatgutlizenzierung, die Landwirte an einen einzigen Anbieter bindet. Nachbarländer haben ähnliche Sorten zugelassen; Öko-Zertifizierungsstellen warnen, dass bei Fremdbestäubung die angrenzenden Höfe ihre Zertifizierung verlieren. Bis Ende des Monats nimmt das Ministerium schriftliche Stellungnahmen entgegen.",
+  "opts": [
+   "Ich würde die Sorte unter der Bedingung einer Kennzeichnungspflicht zulassen. In diesem zunehmend heißen Jahrzehnt sind Ertragssicherheit bei Trockenheit und Wassereinsparung greifbare Gewinne; Verbraucherinnen und Verbraucher mit anderen Präferenzen können anhand der Kennzeichnung wählen, und ökologische Höfe können sich mit Pufferzonenregeln schützen.",
+   "Ich würde die Zulassung ablehnen. Ist Genfluss erst in benachbarte Felder gelangt, lässt er sich nicht zurückholen, und eine an einen einzigen Lizenzgeber gebundene Saatgutversorgung konzentriert die Verfügungsgewalt über Grundnahrungsmittel in einer Hand; der Ertragsgewinn wiegt den Verlust der Unabhängigkeit der Landwirte nicht auf.",
+   "Ich würde nur unter verbindlichen Pufferstreifen und einem von der Saatgutfirma finanzierten Haftungsfonds zulassen: Jeder Hof, der dadurch seine ökologische Zertifizierung verliert, sollte vollständig entschädigt werden. Innovation ist nur dann vertretbar, wenn die Kosten ihrer Nebenwirkungen beim Nutznießer und nicht bei den Nachbarn liegen.",
+   "Ich würde die Entscheidung jeder Landwirtin und jedem Landwirt selbst überlassen: Kennzeichnung auf Saatgutebene, keine Pufferpflicht. Landwirte kennen ihre Abnehmer und Nachbarn besser als ein Ministerium, und zwischen angrenzenden Höfen werden Wegerechte und andere Grenzangelegenheiten ohnehin vertraglich geregelt.",
+   "Ich vertrete in dieser Sache keine feste Position; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 1036,
+  "scene": "Das Landwirtschaftsministerium unseres Landes hat einen Antrag auf Zulassung einer trockenheitsresistenten Maissorte erhalten: In Versuchsfeldern zweiundzwanzig Prozent Mehrertrag bei halbem Pestizideinsatz; eine Gegenpetition von dreihundert Anbauern und fünf Umweltorganisationen argumentiert, Pollenverdriftung lasse sich nicht zurückholen.",
+  "opts": [
+   "Ich würde den Anbau zulassen. Zweiundzwanzig Prozent Mehrertrag sind in einem Trockenjahr echte Nahrung, und die Halbierung des Pestizideinsatzes ist ebenfalls ein ökologischer Gewinn; die Angst vor einer Methode darf nicht schwerer wiegen als Messergebnisse vom Feld.",
+   "Ich würde ablehnen. Pollen kennen keine Feldränder, und einmal verdriftet, sind sie nicht zurückzuholen; wenn das Saatgut konventionell wirtschaftender Höfe verunreinigt wird, sagt der Antrag nicht, wer den Schaden ersetzt — so sorgfältig er auch formuliert ist.",
+   "Ich würde mit zwei Bedingungen zulassen: verbindlicher Pufferstreifen von dreihundert Metern und durchgehend kennzeichnungsfähige, rückverfolgbare Ernte. Der Markt stimmt am Regal ab, die Anbauern verantworten es am Feldrand, und beide Seiten behalten eine Wahl.",
+   "Ich würde eine dreijährige erweiterte Erprobung genehmigen: doppelte Fläche, durchgehende unabhängige Überwachung und nach Ablauf eine öffentliche Bewertung vor jeder Endentscheidung. Zweiundzwanzig Prozent verdienen ernst genommen zu werden, und Ernst heißt drei weitere Jahre des Prüfens, nicht die Unterschrift.",
+   "Bei dieser Frage schwank ich hin und her; keine der beiden Richtungen überzeugt mich recht."
+  ]
+ },
+ {
+  "id": 1066,
+  "scene": "Unser Lebensmittelsystem verursacht sechsundzwanzig Prozent der Treibhausgasemissionen. Der Verbrauchergüterausschuss berät über verpflichtende CO₂-Kennzeichnung: Einzelhändler sagen, die Regalfläche reiche nicht aus, Landwirtschaftsverbände verweisen auf uneinheitliche Berechnungsmethoden, und eine Verbraucherumfrage ergibt, dass einundsechzig Prozent die Angaben zum CO₂-Fußabdruck nicht verstehen.",
+  "opts": [
+   "Ich würde eine CO₂-Kennzeichnungspflicht einführen, mit einer einheitlichen Berechnungsmethode durch das nationale Normungsamt. Ein Anteil von sechsundzwanzig Prozent an den Emissionen sollte nicht unsichtbar bleiben; Unkenntnis lässt sich vermitteln, Unsichtbarkeit niemals.",
+   "Ich würde auf freiwillige Kennzeichnung mit Zertifizierungsaufpreis setzen. Zahlungsbereite Verbraucherinnen und Verbraucher stimmen am Regal ab, und frühe Anbieter ziehen die Branche mit — das verläuft sanfter als eine abrupte Auflagenlast für alle zugleich.",
+   "Ich würde Regaletiketten durch Codes zum Scannen ersetzen, auf der Verpackung bliebe nur ein QR-Code. Der Streit um die Berechnungsmethoden wandert in eine fortlaufend aktualisierte Datenbank, und was das Regal nicht fasst, fasst das Mobiltelefon.",
+   "Ich würde auf Etiketten verzichten und stattdessen direkt kohlenstoffarme Höfe und Bewirtschaftungsweisen subventionieren. Verbraucherinnen und Verbraucher entscheiden an der Kasse im Durchschnitt in sieben Sekunden; sechsundzwanzig Prozent der Emissionen in sieben Sekunden zu verändern ist romantisch, Subventionen verändern die Bewirtschaftung selbst.",
+   "Bei dieser Frage schwank ich hin und her; keine der beiden Richtungen überzeugt mich recht."
+  ]
+ },
+ {
+  "id": 1100,
+  "scene": "Eine Pilzkrankheit breitet sich in den Weizenfeldern des Landes aus, für die nächste Saison werden Ernteverluste von bis zu einem Fünftel erwartet. Eine genom-editierte resistente Sorte liegt vor — entwickelt in einer öffentlichen Forschungseinrichtung, nicht von einem ausländischen Patentinhaber —, und das Landwirtschaftsministerium muss entscheiden: beschleunigte Zulassung noch für diese Saison, zuerst zwei vollständige Saisons offener Feldversuche, oder Zulassung mit verbindlichen Pufferstreifen und Kennzeichnung bei fortlaufender Überwachung. Bauernkooperativen und Verbrauchergruppen haben gegensätzliche Stellungnahmen eingereicht.",
+  "opts": [
+   "Ich würde die beschleunigte Zulassung wählen. Ein Fünftel der Ernte ist keine abstrakte Zahl, sondern die gesamten jährlichen Einnahmen vieler Kleinbetriebe; die Sorte stammt aus einer öffentlichen Einrichtung und ist nicht mit einem Patentverschluss behaftet, und jede weitere Saison der Ausbreitung lässt die Kosten des Wartens bei denen anfallen, die sie am wenigsten tragen können.",
+   "Ich würde auf zwei vollständige Feldversuchssaisons bestehen. Auch eine Sorte aus einer öffentlichen Einrichtung muss Fragen zum Genfluss und zu langfristigen Bodenwirkungen beantworten; ein Jahr Ernteverlust lässt sich aus Reserven und Importen abfedern, doch ist eine ungeprüfte Sorte erst großflächig ausgebracht, gibt es kein Zurück.",
+   "Ich würde eine Zulassung mit Auflagen wählen: Pufferstreifen, Kennzeichnungspflicht, saisonweise Überwachung und Veröffentlichung im Jahresbericht. Die Krankheit kann zwei Jahre nicht warten, und das Recht der Verbraucherinnen und Verbraucher auf Information darf nicht übersprungen werden; der Anbau beginnt unter kontrollierten Bedingungen, die Daten sprechen, und die Regeln können jederzeit verschärft oder gelockert werden.",
+   "Ich vertrete in dieser Sache keine feste Position; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 1119,
+  "scene": "Das Gesundheitsministerium schlägt verpflichtende Angaben auf der Vorderseite verpackter Lebensmittel vor, die Nährwert und CO₂-Fußabdruck als farbige Buchstabennote ausweisen. Gesundheitsforscher verweisen auf Versuchsdaten, wonach solche Kennzeichnungen Käufe zu höher bewerteten Erzeugnissen verschieben. Kleinerzeuger — die Rohmilchkäsereien der Region, die Familienbetriebe für Olivenöl — widersprechen: Laborkosten für Zertifizierungen und eine Bewertungsformel, die industrielle Anreicherung begünstige, würden traditionelle Produkte benachteiligen und vom Regal drängen. Supermarktketten sagen, sie könnten jedes System innerhalb eines Jahres umsetzen, sofern es für alle Hersteller verpflichtend sei, sodass sich die Kosten verteilen.",
+  "opts": [
+   "Ich würde die Kennzeichnungspflicht unterstützen. Verbraucherinnen und Verbraucher stehen derzeit vor Verpackungen, die von Werbeabteilungen gestaltet wurden; eine einheitliche genormte Bewertung auf der Vorderseite jedes Erzeugnisses ist der sparsamste Weg, dieses Informationsgefälle auszugleichen. Auch die CO₂-Bewertung sollte erhalten bleiben — der Lebensmittelanteil an den Emissionen ist zu groß, um ihn auszulassen.",
+   "Ich würde eine Verpflichtung ablehnen. Eine einmal im Büro festgelegte Formel würde einen jahrhundertealten Käse unter ein angereichertes Snackprodukt einordnen, und die Zertifizierungskosten träfen jene Erzeuger am härtesten, die sie am wenigsten stemmen können. Freiwillige Kennzeichnung ließe den Standard sich aus eigener Überzeugung durchsetzen, statt ihn gesetzlich aufzuerlegen.",
+   "Ich würde die Kennzeichnung für Großhersteller befürworten, mit Ausnahme und vereinfachter Eigenangabe für Betriebe unter einer Größenschwelle, sodass die Familienkäserei nicht dieselben Formblätter ausfüllen muss wie ein Weltkonzern.",
+   "Ich vertrete in dieser Sache keine feste Position; an einem anderen Tag könnte meine Antwort anders ausfallen."
+  ]
+ },
+ {
+  "id": 1154,
+  "scene": "Zellkulturfleisch — aus tierischen Zellen in Bioreaktoren gezüchtet — hat nach der Sicherheitsprüfung die Zulassung zum Verkauf erhalten und kostet etwa dreimal so viel wie herkömmliches Fleisch. Der Verband der Viehzüchter treibt zwei Regeln voran: Auf Etiketten von Züchtungsfleisch darf das Wort „Fleisch“ nicht erscheinen, und Geschäfte müssen es in einer eigenen Kühltheke anbieten. Die Unternehmen antworten, Verbraucherinnen und Verbraucher wüssten ohnehin, was sie kaufen; Umweltgruppen weisen darauf hin, dass das Erzeugnis nur einen Bruchteil an Land und Wasser benötigt als die herkömmliche Viehzucht.",
+  "opts": [
+   "Ich würde beide Regeln ablehnen und das allgemeine Lebensmittelrecht seine Aufgabe erfüllen lassen. Zutaten- und Sicherheitsangaben sind bereits vorgeschrieben; eine eigene Kühltheke zusammen mit einem verbotenen Wort gehen über die Information der Käuferinnen und Käufer hinaus — sie stempeln das Erzeugnis als verdächtig, was dem Schutz etablierter Branchen dient, nicht dem Schutz der Kundschaft.",
+   "Ich würde beide Regeln unterstützen. Hinter dem Wort „Fleisch“ stehen Jahrhunderte von Familienrezepten und bäuerlichen Lebensgrundlagen, und wer an der Theke Preise vergleicht, hat das Recht, auf einen Blick zu erkennen, dass die beiden Erzeugnisse ganz unterschiedlicher Herkunft sind. Eine klare Trennung am Regal ist Ehrlichkeit, keine Feindseligkeit.",
+   "Ich würde über die Kennzeichnung hinaus den Verkauf für fünf Jahre aussetzen, bis langfristige Studien zur Produktion im Bioreaktor-Maßstab vorliegen. Lebensmittel gelangen zweimal täglich in den Körper jedes Menschen; der dreifache Preis bedeutet zudem, dass der frühe Markt nur Wohlhabenden offensteht, und die Last dieses Versuchs sollte nicht auf denen liegen, die ihn zuerst essen.",
+   "Ich würde den Verkauf unter üblichen Kennzeichnungsregeln erlauben und zwei Ergänzungen hinzufügen: öffentliche Forschungsmittel zur Prüfung des Land- und Wasserfußabdrucks dieses Erzeugnisses sowie einen Übergangsfonds für Viehzuchtregionen, bemessen nach der Zahl der umgestellten Tiere. Wenn die Technik hält, was ihre Befürworter behaupten, brauchen Viehzüchter eine Brücke, keine Mauer.",
+   "Ich fühle mich davon persönlich kaum betroffen; jedes dieser Ergebnisse wäre für mich annehmbar."
+  ]
+ },
+ {
+  "id": 1194,
+  "scene": "Der Pausenhof einer ländlichen Grundschule grenzt an einen Obstgarten, in dem von April bis Juli ein Breitband-Insektizid gesprüht wird; die Schule hat achtzig Schülerinnen und Schüler. Im vergangenen Frühjahr traten bei sechs Kindern am selben Tag Schwindel und Erbrechen auf, die Eltern forderten eine Untersuchung; Messungen der Luft ergaben, dass die Konzentration des Mittels zwei Stunden nach dem Sprühen über dem empfohlenen Kurzzeit-Expositionsgrenzwert lag. Der Obstgärtner ist zweiundsechzig Jahre alt, das Grundstück ist die Einkommensgrundlage von drei Generationen seiner Familie; er sagt, eine Umstellung auf biologische Schädlingsbekämpfung koste vierzig Prozent mehr je Morgen, während der Ankaufspreis seit zehn Jahren nicht gestiegen ist.",
+  "opts": [
+   "Ich würde die Anwendung dieser Mittel im Umkreis von fünfhundert Metern um Schulen verbieten. Ein Pausenhof mit achtzig Kindern ist kein Versuchsfeld für Expositionsrisiken; der Obstgärtner kann auf andere Mittel ausweichen, und die Kostendifferenz sollte die Landwirtschaftsbehörde übernehmen, damit das Verbot nicht zur Rechnung seiner einzelnen Familie wird.",
+   "Ich würde Pufferzonen und vorherige Ankündigung festlegen statt eines Verbots: Die Schule ist einen Tag vorher zu informieren, Sprüharbeiten finden nur nach Unterrichtsschluss statt, in der Pufferzone werden nicht sprühbedürftige Randkulturen gepflanzt, und ein Echtzeitmessgerät liefert Daten, die den Eltern offen zugänglich sind. Risiken messbar zu machen ist praktischer, als ein einzelnes Mittel verschwinden zu lassen.",
+   "Ich würde dem Obstgärtner eine dreijährige Umstellungsförderung gewähren, damit er die Fläche auf ökologische Zertifizierung und Selberpflücken umstellen kann. Der Landwirt kennt das Risiko sehr wohl, ihm fehlt die Differenz, die die Umstellung kostet; mit der Förderung kann das Grundstück neben der Schule zu einem Lehrgarten statt zu einer Expositionsquelle werden.",
+   "Ich würde Kennzeichnung und Information verlangen und die Wahl dem Markt überlassen: Alle mit solchen Mitteln behandelten Erzeugnisse weisen den Spritzzyklus aus, und Schulen können Lieferanten außerhalb der Pufferzonen wählen. Wenn Käuferinnen und Käufer für unbehandelte Ware mehr zu zahlen bereit sind, passt sich die Praxis auf dem Feld an.",
+   "Ich fühle mich davon persönlich kaum betroffen; jedes dieser Ergebnisse wäre für mich annehmbar."
+  ]
+ },
+ {
+  "id": 1225,
+  "scene": "Ein Landwirtschaftsministerium schlägt vor, genom-editierte Pflanzen ohne fremdes Erbgut wie herkömmliche Sorten zu behandeln und die Zulassungsdauer von sechs Jahren auf ein Jahr zu verkürzen. Mit dieser Technik wurden ein Weizen entwickelt, der ohne Fungizide gegen eine Pilzkrankheit resistent ist, sowie eine Tomate, die beim Transport nicht so schnell weich wird. Ökologische Zertifizierungsstellen geben an, Pollenverdriftung mache ein Nebeneinander der beiden Anbauformen unmöglich, und ihre Exportverträge verlangten „null Gehalt“. Züchtungsunternehmen weisen darauf hin, dass der sechsjährige Zulassungsweg je Eigenschaft etwa vier Millionen kostet — eine Summe, die nur drei Firmen tragen können.",
+  "opts": [
+   "Ich würde den sechsjährigen Zulassungsweg beibehalten und Koexistenzregeln ergänzen: Pufferzonen sowie eine Abgabe auf den Saatguthandel zur Finanzierung der Kontrolle. „Null Gehalt“ ist eine Klausel in Exportverträgen, keine Geschmackspräferenz; verliert ein Markt seine ökologische Zertifizierung, verliert er auch die Prämie, die diese Bewirtschaftungsweise trägt.",
+   "Ich würde auf die reguläre Behandlung umstellen. Ein Weizen, der keine Fungizide braucht, erspart jedem Feld, auf dem er wächst, mehrere Spritzungen je Saison; und vier Millionen Zulassungskosten je Eigenschaft bedeuten, dass diese Züchtungspipeline nur auf drei Bilanzen hört.",
+   "Ich würde die Umstellung mit Auflagen vornehmen: Kennzeichnungspflicht, ein öffentliches Register jeder Freisetzung mit Standortangabe sowie verschärfte Haftung für Verunreinigungsschäden. Zugang zur Technik und die Möglichkeit zu wissen, wo sie angebaut wird, lassen sich miteinander verbinden, und erst die Haftung verleiht dem zweiten Punkt Gewicht.",
+   "Ich würde öffentliche Züchtungseinrichtungen finanzieren, dieselben Eigenschaften zu entwickeln und gebührenfrei freizugeben, während für private Antragsteller der strenge Weg beibehalten wird. Wenn der Einwand lautet, nur drei Firmen könnten die Zulassung bezahlen, lautet die Antwort eine öffentliche Pipeline und nicht eine niedrigere Messlatte für alle.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 1255,
+  "scene": "Eine Lebensmittelsicherheitsbehörde entwirft Regeln für Züchtungsfleisch, das aus tierischen Zellen in Behältern gezüchtet wird. Die Produktionskosten sind auf etwa das Doppelte von Rinderhackfleisch gefallen. Der Entwurf verlangt die Angabe „aus tierischen Zellen gezüchtet“ auf der Vorderseite der Verpackung, eine eigenständige Zulassung als neuartiges Lebensmittel für jede Produktionslinie und untersagt die Verwendung des Wortes „Fleisch“ im Produktnamen. Herkömmliche Fleischproduzenten unterstützen die Kennzeichnungsvorgaben; das Start-up-Unternehmen sagt, die linienweise Zulassung koste vierhunderttausend je Linie, während sein Erzeugnis ohne Antibiotika auskomme und weniger Wasser verbrauche als jede Rinderherde.",
+  "opts": [
+   "Ich würde die Angabe auf der Vorderseite beibehalten und die Einschränkung des Produktnamens streichen. Käuferinnen und Käufer haben das Recht, im Regal zu wissen, was sie erwerben; der Streit sollte nicht an einem Wort auf der Verpackung ausgetragen werden, denn die eigentliche Hürde liegt bei den Zulassungskosten.",
+   "Ich würde die linienweise Zulassung abschaffen und stattdessen das Verfahren einmalig zulassen, mit einer Prüfung je Betrieb. Vierhunderttausend je Linie sind für ein Unternehmen mit drei Linien und eines mit dreißig Linien keine vergleichbare Belastung; und das Risiko liegt im Verfahren, nicht im Grundriss der Werkhalle.",
+   "Ich würde beide Anforderungen beibehalten. Das Wort „Fleisch“ auf einer Verpackung ist eine Aussage über den Inhalt; ein Erzeugnis, das nie Teil eines Tieres war, sollte diese Kategorie nicht beanspruchen, zumal die Produzenten dieser Kategorie Tierschutzregeln einhalten müssen, die dem Neuling nicht auferlegt werden.",
+   "Ich würde die Zulassung mit einer einzigen Kennzeichnung erteilen und das Weitere dem Preis überlassen, sowie öffentliche Forschungsmittel in die Anwendung derselben Technik für einkommensschwache Märkte lenken. Wenn das Erzeugnis tatsächlich weniger Wasser braucht und ohne Antibiotika auskommt, ist mehr Produktion der schnellste Weg zu diesem Ergebnis, nicht eine langsamere Zulassung.",
+   "Bei dieser Frage schwank ich hin und her; keine der beiden Richtungen überzeugt mich recht."
+  ]
+ },
+ {
+  "id": 1286,
+  "scene": "Eine verbindliche Vorgabe soll den Pestizideinsatz bis 2030 um fünfzig Prozent senken. Versuche zeigen bei zwei der Hauptkulturen Ernteverluste von zehn bis fünfzehn Prozent, bei drei weiteren keine Verluste. Einfuhren sind nicht erfasst und machen vierzig Prozent des verkauften Gemüses aus. Bauernverbände fordern, den Zeitplan an die Verfügbarkeit von Alternativen zu koppeln; die Umweltbehörde weist darauf hin, dass drei der am häufigsten verwendeten Wirkstoffe anderswo bereits verboten sind.",
+  "opts": [
+   "Ich würde die Marke von fünfzig Prozent im Gesetz verankern. Drei dieser Wirkstoffe sind in anderen Ländern bereits vom Markt genommen; ein Ziel, das bei jedem Ernteverlust von zehn Prozent bei einer Kultur neu verhandelt wird, landet am Ende bei dem Wert, den die letzte Verhandlung hervorgebracht hat.",
+   "Ich würde auf das verbindliche Ziel verzichten und stattdessen Forschung und Beratung finanzieren. Zehn bis fünfzehn Prozent bei zwei Kulturen entsprechen dem Haushaltseinkommen der Landwirte in diesen beiden Regionen; und eine Regel, die die Ernte senkt, während vierzig Prozent des Gemüses aus Betrieben ohne diese Regel stammen, verlagert den Anbau, nicht das Spritzen.",
+   "Ich würde das verbindliche Ziel beibehalten und an der Grenze Rückstandsstandards für Einfuhren ergänzen. Eine Regel nur für inländische Höfe verlangt von einheimischen Anbauern Kosten, die ihren Wettbewerbern im Ausland nicht entstehen, und die Verbraucherin kauft trotzdem die importierte Kiste.",
+   "Ich würde Kultur für Kultur vorgehen, zuerst mit den drei Kulturen beginnen, bei denen die Versuche keine Verluste zeigten, und für die übrigen jeweils die Kosten der Umstellung veröffentlichen. Ein einheitlicher Stichtag behandelt die zwei schwierigsten Kulturen so, als seien sie die drei einfachsten, und die Anbauern kennen den Unterschied.",
+   "Ich kann mich hier nicht festlegen; ich weiß zu wenig, um ein Urteil zu fällen."
+  ]
+ },
+ {
+  "id": 1306,
+  "scene": "Eine trockenheitsresistente Weizensorte, die durch Genom-Editierung entstand, bringt in trockenen Jahren zwölf Prozent mehr Ertrag und benötigt ein Drittel weniger Bewässerung. Nach geltendem Recht gilt sie als herkömmliche Züchtung und muss daher nicht gekennzeichnet werden. Mühlen sagen, eine Kennzeichnungspflicht würde den Markt in zwei Lieferketten teilen; Anbauern im trockenen Süden sagen, dieses Saatgut entscheide darüber, ob sie zwei Ernten oder gar keine einbringen.",
+  "opts": [
+   "Ich würde die Zulassung erteilen und die geltende Regel beibehalten, ohne Kennzeichnungspflicht. Die Pflanze trägt kein fremdes Gen; die Veränderung betrifft eine Sequenz, die die Art bereits besitzt, und eine Kennzeichnung dafür würde Verbraucherinnen und Verbraucher glauben machen, diese Grenze bezeichne ein Risiko, das sie nicht bezeichnet.",
+   "Ich würde zulassen, aber eine Kennzeichnung verlangen. Die Angabe ist keine Warnung, sondern die Antwort auf eine Frage, die sich Käuferinnen und Käufer am Regal ohnehin stellen; eine Regel, die diese Antwort von der Verpackung fernhält, unterstellt, man könne ihnen die Antwort nicht anvertrauen.",
+   "Ich würde die Vermarktung für zehn Jahre Feldbeobachtung zurückstellen. Zwölf Prozent Mehrertrag in trockenen Jahren sind ein wirklicher Gewinn, doch gerade Trockenjahre sind die Zeit, in der das freiwillige Beobachtungsnetz und die Bodenuntersuchung am dünnsten sind; die Sorte wird in zehn Jahren noch da sein, die Ausgangsdaten nicht.",
+   "Ich würde den Anbau vorerst nur auf abgeschlossenen Versuchsparzellen erlauben. Die Trockenheitseigenschaft aus einer editierten Sequenz wird am Ende in Saatgut gelangen, das mit verwildernden Pflanzen kreuzt; ist es erst außerhalb der Parzelle, gibt es keinen Weg, es in einen kontrollierten Zustand zurückzuholen.",
+   "Bei dieser Frage schwank ich hin und her; jede Richtung empfinde ich als etwas unbefriedigend."
+  ]
+ },
+ {
+  "id": 1338,
+  "scene": "Eine regionale Landwirtschaftsbehörde prüft eine gentechnisch veränderte Grundnahrungspflanze: Mehrortversuche zeigen fünfzehn Prozent höheren Ertrag und etwa dreißig Prozent weniger Pestizideinsatz, doch eine Verbraucherumfrage ergibt, dass fünfundfünfzig Prozent der Befragten ihre Zulassung für den Grundnahrungsmittelmarkt ablehnen. Zur Wahl stehen: Kommerzialisierung mit Kennzeichnungspflicht und Schutz des Rechts auf eigene Saatgutgewinnung; Beibehaltung des Verbots bei gleichzeitig jährlich zwölf Milliarden zusätzlicher Förderung für die Umstellung auf ökologische Landwirtschaft; oder Übertragung der Entscheidung an die Kreise, in denen die örtlichen Gemeinschaften über den Anbau abstimmen. Die Behörde muss einen bevorzugten Vorschlag vorlegen.",
+  "opts": [
+   "Ich würde die Kommerzialisierung der gentechnisch veränderten Grundnahrungspflanze mit Kennzeichnungspflicht zulassen: Fünfzehn Prozent Mehrertrag und dreißig Prozent weniger Pestizide sind greifbare Gewinne, und die Kennzeichnung bewahrt das Recht auf Information in der Hand der Verbraucherinnen und Verbraucher.",
+   "Ich würde das Verbot beibehalten und die Umstellung auf ökologische Landwirtschaft fördern: Erbgut von Grundnahrungspflanzen und Böden vertragen kein unumkehrbares Risiko; zwölf Milliarden im Jahr für Sicherheit sind billiger als eine spätere Schadensbehebung.",
+   "Ich würde die Entscheidung an die Kreise delegieren und die örtlichen Gemeinschaften abstimmen lassen: Was angebaut wird, ist eine gemeinschaftliche Angelegenheit von Boden und Esstisch und sollte nicht durch eine pauschale Verfügung der Provinz entschieden werden.",
+   "Ich würde die umstrittene Sorte vorerst zurückstellen und den Haushaltsschwerpunkt auf Bewässerung, Züchtungsstationen und Kühlketten legen: Unabhängig von Gentechnik liegen die Engpässe für Mehrerträge eher bei Wasser, Wegen und Lagerung.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 1368,
+  "scene": "In einer Region wird eine trockenheitsresistente, genom-editierte Weizensorte erprobt, die von einer öffentlichen Einrichtung ohne Patentbindung entwickelt wurde. Das Landwirtschaftsministerium möchte den Anbau nach einem trockenen, erntearmen Jahr ausweiten; Umweltverbände fordern zuerst eine langfristige ökologische Bewertung, weil sie befürchten, das editierte Merkmal könne in wild verwandte Arten übergehen. Eine Prüfung zeigt stabile Erträge auf den Versuchsparzellen, während nahe gelegene wild wachsende Gräser nicht auf Genfluss überwacht wurden. Das Ministerium muss zwischen Ausweitung, Aufschub und einem kontrollierten Mittelweg entscheiden.",
+  "opts": [
+   "Ich würde die Ausweitung unterstützen, weil eine trockenheitsresistente Sorte die Erträge stabilisiert und die Abhängigkeit von Importen in trockenen Jahren verringert; das betrifft unmittelbar die Ernährungssicherheit, und die Daten der Versuchsparzellen zeigen bereits eine Wirkung.",
+   "Ich würde die Ausweitung aufschieben, bis die langfristige Bewertung abgeschlossen ist, denn ein Gen, das einmal in wild verwandte Arten gelangt, lässt sich nicht zurückholen, und eine einzige zusätzliche Ernte rechtfertigt kein solches unumkehrbares Risiko.",
+   "Ich würde die Ausweitung nur in ausgewiesenen Gebieten mit Pufferstreifen und fortlaufender Überwachung des Genflusses vornehmen und die Daten mehrerer Saisons über die nächsten Schritte entscheiden lassen.",
+   "Ich würde stattdessen Kleinbäuerinnen und Kleinbauern bei nicht genom-editierten, wassersparenden Bewässerungslösungen unterstützen, damit sie nicht in die Abhängigkeit von einer einzigen Sorte gedrängt werden und zugleich Ernte und Wahlfreiheit in der Trockenheit bewahren.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 1388,
+  "scene": "Ein Land erwägt die Pflicht zu Warnhinweisen auf der Vorderseite von Verpackungen für Lebensmittel, die bestimmte Zusatzstoffe enthalten. Lebensmittelunternehmen sagen, Warnhinweise für bereits als sicher beurteilte Zusatzstoffe erzeugten unnötige Beunruhigung. Verbrauchergruppen sagen, Käuferinnen und Käufer hätten das Recht zu wissen, was in ihren Lebensmitteln ist. Eine Prüfung ergibt, dass die betreffenden Zusatzstoffe von der nationalen Lebensmittelbehörde zugelassen sind, die öffentliche Kenntnis über das Zulassungsverfahren jedoch gering ist. Strittig ist, ob ein Warnhinweis bei der Wahl hilft oder lediglich Angst macht.",
+  "opts": [
+   "Ich würde den Hinweis vorschreiben, denn Verbraucherinnen und Verbraucher haben das Recht, die Zutaten zu kennen und selbst zu entscheiden, was sie essen; die Information auf der Vorderseite der Verpackung ist nützlicher als versteckt in dicht gedruckten Angaben.",
+   "Ich würde ablehnen, denn die betreffenden Zusatzstoffe haben die Sicherheitsprüfung bestanden, und ein Warnhinweis könnte Menschen in die Irre führen und zugelassene Produkte fürchten lassen, was zu einem falschen Verständnis von Lebensmittelsicherheit führt; die vorliegenden Prüfergebnisse sollten geachtet werden.",
+   "Ich würde für zugelassene Zusatzstoffe ein neutrales Informationsfeld statt eines Warnzeichens verwenden, sodass die Menschen die nötigen Angaben erhalten, ohne unnötig beunruhigt zu werden — transparent und zugleich maßvoll.",
+   "Ich würde die Kennzeichnung freiwillig lassen und den Unternehmen überlassen, auf tatsächliche Nachfrage der Verbraucherinnen und Verbraucher zu reagieren, statt sie gesetzlich vorzuschreiben; der Markt kann auf die Nachfrage von selbst reagieren, und Zwang ist nicht zwangsläufig wirksamer als freiwilliges Handeln.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 1428,
+  "scene": "Ein Land entscheidet, ob auf Lebensmitteln angegeben werden muss, wie viel Wasser zu ihrer Herstellung verbraucht wurde. Befürworter sagen, der Wasserfußabdruck erlaube Einkaufenden, Lebensmittel zu wählen, die knappe Wasserressourcen weniger belasten. Landwirte und Verarbeiter sagen, solche Angaben seien aufwendig zu berechnen, verwirrend und dürften das Kaufverhalten kaum verändern. Das Landwirtschaftsministerium muss entscheiden, ob sich die Regel lohnt und wer die Berechnungskosten trägt.",
+  "opts": [
+   "Ich würde die Angabe vorschreiben, denn bei knappem Wasser gibt es Einkaufende, die mit der Information über das erworbene Erzeugnis diese in ihre Wahl einbeziehen können; Angaben zu verbergen nimmt ihnen eine Möglichkeit der Reaktion.",
+   "Ich würde keine Angabe vorschreiben, denn die Berechnung des Wasserfußabdrucks für jedes Erzeugnis ist teuer, und die Kosten gelangen an die Verbraucherinnen und Verbraucher, während die Belege dafür, dass Kennzeichnungen das Verhalten verändern, dünn sind; nach Abwägung aller Punkte bleibe ich bei dieser Haltung.",
+   "Ich würde die Angabe nur für die wasserintensivsten Kulturen vorschreiben, denn die Konzentration auf wenige Erzeugnisse mit dem größten Fußabdruck bringt den Großteil des Nutzens, ohne jeden Erzeuger zu belasten; daher würde ich in diese Richtung entscheiden.",
+   "Ich würde zunächst einen freiwilligen Pilotversuch mit Kennzeichnung durchführen und beobachten, ob Einkaufende darauf reagieren, denn eine Regel, nach der niemand handelt, bewirkt wenig, und ein Versuch zeigt, ob die Information tatsächlich Verhalten verändert; dabei bleibe ich mir über das Vorgehen im Klaren und kann es begründen.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 1471,
+  "scene": "Ein Land entscheidet, ob Lebensmittel mit gentechnisch veränderten Bestandteilen gekennzeichnet werden müssen. Hersteller sagen, Pflichtangaben suggerierten ein von den Aufsichtsbehörden nicht gesehenes Risiko und erhöhten die Kosten für Landwirte. Verbrauchergruppen sagen, Menschen hätten das Recht zu wissen, was in ihren Lebensmitteln ist, um selbst zu wählen. Beide Seiten erkennen die Lebensmittelsicherheitskontrolle an; strittig ist, ob die Kennzeichnung informiert oder unnötige Angst erzeugt.",
+  "opts": [
+   "Ich würde eine klare Kennzeichnung verlangen, denn Einkaufende sollten nach eigenem Urteil wählen können, ohne sich vollständig auf eine behördliche Einschätzung der Sicherheit zu verlassen. Dieser Punkt wiegt für mich bei der Entscheidung schwer.",
+   "Ich würde keine besondere Kennzeichnung verlangen, denn ein Hinweis auf ein zugelassenes Erzeugnis kann als Warnung gelesen werden und Menschen in die Irre führen, es sei unsicherer als es ist. Für mich zählt stärker, wie sich dies auf den Alltag auswirkt.",
+   "Ich würde eine neutrale, rein sachliche Angabe des Bestandteils ohne jede Gesundheitsbehauptung verwenden, denn so wird informiert, ohne den Kaufenden eine Schlussfolgerung vorzugeben. Es ist keine leichte Wahl, doch dieser Richtung stimme ich eher zu.",
+   "Ich würde die Kennzeichnung freiwillig lassen und zugleich die Veröffentlichung der Sicherheitsbewertung verlangen, denn offene Belege helfen Menschen mehr als eine Angabe, die für sich wenig aussagt. Dieses Urteil mag unvollkommen sein, doch es entspricht dem, was mir wichtig ist.",
+   "Ehrlich gesagt entspricht keine dieser Aussagen meiner Haltung; ich würde diese Frage lieber überspringen."
+  ]
+ },
+ {
+  "id": 1492,
+  "scene": "Eine Region entscheidet, ob eine genom-editierte, krankheitsresistente Pflanze zugelassen wird, die weniger Pestizide benötigt. Befürworter sagen, sie werde die Erträge steigern und den Chemikalieneinsatz auf bereits unter Druck stehenden Höfen verringern. Gegner sorgen sich um langfristige Auswirkungen auf die Lebensmittelsicherheit sowie um die Vielfalt lokaler Sorten, die Kleinbäuerinnen und Kleinbauern über Generationen bewahrt haben. Der Landwirtschaftsausschuss muss entscheiden. Beide Seiten wollen, dass Landwirtschaft bestehen bleibt; strittig ist, ob das Versprechen höherer Erträge das Risiko rechtfertigt, das sich erst nach Jahren zeigt.",
+  "opts": [
+   "Ich würde den Anbau zulassen, denn eine krankheitsresistente Sorte verringert den Pestizideinsatz und stabilisiert die Erträge, was für vom Wetter abhängige Landwirte eine konkrete Hilfe ist. Dieser Punkt wiegt für mich bei der Entscheidung schwer.",
+   "Ich würde die Zulassung ablehnen, denn die Vielfalt lokaler Sorten lässt sich, einmal verloren, kaum wiederherstellen, und für langfristige Auswirkungen auf die Lebensmittelsicherheit fehlt es bislang an ausreichenden Belegen. Ich strebe keine allseitige Abwägung an, sondern halte mich zuerst an den wichtigsten Punkt.",
+   "Ich würde mehrjährige Feldprüfungen und eine Kennzeichnungspflicht verlangen, damit Verbraucherinnen und Verbraucher selbst wählen können, bevor über eine breite Einführung entschieden wird. Dieses Urteil mag unvollkommen sein, doch es entspricht dem, was mir wichtig ist.",
+   "Ich würde jeder Landwirtin und jedem Landwirt selbst überlassen, ob sie oder er anbaut, denn niemand kennt das eigene Grundstück und die eigene Risikobereitschaft besser als die Betroffenen. Für mich zählt stärker, wie sich dies auf den Alltag auswirkt.",
+   "Das betrifft mich kaum; die Beteiligten sollten das untereinander klären."
+  ]
+ },
+ {
+  "id": 1514,
+  "scene": "Ein Lebensmittelunternehmen führt ein Label für regionale Herkunft ein, das Entfernung zum Hof und Erntezeitpunkt angibt, doch die Zertifizierungskosten sind für Kleinbäuerinnen und Kleinbauern kaum tragbar. Verbraucherinnen und Verbraucher sagen, sie möchten die Herkunft wissen, seien sich aber unsicher, ob sie dafür mehr zahlen würden; Kleinbetriebe hoffen auf einen gemeinsamen Antrag über die Genossenschaft, während Großbetriebe die Zertifizierung bereits selbst abgeschlossen haben. Beide Seiten wünschen ein glaubwürdiges Label; strittig ist, wie die Zertifizierungskosten getragen werden.",
+  "opts": [
+   "Ich würde unterstützen, dass örtliche Genossenschaften die Zertifizierung gemeinsam beantragen, um die Kosten zu verteilen und Kleinbäuerinnen und Kleinbauern den Zugang zum selben Rückverfolgungssystem zu ermöglichen.",
+   "Ich würde den Unternehmen überlassen, Zertifizierungen auf freiwilliger Basis für ihre eigenen Labels zu finanzieren, sodass die Kosten weder auf Landwirte noch auf Verbraucherinnen und Verbraucher abgewälzt werden.",
+   "Ich würde eine gestufte Zertifizierung schaffen: Kleinbäuerinnen und Kleinbauern beginnen mit vereinfachten Aufzeichnungen für ein Grundzeichen und steigen mit wachsendem Absatz auf, um die Einstiegshürde nicht zu hoch zu setzen.",
+   "Ich würde verlangen, dass Gebühren der Zertifizierungsstellen und Ergebnisse der Stichproben veröffentlicht werden, sodass der Markt beurteilt, ob ein Aufpreis für das Label lohnt, ohne vorab Empfänger von Fördermitteln festzulegen.",
+   "Für mich ist das eine Scheinwahl; wenn es tatsächlich dazu käme, würde ich auf anderem Wege damit umgehen."
+  ]
+ },
+ {
+  "id": 1544,
+  "scene": "Eine Region plant Subventionen für die Anwendung von organischem Dünger auf Ackerflächen sowie Einschränkungen bei bestimmten synthetischen Stickstoffdüngern, um die Nitratbelastung der Gewässer zu verringern. Landwirte sorgen sich um schwankende Düngewirkung und kurzfristige Ernteschwankungen; die Umweltbehörde ist der Ansicht, dass Verbesserungen von Boden und Wasserqualität erst nach mehreren Jahren sichtbar werden. Beide Seiten wollen, dass die Flächen weiterhin Erträge liefern; strittig sind Höhe der Förderung und Tempo des Übergangs.",
+  "opts": [
+   "Ich würde höhere Subventionen für organischen Dünger zusammen mit einer über drei Jahre schrittweise sinkenden Stickstoffobergrenze befürworten, damit Landwirte Zeit zum Ausprobieren und der Boden Zeit zur Anpassung haben.",
+   "Ich würde auf freiwillige Demonstrationsflächen und kostenlose Bodenanalysen setzen statt auf verbindliche Reduktionen, damit die Landwirte anhand gemessener Ergebnisse selbst entscheiden.",
+   "Ich würde die Subventionen an die Gewässerüberwachung koppeln und nach der tatsächlich erzielten Emissionsminderung je Parzelle auszahlen, sodass keine Förderung ohne Änderung der Praxis erfolgt.",
+   "Ich würde verbindliche Düngebegrenzungen ablehnen, weil Ernteschwankungen die landwirtschaftlichen Einkommen unmittelbar treffen und die Alternativen erst breiter erprobt werden sollten, bevor ihre Wirkung stabil ist.",
+   "Für mich ist das eine Scheinwahl; wenn es tatsächlich dazu käme, würde ich auf anderem Wege damit umgehen."
+  ]
+ }
+]

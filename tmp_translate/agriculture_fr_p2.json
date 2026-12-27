@@ -1,0 +1,121 @@
+[
+ {
+  "id": 355,
+  "scene": "Au marché, les légumes biologiques locaux coûtent deux fois plus cher que les légumes ordinaires venus d'ailleurs : vous souhaitez soutenir les agriculteurs locaux et réduire le transport, mais votre portefeuille vous inquiète.",
+  "opts": [
+   "J'achète davantage de bio local : cela vaut la peine pour l'environnement et pour les voisins agriculteurs.",
+   "J'achète les légumes moins chers venus d'ailleurs : au quotidien, il faut compter.",
+   "Je fais un compromis et n'achète les produits plus chers qu'à l'occasion.",
+   "Cela dépend de précisions que ce scénario ne donne pas ; je ne peux m'engager sur aucune de ces réponses."
+  ]
+ },
+ {
+  "id": 356,
+  "scene": "Après s'être agrandie, une exploitation d'élevage est devenue plus efficace et sa viande moins chère, mais les voisins se plaignent des odeurs et des organisations de défense du bien-être animal s'y intéressent.",
+  "opts": [
+   "Je soutiens les grandes exploitations : une viande moins chère profite aux gens ordinaires.",
+   "Je soutiens les petites exploitations en plein air, meilleures pour l'environnement comme pour les animaux.",
+   "Je préconise de limiter la taille des exploitations et d'indemniser les habitants voisins.",
+   "Je suis prêt à payer davantage pour une viande issue d'élevages respectueux du bien-être animal.",
+   "Cela ne me concerne pas vraiment ; je laisserais les parties prenantes décider entre elles."
+  ]
+ },
+ {
+  "id": 455,
+  "scene": "L'obligation d'une mention bien visible sur l'emballage pour certaines cultures génétiquement modifiées divise l'opinion en deux camps : l'un invoque le droit des consommateurs d'être informés, l'autre estime qu'une telle mention équivaut à suggérer un danger.",
+  "opts": [
+   "Je soutiens un étiquetage obligatoire : le droit d'être informé est indépendant de toute conclusion sur la sécurité, chacun a le droit de savoir ce qu'il mange.",
+   "Je m'oppose à un étiquetage obligatoire : en l'absence de preuve, une étiquette ne ferait que créer de l'inquiétude et une majoration de prix.",
+   "Je soutiens un étiquetage volontaire accompagné d'une information pédagogique uniformisée, afin que le marché et l'information jouent ensemble.",
+   "À vrai dire, aucune de ces réponses ne me représente ; je préférerais passer cette question."
+  ]
+ },
+ {
+  "id": 456,
+  "scene": "Une région agricole doit choisir : continuer à soutenir les grandes exploitations à grande échelle pour maintenir les prix des denrées basses, ou réorienter les subventions vers les nombreux petits exploitants afin de préserver la diversité des cultures. Les deux voies exigent un investissement durable.",
+  "opts": [
+   "Je soutiens l'exploitation à grande échelle : elle est efficace et maintient les prix bas, et ce sont en réalité les familles ordinaires qui en bénéficient le plus.",
+   "Je soutiens le soutien aux petits exploitants : la variété des espèces et la dispersion des parcelles résistent mieux aux maladies et aux catastrophes naturelles.",
+   "Je soutiens la constitution de coopératives entre petits exploitants, pour acheter et négocier ensemble.",
+   "J'estime qu'il faut s'en remettre au marché : ceux qui survivent sont ceux qui conviennent le mieux à ces terres.",
+   "Cela m'est vraiment indifférent ; cette question a peu d'incidence sur ma vie."
+  ]
+ },
+ {
+  "id": 457,
+  "scene": "Chaque jour, une ville jette d'importantes quantités de denrées encore comestibles provenant de restaurants. Certains proposent d'obliger les restaurants à remettre leurs restes comestibles à un réseau de collecte ; les restaurateurs craignent qu'en cas de problème, la responsabilité ne soit pas clairement établie.",
+  "opts": [
+   "Je soutiens le don obligatoire à un réseau de collecte unique : jeter des aliments encore comestibles, c'est déjà gaspiller une ressource collective.",
+   "Je m'oppose à l'obligation : si quelqu'un tombe malade, on ne sait pas à qui incombe la faute, et contraindre les restaurants ne ferait que les pousser à détruire les aliments plus tôt.",
+   "Je soutiens l'encouragement du don volontaire par des allègements fiscaux, assorti d'un cadre uniforme d'exonération de responsabilité.",
+   "Je ne me sens pas concerné par cette question ; toute issue me conviendrait."
+  ]
+ },
+ {
+  "id": 507,
+  "scene": "Votre région est une zone agricole traditionnelle. Ces dernières années, de grandes entreprises agricoles ont introduit des cultures génétiquement modifiées et un élevage intensif : les rendements ont fortement augmenté, mais des discussions ont surgi quant à la qualité des aliments et aux effets sur l'environnement. Un groupe de petits exploitants locaux a lancé un mouvement « Manger traditionnel » qui prône l'agriculture biologique et la vente directe locale, mais leurs produits coûtent plus de 30 % de plus que les aliments industriels. Vous êtes invité à prendre position lors d'un forum sur la politique alimentaire.",
+  "opts": [
+   "Je soutiendrais le mouvement biologique des petits exploitants : l'alimentation n'est pas seulement nutrition, elle touche aussi à la culture et à l'environnement, et nous devrions payer pour la qualité plutôt que pour la quantité.",
+   "Je soutiendrais l'agriculture industrielle : le progrès technique et les économies d'échelle sont la seule voie réaliste pour nourrir une population en croissance, et il ne faut pas idéaliser la tradition.",
+   "Je préconiserais l'étiquetage obligatoire des aliments issus d'organismes génétiquement modifiés pour laisser aux consommateurs le choix : le marché doit offrir de la transparence, non décider à leur place.",
+   "J'estime que l'État devrait subventionner la recherche sur l'agriculture biologique et abaisser le coût des produits respectueux de l'environnement, afin qu'un meilleur choix ne soit pas un privilège réservé aux riches.",
+   "Je soutiendrais la coexistence des deux systèmes : l'alimentation industrielle garantit l'approvisionnement de base, l'alimentation biologique répond à des besoins différenciés, sans qu'ils aient à s'exclure.",
+   "Cela m'est vraiment indifférent ; cette question a peu d'incidence sur ma vie."
+  ]
+ },
+ {
+  "id": 527,
+  "scene": "Un incident de sécurité alimentaire a éclaté dans votre ville : des plats préparés vendus par une grande chaîne de supermarchés présentaient des conservateurs en quantité supérieure à la limite autorisée, avec plusieurs fournisseurs impliqués. L'enquête a montré que la plupart de ces produits provenaient d'une usine de transformation utilisant des matières premières importées à bas coût. L'affaire a suscité une inquiétude générale du public à l'égard des plats préparés et de l'industrialisation de l'alimentation. La municipalité a rapidement adopté une réglementation plus stricte sur l'étiquetage des plats préparés et la limitation des additifs, mais cela a fait bondir les coûts de nombreuses petites et moyennes entreprises du secteur, qui risquent désormais de fermer.",
+  "opts": [
+   "Je soutiendrais un encadrement strict : la sécurité alimentaire est un seuil minimal, et même si des petites entreprises ferment en conséquence, c'est l'assainissement du marché. La santé des consommateurs compte davantage que la survie d'une entreprise, et le prix d'un contrôle trop faible est payé par tous.",
+   "J'estime que la réglementation devrait être introduite par étapes, avec un délai de transition et un soutien à la reconversion des petites et moyennes entreprises. Une mesure uniforme entraînerait beaucoup de suppressions d'emplois et romprait des chaînes d'approvisionnement ; l'État ne doit pas seulement fermer la voie sans en ouvrir une autre.",
+   "Je pencherais pour laisser les consommateurs décider, en remplaçant les interdictions rigides par un étiquetage et une traçabilité plus transparents. Je fais confiance au marché : les consommateurs sanctionneront par leurs achats les producteurs de mauvaise qualité.",
+   "J'estime qu'il faudrait restreindre les matières premières importées à bas prix pour protéger l'agriculture nationale et les entreprises locales de transformation. Le problème de sécurité alimentaire vient d'une chaîne d'approvisionnement mondialisée qui échappe à tout contrôle, et une protection modérée du commerce aiderait à reconstruire un système alimentaire que l'on peut réellement surveiller.",
+   "Cela m'est vraiment indifférent ; cette question a peu d'incidence sur ma vie."
+  ]
+ },
+ {
+  "id": 556,
+  "scene": "L'autorité de sécurité alimentaire examine s'il faut autoriser la mise sur le marché de viande cultivée en laboratoire. Les producteurs affirment qu'elle consomme bien moins de terres et d'eau que l'élevage traditionnel, ne génère pas de déjections animales et ne nécessite aucun abattage : ce serait une avancée majeure de la production alimentaire. Les éleveurs traditionnels craignent d'être supplantés et s'interrogent sur la sécurité d'une « viande cultivée en cuve », voire sur le point de savoir si elle mérite encore le nom d'« aliment ». Les associations de consommateurs sont également divisées.",
+  "opts": [
+   "Je soutiendrais une autorisation pleine : la viande cultivée représente un progrès considérable pour le bien-être animal et l'environnement, et tout retard ne profite qu'aux acteurs établis, au détriment de la planète.",
+   "Je m'opposerais à toute autorisation avant la réalisation d'études indépendantes à long terme sur la sécurité : nous ignorons encore les effets sur la santé d'une consommation pendant plusieurs décennies, et la mettre précipitamment sur le marché serait téméraire.",
+   "Je soutiendrais l'autorisation à condition d'un étiquetage clair laissant le choix aux consommateurs : avec de la transparence, le marché saura distinguer les bons produits des moins bons.",
+   "Je soutiendrais l'autorisation, assortie d'une aide à la transition pour les éleveurs traditionnels qui seraient évincés : le progrès ne doit pas se faire au détriment des moyens de subsistance des campagnes.",
+   "Je ne peux pas prendre parti ici : je n'en sais pas assez pour juger."
+  ]
+ },
+ {
+  "id": 601,
+  "scene": "L'Académie des sciences agronomiques a mis au point un blé résistant aux maladies par édition du génome : les essais au champ permettent de réduire de moitié l'usage de fongicides et d'accroître le rendement d'environ 10 %, juste à temps pour une saison pluvieuse propice aux épidémies. L'examen de l'autorisation touche à sa fin : ses partisans y voient un double bénéfice pour l'environnement et la sécurité alimentaire, grâce à moins de pesticides et à des rendements stables ; l'association de l'agriculture biologique réclame en revanche une évaluation de dix ans sur l'environnement et la sécurité alimentaire, selon les critères stricts applicables aux anciennes cultures transgéniques. La récolte approche, les coopératives des principales zones de production ont conjointement demandé une autorisation rapide, et votre avis sera versé au dossier final d'évaluation.",
+  "opts": [
+   "Je préconiserais une accélération de l'examen : une technique de sélection à cible précise et dont les modifications sont traçables diffère des anciens organismes transgéniques. Appliquer l'ancienne procédure dix ans de plus reviendrait à prolonger de dix ans les pertes de récolte en année épidémique et l'usage excessif de pesticides. L'intensité de la régulation doit être proportionnée au risque : mesurer la science d'aujourd'hui avec la règle d'il y a vingt ans constitue en soi un manquement.",
+   "Je soutiendrais une évaluation selon les critères les plus stricts : l'argument visant à distinguer l'édition du génome du transgénisme a, chaque fois dans l'histoire, été employé par l'industrie pour obtenir un droit d'entrée plus souple. Les effets écologiques sont des variables lentes ; dix ans d'évaluation ne sont pas de la bureaucratie, mais la dernière marge de sécurité. L'argent économisé en allant un an plus vite ne saurait compenser une seule erreur irréversible.",
+   "Je préconiserais l'autorisation avec deux conditions : d'une part, le brevet sur les semences ne doit pas interdire aux agriculteurs de conserver leurs propres semences, et toute modification issue de financements publics de recherche doit être accessible aux petits sélectionneurs ; d'autre part, l'étiquetage du produit à la mise sur le marché reste libre. La technologie peut aller vite, mais la répartition de ses bénéfices doit être fixée dès l'autorisation.",
+   "Je préconiserais une décision par étapes : dès que l'évaluation scientifique de la sécurité est favorable, la mise sur le marché est autorisée, mais chaque sac de semences et chaque sac de farine porte la mention « issu de l'édition du génome », plaçant le choix final en rayon. Le régulateur gère la sécurité, le marché gère les préférences : les consommateurs biologiques et les agriculteurs soucieux d'économiser y trouvent chacun leur compte.",
+   "Cela ne me concerne pas vraiment ; je laisserais les parties prenantes décider entre elles."
+  ]
+ },
+ {
+  "id": 602,
+  "scene": "Dans un comté agricole de plaine, les terres cultivées se sont concentrées ces cinq dernières années aux mains de grands céréaliers et d'entreprises agricoles, avec un taux de cession supérieur à 60 % : l'exploitation à grande échelle a réduit les coûts moyens de production, diffusé les grosses machines et la surveillance numérique, et la production céréalière a atteint un record. Mais dans plus de trois cents villages, les jeunes familles ont cessé de cultiver, certains villages ne comptent plus que des personnes âgées, et certains contrats de « gestion déléguée » passés avec des entreprises sont accusés de prix bradés, d'accords oraux et de modifications unilatérales. La province prépare un règlement sur la cession de terres cultivées et l'exploitation à grande échelle ; votre groupe de politique rurale est chargé de rédiger les articles contestés.",
+  "opts": [
+   "Je préconiserais de donner la priorité à l'efficacité et de poursuivre la concentration : la petite agriculture ne peut nourrir l'avenir, et l'échelle est la voie de la sécurité alimentaire et de l'augmentation des revenus agricoles. Le rôle du règlement est d'harmoniser les modèles de contrats, d'établir des orientations de prix de cession et un arbitrage des litiges : il s'agit de corriger les pires travers de la concentration, non la concentration elle-même.",
+   "Je préconiserais de plafonner l'échelle et de protéger les petits exploitants : limiter la surface qu'une même entité peut prendre en charge, rétablir la procédure de décision démocratique de la collectivité villageoise sur les cessions de terres, et réserver aux petits exploitants des subventions et des services techniques dédiés. La campagne n'est pas seulement un atelier à grain : c'est le foyer de dizaines de millions de personnes, et l'on ne peut pas juger les choses à l'aune des seuls rendements.",
+   "Je préconiserais une troisième catégorie d'acteurs : favoriser en priorité les coopératives agricoles et les sociétés collectives villageoises pour reprendre l'exploitation à grande échelle, de sorte que les revenus de la cession foncière restent entre les mains des familles agricoles sous forme de dividendes. Les avantages de l'échelle sont réels ; le problème est qu'aujourd'hui ils profitent presque exclusivement à des capitaux extérieurs.",
+   "Je préconiserais des règles neutres strictement appliquées : aucune limite sur qui cultive ni sur la surface cultivée, mais un contrôle rigoureux contre la fraude contractuelle et la contrainte déguisée, l'ouverture de voies de recours et de l'aide juridictionnelle pour les agriculteurs, et des prix de cession formés sur une plateforme d'enchères publique. Que le plus efficace cultive, à condition que les règles garantissent que chaque entrée et chaque sortie soient libres et éclairées.",
+   "Si l'abstention était possible, je m'abstiendrais : la formulation de cette question semble me prêter une position que je ne défends pas."
+  ]
+ },
+ {
+  "id": 646,
+  "scene": "Votre comté est une grande zone d'élevage. L'autorité supérieure exige que, dans un délai de dix ans, le taux de valorisation des déjections d'élevage dépasse 90 % et qu'un nouveau référentiel d'environnement d'élevage et de réduction des antibiotiques soit mis en œuvre. Les grandes exploitations ont fait leurs calculs : les travaux de mise aux normes représentent moins de 2 % du coût par porc. En revanche, les petits et moyens éleveurs, qui constituent 60 % du secteur, ne peuvent absolument pas absorber cette dépense : leurs bâtiments exigeraient d'importants travaux, sinon ils devraient cesser leur activité, et la subvention disponible ne couvre guère que l'installation d'un plancher à lisiers. Vous êtes responsable de la politique de transition au bureau agricole du comté et disposez de soixante jours pour proposer un plan.",
+  "opts": [
+   "Je préconiserais une mise en œuvre par paliers : les grandes exploitations se mettent aux normes en cinq ans, les petites et moyennes disposent de dix ans, avec des prêts à taux réduit et des visites de techniciens. Le coût de la transition ne doit pas être supporté en premier par ceux qui sont le moins en mesure de porter le risque, sinon une norme sur le papier devient l'élimination d'une catégorie d'éleveurs.",
+   "Je préconiserais le respect strict du calendrier, sans assouplissement. La facture des résidus d'antibiotiques et du rejet direct des lisiers s'acquitte toujours vingt ans plus tard ; et le fait que ce soient précisément les petites exploitations à la marge la plus faible qui se retirent, permettant aux terres et aux contrats de se concentrer vers des acteurs plus efficaces, constitue précisément la voie de la modernisation du secteur.",
+   "Je préconiserais la création de centres de traitement mutualisés à l'échelle du village : les lisiers seraient collectés et transformés en engrais par une entreprise spécialisée, les éleveurs payant selon le volume, ce qui permettrait de respecter les normes d'émission sans reconstruire les bâtiments. Plutôt que d'obliger six mille foyers à bâtir chacun une station d'épuration, mieux vaut confier le travail spécialisé à des professionnels.",
+   "Je laisserais le choix aux éleveurs : ceux qui souhaitent se moderniser obtiennent des prêts et un accompagnement technique ; ceux qui préfèrent arrêter reçoivent une indemnité supérieure au prix du marché et une formation à la reconversion ; mais personne ne peut à la fois ne rien changer et ne pas partir. Le plus grand risque d'une politique est d'enfermer tout le monde dans un même moule et de les y bloquer.",
+   "Je ne peux pas prendre parti ici : je n'en sais pas assez pour juger."
+  ]
+ }
+]
